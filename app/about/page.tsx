@@ -406,8 +406,8 @@ export default function AboutPage() {
 const capabilityStats = [
   { icon: Factory, value: "9", label: "Production Lines" },
   { icon: ShieldCheck, value: "300t", label: "Daily Output" },
-  { icon: Award, value: "70,000t+", label: "Annual Capacity" },
-  { icon: Globe, value: "4", label: "Export Regions" },
+  { icon: Award, value: "ISO 22000", label: "Food Safety Certified" },
+  { icon: Globe, value: "1×20ft", label: "Minimum Order" },
 ]
 
 // 16-stage process, illustrated with real photos from the processing floor

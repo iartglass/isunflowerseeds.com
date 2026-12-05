@@ -220,17 +220,17 @@ const faqs = [
   {
     question: "Where do you ship?",
     answer:
-      "We regularly export to buyers across the Middle East, North America, South America, and Southeast Asia. Contact us to confirm shipping options for your destination.",
+      "We quote FOB from China, and you can use your own freight forwarder. Tell us your destination port in the quote form and we'll confirm the shipping details.",
   },
   {
     question: "What is your minimum order quantity?",
     answer:
-      "Minimum order quantities depend on the series and packaging format. Send us your target volume and destination and we'll confirm what we can supply.",
+      "Our minimum order is one 20ft container. Quotes are given in metric tonnes, with the bag weight and the number of bags per container written out.",
   },
   {
     question: "Can I request a sample before ordering?",
     answer:
-      "Yes — contact our team with your shipping details and we can arrange samples so you can verify quality before placing a bulk order.",
+      "Yes. We provide samples so you can check quality before placing a bulk order; the buyer pays the shipping cost. You are also welcome to visit the factory in person.",
   },
   {
     question: "What happens if the bulk shipment doesn't match the sample?",
@@ -238,29 +238,24 @@ const faqs = [
       "Tell us your sample-matching requirements before you place the order so they can be built into the agreement — raise it in your quote request and our team will confirm how we handle grading consistency for your order before you commit to a bulk volume.",
   },
   {
-    question: "Will the grade and size stay consistent across harvest seasons?",
-    answer:
-      "Every batch — regardless of harvest season — passes through the same 16-stage inspection and grading line, including size grading and color sorting, before it's approved for packing. If you need a specific size band held consistent across repeat orders, tell us in your quote request.",
-  },
-  {
     question: "Can you handle private-label or custom packaging?",
     answer:
-      "Packaging is configured to your order quantity and destination market requirements. Tell us your target bag size, branding, or private-label needs in the quote form and we'll confirm what's possible for your order.",
+      "Yes. We offer private-label and custom packaging; the minimum quantity and lead time are set in the quote. Standard formats are 25 kg woven bags, 50 lb bags and FIBC (jumbo) bags.",
   },
   {
     question: "What export documentation do you provide?",
     answer:
-      "Sunflower seeds are classified under HS code 1206 (with more specific subheadings depending on processing). Confirm the exact documentation you need — phytosanitary certificate, certificate of origin, commercial invoice — for your destination country when you submit your quote request, and we'll prepare accordingly.",
+      "Each shipment comes with a commercial invoice and a packing list, and sunflower seeds are classified under HS code 1206. If your destination also requires other documents, tell us in your quote request before you order.",
   },
   {
     question: "Can you fulfill large or time-sensitive orders?",
     answer:
-      "Our facility runs 9 production lines with up to 300 tons of daily output and 70,000+ tons of annual capacity. Share your target volume and timeline in your quote request and we'll confirm realistic lead times for your order.",
+      "Our facility runs 9 production lines with up to 300 tons of daily output. Share your target volume and timeline in your quote request and we'll confirm realistic lead times for your order.",
   },
   {
     question: "How do I know XingYi Trading is a legitimate company?",
     answer:
-      "We've operated from Linhe First Farm, Bayannur City, Inner Mongolia since 2014. Every photo on this site — our facility, production lines, and quality inspection — is real, not stock photography, and our address, phone/WhatsApp, and email are listed on every page. We're glad to answer questions directly before you commit to anything.",
+      "We've operated from Linhe First Farm, Bayannur City, Inner Mongolia since 2014. Our address, phone/WhatsApp, and email are listed on every page, we hold ISO 22000 food safety certification, and you are welcome to visit the factory or send your own third-party inspector before shipment. We're glad to answer questions directly before you commit to anything.",
   },
   {
     question: "What quality control do you apply to every batch?",
@@ -270,7 +265,7 @@ const faqs = [
   {
     question: "What makes XingYi different from other 361/363 sellers?",
     answer:
-      "Many suppliers sell the same grade codes. What we can speak to directly is our own facility's 16-stage inspection line, 9 production lines' worth of capacity, and a team that personally checks kernel size, color, and moisture at every stage — not just a grading certificate on paper. Ask us anything you'd ask another supplier and compare the answers.",
+      "Many suppliers sell the same grade codes. What we can speak to directly is our own facility's 16-stage inspection line, 9 production lines' worth of capacity, including color sorting, gravity separation and X-ray inspection — not just a grading certificate on paper. Ask us anything you'd ask another supplier and compare the answers.",
   },
   {
     question: "How do I get pricing?",

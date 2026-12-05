@@ -19,7 +19,6 @@ const orgRef = {
 // PriceSpecification states the currency + quote model without inventing a
 // number, so the Offer is a complete, non-misleading node.
 const wholesaleOfferTerms = {
-  availability: "https://schema.org/InStock",
   businessFunction: "http://purl.org/goodrelations/v1#Sell",
   seller: { "@id": `${BASE_URL}/#organization` },
   priceSpecification: {
@@ -27,7 +26,7 @@ const wholesaleOfferTerms = {
     priceCurrency: "USD",
     valueAddedTaxIncluded: false,
     description:
-      "Wholesale, quote-based — contact for pricing (minimum order: full container load).",
+      "Wholesale, quoted FOB in metric tonnes on request — minimum order one 20ft container.",
   },
 }
 
@@ -42,13 +41,13 @@ export function SchemaOrganization() {
     url: BASE_URL,
     logo: {
       "@type": "ImageObject",
-      url: `${BASE_URL}/images/logo.png`,
-      width: 340,
-      height: 85,
+      url: `${BASE_URL}/icon.png`,
+      width: 500,
+      height: 500,
     },
     image: `${BASE_URL}/images/facility-exterior-1.jpg`,
     description:
-      "XingYi Trading is a sunflower seed exporter based in Bayannur, Inner Mongolia — China's sunflower capital. 9 production lines, 300 tons daily output, 16-stage quality control, exporting to buyers worldwide since 2014.",
+      "XingYi Trading is a sunflower seed exporter based in Bayannur, Inner Mongolia — China's sunflower capital. 9 production lines, 300 tons daily output, 16-stage quality control and ISO 22000 food safety certification, operating since 2014.",
     foundingDate: "2014",
     address: {
       "@type": "PostalAddress",

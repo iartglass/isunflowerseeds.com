@@ -13674,8 +13674,8 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "sunflower-seed-shelf-life",
     title: "How Long Do Sunflower Seeds Stay Fresh? Shelf Life for Bulk and Redistribution Buyers",
-    seoTitle: "How Long Do Sunflower Seeds Last? Shelf Life",
-    seoDescription: "What food-science research says about sunflower seed shelf life for bulk and redistribution buyers: storage, moisture, packaging, and spoilage signs.",
+    seoTitle: "Sunflower Seed Shelf Life: 6 Months to 1 Year",
+    seoDescription: "How long sunflower seeds last in bulk storage: under 6 months at 10% moisture, longer at 9%, and up to a year for roasted kernel in low-oxygen packs.",
     excerpt: "What food-science research says about sunflower seed shelf life, and the storage factors that determine whether a batch lasts months or years.",
     category: "Quality & Sourcing",
     date: "2026-09-03",
@@ -13689,7 +13689,20 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         "body": [
-          "Shelf life planning matters more for a bulk or redistribution buyer than it does for an individual consumer, inventory sitting in a warehouse for weeks or months needs to hold up. Here's what food-science research says about how long sunflower seeds actually stay fresh."
+          "Short answer: confection sunflower seed at 10% moisture is considered safe to store for less than six months, and for longer at 9% moisture ([SDSU Extension](https://extension.sdstate.edu/sites/default/files/2021-08/P-00205-08.pdf)). Roasted kernel in low-oxygen packaging stayed shelf-stable for a full year in a study listed by the [National Sunflower Association](https://www.sunflowernsa.com/seed/seedshelf-stability-study/). Moisture, packaging and temperature decide where a batch falls."
+        ],
+        "table": {
+          "headers": ["Condition", "Reported storage life", "Source"],
+          "rows": [
+            ["Confection seed at 10% moisture", "Less than 6 months", "SDSU Extension"],
+            ["Confection seed at 9% moisture", "Longer than at 10%", "SDSU Extension"],
+            ["Roasted kernel, low-oxygen packaging", "Up to a full year", "NSA-listed 1997 study"]
+          ]
+        }
+      },
+      {
+        "body": [
+          "Shelf life planning matters more for a bulk or redistribution buyer than it does for an individual consumer, inventory sitting in a warehouse for weeks or months needs to hold up. The sections below explain what drives those numbers."
         ]
       },
       {

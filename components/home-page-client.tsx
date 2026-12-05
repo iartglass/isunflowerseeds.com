@@ -222,7 +222,7 @@ export default function HomePageClient() {
                 <div className="bg-gray-50 dark:bg-gray-800 rounded-xl p-4 md:p-5 text-center h-full">
                   <Calendar className="h-5 w-5 md:h-6 md:w-6 text-amber-600 dark:text-amber-400 mx-auto mb-2" />
                   <div className="text-xl md:text-2xl font-bold text-gray-900 dark:text-white">
-                    <CountUp end={2014} />
+                    <CountUp end={2014} separator="" />
                   </div>
                   <p className="text-gray-600 dark:text-gray-400 text-xs md:text-sm mt-1">Founded</p>
                 </div>
@@ -249,9 +249,9 @@ export default function HomePageClient() {
                 <div className="bg-gray-50 dark:bg-gray-800 rounded-xl p-4 md:p-5 text-center h-full">
                   <Package className="h-5 w-5 md:h-6 md:w-6 text-amber-600 dark:text-amber-400 mx-auto mb-2" />
                   <div className="text-xl md:text-2xl font-bold text-gray-900 dark:text-white">
-                    <CountUp end={70} suffix="k+t" />
+                    ISO 22000
                   </div>
-                  <p className="text-gray-600 dark:text-gray-400 text-xs md:text-sm mt-1">Annual Capacity</p>
+                  <p className="text-gray-600 dark:text-gray-400 text-xs md:text-sm mt-1">Food Safety Certified</p>
                 </div>
               </HoverCard>
               <HoverCard>
@@ -267,9 +267,9 @@ export default function HomePageClient() {
                 <div className="bg-gray-50 dark:bg-gray-800 rounded-xl p-4 md:p-5 text-center h-full">
                   <Globe className="h-5 w-5 md:h-6 md:w-6 text-amber-600 dark:text-amber-400 mx-auto mb-2" />
                   <div className="text-xl md:text-2xl font-bold text-gray-900 dark:text-white">
-                    <CountUp end={4} />
+                    1×20ft
                   </div>
-                  <p className="text-gray-600 dark:text-gray-400 text-xs md:text-sm mt-1">Export Regions</p>
+                  <p className="text-gray-600 dark:text-gray-400 text-xs md:text-sm mt-1">Minimum Order</p>
                 </div>
               </HoverCard>
             </div>

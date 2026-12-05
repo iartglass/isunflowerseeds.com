@@ -30,7 +30,8 @@ export function CountUp({
   className,
   once = true,
 }: CountUpProps) {
-  const [count, setCount] = useState(start)
+  // Start at the final value so server-rendered HTML (crawlers, no-JS) shows the real number.
+  const [count, setCount] = useState(end)
   const ref = useRef(null)
   const isInView = useInView(ref, { once })
   const prefersReducedMotion = useReducedMotion()
@@ -45,6 +46,7 @@ export function CountUp({
     }
 
     hasAnimated.current = true
+    setCount(start)
     let startTime: number
     let animationFrame: number
 

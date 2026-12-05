@@ -8,9 +8,9 @@ import { SeriesComparisonTable } from "@/components/series-comparison-table"
 import { SchemaWebPage, SchemaBreadcrumb, SchemaFAQ, SchemaItemList } from "@/components/schema"
 import { pageSocial } from "@/lib/seo"
 
-const pageTitle = "Wholesale Sunflower Seeds: 361, 363 & TQ6"
+const pageTitle = "Confectionery In-Shell Sunflower Seeds"
 const pageDescription =
-  "Wholesale sunflower seed series for bulk buyers — 361, 363, and Tongqing No.6 (TQ6). In-shell confection sunflower seed, processed in Bayannur, Inner Mongolia."
+  "Confectionery in-shell sunflower seeds in three series: 361, 363 and Tongqing No.6 (TQ6). Graded in Bayannur, quoted FOB, minimum order one 20ft container."
 
 export const metadata = {
   title: pageTitle,

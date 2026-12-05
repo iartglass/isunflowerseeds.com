@@ -2,9 +2,9 @@ import HomePageClient from "@/components/home-page-client"
 import { SchemaWebPage } from "@/components/schema"
 
 export const metadata = {
-  title: "Wholesale Sunflower Seeds Supplier | XingYi Trading",
+  title: "Sunflower Seed Manufacturer in China | XingYi Trading",
   description:
-    "Bulk sunflower seeds from Bayannur, Inner Mongolia — 361, 363, and Tongqing No.6 series. 9 production lines, 16-stage QC, exporting worldwide since 2014.",
+    "In-shell sunflower seed manufacturer in Bayannur, Inner Mongolia: 361, 363 and Tongqing No.6. 9 production lines, ISO 22000, MOQ one 20ft container.",
   alternates: { canonical: "/" },
 }
 
@@ -12,8 +12,8 @@ export default function Home() {
   return (
     <>
       <SchemaWebPage
-        name="Wholesale Sunflower Seeds Supplier | XingYi Trading"
-        description="Bulk sunflower seeds from Bayannur, Inner Mongolia — 361, 363, and Tongqing No.6 series. 9 production lines, 16-stage QC, exporting worldwide since 2014."
+        name="Sunflower Seed Manufacturer in China | XingYi Trading"
+        description="In-shell sunflower seed manufacturer in Bayannur, Inner Mongolia: 361, 363 and Tongqing No.6. 9 production lines, ISO 22000, MOQ one 20ft container."
         url="/"
       />
       <HomePageClient />
