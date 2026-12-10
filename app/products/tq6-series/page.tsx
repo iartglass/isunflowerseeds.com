@@ -5,13 +5,14 @@ import { ArrowRight, CheckCircle, Wheat, ChefHat, ShieldPlus } from "lucide-reac
 import { Button } from "@/components/ui/button"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { SeriesComparisonTable } from "@/components/series-comparison-table"
+import { ConfirmedBuyingTerms } from "@/components/confirmed-buying-terms"
 import { getPublishedBlogPosts } from "@/lib/blog-posts"
-import { SchemaWebPage, SchemaFAQ, SchemaBreadcrumb } from "@/components/schema"
+import { SchemaWebPage, SchemaProduct, SchemaFAQ, SchemaBreadcrumb } from "@/components/schema"
 import { pageSocial } from "@/lib/seo"
 
-const pageTitle = "Tongqing No.6 (TQ6) Sunflower Seeds"
+const pageTitle = "Tongqing No.6 (TQ6) In-Shell Sunflower Seeds"
 const pageDescription =
-  "Tongqing No.6 (TQ6) sunflower seeds from Inner Mongolia — a named large-kernel cultivar. Processed in Bayannur for bulk export."
+  "Tongqing No.6 (TQ6) large-kernel in-shell sunflower seeds from Bayannur, Inner Mongolia. 16-stage grading, ISO 22000, MOQ one 20ft container, FOB quotes."
 
 export const metadata = {
   title: pageTitle,
@@ -59,8 +60,16 @@ export default function SeriesTQ6Page() {
     <>
       <SchemaWebPage
         name="Tongqing No.6 (TQ6) Sunflower Seeds"
-        description="Tongqing No.6 (TQ6) sunflower seeds from Inner Mongolia — a named large-kernel cultivar."
+        description={pageDescription}
         url="/products/tq6-series"
+      />
+      <SchemaProduct
+        name="Tongqing No.6 (TQ6) Large-Kernel In-Shell Sunflower Seeds"
+        alternateName={["TQ6 Sunflower Seeds", "Tongqing 6 Sunflower Seeds", "通庆6号葵花籽"]}
+        description={pageDescription}
+        url="/products/tq6-series"
+        image="/images/tq6-seeds-closeup.jpg"
+        sku="XY-TQ6"
       />
       <SchemaFAQ items={tq6Faqs.map((f) => ({ q: f.question, a: f.answer }))} />
       <SchemaBreadcrumb
@@ -260,6 +269,9 @@ export default function SeriesTQ6Page() {
           </div>
         </div>
       </section>
+
+      {/* Confirmed Export & Buying Terms */}
+      <ConfirmedBuyingTerms seriesName="Tongqing No.6 (TQ6) Series" />
 
       {/* FAQ */}
       <section className="py-20 bg-gray-50 dark:bg-gray-800">

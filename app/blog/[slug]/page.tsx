@@ -10,9 +10,9 @@ import { getBlogPost, getPublishedBlogPosts, estimateReadTime, seriesInfo } from
 import type { BlogSection } from "@/lib/blog-posts"
 import { SchemaBlogPosting, SchemaBreadcrumb, SchemaFAQ } from "@/components/schema"
 
-// Publish dates are scheduled across Jul-Oct 2026 (see guazi/seo-plan/BLOG-CALENDAR-Q3-2026.md).
-// Dynamic rendering ensures a post's URL 404s until its scheduled date arrives.
-export const dynamic = "force-dynamic"
+// Revalidate hourly so scheduled posts unlock on their publish date while
+// serving fast cached HTML instead of forcing SSR on every request.
+export const revalidate = 3600
 
 export function generateStaticParams() {
   return getPublishedBlogPosts().map((post) => ({ slug: post.slug }))
@@ -83,13 +83,48 @@ function getFaqItems(sections: BlogSection[]) {
     .map((s) => ({ q: s.heading, a: stripLinks(s.body.join(" ")) }))
 }
 
+const STOP_WORDS = new Set([
+  "the", "and", "for", "from", "with", "how", "what", "why", "are", "you",
+  "your", "sunflower", "seed", "seeds", "guide", "complete", "bulk", "china",
+])
+
+function getRelatedPosts(current: ReturnType<typeof getBlogPost>, all: ReturnType<typeof getPublishedBlogPosts>) {
+  if (!current) return []
+  const tokens = new Set(
+    `${current.slug} ${current.title}`
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter((t) => t.length >= 3 && !STOP_WORDS.has(t)),
+  )
+  const currentSeries = new Set(current.relatedSeries ?? [])
+  const currentIdx = all.findIndex((p) => p.slug === current.slug)
+
+  const scored = all
+    .filter((p) => p.slug !== current.slug)
+    .map((p, idx) => {
+      let score = 0
+      if (p.category === current.category) score += 3
+      const pTokens = `${p.slug} ${p.title}`.toLowerCase().split(/[^a-z0-9]+/)
+      for (const t of pTokens) {
+        if (tokens.has(t)) score += 2
+      }
+      for (const s of p.relatedSeries ?? []) {
+        if (currentSeries.has(s)) score += 1
+      }
+      // Deterministic ring distance tie-breaker so older posts also receive inlinks
+      const ringDist = currentIdx >= 0 ? (idx - currentIdx + all.length) % all.length : idx
+      return { post: p, score, ringDist }
+    })
+    .sort((a, b) => b.score - a.score || a.ringDist - b.ringDist)
+
+  return scored.slice(0, 3).map((x) => x.post)
+}
+
 export default function BlogPostPage({ params }: { params: { slug: string } }) {
   const post = getBlogPost(params.slug)
   if (!post || new Date(post.date) > new Date()) notFound()
 
-  const related = getPublishedBlogPosts()
-    .filter((p) => p.category === post.category && p.slug !== post.slug)
-    .slice(0, 3)
+  const related = getRelatedPosts(post, getPublishedBlogPosts())
   const readTime = estimateReadTime(post.sections)
   const headedSections = post.sections.filter(
     (s): s is typeof s & { heading: string } => Boolean(s.heading),
@@ -105,6 +140,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
         slug={post.slug}
         coverImage={post.image}
         date={post.date}
+        dateModified={post.updatedDate ?? post.date}
         author={post.author}
         tags={[post.category]}
       />

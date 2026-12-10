@@ -38,6 +38,7 @@ export function SchemaOrganization() {
     "@id": `${BASE_URL}/#organization`,
     name: COMPANY_NAME,
     legalName: "Inner Mongolia XingYi Trading Co., Ltd",
+    alternateName: ["Inner Mongolia Xing Yi Trading Co., Ltd.", "Xingyi Trading"],
     url: BASE_URL,
     logo: {
       "@type": "ImageObject",
@@ -286,7 +287,69 @@ export function SchemaWebPage({
   )
 }
 
-// ── WebSite (homepage — enables Sitelinks Searchbox signal) ───────────────
+// ── Product (product series pages — factual B2B entity markup, no fabricated price/reviews) ──
+export function SchemaProduct({
+  name,
+  alternateName,
+  description,
+  url,
+  image,
+  sku,
+}: {
+  name: string
+  alternateName?: string[]
+  description: string
+  url: string
+  image: string
+  sku: string
+}) {
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "@id": `${BASE_URL}${url}#product`,
+    name,
+    ...(alternateName && alternateName.length > 0 ? { alternateName } : {}),
+    description,
+    sku,
+    url: `${BASE_URL}${url}`,
+    image: image.startsWith("http") ? image : `${BASE_URL}${image}`,
+    brand: { "@type": "Brand", name: COMPANY_NAME },
+    manufacturer: orgRef,
+    category: "Confectionery In-Shell Sunflower Seeds (Non-Oil-Type)",
+    countryOfOrigin: {
+      "@type": "Country",
+      name: "China",
+    },
+    additionalProperty: [
+      { "@type": "PropertyValue", name: "Origin Region", value: "Bayannur, Inner Mongolia, China" },
+      { "@type": "PropertyValue", name: "Form", value: "In-shell confectionery sunflower seeds" },
+      { "@type": "PropertyValue", name: "Minimum Order Quantity", value: "One 20ft container" },
+      { "@type": "PropertyValue", name: "Packaging Options", value: "25 kg woven bag, 50 lb bag, FIBC jumbo bag" },
+      { "@type": "PropertyValue", name: "Grading Process", value: "16-stage grading line (screening, stone removal, color sorting, gravity separation, X-ray)" },
+      { "@type": "PropertyValue", name: "Food Safety Certification", value: "ISO 22000" },
+      { "@type": "PropertyValue", name: "Trade Term", value: "FOB (quoted in metric tonnes)" },
+    ],
+    offers: {
+      "@type": "Offer",
+      ...wholesaleOfferTerms,
+      url: `${BASE_URL}${url}`,
+      eligibleQuantity: {
+        "@type": "QuantitativeValue",
+        unitText: "20ft container",
+        minValue: 1,
+      },
+    },
+  }
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+    />
+  )
+}
+
+// ── WebSite (homepage) ────────────────────────────────────────────────────
 export function SchemaWebSite() {
   const schema = {
     "@context": "https://schema.org",
@@ -296,14 +359,6 @@ export function SchemaWebSite() {
     url: BASE_URL,
     publisher: orgRef,
     inLanguage: "en",
-    potentialAction: {
-      "@type": "SearchAction",
-      target: {
-        "@type": "EntryPoint",
-        urlTemplate: `${BASE_URL}/blog?q={search_term_string}`,
-      },
-      "query-input": "required name=search_term_string",
-    },
   }
 
   return (
@@ -316,8 +371,8 @@ export function SchemaWebSite() {
 
 // ── ItemList (any page that lists multiple items — blog index, product catalog) ──
 export function SchemaItemList({
-  name = "Sunflower Seed Articles",
-  description = "Recipes, harvesting guides, and nutrition facts from XingYi Trading.",
+  name = "Sunflower Seed Import & Sourcing Guides",
+  description = "B2B buying guides on sunflower seed grades, MOQ, FOB pricing, packaging, and export documents from XingYi Trading.",
   url = "/blog",
   items,
 }: {

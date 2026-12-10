@@ -4,18 +4,18 @@ import { ArrowRight } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
 import { blogCategories, getPublishedBlogPosts } from "@/lib/blog-posts"
-import { BlogGrid } from "@/components/blog/blog-grid"
+import { BlogGrid, type BlogPostSummary } from "@/components/blog/blog-grid"
 import { FeaturedPost } from "@/components/blog/featured-post"
 import { SchemaBreadcrumb, SchemaItemList } from "@/components/schema"
 import { pageSocial } from "@/lib/seo"
 
-// Publish dates are scheduled across Jul-Oct 2026 (see guazi/seo-plan/BLOG-CALENDAR-Q3-2026.md).
-// Dynamic rendering ensures future-dated posts appear automatically on their date.
-export const dynamic = "force-dynamic"
+// Revalidate hourly so scheduled posts appear automatically on their publish date
+// without re-rendering full post payloads dynamically on every visitor request.
+export const revalidate = 3600
 
-const pageTitle = "Sunflower Seed Blog & Resources"
+const pageTitle = "Sunflower Seed Import Guides for Buyers"
 const pageDescription =
-  "Recipes, harvesting guides, nutrition facts, and beauty uses for sunflower seeds — from an exporter based in Bayannur, Inner Mongolia."
+  "Guides for bulk sunflower seed buyers: grades, MOQ, FOB pricing, inspection, packaging and export documents, from a Bayannur in-shell seed supplier."
 
 export const metadata = {
   title: pageTitle,
@@ -29,12 +29,20 @@ export default function BlogPage() {
   // always the correct "latest" spotlight — no separate sort needed here.
   const blogPosts = getPublishedBlogPosts()
   const [featuredPost, ...remainingPosts] = blogPosts
+  const postSummaries: BlogPostSummary[] = remainingPosts.map((post) => ({
+    slug: post.slug,
+    title: post.title,
+    excerpt: post.excerpt,
+    category: post.category,
+    date: post.date,
+    image: post.image,
+  }))
   return (
     <>
       <SchemaBreadcrumb crumbs={[{ name: "Home", url: "/" }, { name: "Blog", url: "/blog" }]} />
       <SchemaItemList
-        name="Sunflower Seed Articles"
-        description="Recipes, harvesting guides, and nutrition facts from XingYi Trading."
+        name="Sunflower Seed Import & Sourcing Guides"
+        description={pageDescription}
         url="/blog"
         items={blogPosts.map((post, index) => ({
           name: post.title,
@@ -48,16 +56,18 @@ export default function BlogPage() {
         <div className="absolute inset-0 bg-black/60 z-10" />
         <Image
           src="/images/ai-blog-hero-seeds-flatlay.webp"
-          alt="A bowl of sunflower seeds, seed butter toast, and scattered petals on a rustic table"
+          alt="In-shell confection sunflower seeds and bulk sourcing reference guides"
           fill
           className="object-cover"
           priority
           sizes="100vw"
         />
         <div className="relative z-20 container mx-auto px-4 h-full flex flex-col justify-center items-center text-center">
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-3 md:mb-4">Blog</h1>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-3 md:mb-4">
+            Sunflower Seed Buyer Guides
+          </h1>
           <p className="text-base sm:text-lg md:text-xl text-white/90 max-w-xl sm:max-w-2xl">
-            Recipes, harvesting guides, nutrition facts, and beauty uses for sunflower seeds.
+            Practical guides on 361, 363 and TQ6 grades, MOQ, FOB pricing, packaging, quality inspection and export documents.
           </p>
         </div>
       </section>
@@ -67,9 +77,9 @@ export default function BlogPage() {
         <div className="container mx-auto px-4">
           {featuredPost && <FeaturedPost post={featuredPost} />}
           <h2 className="text-2xl md:text-3xl font-bold text-center mb-10 md:mb-14 text-gray-900 dark:text-white">
-            All Articles
+            All Buyer Guides & Articles
           </h2>
-          <BlogGrid posts={remainingPosts} categories={blogCategories} />
+          <BlogGrid posts={postSummaries} categories={blogCategories} />
         </div>
       </section>
 

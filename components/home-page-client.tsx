@@ -23,9 +23,13 @@ import { StaggerIn } from "@/components/animations/stagger-in"
 import { HoverCard } from "@/components/animations/hover-card"
 import { CountUp } from "@/components/animations/count-up"
 import { ScrollProgress } from "@/components/animations/scroll-progress"
-import { getPublishedBlogPosts } from "@/lib/blog-posts"
 
-const latestPosts = getPublishedBlogPosts().slice(0, 3)
+export type HomeLatestPost = {
+  slug: string
+  title: string
+  category: string
+  image: string
+}
 
 const homeProducts = [
   {
@@ -93,7 +97,7 @@ const homeOrderSteps = [
   },
 ]
 
-export default function HomePageClient() {
+export default function HomePageClient({ latestPosts }: { latestPosts: HomeLatestPost[] }) {
   return (
     <div className="flex min-h-screen flex-col">
       <ScrollProgress />
@@ -154,7 +158,7 @@ export default function HomePageClient() {
                   <AnimatedButton
                     asChild
                     size="lg"
-                    className="bg-amber-600 hover:bg-amber-700 text-white font-semibold px-6 sm:px-8 w-full sm:w-auto"
+                    className="bg-amber-500 hover:bg-amber-600 text-black font-semibold text-base px-6 sm:px-8 w-full sm:w-auto"
                     hoverEffect="lift"
                   >
                     <Link href="/products">
@@ -166,7 +170,7 @@ export default function HomePageClient() {
                     asChild
                     size="lg"
                     variant="outline"
-                    className="bg-transparent text-white border-white hover:bg-white/20 hover:text-white font-semibold px-6 sm:px-8 w-full sm:w-auto backdrop-blur-sm"
+                    className="bg-transparent text-white border-white hover:bg-white/20 hover:text-white font-semibold text-base px-6 sm:px-8 w-full sm:w-auto backdrop-blur-sm"
                     hoverEffect="glow"
                     rippleColor="rgba(255, 255, 255, 0.3)"
                   >
@@ -176,6 +180,10 @@ export default function HomePageClient() {
                     </Link>
                   </HoverButton>
                 </div>
+
+                <p className="mt-5 text-base text-white/90 font-medium drop-shadow">
+                  ISO 22000 Certified · MOQ One 20ft Container · FOB Quotes · Samples Available
+                </p>
               </motion.div>
 
               {/* Product Shot — so visitors immediately see what we sell.
@@ -210,7 +218,7 @@ export default function HomePageClient() {
               <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 dark:text-white mb-2">
                 What Do the Numbers Behind Every Shipment Look Like?
               </h2>
-              <p className="text-gray-700 dark:text-gray-300 text-sm sm:text-base">
+              <p className="text-gray-700 dark:text-gray-300 text-base">
                 Every figure below reflects our own operations at Bayannur — see the full process on our
                 About page.
               </p>
@@ -224,7 +232,7 @@ export default function HomePageClient() {
                   <div className="text-xl md:text-2xl font-bold text-gray-900 dark:text-white">
                     <CountUp end={2014} separator="" />
                   </div>
-                  <p className="text-gray-600 dark:text-gray-400 text-xs md:text-sm mt-1">Founded</p>
+                  <p className="text-gray-700 dark:text-gray-300 text-base mt-1">Founded</p>
                 </div>
               </HoverCard>
               <HoverCard>
@@ -233,7 +241,7 @@ export default function HomePageClient() {
                   <div className="text-xl md:text-2xl font-bold text-gray-900 dark:text-white">
                     <CountUp end={9} />
                   </div>
-                  <p className="text-gray-600 dark:text-gray-400 text-xs md:text-sm mt-1">Production Lines</p>
+                  <p className="text-gray-700 dark:text-gray-300 text-base mt-1">Production Lines</p>
                 </div>
               </HoverCard>
               <HoverCard>
@@ -242,16 +250,16 @@ export default function HomePageClient() {
                   <div className="text-xl md:text-2xl font-bold text-gray-900 dark:text-white">
                     <CountUp end={300} suffix="t" />
                   </div>
-                  <p className="text-gray-600 dark:text-gray-400 text-xs md:text-sm mt-1">Daily Output</p>
+                  <p className="text-gray-700 dark:text-gray-300 text-base mt-1">Daily Output</p>
                 </div>
               </HoverCard>
               <HoverCard>
                 <div className="bg-gray-50 dark:bg-gray-800 rounded-xl p-4 md:p-5 text-center h-full">
-                  <Package className="h-5 w-5 md:h-6 md:w-6 text-amber-600 dark:text-amber-400 mx-auto mb-2" />
+                  <ShieldCheck className="h-5 w-5 md:h-6 md:w-6 text-amber-600 dark:text-amber-400 mx-auto mb-2" />
                   <div className="text-xl md:text-2xl font-bold text-gray-900 dark:text-white">
                     ISO 22000
                   </div>
-                  <p className="text-gray-600 dark:text-gray-400 text-xs md:text-sm mt-1">Food Safety Certified</p>
+                  <p className="text-gray-700 dark:text-gray-300 text-base mt-1">Food Safety Certified</p>
                 </div>
               </HoverCard>
               <HoverCard>
@@ -260,7 +268,7 @@ export default function HomePageClient() {
                   <div className="text-xl md:text-2xl font-bold text-gray-900 dark:text-white">
                     <CountUp end={16} />
                   </div>
-                  <p className="text-gray-600 dark:text-gray-400 text-xs md:text-sm mt-1">QC Stages per Batch</p>
+                  <p className="text-gray-700 dark:text-gray-300 text-base mt-1">QC Stages per Batch</p>
                 </div>
               </HoverCard>
               <HoverCard>
@@ -269,7 +277,7 @@ export default function HomePageClient() {
                   <div className="text-xl md:text-2xl font-bold text-gray-900 dark:text-white">
                     1×20ft
                   </div>
-                  <p className="text-gray-600 dark:text-gray-400 text-xs md:text-sm mt-1">Minimum Order</p>
+                  <p className="text-gray-700 dark:text-gray-300 text-base mt-1">Minimum Order</p>
                 </div>
               </HoverCard>
             </div>
@@ -312,8 +320,8 @@ export default function HomePageClient() {
                     </div>
                     <div className="p-6">
                       <h3 className="text-lg font-bold mb-2 text-gray-900 dark:text-white">{product.title}</h3>
-                      <p className="text-gray-700 dark:text-gray-300 text-sm mb-4">{product.description}</p>
-                      <span className="inline-flex items-center text-amber-600 dark:text-amber-400 font-medium text-sm">
+                      <p className="text-gray-700 dark:text-gray-300 text-base mb-4">{product.description}</p>
+                      <span className="inline-flex items-center text-amber-600 dark:text-amber-400 font-medium text-base">
                         Learn More
                         <ChevronRight className="ml-1 h-4 w-4 transition-transform group-hover:translate-x-1" />
                       </span>
@@ -579,10 +587,10 @@ export default function HomePageClient() {
           <FadeIn>
             <div className="text-center mb-8 md:mb-12 max-w-2xl mx-auto">
               <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 dark:text-white mb-2">
-                From the Blog
+                Buyer Guides & Sourcing Resources
               </h2>
-              <p className="text-gray-700 dark:text-gray-300 text-sm sm:text-base">
-                Recipes, harvesting guides, and nutrition facts for sunflower seeds.
+              <p className="text-gray-700 dark:text-gray-300 text-base">
+                Grades, MOQ, FOB pricing, packaging, and export documentation for bulk sunflower seed buyers.
               </p>
             </div>
           </FadeIn>
@@ -602,12 +610,12 @@ export default function HomePageClient() {
                       className="object-cover transition-transform duration-500 group-hover:scale-110"
                       sizes="(max-width: 640px) 100vw, 33vw"
                     />
-                    <span className="absolute top-3 left-3 bg-amber-500 text-white text-xs font-semibold px-3 py-1 rounded-full">
+                    <span className="absolute top-3 left-3 bg-amber-500 text-black text-sm font-semibold px-3 py-1 rounded-full">
                       {post.category}
                     </span>
                   </div>
                   <div className="p-5">
-                    <h3 className="font-bold text-sm text-gray-900 dark:text-white group-hover:text-amber-600 transition-colors">
+                    <h3 className="font-bold text-base text-gray-900 dark:text-white group-hover:text-amber-600 transition-colors">
                       {post.title}
                     </h3>
                   </div>
@@ -651,7 +659,7 @@ export default function HomePageClient() {
                     {index + 1}
                   </div>
                   <h3 className="font-bold text-lg mb-2 text-gray-900 dark:text-white">{step.title}</h3>
-                  <p className="text-gray-700 dark:text-gray-300 text-sm">{step.description}</p>
+                  <p className="text-gray-700 dark:text-gray-300 text-base">{step.description}</p>
                 </div>
               ))}
             </div>
@@ -666,14 +674,14 @@ export default function HomePageClient() {
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 md:mb-6">
               Ready to Source Premium Sunflower Seeds?
             </h2>
-            <p className="text-gray-300 text-sm sm:text-base md:text-lg max-w-xl sm:max-w-2xl mx-auto mb-6 md:mb-10">
-              Contact us for pricing, samples, and shipping details.
+            <p className="text-gray-300 text-base md:text-lg max-w-xl sm:max-w-2xl mx-auto mb-6 md:mb-10">
+              Contact us for FOB pricing in metric tonnes, sample arrangements, and container schedules.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
               <HoverButton
                 asChild
                 size="lg"
-                className="bg-amber-500 hover:bg-amber-600 text-white font-semibold px-6 md:px-8 w-full sm:w-auto"
+                className="bg-amber-500 hover:bg-amber-600 text-black font-semibold text-base px-6 md:px-8 w-full sm:w-auto"
                 hoverEffect="ripple"
               >
                 <Link href="/contact#quote-form">
@@ -685,13 +693,17 @@ export default function HomePageClient() {
                 asChild
                 size="lg"
                 variant="outline"
-                className="bg-transparent text-white border-white hover:bg-white/10 hover:text-white font-semibold px-6 md:px-8 w-full sm:w-auto"
+                className="bg-transparent text-white border-white hover:bg-white/10 hover:text-white font-semibold text-base px-6 md:px-8 w-full sm:w-auto"
                 hoverEffect="pulse"
               >
-                <Link href="/contact">
-                  Contact Our Team
+                <a
+                  href="https://wa.me/8618653369950?text=Hello%20XingYi%20Trading%2C%20I%27d%20like%20an%20FOB%20quote%20for%20in-shell%20sunflower%20seeds."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Chat on WhatsApp
                   <ChevronRight className="ml-2 h-4 w-4" />
-                </Link>
+                </a>
               </AnimatedButton>
             </div>
           </FadeIn>

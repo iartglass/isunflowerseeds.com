@@ -134,7 +134,6 @@ export function Navbar() {
                     fill
                     sizes="176px"
                     className="object-contain object-left"
-                    priority
                   />
                 </motion.div>
               </Link>

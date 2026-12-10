@@ -17,9 +17,9 @@ import { Button } from "@/components/ui/button"
 import { SchemaWebPage, SchemaBreadcrumb } from "@/components/schema"
 import { pageSocial } from "@/lib/seo"
 
-const pageTitle = "About Us: Sunflower Exporter Since 2014"
+const pageTitle = "About XingYi Trading, Bayannur Since 2014"
 const pageDescription =
-  "Sunflower seed exporter based in Bayannur, Inner Mongolia since 2014 — 9 production lines, 300 tons daily, 16-stage quality control, exporting worldwide."
+  "Inner Mongolia XingYi Trading Co., Ltd, operating in Bayannur since 2014: in-shell confection sunflower seeds, 9 lines, 300 t/day, ISO 22000."
 
 export const metadata = {
   title: pageTitle,
@@ -377,9 +377,9 @@ export default function AboutPage() {
             Contact us to discuss volumes, specifications, and shipping.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
-            <Button asChild size="lg" className="bg-amber-500 hover:bg-amber-600 text-black font-semibold px-8">
-              <Link href="/contact">
-                Contact Us
+            <Button asChild size="lg" className="bg-amber-500 hover:bg-amber-600 text-black font-semibold text-base px-8">
+              <Link href="/contact#quote-form">
+                Request a Quote
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
             </Button>
@@ -387,10 +387,10 @@ export default function AboutPage() {
               asChild
               size="lg"
               variant="outline"
-              className="bg-transparent text-white border-white hover:bg-white/10 font-semibold px-8"
+              className="bg-transparent text-white border-white hover:bg-white/10 font-semibold text-base px-8"
             >
-              <Link href="/products">
-                View Our Products
+              <Link href="/spec-sheet">
+                Export Spec Sheet (PDF)
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
             </Button>
@@ -473,15 +473,27 @@ const exportRegions = [
   },
 ]
 
-// Real photos from our facility — the gate, warehouse, and loading yard, not stock imagery
+// Real photos from our facility — gate, processing floor, packaging, warehouse, and loading yard
 const facilityGallery = [
   {
     caption: "Our facility entrance in Linhe District, Bayannur — Inner Mongolia XingYi Trading Co., Ltd.",
-    image: "/images/facility-gate.jpg",
+    image: "/images/facility-gate.webp",
+  },
+  {
+    caption: "Processing and grading floor inside our 9-line Bayannur facility.",
+    image: "/images/processing-line.webp",
+  },
+  {
+    caption: "Automated weighing and bagging on the export packaging line.",
+    image: "/images/process-12-automated-packaging.webp",
+  },
+  {
+    caption: "Packed export bags inspected and handled prior to container loading.",
+    image: "/images/packaging-worker.webp",
   },
   {
     caption: "Packed sunflower seed bags stored in rows inside our warehouse.",
-    image: "/images/warehouse-storage.jpg",
+    image: "/images/warehouse-storage.webp",
   },
   {
     caption: "A fleet of trucks loaded and ready for shipment from our loading yard.",

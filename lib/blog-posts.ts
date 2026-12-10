@@ -19,6 +19,7 @@ export type BlogPost = {
   excerpt: string
   category: string
   date: string
+  updatedDate?: string
   author: string
   image: string
   sections: BlogSection[]
@@ -33,18 +34,155 @@ export const seriesInfo: Record<string, { name: string; href: string }> = {
 }
 
 export const blogCategories = [
-  "Recipes & Cooking",
-  "Health & Nutrition",
-  "Harvesting & Storage",
-  "Beauty & Wellness",
-  "Culture",
   "Importing & Trade",
   "Quality & Sourcing",
-  "Regional Markets",
   "Logistics & Packaging",
+  "Regional Markets",
+  "Harvesting & Storage",
+  "Health & Nutrition",
+  "Recipes & Cooking",
+  "Beauty & Wellness",
+  "Culture",
 ] as const
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "striped-in-shell-sunflower-seeds-bulk-buying-guide",
+    title: "Striped In-Shell Sunflower Seeds Bulk Buying Guide: Grades, Packaging & FOB Terms",
+    seoTitle: "Striped In-Shell Sunflower Seeds: Bulk Guide",
+    seoDescription: "Buy striped in-shell confectionery sunflower seeds in bulk from China: 361, 363 and TQ6 grades, 25 kg/50 lb/FIBC bags, 1×20ft MOQ, FOB terms and QC.",
+    excerpt: "How food businesses and importers source striped in-shell confectionery sunflower seeds in bulk from Bayannur, China — covering 361, 363 and TQ6 series, 16-stage grading, packaging formats, MOQ, FOB quotes and pre-shipment inspection.",
+    category: "Quality & Sourcing",
+    date: "2026-12-10",
+    updatedDate: "2026-12-10",
+    author: "XingYi Trading",
+    image: "/images/product-seeds-closeup.webp",
+    relatedSeries: ["361-series", "363-series", "tq6-series"],
+    sections: [
+      {
+        heading: "What Are Striped In-Shell Sunflower Seeds?",
+        body: [
+          "**Striped in-shell sunflower seeds** are non-oil-type confectionery sunflower seeds with black-and-white striped hulls, grown and graded specifically for human snacking, roasting, baking, and private-label food packaging rather than industrial oil pressing.",
+          "For commercial food buyers, sourcing striped in-shell seeds in bulk requires aligning five decisions before issuing a purchase order: selecting the right series (361, 363, or Tongqing No.6), confirming packaging format (25 kg woven bag, 50 lb bag, or FIBC jumbo bag), meeting the one 20ft container minimum order, verifying 16-stage grading and ISO 22000 food safety controls, and locking in written FOB terms.",
+        ],
+      },
+      {
+        heading: "How Do 361, 363, and Tongqing No.6 (TQ6) Compare for Bulk Buyers?",
+        body: [
+          "Chinese confectionery sunflower seed exporters separate bulk supply by grade series and cultivar. At [XingYi Trading](/about) in Bayannur, Inner Mongolia — operating since 2014 with 9 production lines and up to 300 tons of daily output — all three in-shell series pass through the same 16-stage grading line before packing. Material that misses the top-tier specification on one line can be allocated to a lower grade line rather than wasted.",
+        ],
+        table: {
+          headers: ["Series", "Grade Positioning", "Best Commercial Application", "Product Page"],
+          rows: [
+            ["361 Series", "General-purpose confectionery grade", "Everyday snacking, roasting, baking, garnishing, and private-label repackaging", "[361 Series](/products/361-series)"],
+            ["363 Series", "Premium raw confectionery grade", "Branded retail snack lines and health-focused food products", "[363 Series](/products/363-series)"],
+            ["Tongqing No.6 (TQ6)", "Named large-kernel cultivar", "Specialty or differentiated large-kernel snack products", "[TQ6 Series](/products/tq6-series)"],
+          ],
+        },
+      },
+      {
+        heading: "What Product Scope Should Importers Verify First?",
+        body: [
+          "One of the fastest ways to waste time during supplier qualification is sending an RFQ to a processor that handles a different seed category. Many B2B directory listings bundle in-shell confectionery seeds, hulled bakery kernels, oil-type black seeds, and pumpkin seeds under one storefront.",
+          "Confirm scope before asking for a price list. XingYi Trading supplies **in-shell confection sunflower seeds only** across the [361](/products/361-series), [363](/products/363-series), and [Tongqing No.6](/products/tq6-series) series. We sell strictly to food businesses (B2B) and do not sell to individual consumers, and we do not supply hulled kernels or pumpkin seeds. Our seeds are not certified organic, and we make no non-GMO or pesticide-free claims — if your destination market requires specific lab tests, list them in your inquiry so testing scope is agreed upfront.",
+        ],
+      },
+      {
+        heading: "Which Bulk Packaging Format Fits Your Warehouse and Repacking Line?",
+        body: [
+          "Packaging affects container payload, warehouse handling speed, and downstream repacking labor. Choose the bag format before requesting a formal quotation so the supplier can write the exact bag weight and number of bags per container into your quote.",
+        ],
+        table: {
+          headers: ["Packaging Format", "Typical Buyer Profile", "Key Operational Advantage", "Custom / Private Label"],
+          rows: [
+            ["25 kg Woven Bag", "Regional wholesalers, snack roasters, manual or semi-automated plants", "Standard export handling weight; easy palletization and redistribution", "Custom printing available (MOQ & lead time set in quote)"],
+            ["50 lb Bag", "North American importers and distributors working in imperial weights", "Matches US/Canada warehouse inventory and distributor billing units", "Custom printing available (MOQ & lead time set in quote)"],
+            ["FIBC (Jumbo Bag)", "Large-scale roasters and automated food packaging facilities", "Reduces manual bag slitting and packaging waste on high-volume lines", "Available on request; confirm discharge spout & loop specs"],
+          ],
+        },
+      },
+      {
+        heading: "How Does 16-Stage Grading Protect Commercial Seed Quality?",
+        image: { src: "/images/product-grading-caliper.jpg", alt: "Striped in-shell sunflower seeds measured with a caliper during grading quality control", caption: "Size and grading verification on in-shell confectionery sunflower seeds before export packing." },
+        body: [
+          "Raw harvested sunflower seeds arrive from farms with dust, broken hulls, small stones, discolored shells, and unfilled seeds. For food brands and importers, foreign-matter contamination or uneven kernel sizing creates roasting inconsistency and customer complaints.",
+          "At our Linhe First Farm facility in Bayannur, every bulk lot passes through a **16-stage grading line** covering screening, stone removal, color sorting, gravity separation, and X-ray inspection under an **ISO 22000** food safety management system. Screening and gravity separation remove light, empty, or undersized seeds; optical color sorting removes stained or damaged shells; and X-ray inspection provides a final check against dense foreign matter before bagging.",
+          "For deeper technical context on how buyers inspect incoming lots, see our guides on [moisture content and purity standards](/blog/sunflower-seed-moisture-content-purity-standards) and [361 vs. 363 vs. Tongqing No.6 grading](/blog/361-vs-363-vs-tongqing-no6-comparison).",
+        ],
+      },
+      {
+        heading: "What Commercial Terms Apply to Bulk Container Orders?",
+        body: [
+          "Transparent commercial terms prevent last-minute surprises between sample approval and bill of lading release. Review these confirmed ordering parameters before requesting your first [bulk quote](/contact#quote-form):",
+        ],
+        list: [
+          "**Minimum Order Quantity (MOQ)**: One 20ft container (FCL). See our [MOQ explained guide](/blog/sunflower-seed-moq-explained) for how buyers plan their first container.",
+          "**Trade Term & Unit Pricing**: Quoted **FOB** in metric tonnes, with both the bag weight and the number of bags per container written out clearly on the quotation. Read our [FOB pricing guide](/blog/fob-pricing-sunflower-seeds) for how FOB splits port and freight responsibilities.",
+          "**Payment Terms**: T/T for most orders; an L/C can be discussed for larger orders.",
+          "**Export Documents**: Each shipment includes a commercial invoice and packing list (classified under [HS code 1206](/blog/sunflower-seed-hs-codes-export-documentation)). If your destination customs authority requires additional certificates, specify them before ordering.",
+          "**Samples & Factory Visits**: Samples are available so your QC team can roast, taste, and measure the lot before committing — the buyer pays the shipping cost. Buyers are also welcome to visit our Bayannur factory in person.",
+          "**Third-Party Inspection & Freight Forwarder**: We cooperate with the buyer's own third-party inspection company prior to shipment, and you are free to use your own chosen freight forwarder.",
+        ],
+      },
+      {
+        heading: "Pre-RFQ Checklist: What to Include When Requesting a Bulk Quote",
+        body: [
+          "To receive an accurate FOB quotation in metric tonnes without multiple back-and-forth emails, include these six details in your initial inquiry:",
+        ],
+        list: [
+          "**Target Series**: 361 Series, 363 Series, or Tongqing No.6 (TQ6), plus your intended end use (roasting, retail snacking, private label, or redistribution).",
+          "**Order Volume**: Number of 20ft containers (or annual volume estimate if planning repeat shipments).",
+          "**Packaging Format**: 25 kg woven bag, 50 lb bag, FIBC jumbo bag, or private-label / custom bag specification.",
+          "**Destination Country & Port**: Needed to confirm customs documentation expectations and shipping schedule.",
+          "**Preferred Payment & Inspection**: Whether you plan to pay by T/T or discuss L/C, and whether you will appoint a third-party inspector before loading.",
+          "**Sample Shipping Details**: Courier account or delivery address if you want physical samples sent first.",
+        ],
+      },
+      {
+        heading: "What Is the Minimum Order for Striped In-Shell Sunflower Seeds?",
+        body: [
+          "Our minimum order quantity is one 20ft container across all three in-shell series (361, 363, and Tongqing No.6). For private-label or custom-printed packaging, minimum bag quantities and lead times are confirmed directly in your quote.",
+        ],
+      },
+      {
+        heading: "Can Buyers Request Samples Before Booking a Full Container?",
+        body: [
+          "Yes. XingYi Trading provides product samples so food businesses can inspect shell appearance, size consistency, and roasting performance before ordering a 20ft container. The buyer pays the courier shipping cost. You are also welcome to visit our facility in Bayannur, Inner Mongolia, in person.",
+        ],
+      },
+      {
+        heading: "How Are Bulk Sunflower Seeds Quoted and Paid For?",
+        body: [
+          "All bulk orders are quoted FOB in metric tonnes, with the bag weight and total number of bags per container stated on the quote. Most orders are settled via T/T, and an L/C can be discussed for larger orders. You may also work with your own freight forwarder and third-party inspection company.",
+        ],
+      },
+      {
+        heading: "Are XingYi Trading Striped Sunflower Seeds Certified Organic or Non-GMO?",
+        body: [
+          "No. Our sunflower seeds are not certified organic, and we make no non-GMO or pesticide-free claims. Our facility holds ISO 22000 food safety certification and grades every lot through a 16-stage cleaning, color-sorting, gravity-separation, and X-ray inspection line.",
+        ],
+      },
+      {
+        heading: "Ready to Request a Bulk Quote for Striped In-Shell Sunflower Seeds?",
+        body: [
+          "Explore all three confectionery series on our [Products Overview](/products) page, compare sourcing direct versus a trading company on our [Compare](/compare) page, or send your series, packaging format, and destination details through our [Quote Request Form](/contact#quote-form) to receive an FOB quotation in metric tonnes.",
+        ],
+      },
+      {
+        heading: "What International Standards and Trade Rules Apply to Bulk Shipments?",
+        body: [
+          "Commercial buyers align their purchase contracts with internationally recognized food-safety, customs, and shipping frameworks rather than informal verbal specs.",
+          "In-shell confectionery sunflower seeds trade internationally under HS heading 1206 ([Flexport HS 1206 reference](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/)). Facility food-safety controls at XingYi Trading operate under [ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html), the international food safety management standard covering hazard control across processing and packing. Commercial handover and freight cost allocation follow [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) FOB rules, while baseline nutritional reference figures for private-label packaging draw from [USDA FoodData Central](https://fdc.nal.usda.gov/).",
+        ],
+        list: [
+          "[ISO 22000 Food Safety Management](https://www.iso.org/iso-22000-food-safety-management.html) — international food safety management system standard held by XingYi Trading.",
+          "[ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) — standard trade definitions governing FOB port handover and risk transfer.",
+          "[Flexport HS Code 1206](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/) — global Harmonized System heading for sunflower seeds, whether or not broken.",
+          "[USDA FoodData Central](https://fdc.nal.usda.gov/) — public reference database for sunflower seed nutritional labeling.",
+        ],
+      },
+    ],
+  },
   {
     slug: "bulk-sunflower-seeds-buyers-guide",
     title: "Bulk Sunflower Seeds: The Complete Buyer's Guide to Series, Packaging, Shipping and Documents",
@@ -4841,11 +4979,13 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "sunflower-seed-nutrition-facts-private-label",
     title: "Sunflower Seed Nutrition Facts for Your Private-Label Packaging",
-    seoTitle: "Sunflower Seed Nutrition Facts for Labels",
-    seoDescription: "USDA nutrition data for sunflower seeds, framed for buyers who need numbers for their own retail nutrition label rather than a general health overview.",
+    seoTitle: "Sunflower Seed Nutrition Label Data (USDA)",
+    seoDescription:
+      "USDA per-100 g and per-serving values for sunflower seeds (calories, fat, protein, vitamin E) for a private-label nutrition panel.",
     excerpt: "The USDA nutrition data behind a sunflower seed product, framed for a buyer who needs numbers for their own label rather than a general health overview.",
     category: "Quality & Sourcing",
     date: "2026-11-05",
+    updatedDate: "2026-12-10",
     author: "XingYi Trading",
     image: "/images/ai-seeds-bowl-portion.webp",
     relatedSeries: [
@@ -11632,10 +11772,12 @@ export const blogPosts: BlogPost[] = [
     slug: "how-to-import-sunflower-seeds-from-china",
     title: "How to Import Sunflower Seeds From China: A Complete Buyer's Guide",
     seoTitle: "How to Import Sunflower Seeds From China",
-    seoDescription: "The full process for importing sunflower seeds from China: supplier vetting, samples, payment terms, shipping, and customs documents for first-time buyers.",
+    seoDescription:
+      "Vetting a supplier, samples, T/T or L/C payment, FOB terms, container loading and customs documents: the import steps for first-time bulk buyers.",
     excerpt: "From vetting a supplier to clearing customs — the full process a first-time importer goes through to bring bulk sunflower seeds from China into the US, EU, or another destination market.",
     category: "Importing & Trade",
     date: "2026-07-08",
+    updatedDate: "2026-12-10",
     author: "XingYi Trading",
     image: "/images/facility-exterior-1.webp",
     relatedSeries: [
@@ -11644,6 +11786,22 @@ export const blogPosts: BlogPost[] = [
       "tq6-series"
     ],
     sections: [
+      {
+        heading: "Import Checklist: Confirmed Terms to Align Before Ordering",
+        body: [
+          "Before issuing a purchase order for bulk in-shell sunflower seeds from China, align these commercial and documentation items in writing so your quote, sample, and shipment match.",
+        ],
+        table: {
+          headers: ["Stage", "What to Confirm in Writing", "XingYi Trading Standard"],
+          rows: [
+            ["1. Grade & Scope", "In-shell confectionery series (not hulled kernels or oil-type)", "361, 363, or Tongqing No.6 (TQ6) in-shell only"],
+            ["2. Samples", "Courier account and evaluation criteria before bulk order", "Samples provided; buyer pays shipping cost"],
+            ["3. MOQ & Packing", "Container load and bag format", "Minimum one 20ft container; 25 kg woven bag, 50 lb bag, or FIBC jumbo bag"],
+            ["4. Price & Payment", "Incoterm basis and payment method", "FOB quoted in metric tonnes; T/T for most orders, L/C discussed for larger orders"],
+            ["5. Inspection & Docs", "Pre-shipment inspection and destination paperwork", "Cooperate with buyer's third-party inspector and forwarder; commercial invoice & packing list included"],
+          ],
+        },
+      },
       {
         "body": [
           "Importing sunflower seeds from China for the first time involves more moving parts than many buyers expect, supplier vetting, payment structure, export documentation, and destination-country customs clearance all have to line up before a single container ships. This guide walks through the process step by step, aimed at a first-time importer bringing in a bulk order for retail, food-service, or redistribution."
@@ -11762,11 +11920,13 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "sunflower-seed-hs-codes-export-documentation",
     title: "Sunflower Seed HS Codes & Export Documentation: What Buyers Need to Know",
-    seoTitle: "Sunflower Seed HS Codes & Export Documents",
-    seoDescription: "The HS code for sunflower seeds and the export documents a shipment needs to clear customs: invoice, packing list, phytosanitary and origin certificates.",
+    seoTitle: "Sunflower Seed HS Code 1206 & Export Docs",
+    seoDescription:
+      "HS 1206 subheadings for in-shell sunflower seeds, and the documents a shipment needs. Check which your destination requires before you order.",
     excerpt: "The correct HS code classification for sunflower seeds, how it varies by destination market, and the full documentation checklist a shipment needs to clear customs.",
     category: "Importing & Trade",
     date: "2026-07-09",
+    updatedDate: "2026-12-10",
     author: "XingYi Trading",
     image: "/images/ai-customs-documents-desk.webp",
     relatedSeries: [
@@ -11775,6 +11935,21 @@ export const blogPosts: BlogPost[] = [
       "tq6-series"
     ],
     sections: [
+      {
+        heading: "Quick Reference: Sunflower Seed HS Code 1206 Subheadings",
+        body: [
+          "**HS code 1206** is the international Harmonized System heading for \"Sunflower seeds, whether or not broken.\" Importers confirm the exact 6- to 10-digit national tariff line with their customs broker before booking shipment.",
+        ],
+        table: {
+          headers: ["Code / Level", "Scope", "Typical B2B Use"],
+          rows: [
+            ["1206.00 (6-digit HS)", "Sunflower seeds, whether or not broken", "Universal international customs classification on commercial invoices and packing lists"],
+            ["1206.00.00 (US HTS)", "Sunflower seeds (check current 10-digit statistical suffix)", "US import entries for in-shell confectionery and bulk seed lots"],
+            ["1206.00.10 (National ext.)", "Sunflower seeds for sowing", "Agricultural planting seed only (not food-grade confectionery lots)"],
+            ["1206.00.90 (National ext.)", "Other than for sowing (in-shell or hulled)", "Commonly used outside the US for food-grade in-shell confectionery shipments"],
+          ],
+        },
+      },
       {
         "body": [
           "HS code classification determines duty rates, import eligibility, and which documents customs will expect at the border, getting it wrong can delay a shipment even when the product itself is fine. Here's how sunflower seeds are classified internationally, and the documentation that typically travels with a shipment."
@@ -11928,6 +12103,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "A practical, use-case-driven comparison of XingYi Trading's three sunflower seed series — which one fits volume snacking, premium branded lines, or a distinct large-kernel product.",
     category: "Quality & Sourcing",
     date: "2026-07-15",
+    updatedDate: "2026-12-10",
     author: "XingYi Trading",
     image: "/images/product-grading-caliper.jpg",
     relatedSeries: [
@@ -11936,6 +12112,22 @@ export const blogPosts: BlogPost[] = [
       "tq6-series"
     ],
     sections: [
+      {
+        heading: "Side-by-Side Comparison: 361 vs. 363 vs. Tongqing No.6 (TQ6)",
+        body: [
+          "**361, 363, and Tongqing No.6 (TQ6)** are the three striped in-shell confectionery sunflower seed series graded at XingYi Trading in Bayannur, Inner Mongolia. All three run through the same 16-stage grading line and are sold to B2B buyers with a minimum order of one 20ft container.",
+        ],
+        table: {
+          headers: ["Attribute", "361 Series", "363 Series", "Tongqing No.6 (TQ6)"],
+          rows: [
+            ["Grade / Type", "General-purpose in-shell confectionery grade", "Premium raw in-shell confectionery grade", "Named large-kernel in-shell cultivar"],
+            ["Primary Buyer Fit", "Snacking, baking, garnishing, private-label repackaging", "Branded snack lines and health-focused retail products", "Specialty or differentiated large-kernel snack lines"],
+            ["Processing & QC", "16-stage grading line (screening, stone removal, color sorting, gravity separation, X-ray)", "Same 16-stage grading line", "Same 16-stage grading line"],
+            ["Packaging Options", "25 kg woven bag, 50 lb bag, FIBC jumbo bag", "25 kg woven bag, 50 lb bag, FIBC jumbo bag", "25 kg woven bag, 50 lb bag, FIBC jumbo bag"],
+            ["MOQ & Quote Basis", "One 20ft container, quoted FOB in metric tonnes", "One 20ft container, quoted FOB in metric tonnes", "One 20ft container, quoted FOB in metric tonnes"],
+          ],
+        },
+      },
       {
         "body": [
           "A common question is: which series is right for my product? All three, 361, 363, and Tongqing No.6 (TQ6), pass through a 16-stage grading line, but each fits a different use case. Here's how to think about the choice."
@@ -12330,6 +12522,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "What these two documents actually certify, who issues them, and why importing countries require them specifically for seed shipments.",
     category: "Importing & Trade",
     date: "2026-07-23",
+    updatedDate: "2026-12-10",
     author: "XingYi Trading",
     image: "/images/facility-gate.webp",
     relatedSeries: [
@@ -12338,6 +12531,23 @@ export const blogPosts: BlogPost[] = [
       "tq6-series"
     ],
     sections: [
+      {
+        heading: "Export Documentation Matrix: Standard vs. Destination-Specific Paperwork",
+        body: [
+          "A **phytosanitary certificate** is an official plant-health document issued by the exporting country's National Plant Protection Organization under the [IPPC ISPM 12 standard]({URL_IPPC}) to confirm that a shipment meets the importing country's plant-quarantine rules. A **Certificate of Origin** verifies the country where agricultural goods were produced, governed internationally by [WTO Rules of Origin]({URL_WTO_ROO}).",
+          "At XingYi Trading, every export shipment classified under [HS code 1206](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/) includes a commercial invoice and packing list as standard. If your destination customs authority also requires a phytosanitary certificate or certificate of origin, specify those requirements in your quote request before placing an order.",
+        ],
+        table: {
+          headers: ["Document", "Purpose at Destination Customs", "Status With XingYi Trading"],
+          rows: [
+            ["Commercial Invoice", "Declares FOB value in metric tonnes, HS 1206, buyer/seller details", "Provided with every export shipment"],
+            ["Packing List", "States bag weight (25 kg / 50 lb / FIBC), bag count, gross & net weight", "Provided with every export shipment"],
+            ["Bill of Lading (B/L)", "Ocean transport contract and title document", "Issued via buyer's chosen freight forwarder under FOB"],
+            ["Phytosanitary Certificate", "Plant-health clearance under IPPC ISPM 12", "Destination-specific — confirm requirement before ordering"],
+            ["Certificate of Origin", "Tariff preference or country-of-origin proof", "Destination-specific — confirm requirement before ordering"],
+          ],
+        },
+      },
       {
         "body": [
           "Of all the documents in a sunflower seed export shipment, the phytosanitary certificate and certificate of origin are two documents that often matter at customs, and both are issued by government bodies on their own schedule, not something a supplier can produce instantly. Here's what each one actually certifies."
@@ -12438,6 +12648,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "What goes into an FOB quote for bulk sunflower seeds, and the market factors — supply, currency, policy, seasonality — that move the price up or down.",
     category: "Importing & Trade",
     date: "2026-07-29",
+    updatedDate: "2026-12-10",
     author: "XingYi Trading",
     image: "/images/ai-port-cargo-weighing.webp",
     relatedSeries: [
@@ -12446,6 +12657,22 @@ export const blogPosts: BlogPost[] = [
       "tq6-series"
     ],
     sections: [
+      {
+        heading: "What a Written FOB Sunflower Seed Quote Covers",
+        body: [
+          "**FOB (Free on Board)** is a standard Incoterm where the exporter covers processing, export packing, inland transport to the Chinese loading port, and export clearance, while the buyer arranges ocean freight and marine insurance from the port of loading.",
+        ],
+        table: {
+          headers: ["Quote Line Item", "Responsibility Under FOB", "What XingYi Writes on the Quote"],
+          rows: [
+            ["Unit Price", "Seller (to port of loading)", "Quoted in USD per metric tonne (MT)"],
+            ["Packaging & Bag Count", "Seller", "Bag weight (25 kg, 50 lb, or FIBC) and exact number of bags per container"],
+            ["Export Documents", "Seller", "Commercial invoice and packing list (list destination-specific certificates before ordering)"],
+            ["Pre-Shipment Inspection", "Buyer-appointed (seller cooperates)", "Buyer may appoint an independent third-party inspection company"],
+            ["Ocean Freight & Forwarder", "Buyer", "Buyer may use its own freight forwarder; XingYi coordinates loading handover"],
+          ],
+        },
+      },
       {
         "body": [
           "FOB (Free on Board) is a commonly used pricing basis when sourcing bulk agricultural commodities, but the quoted number reflects a lot more than raw material cost. Here's what's built into an FOB price, and what moves it over time."
@@ -12567,6 +12794,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "How MOQ is typically set in bulk agricultural export, why it's often tied to container-fill economics, and what to ask a supplier if you need a smaller trial order.",
     category: "Importing & Trade",
     date: "2026-07-30",
+    updatedDate: "2026-12-10",
     author: "XingYi Trading",
     image: "/images/warehouse-storage.webp",
     relatedSeries: [
@@ -12575,6 +12803,22 @@ export const blogPosts: BlogPost[] = [
       "tq6-series"
     ],
     sections: [
+      {
+        heading: "MOQ & Packaging Reference for Bulk Sunflower Seed Orders",
+        body: [
+          "**Minimum order quantity (MOQ)** for bulk in-shell confectionery sunflower seeds from XingYi Trading is one 20ft container (FCL). Buyers who need to evaluate seed quality before committing to a full container can request samples first (the buyer pays the shipping cost).",
+        ],
+        table: {
+          headers: ["Order Parameter", "Confirmed Standard", "Buyer Action Before RFQ"],
+          rows: [
+            ["Minimum Order", "One 20ft container (FCL)", "Confirm destination port and target delivery window"],
+            ["Available Series", "361, 363, Tongqing No.6 (TQ6) — in-shell only", "Specify series and intended use (roasting, repacking, retail)"],
+            ["Standard Packaging", "25 kg woven bag, 50 lb bag, or FIBC (jumbo bag)", "Choose bag format so bags-per-container can be written into the quote"],
+            ["Private Label / Custom Bags", "Available on request", "Minimum quantity and lead time are set in the quote"],
+            ["Payment Terms", "T/T for most orders; L/C discussed for larger orders", "State preferred payment structure in your inquiry"],
+          ],
+        },
+      },
       {
         "body": [
           "MOQ, minimum order quantity, is one of the first numbers a new buyer wants to know, but it's rarely an arbitrary figure. Here's what typically drives it in bulk sunflower seed export, and how to approach the conversation if your target volume is smaller than a supplier's usual minimum."
@@ -12658,6 +12902,18 @@ export const blogPosts: BlogPost[] = [
           "[Request a quote](/contact#quote-form) with your target volume and destination, and our team will confirm what we can supply. For the full buying process, see our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
         ]
       }
+      {
+        heading: "What Industry Standards Govern Container MOQ and Trade Terms?",
+        body: [
+          "Bulk agricultural exports are structured around full container loads because port handling, export customs clearance under [HS code 1206](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/), and inland trucking from Inner Mongolia carry fixed per-shipment costs. Under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) FOB terms, the exporter bears all processing, packing, and Chinese loading-port expenses up to loading on board the vessel.",
+          "Before committing to a one-20ft-container order, food businesses validate factory controls such as [ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html) certification and request physical samples (the buyer pays courier shipping) to test roasting yield and shell appearance in-house.",
+        ],
+        list: [
+          "**Verify scope early**: Confirm the supplier handles in-shell confectionery seeds (361, 363, TQ6) rather than hulled kernels or oil-type seeds.",
+          "**Confirm bag count in writing**: Ask for both bag weight (25 kg, 50 lb, or FIBC) and total bags per 20ft container on the FOB quote.",
+          "**Plan sample lead time**: Approve samples before locking in private-label bag printing, where minimum bag quantities and lead times are confirmed in the quote.",
+        ],
+      },
     ],
   },
   {
@@ -12770,11 +13026,13 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "sourcing-sunflower-seeds-middle-east",
     title: "Sourcing Sunflower Seeds for the Middle East Market: A Trader's Guide",
-    seoTitle: "Sourcing Sunflower Seeds for the Middle East",
-    seoDescription: "UAE redistribution hubs, GCC snack market growth, and how traders source bulk sunflower seeds for the Middle East: routes, documents, and key checks.",
+    seoTitle: "Sunflower Seeds for Middle East Importers",
+    seoDescription:
+      "How traders supply in-shell sunflower seeds to the UAE and GCC: Dubai re-export hubs, routes, documents and checks before a first container.",
     excerpt: "UAE redistribution hubs, GCC snack market growth, and what traders sourcing sunflower seeds for the Middle East should know about regional demand.",
     category: "Regional Markets",
     date: "2026-08-06",
+    updatedDate: "2026-12-10",
     author: "XingYi Trading",
     image: "/images/ai-middle-east-market.webp",
     relatedSeries: [
@@ -12783,6 +13041,22 @@ export const blogPosts: BlogPost[] = [
       "tq6-series"
     ],
     sections: [
+      {
+        heading: "Middle East Importer Reference: Ports, Packaging & Pre-Order Checks",
+        body: [
+          "**Middle East sunflower seed redistribution** relies on major maritime gateways such as Jebel Ali (UAE) and Mersin (Türkiye) to supply regional snack roasters and wholesale food markets across the GCC and Levant.",
+          "Importers preparing a first container under [HS code 1206](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/) and [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) FOB terms should align series selection (361, 363, or Tongqing No.6), bag format (25 kg woven bag or FIBC jumbo bag), and destination-specific certificate requirements with their customs broker before booking.",
+        ],
+        table: {
+          headers: ["Market / Hub", "Common Buyer Focus", "Key Pre-Order Alignment"],
+          rows: [
+            ["UAE (Dubai / Jebel Ali)", "Regional re-export & snack roasters", "Confirm 25 kg woven bag count per 20ft container and FOB terms"],
+            ["Saudi Arabia & GCC", "Branded retail & food-service packs", "Verify destination customs certificates and Arabic label needs before ordering"],
+            ["Türkiye & Levant", "Large-kernel roasting & wholesale trade", "Evaluate Tongqing No.6 (TQ6) and 361/363 samples before full container"],
+            ["Inspection & Freight", "Quality verification before sailing", "Appoint your own third-party inspector and freight forwarder under FOB"],
+          ],
+        },
+      },
       {
         "body": [
           "The Middle East is a significant market for sunflower seeds, driven partly by regional snacking demand and partly by the UAE's role as a redistribution hub for the wider Gulf region. Here's what traders sourcing for this market should know."
@@ -12891,6 +13165,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Growing snack food demand across Southeast Asia and what it means for buyers sourcing confectionery sunflower seeds in the region.",
     category: "Regional Markets",
     date: "2026-08-12",
+    updatedDate: "2026-12-10",
     author: "XingYi Trading",
     image: "/images/ai-southeast-asia-market.webp",
     relatedSeries: [
@@ -12899,6 +13174,22 @@ export const blogPosts: BlogPost[] = [
       "tq6-series"
     ],
     sections: [
+      {
+        heading: "Southeast Asia Import Reference: Moisture Control & Customs Checks",
+        body: [
+          "**Southeast Asian confectionery sunflower seed imports** face elevated ambient heat and relative humidity at destination ports, making raw in-shell quality, proper moisture control, and clean container loading critical for snack brands and distributors.",
+          "Importers across ASEAN markets verify national tariff lines and plant-quarantine rules via the [ASEAN Trade Repository](https://atr.asean.org/) and [IPPC standards](https://www.ippc.int/en/core-activities/standards-setting/ispms/), while commercial shipments from Bayannur trade under [HS code 1206](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/) and [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) FOB terms with a one-20ft-container minimum order.",
+        ],
+        table: {
+          headers: ["Operational Area", "Southeast Asia Buyer Consideration", "Confirmed XingYi Trading Option"],
+          rows: [
+            ["Series Selection", "General snacking vs. differentiated large-kernel lines", "361 Series, 363 Series, or Tongqing No.6 (TQ6) in-shell"],
+            ["Packaging", "25 kg woven bags for wholesale; FIBC for roasters", "25 kg woven bag, 50 lb bag, or FIBC jumbo bag"],
+            ["Quality Control", "Minimize foreign matter and mold risk in humid climates", "16-stage grading, color sorting, gravity separation & X-ray"],
+            ["Customs Documents", "National plant-quarantine rules vary by ASEAN port", "Invoice & packing list standard; list extra certificates before ordering"],
+          ],
+        },
+      },
       {
         "body": [
           "China's reported exports of sunflower seed to Viet Nam were 26.4 thousand tonnes in 2024, to Thailand 13.8 and to Indonesia 7.2 ([UN Comtrade](https://comtradeplus.un.org/), HS 1206). This guide sets out what buyers sourcing for Southeast Asia should check, including humidity, packaging and local import rules."
@@ -12994,6 +13285,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "How US snack brands and distributors source bulk sunflower seeds overseas, private-label manufacturing trends, and what a North American buyer should confirm before a first order.",
     category: "Regional Markets",
     date: "2026-08-13",
+    updatedDate: "2026-12-10",
     author: "XingYi Trading",
     image: "/images/ai-north-america-warehouse.webp",
     relatedSeries: [
@@ -13002,6 +13294,22 @@ export const blogPosts: BlogPost[] = [
       "tq6-series"
     ],
     sections: [
+      {
+        heading: "North America Import Compliance & Packaging Checklist",
+        body: [
+          "**North American bulk sunflower seed imports** entering the United States must satisfy [FDA Prior Notice]({URL_FDA_PN}) filing and the [FDA Foreign Supplier Verification Program (FSVP)]({URL_FDA_FSVP}), while customs entries classify in-shell confectionery lots under [USITC HTS 1206.00.00]({URL_USITC}).",
+          "To match warehouse handling and wholesale billing in the US and Canada, XingYi Trading supplies 50 lb bags alongside 25 kg woven bags and FIBC jumbo bags, operates under [ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html) food safety management, and cooperates with the buyer's third-party inspector and chosen freight forwarder.",
+        ],
+        table: {
+          headers: ["Compliance / Logistics Item", "US / Canada Requirement", "How Importers Prepare"],
+          rows: [
+            ["Tariff Classification", "US HTS 1206.00.00 (confirm current statistical suffix)", "Verify duty rate with licensed US customs broker"],
+            ["FDA Prior Notice", "Mandatory electronic notice prior to US arrival", "Align commercial invoice, packing list, and vessel ETA"],
+            ["FSVP Verification", "US importer documents foreign supplier food-safety review", "Review ISO 22000 scope, 16-stage QC, and sample test results"],
+            ["Bag Format", "50 lb bag or FIBC jumbo bag common in US warehouses", "Specify 50 lb or FIBC on your initial FOB quote request"],
+          ],
+        },
+      },
       {
         "body": [
           "US imports of sunflower seed in 2024 came mainly from Bulgaria, Canada and Argentina, and US-reported imports from China were about 1.0 thousand tonnes ([UN Comtrade](https://comtradeplus.un.org/), HS 1206). This guide explains what a US or Canadian buyer sourcing in-shell confection seed from China should know about duty, prior notice and private-label supply."
@@ -13233,6 +13541,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Shelf-life differences, processing tradeoffs, and which form makes more sense depending on whether you're private-labeling, redistributing, or reselling immediately.",
     category: "Quality & Sourcing",
     date: "2026-08-20",
+    updatedDate: "2026-12-10",
     author: "XingYi Trading",
     image: "/images/ai-raw-vs-roasted-comparison.jpg",
     relatedSeries: [
@@ -13241,6 +13550,22 @@ export const blogPosts: BlogPost[] = [
       "tq6-series"
     ],
     sections: [
+      {
+        heading: "Raw In-Shell vs. Roasted Sunflower Seeds: B2B Sourcing Comparison",
+        body: [
+          "**Raw in-shell confectionery sunflower seeds** are dried, cleaned, and graded seeds that have not been thermally roasted or seasoned, giving importers longer ambient shelf stability and full control over local roasting profiles and flavorings.",
+          "According to [USDA FoodData Central](https://fdc.nal.usda.gov/) and research published by the [National Sunflower Association](https://www.sunflowernsa.com/), roasting accelerates lipid oxidation if seeds are exposed to oxygen and heat during ocean transit. That is why most international snack brands import raw in-shell 361, 363, or Tongqing No.6 (TQ6) lots graded through a 16-stage cleaning and X-ray line, then roast and season close to retail distribution.",
+        ],
+        table: {
+          headers: ["Factor", "Raw In-Shell Seeds", "Pre-Roasted Seeds"],
+          rows: [
+            ["Transit Stability", "Higher stability across multi-week ocean freight", "More sensitive to rancidity without low-oxygen barrier packs"],
+            ["Flavor & Sodium Control", "Full local control over salt, spice, and roast curve", "Fixed at origin; harder to adapt to local snack tastes"],
+            ["Quality Verification", "Easy visual & X-ray inspection of shell and kernel", "Roast color can mask minor surface defects"],
+            ["Best Commercial Use", "Snack roasters, repackagers, regional distributors", "Turnkey retail lines with specialized barrier packaging"],
+          ],
+        },
+      },
       {
         "body": [
           "Raw or roasted is not only a flavor choice for a bulk buyer: it affects shelf life, how much processing control you keep and how ready the product is for resale. USDA lists dry roasted kernels at 582 kcal per 100 g against 584 for dried, so roasting changes calories little and salt changes sodium a great deal."
@@ -13556,6 +13881,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "The practical difference between Full Container Load and Less than Container Load shipping, and when each makes sense for a bulk sunflower seed order.",
     category: "Logistics & Packaging",
     date: "2026-09-02",
+    updatedDate: "2026-12-10",
     author: "XingYi Trading",
     image: "/images/ai-cargo-port-containers.webp",
     relatedSeries: [
@@ -13564,6 +13890,21 @@ export const blogPosts: BlogPost[] = [
       "tq6-series"
     ],
     sections: [
+      {
+        heading: "Quick Comparison: 20ft FCL vs. 40ft FCL vs. LCL for Sunflower Seeds",
+        body: [
+          "**Full Container Load (FCL)** is an ocean-freight booking where one buyer occupies the entire shipping container, minimizing cross-contamination, moisture transfer, and repacking damage compared with shared **Less-than-Container Load (LCL)** cargo.",
+          "Because in-shell confectionery sunflower seeds are lightweight and voluminous relative to dense grain, container planning follows the [IMO/ILO/UNECE CTU Code](https://www.imo.org/en/OurWork/Safety/Pages/CTU-Code.aspx) for safe cargo distribution and [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) FOB handover terms. At XingYi Trading, the minimum order is one 20ft container, and every quote states the bag weight (25 kg woven bag, 50 lb bag, or FIBC jumbo bag) and the exact number of bags per container.",
+        ],
+        table: {
+          headers: ["Shipment Mode", "Typical Buyer Fit", "Contamination & Moisture Risk", "XingYi Trading Availability"],
+          rows: [
+            ["20ft FCL", "First-time direct importers, regional wholesalers, single-series orders", "Low — sealed dedicated container from loading to destination", "Confirmed minimum order (MOQ: one 20ft container)"],
+            ["40ft / 40ft HC FCL", "Established snack brands and high-volume distributors", "Low — maximizes volumetric capacity for lightweight in-shell bags", "Available; exact bag count confirmed in written FOB quote"],
+            ["LCL (Shared Container)", "Small trial buyers consolidating with unrelated freight", "Higher — shared air space, extra warehouse handling and delays", "Not offered; buyers test quality via courier samples first"],
+          ],
+        },
+      },
       {
         "body": [
           "XingYi Trading's minimum order is one 20ft container, which holds about 9.7 tonnes of loose in-shell seed by volume (calculated). This guide compares full container load (FCL) with less than container load (LCL) for bulk dry goods, and explains when each makes sense for a buyer who is comparing suppliers."
@@ -13679,6 +14020,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "What food-science research says about sunflower seed shelf life, and the storage factors that determine whether a batch lasts months or years.",
     category: "Quality & Sourcing",
     date: "2026-09-03",
+    updatedDate: "2026-12-10",
     author: "XingYi Trading",
     image: "/images/process-02-storage-silos.webp",
     relatedSeries: [
@@ -14042,6 +14384,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "When sunflower harvest happens in Inner Mongolia, and how that timing shapes availability and pricing through the rest of the marketing year.",
     category: "Regional Markets",
     date: "2026-09-16",
+    updatedDate: "2026-12-10",
     author: "XingYi Trading",
     image: "/images/ai-sunflower-harvest-combine.webp",
     relatedSeries: [
@@ -14050,6 +14393,22 @@ export const blogPosts: BlogPost[] = [
       "tq6-series"
     ],
     sections: [
+      {
+        heading: "Annual Sourcing Calendar for Bayannur Confectionery Sunflower Seeds",
+        body: [
+          "**New-crop sunflower seeds** are seeds harvested in the current autumn season, dried, and graded for export shipments starting in Q4 and continuing through the following year.",
+          "Global sunflower production and seasonal export availability are tracked by [USDA Foreign Agricultural Service (FAS)](https://www.fas.usda.gov/) and industry groups such as the [National Sunflower Association](https://www.sunflowernsa.com/). Because Bayannur in Inner Mongolia harvests once per year in autumn, B2B buyers align sample requests, container bookings, and FOB quotations around harvest intake and pre-Chinese New Year shipping windows.",
+        ],
+        table: {
+          headers: ["Period", "Supply & Market Phase", "Recommended B2B Buyer Action"],
+          rows: [
+            ["Sept – Oct", "Autumn harvest and raw-seed intake in Bayannur", "Request new-crop samples (buyer pays shipping) to verify size and roasting"],
+            ["Nov – Jan", "Peak grading and pre-Chinese New Year export rush", "Lock FOB quotes early; book vessel space with your freight forwarder"],
+            ["Feb – May", "Post-holiday steady fulfillment from graded storage", "Plan repeat 20ft/40ft container schedules and private-label bag runs"],
+            ["Jun – Aug", "Late-season inventory prior to next autumn harvest", "Confirm remaining grade availability (361, 363, TQ6) and bridge stock"],
+          ],
+        },
+      },
       {
         "body": [
           "Here's how the sunflower harvest calendar in China's main growing region affects supply through the year."
@@ -14368,6 +14727,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "The specific details that let a supplier quote accurately on the first try, instead of a slow back-and-forth of clarifying questions before you get a real number.",
     category: "Importing & Trade",
     date: "2026-10-01",
+    updatedDate: "2026-12-10",
     author: "XingYi Trading",
     image: "/images/ai-export-documents-desk-stamp.webp",
     relatedSeries: [
@@ -14376,6 +14736,24 @@ export const blogPosts: BlogPost[] = [
       "tq6-series"
     ],
     sections: [
+      {
+        heading: "Standard B2B Sunflower Seed RFQ Template (6 Essential Fields)",
+        body: [
+          "A **Request for Quotation (RFQ)** is a structured buyer inquiry that defines product grade, packaging, volume, trade term, and documentation so a factory can issue an accurate, comparable price in metric tonnes.",
+          "Sending a complete RFQ aligned with [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) FOB rules and [HS code 1206](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/) eliminates back-and-forth delays and ensures the supplier writes both bag weight and exact bags per container onto your quotation.",
+        ],
+        table: {
+          headers: ["RFQ Field", "What to Specify", "Example Entry"],
+          rows: [
+            ["1. Product & Series", "In-shell confectionery grade (361, 363, or TQ6)", "361 Series in-shell confectionery, for snack roasting"],
+            ["2. Quantity", "Number of 20ft containers (MOQ: 1×20ft)", "1 × 20ft FCL initial order, quarterly repeat potential"],
+            ["3. Packaging", "25 kg woven bag, 50 lb bag, FIBC, or private label", "25 kg woven bags (confirm bags per container on quote)"],
+            ["4. Trade Term & Port", "FOB basis + destination country/port", "FOB China loading port; destination Jebel Ali, UAE"],
+            ["5. Payment & Inspection", "T/T or L/C discussion; third-party inspection plan", "T/T; buyer-appointed pre-shipment inspection before loading"],
+            ["6. Samples & Docs", "Sample courier details + destination certificate needs", "Send 1 kg sample via buyer courier account; confirm invoice & packing list"],
+          ],
+        },
+      },
       {
         "body": [
           "A vague RFQ gets a vague answer, or a round of clarifying emails before a supplier can quote at all. One RFQ guide makes the same point: the more detail a buyer gives, the more accurate the quotes ([responsive.io](https://www.responsive.io/blog/rfq-templates-examples)). Here's what to include in an RFQ for a bulk sunflower seed order."
@@ -14615,6 +14993,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "How T/T and letter of credit actually distribute risk between buyer and supplier, and which one fits a given order size and relationship stage.",
     category: "Importing & Trade",
     date: "2026-10-08",
+    updatedDate: "2026-12-10",
     author: "XingYi Trading",
     image: "/images/ai-bank-wire-transfer-desk.webp",
     relatedSeries: [
@@ -14623,6 +15002,22 @@ export const blogPosts: BlogPost[] = [
       "tq6-series"
     ],
     sections: [
+      {
+        heading: "T/T vs. Letter of Credit (L/C): Comparison for Bulk Seed Importers",
+        body: [
+          "**Telegraphic Transfer (T/T)** is a direct international bank wire between buyer and exporter, while a **Letter of Credit (L/C)** is a bank-backed payment undertaking governed by [ICC UCP 600 rules]({URL_ICC_UCP}) that releases payment once compliant shipping documents are presented.",
+          "At XingYi Trading, T/T is used for most bulk orders (MOQ one 20ft container, quoted FOB under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)), and an L/C can be discussed for larger orders. Buyers who want extra assurance on a first T/T order typically combine sample approval with pre-shipment inspection by their own third-party inspection company.",
+        ],
+        table: {
+          headers: ["Dimension", "T/T (Wire Transfer)", "L/C (Letter of Credit — UCP 600)"],
+          rows: [
+            ["Bank Fees & Speed", "Lower bank fees; faster document release", "Higher issuing/advising bank fees; stricter timelines"],
+            ["Typical Order Fit", "Standard 1–2 container orders and repeat buyers", "Larger multi-container orders or corporate finance mandates"],
+            ["Risk Mitigation", "Sample approval + buyer's third-party pre-shipment inspection", "Bank verifies document compliance before payment"],
+            ["XingYi Trading Policy", "Used for most orders", "Can be discussed for larger orders"],
+          ],
+        },
+      },
       {
         "body": [
           "T/T and a letter of credit share risk between buyer and supplier in different ways. T/T is a bank transfer, often split into a deposit and a balance, while an L/C releases payment only against compliant documents. XingYi Trading works on T/T for most orders and can discuss an L/C for larger orders."
@@ -14860,6 +15255,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "What a paid, independent pre-shipment inspection actually checks, how AQL sampling works, and when it's worth the added cost versus relying on a supplier's own QC.",
     category: "Quality & Sourcing",
     date: "2026-10-15",
+    updatedDate: "2026-12-10",
     author: "XingYi Trading",
     image: "/images/ai-third-party-inspector-warehouse.webp",
     relatedSeries: [
@@ -14868,6 +15264,22 @@ export const blogPosts: BlogPost[] = [
       "tq6-series"
     ],
     sections: [
+      {
+        heading: "Pre-Shipment Inspection (PSI) Checklist for Bulk Sunflower Seeds",
+        body: [
+          "**Pre-shipment inspection (PSI)** is an independent quality and quantity check performed at the supplier's warehouse before container sealing, typically following statistical sampling plans such as [ISO 2859-1]({URL_ISO2859}) to verify that packed export bags match the approved sample and written contract.",
+          "XingYi Trading operates an [ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html) food safety management system and runs every lot through a 16-stage grading and X-ray line. In addition, we cooperate directly with the buyer's own third-party inspection company prior to shipment and coordinate handover with the buyer's chosen freight forwarder.",
+        ],
+        table: {
+          headers: ["Inspection Checkpoint", "What the Third-Party Inspector Verifies", "Alignment With Written FOB Quote"],
+          rows: [
+            ["Quantity & Bag Count", "Total bags packed and random bag-weight checks", "Matches bag weight (25 kg / 50 lb / FIBC) and bags per container"],
+            ["Visual & Size Sampling", "Composite sample drawn across stacked lots per ISO 2859-1", "Matches approved pre-order sample and target series (361/363/TQ6)"],
+            ["Foreign Matter & Packaging", "Bag stitching, labeling, dryness, and clean container floor", "Supports 16-stage screening, stone removal, color sorting & X-ray"],
+            ["Container Loading Supervision", "Dry, odor-free 20ft/40ft container and seal number photo log", "Matches packing list and Bill of Lading details"],
+          ],
+        },
+      },
       {
         "body": [
           "A third-party inspection is a paid, independent check of a shipment before it leaves the supplier, separate from the supplier's own QC. XingYi Trading cooperates with the inspection company the buyer chooses. This guide covers what an inspection checks, what to weigh in its cost, and when it is worth arranging."

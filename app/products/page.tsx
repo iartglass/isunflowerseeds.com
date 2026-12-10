@@ -5,6 +5,7 @@ import { ArrowRight, CheckCircle } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { SeriesComparisonTable } from "@/components/series-comparison-table"
+import { ConfirmedBuyingTerms } from "@/components/confirmed-buying-terms"
 import { SchemaWebPage, SchemaBreadcrumb, SchemaFAQ, SchemaItemList } from "@/components/schema"
 import { pageSocial } from "@/lib/seo"
 
@@ -49,10 +50,10 @@ export default function ProductsPage() {
         />
         <div className="relative z-20 container mx-auto px-4 h-full flex flex-col justify-center items-center text-center">
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-3 md:mb-4">
-            Our Sunflower Seeds
+            Confectionery In-Shell Sunflower Seeds
           </h1>
           <p className="text-base sm:text-lg md:text-xl text-white/90 max-w-xl sm:max-w-2xl">
-            In-shell confection sunflower seed series, processed in Bayannur, Inner Mongolia.
+            Striped in-shell confectionery sunflower seeds (361, 363, and TQ6), graded in Bayannur for bulk container export.
           </p>
         </div>
       </section>
@@ -178,6 +179,9 @@ export default function ProductsPage() {
         </div>
       </section>
 
+      {/* Confirmed B2B Buying Terms & Buyer Guide Links */}
+      <ConfirmedBuyingTerms />
+
       {/* Packaging & Shipping */}
       <section className="py-12 md:py-20 bg-gray-50 dark:bg-gray-800">
         <div className="container mx-auto px-4">
@@ -197,7 +201,7 @@ export default function ProductsPage() {
                 <li className="flex items-start">
                   <CheckCircle className="h-5 w-5 text-amber-500 mr-3 mt-0.5 flex-shrink-0" />
                   <span className="text-gray-700">
-                    Standard export bags (commonly 25kg or 50kg), with custom sizes available on request
+                    Standard export bags: 25 kg woven bag, 50 lb bag, or FIBC (jumbo bag), with private-label options available
                   </span>
                 </li>
                 <li className="flex items-start">
@@ -285,10 +289,21 @@ export default function ProductsPage() {
             <Button
               asChild
               size="lg"
-              className="bg-amber-500 hover:bg-amber-600 text-black font-medium px-6 md:px-8 w-full sm:w-auto"
+              className="bg-amber-500 hover:bg-amber-600 text-black font-semibold text-base px-6 md:px-8 w-full sm:w-auto"
             >
               <Link href="/contact#quote-form">
                 Request a Quote
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
+            <Button
+              asChild
+              size="lg"
+              variant="outline"
+              className="bg-transparent text-white border-white hover:bg-white/10 font-semibold text-base px-6 md:px-8 w-full sm:w-auto"
+            >
+              <Link href="/spec-sheet">
+                Export Spec Sheet (PDF)
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
             </Button>
@@ -384,8 +399,13 @@ const productsFaqs = [
       "Yes — tell us the quantity you need for each series and your destination in the quote form, and we'll confirm packaging and container details for a combined order.",
   },
   {
+    question: "Do you supply hulled sunflower kernels or pumpkin seeds?",
+    answer:
+      "No — XingYi Trading supplies in-shell confectionery (striped, non-oil-type) sunflower seeds only across our 361, 363, and Tongqing No.6 (TQ6) series. We do not supply hulled kernels or pumpkin seeds.",
+  },
+  {
     question: "Do you offer private-label packaging on all series?",
     answer:
-      "Yes — private-label and custom-branded packaging is available across all three series. Tell us your target bag size and branding requirements in your quote request.",
+      "Yes — private-label and custom-branded packaging is available across all three series, with minimum quantity and lead time set in the quote. Tell us your target bag size and branding requirements in your quote request.",
   },
 ]

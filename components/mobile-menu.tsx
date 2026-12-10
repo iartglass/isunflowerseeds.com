@@ -191,6 +191,14 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
                 />
 
                 <MobileNavItem
+                  href="/spec-sheet"
+                  label="Export Spec Sheet"
+                  isActive={pathname === "/spec-sheet"}
+                  onClick={onClose}
+                  delay={0.52}
+                />
+
+                <MobileNavItem
                   href="/contact"
                   label="Contact"
                   isActive={pathname === "/contact"}
@@ -200,7 +208,7 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
               </nav>
 
               <motion.div
-                className="mt-auto border-t py-4 sm:py-6 text-center"
+                className="mt-auto border-t py-4 sm:py-6 text-center space-y-3"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{
@@ -218,15 +226,30 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
                 >
                   <AnimatedButton
                     asChild
-                    className="w-full bg-amber-500 hover:bg-amber-600 text-white font-medium text-sm sm:text-base transition-all duration-300 py-5 sm:py-6"
+                    className="w-full bg-amber-500 hover:bg-amber-600 text-black font-semibold text-base transition-all duration-300 py-5 sm:py-6"
                     hoverEffect="shine"
                   >
                     <Link href="/contact#quote-form" onClick={onClose}>
-                      Get a Free Quote
-                      <ChevronRight className="ml-1 h-3 w-3 sm:h-4 sm:w-4" />
+                      Request FOB Quote
+                      <ChevronRight className="ml-1 h-4 w-4" />
                     </Link>
                   </AnimatedButton>
                 </motion.div>
+                <Button
+                  asChild
+                  variant="outline"
+                  className="w-full text-base py-5 h-auto border-green-600 text-green-700 dark:text-green-400 hover:bg-green-50 dark:hover:bg-green-950/30"
+                >
+                  <a
+                    href="https://wa.me/8618653369950?text=Hello%20XingYi%20Trading%2C%20I%27d%20like%20an%20FOB%20quote%20for%20sunflower%20seeds."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={onClose}
+                  >
+                    Chat on WhatsApp
+                    <ChevronRight className="ml-1 h-4 w-4" />
+                  </a>
+                </Button>
               </motion.div>
             </div>
           </motion.div>
@@ -310,7 +333,7 @@ function MobileSubNavItem({
     >
       <Link
         href={href}
-        className={`block text-sm sm:text-base py-2 sm:py-2.5 px-3 sm:px-4 rounded-lg transition-all duration-300 text-center ${
+        className={`block text-base py-2 sm:py-2.5 px-3 sm:px-4 rounded-lg transition-all duration-300 text-center ${
           isActive ? "text-amber-500 bg-amber-50 dark:bg-amber-900/20" : ""
         }`}
         onClick={onClick}

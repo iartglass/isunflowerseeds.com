@@ -24,7 +24,7 @@ export function WhatsAppButton() {
       {/* Tooltip label */}
       <span
         className={`
-          bg-white text-gray-800 text-sm font-medium px-3 py-2 rounded-xl shadow-lg border border-gray-100
+          bg-white dark:bg-gray-900 text-gray-900 dark:text-white text-base font-medium px-3.5 py-2 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700
           whitespace-nowrap transition-all duration-200
           ${hovered ? "opacity-100 translate-x-0" : "opacity-0 translate-x-2 pointer-events-none"}
         `}
@@ -33,7 +33,7 @@ export function WhatsAppButton() {
       </span>
 
       {/* Button */}
-      <div className="relative flex h-11 w-11 sm:h-14 sm:w-14 items-center justify-center rounded-full bg-[#25D366] shadow-lg hover:bg-[#20BA5A] transition-colors duration-200">
+      <div className="relative flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-full bg-[#25D366] shadow-lg hover:bg-[#20BA5A] transition-colors duration-200">
         {/* Pulse ring */}
         <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#25D366] opacity-30" />
         {/* WhatsApp icon */}

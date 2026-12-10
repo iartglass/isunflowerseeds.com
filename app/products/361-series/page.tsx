@@ -5,13 +5,14 @@ import { ArrowRight, CheckCircle, Utensils, Leaf, PackageCheck } from "lucide-re
 import { Button } from "@/components/ui/button"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { SeriesComparisonTable } from "@/components/series-comparison-table"
+import { ConfirmedBuyingTerms } from "@/components/confirmed-buying-terms"
 import { getPublishedBlogPosts } from "@/lib/blog-posts"
-import { SchemaWebPage, SchemaFAQ, SchemaBreadcrumb } from "@/components/schema"
+import { SchemaWebPage, SchemaProduct, SchemaFAQ, SchemaBreadcrumb } from "@/components/schema"
 import { pageSocial } from "@/lib/seo"
 
-const pageTitle = "361 Series Sunflower Seeds, Bulk Wholesale"
+const pageTitle = "361 In-Shell Sunflower Seeds, Bulk Supply"
 const pageDescription =
-  "361 Series sunflower seeds for bulk buyers — a general-purpose grade for snacking, baking, and garnishing. Processed in Bayannur, Inner Mongolia."
+  "In-shell 361 Series confection sunflower seeds: a general-purpose grade for snacking and baking. 16-stage grading, MOQ one 20ft container, samples available."
 
 export const metadata = {
   title: pageTitle,
@@ -60,8 +61,16 @@ export default function Series361Page() {
     <>
       <SchemaWebPage
         name="361 Series Sunflower Seeds"
-        description="361 Series sunflower seeds for bulk buyers — a general-purpose grade for snacking, baking, and garnishing."
+        description={pageDescription}
         url="/products/361-series"
+      />
+      <SchemaProduct
+        name="361 Series In-Shell Confectionery Sunflower Seeds"
+        alternateName={["361 Sunflower Seeds", "Type 361 Striped Sunflower Seeds"]}
+        description={pageDescription}
+        url="/products/361-series"
+        image="/images/361-1.webp"
+        sku="XY-361"
       />
       <SchemaFAQ items={series361Faqs.map((f) => ({ q: f.question, a: f.answer }))} />
       <SchemaBreadcrumb
@@ -260,6 +269,9 @@ export default function Series361Page() {
           </div>
         </div>
       </section>
+
+      {/* Confirmed Export & Buying Terms */}
+      <ConfirmedBuyingTerms seriesName="361 Series" />
 
       {/* FAQ */}
       <section className="py-20 bg-gray-50 dark:bg-gray-800">

@@ -16,7 +16,7 @@ export function Footer() {
                 <Image src="/images/logo.png" alt="XingYi Trading" fill sizes="140px" className="object-contain object-left" />
               </div>
             </Link>
-            <p className="text-gray-400 mb-6 text-sm sm:text-base">
+            <p className="text-gray-300 mb-6 text-base">
               Premium sunflower seeds from Bayannur, Inner Mongolia — China's sunflower capital. Cultivated,
               processed, and exported with rigorous quality control since 2014.
             </p>
@@ -29,7 +29,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/products"
-                  className="text-gray-400 text-sm sm:text-base hover:text-amber-500 transition-colors inline-block"
+                  className="text-gray-300 text-base hover:text-amber-400 transition-colors inline-block"
                 >
                   All Sunflower Seeds
                 </Link>
@@ -37,7 +37,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/products/361-series"
-                  className="text-gray-400 text-sm sm:text-base hover:text-amber-500 transition-colors inline-block"
+                  className="text-gray-300 text-base hover:text-amber-400 transition-colors inline-block"
                 >
                   361 Series
                 </Link>
@@ -45,7 +45,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/products/363-series"
-                  className="text-gray-400 text-sm sm:text-base hover:text-amber-500 transition-colors inline-block"
+                  className="text-gray-300 text-base hover:text-amber-400 transition-colors inline-block"
                 >
                   363 Series
                 </Link>
@@ -53,7 +53,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/products/tq6-series"
-                  className="text-gray-400 text-sm sm:text-base hover:text-amber-500 transition-colors inline-block"
+                  className="text-gray-300 text-base hover:text-amber-400 transition-colors inline-block"
                 >
                   Tongqing No.6 (TQ6) Series
                 </Link>
@@ -68,7 +68,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/about"
-                  className="text-gray-400 text-sm sm:text-base hover:text-amber-500 transition-colors inline-block"
+                  className="text-gray-300 text-base hover:text-amber-400 transition-colors inline-block"
                 >
                   About Us
                 </Link>
@@ -76,7 +76,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/about#capabilities"
-                  className="text-gray-400 text-sm sm:text-base hover:text-amber-500 transition-colors inline-block"
+                  className="text-gray-300 text-base hover:text-amber-400 transition-colors inline-block"
                 >
                   Our Capabilities
                 </Link>
@@ -84,7 +84,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/blog"
-                  className="text-gray-400 text-sm sm:text-base hover:text-amber-500 transition-colors inline-block"
+                  className="text-gray-300 text-base hover:text-amber-400 transition-colors inline-block"
                 >
                   Blog
                 </Link>
@@ -92,15 +92,23 @@ export function Footer() {
               <li>
                 <Link
                   href="/compare"
-                  className="text-gray-400 text-sm sm:text-base hover:text-amber-500 transition-colors inline-block"
+                  className="text-gray-300 text-base hover:text-amber-400 transition-colors inline-block"
                 >
                   Direct vs. Marketplace
                 </Link>
               </li>
               <li>
                 <Link
+                  href="/spec-sheet"
+                  className="text-gray-300 text-base hover:text-amber-400 transition-colors inline-block"
+                >
+                  Export Spec Sheet (PDF)
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/contact#faq"
-                  className="text-gray-400 text-sm sm:text-base hover:text-amber-500 transition-colors inline-block"
+                  className="text-gray-300 text-base hover:text-amber-400 transition-colors inline-block"
                 >
                   FAQ
                 </Link>
@@ -108,7 +116,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/contact"
-                  className="text-gray-400 text-sm sm:text-base hover:text-amber-500 transition-colors inline-block"
+                  className="text-gray-300 text-base hover:text-amber-400 transition-colors inline-block"
                 >
                   Contact Us
                 </Link>
@@ -122,19 +130,19 @@ export function Footer() {
             <ul className="space-y-3 sm:space-y-4">
               <li className="flex items-start justify-center sm:justify-start">
                 <MapPin className="h-5 w-5 text-amber-500 mr-3 mt-1 flex-shrink-0" />
-                <span className="text-gray-400 text-sm sm:text-base text-left">
+                <span className="text-gray-300 text-base text-left">
                   Linhe First Farm, Linhe District, Bayannur City, Inner Mongolia, China
                 </span>
               </li>
               <li className="flex items-start justify-center sm:justify-start">
                 <Phone className="h-5 w-5 text-amber-500 mr-3 mt-1 flex-shrink-0" />
-                <a href="https://wa.me/8618653369950" className="text-gray-400 text-sm sm:text-base hover:text-amber-500 transition-colors">
+                <a href="https://wa.me/8618653369950" className="text-gray-300 text-base hover:text-amber-400 transition-colors">
                   +86 186 5336 9950 (WhatsApp)
                 </a>
               </li>
               <li className="flex items-start justify-center sm:justify-start">
                 <Mail className="h-5 w-5 text-amber-500 mr-3 mt-1 flex-shrink-0" />
-                <a href="mailto:james@isunflowerseeds.com" className="text-gray-400 text-sm sm:text-base hover:text-amber-500 transition-colors">
+                <a href="mailto:james@isunflowerseeds.com" className="text-gray-300 text-base hover:text-amber-400 transition-colors">
                   james@isunflowerseeds.com
                 </a>
               </li>
@@ -153,21 +161,21 @@ export function Footer() {
         {/* Buyer guides: sitewide links to key guides so crawlers reach them from every page */}
         <nav aria-label="Buyer guides" className="border-t border-gray-800 mt-8 sm:mt-10 pt-6 max-w-6xl mx-auto">
           <h3 className="text-lg font-semibold mb-4 text-white text-center sm:text-left">Buyer Guides</h3>
-          <ul className="grid grid-cols-1 gap-x-8 gap-y-2 sm:grid-cols-2 lg:grid-cols-4 text-center sm:text-left">
+          <ul className="grid grid-cols-1 gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-4 text-center sm:text-left">
             {[
+              ["striped-in-shell-sunflower-seeds-bulk-buying-guide", "Striped In-Shell Bulk Guide"],
+              ["361-vs-363-vs-tongqing-no6-comparison", "361 vs. 363 vs. TQ6 Comparison"],
               ["sunflower-seed-moq-explained", "Minimum Order Quantity Explained"],
               ["fob-pricing-sunflower-seeds", "FOB Pricing for Sunflower Seeds"],
-              ["incoterms-sunflower-seeds-fob-cif", "Incoterms: FOB vs. CIF"],
-              ["what-to-ask-sunflower-seed-supplier", "Questions to Ask a Supplier"],
+              ["sunflower-seed-hs-codes-export-documentation", "HS Code 1206 & Export Docs"],
               ["sunflower-seed-moisture-content-purity-standards", "Moisture and Purity Standards"],
-              ["phytosanitary-certificate-certificate-of-origin", "Phytosanitary and Origin Certificates"],
               ["sourcing-sunflower-seeds-middle-east", "Sourcing for the Middle East"],
               ["sourcing-sunflower-seeds-north-america", "Sourcing for North America"],
             ].map(([slug, label]) => (
               <li key={slug}>
                 <Link
                   href={`/blog/${slug}`}
-                  className="text-gray-400 text-sm hover:text-amber-500 transition-colors inline-block"
+                  className="text-gray-300 text-base hover:text-amber-400 transition-colors inline-block"
                 >
                   {label}
                 </Link>
@@ -177,7 +185,7 @@ export function Footer() {
         </nav>
 
         {/* Copyright */}
-        <div className="border-t border-gray-800 mt-8 sm:mt-10 pt-6 text-center text-gray-400 text-sm max-w-6xl mx-auto">
+        <div className="border-t border-gray-800 mt-8 sm:mt-10 pt-6 text-center text-gray-300 text-base max-w-6xl mx-auto">
           <p>&copy; {new Date().getFullYear()} XingYi Trading (Inner Mongolia XingYi Trading Co., Ltd). All rights reserved.</p>
         </div>
       </div>
