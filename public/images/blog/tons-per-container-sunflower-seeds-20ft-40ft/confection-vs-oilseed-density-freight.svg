@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">Confectionery vs Oilseed Density &amp; Bag-Stacking Impact on Freight per Tonne</title>
+  <desc id="desc">Visual comparison showing why confectionery in-shell seed (292 kg/m3) fits ~9.7 t in a 20ft container vs ~12.9 t for denser oil-type seed (389 kg/m3), and how 1 tonne less load raises freight cost per tonne ~10–14%.</desc>
+  <rect width="960" height="420" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Why Confectionery Freight Differs From Oilseed — and Loading Plan Math</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Every 1 Tonne Lost to Pallet Voids or Loose Stacking Raises Freight per kg by ~10%</text>
+
+  <!-- Left: Density Comparison -->
+  <rect x="24" y="118" width="444" height="276" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="24" y="118" width="444" height="48" rx="12" fill="#eff6ff" />
+  <text x="44" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">Bulk Density: Confection vs Oil-Type</text>
+  <text x="44" y="198" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#065f46">Confectionery In-Shell (22.7 lb/bu)</text>
+  <text x="44" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• ~292 kg/m³ → ~9.7 t ceiling in 20ft</text>
+  <text x="44" y="270" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#9a3412">Oil-Type Seed (30.2 lb/bu)</text>
+  <text x="44" y="296" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• ~389 kg/m³ → ~12.9 t ceiling in 20ft</text>
+  <text x="44" y="352" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#1d4ed8">Oilseed freight rates do not transfer!</text>
+
+  <!-- Right: Bag & Freight Sensitivity -->
+  <rect x="492" y="118" width="444" height="276" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="492" y="118" width="444" height="48" rx="12" fill="#065f46" />
+  <text x="512" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Loading Plan Impact on Freight / Tonne</text>
+  <text x="512" y="198" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• 9.0 t vs 10.3 t in a 20ft box raises</text>
+  <text x="512" y="224" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#047857">  ocean freight per tonne by ~14%</text>
+  <text x="512" y="264" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Floor-loaded 25 kg / 50 lb bags fit</text>
+  <text x="512" y="290" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">  more tonnes than palletized loads</text>
+  <text x="512" y="346" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#065f46">Lock bag count per FCL on FOB quote</text>
+</svg>

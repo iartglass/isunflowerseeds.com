@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+  <title id="title">US Confectionery Sunflower Seed Share Over 20/64 Screen (2020–2024, NSA Crop Report)</title>
+  <desc id="desc">Five-year bar chart showing NSA US confection seed share over 20/64 screen (7.94 mm): 80.2% in 2020, 85.4% in 2021, 82.6% in 2022, 80.9% in 2023, and 85.3% in 2024.</desc>
+  <rect width="960" height="440" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">US Confectionery Seed Over 20/64 Screen (7.94 mm), 2020–2024</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">NSA 2024 Crop Quality Report · 5-Year Range: 80.2% – 85.4% (5.2-Point Swing)</text>
+
+  <rect x="24" y="116" width="912" height="300" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+  <line x1="60" y1="358" x2="900" y2="358" stroke="#94a3b8" stroke-width="1.5" />
+
+  <!-- 85% reference line: scale 70% to 90% = 200px (10px per 1%). 85% -> y = 358 - 150 = 208 -->
+  <line x1="60" y1="208" x2="900" y2="208" stroke="#f59e0b" stroke-width="2" stroke-dasharray="8 6" />
+  <text x="696" y="198" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#b45309">85% Line (Met 2/5 Yrs)</text>
+
+  <!-- 2020: 80.2% -> h=102, y=256 -->
+  <rect x="112" y="256" width="96" height="102" rx="6" fill="#60a5fa" />
+  <text x="160" y="246" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1e3a8a">80.2%</text>
+  <text x="160" y="388" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">2020</text>
+
+  <!-- 2021: 85.4% -> h=154, y=204 -->
+  <rect x="268" y="204" width="96" height="154" rx="6" fill="#10b981" />
+  <text x="316" y="194" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#065f46">85.4%</text>
+  <text x="316" y="388" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">2021</text>
+
+  <!-- 2022: 82.6% -> h=126, y=232 -->
+  <rect x="424" y="232" width="96" height="126" rx="6" fill="#3b82f6" />
+  <text x="472" y="222" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1e3a8a">82.6%</text>
+  <text x="472" y="388" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">2022</text>
+
+  <!-- 2023: 80.9% -> h=109, y=249 -->
+  <rect x="580" y="249" width="96" height="109" rx="6" fill="#60a5fa" />
+  <text x="628" y="239" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1e3a8a">80.9%</text>
+  <text x="628" y="388" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">2023</text>
+
+  <!-- 2024: 85.3% -> h=153, y=205 -->
+  <rect x="736" y="205" width="96" height="153" rx="6" fill="#10b981" />
+  <text x="784" y="195" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#065f46">85.3%</text>
+  <text x="784" y="388" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">2024</text>
+</svg>

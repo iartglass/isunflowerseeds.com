@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+  <title id="title">US Top-9 vs EU-14 Food Allergen Lists: Sunflower Seed Exemption</title>
+  <desc id="desc">Side-by-side comparison showing 9 US FDA major food allergens and 14 EU Annex II allergens, highlighting the 5 EU-only allergens and confirming sunflower seed is on neither list.</desc>
+  <rect width="960" height="440" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">US Top-9 vs EU-14 Allergen Rules: Sunflower Seed Is on Neither List</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">FDA FASTER Act (Sesame Added Jan 1, 2023) vs EU Reg 1169/2011 Annex II</text>
+
+  <!-- US 9 -->
+  <rect x="24" y="118" width="290" height="296" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="24" y="118" width="290" height="48" rx="12" fill="#eff6ff" />
+  <text x="42" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">US Major Allergens (9)</text>
+  <text x="42" y="194" font-family="system-ui, sans-serif" font-size="16" fill="#334155">1. Milk · 2. Eggs · 3. Fish</text>
+  <text x="42" y="222" font-family="system-ui, sans-serif" font-size="16" fill="#334155">4. Crustacean shellfish</text>
+  <text x="42" y="250" font-family="system-ui, sans-serif" font-size="16" fill="#334155">5. Tree nuts · 6. Peanuts</text>
+  <text x="42" y="278" font-family="system-ui, sans-serif" font-size="16" fill="#334155">7. Wheat · 8. Soybeans</text>
+  <text x="42" y="306" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">9. Sesame (Jan 1, 2023)</text>
+  <text x="42" y="360" font-family="system-ui, sans-serif" font-size="16" fill="#475569">Declare via () or "Contains"</text>
+
+  <!-- EU Only 5 -->
+  <rect x="335" y="118" width="290" height="296" rx="12" fill="#fff7ed" stroke="#f97316" stroke-width="1.5" />
+  <rect x="335" y="118" width="290" height="48" rx="12" fill="#9a3412" />
+  <text x="353" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">EU-Only Additions (+5 = 14)</text>
+  <text x="353" y="194" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#7c2d12">• Celery</text>
+  <text x="353" y="224" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#7c2d12">• Mustard (watch spices!)</text>
+  <text x="353" y="254" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#7c2d12">• Lupin</text>
+  <text x="353" y="284" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#7c2d12">• Molluscs</text>
+  <text x="353" y="314" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#7c2d12">• Sulphites (&gt;10 mg/kg)</text>
+  <text x="353" y="360" font-family="system-ui, sans-serif" font-size="16" fill="#9a3412">Emphasize in ingredient list</text>
+
+  <!-- Sunflower Status -->
+  <rect x="646" y="118" width="290" height="296" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="646" y="118" width="290" height="48" rx="12" fill="#065f46" />
+  <text x="664" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Sunflower Seed Status</text>
+  <text x="664" y="202" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#064e3b">NOT Listed (US &amp; EU)</text>
+  <text x="664" y="242" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• Ideal for nut-free &amp;</text>
+  <text x="664" y="268" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">  school-safe snacks</text>
+  <text x="664" y="302" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• Check added seasonings</text>
+  <text x="664" y="328" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">  &amp; plant cross-contact</text>
+  <text x="664" y="370" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#047857">Dedicated ISO 22000 lines</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+  <title id="title">China Sunflower Seed Exports to Vietnam, Thailand, and Indonesia (2019 vs 2024)</title>
+  <desc id="desc">Grouped bar comparison of 2019 versus 2024 China-reported HS 1206 exports to Viet Nam (26.4 to 26.4 kt), Thailand (7.7 to 13.8 kt, +79%), and Indonesia (12.0 to 7.2 kt, -40%).</desc>
+  <rect width="960" height="440" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Southeast Asia HS 1206 Imports From China (2019 vs 2024)</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Combined 9.9% of China's 2024 Exports · Thailand +79%, Viet Nam Flat, Indonesia -40%</text>
+
+  <!-- Viet Nam -->
+  <rect x="24" y="118" width="290" height="296" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="24" y="118" width="290" height="48" rx="12" fill="#eff6ff" />
+  <text x="42" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">Viet Nam (5.5% Share)</text>
+  <text x="42" y="198" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#0f172a">26.4 kt · $45.9M</text>
+  <text x="42" y="232" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• 2019 → 2024: flat (0%)</text>
+  <text x="42" y="262" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• 2024 Avg: $1,742/tonne</text>
+  <text x="42" y="292" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Range: 19.4 – 29.6 kt</text>
+  <text x="42" y="346" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#1d4ed8">Largest volume, mirror gaps</text>
+
+  <!-- Thailand -->
+  <rect x="335" y="118" width="290" height="296" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="335" y="118" width="290" height="48" rx="12" fill="#065f46" />
+  <text x="353" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Thailand (2.9% Share)</text>
+  <text x="353" y="198" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#064e3b">13.8 kt · $22.8M</text>
+  <text x="353" y="232" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#047857">• 2019 → 2024: +79% (7.7 kt)</text>
+  <text x="353" y="262" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• 2024 Avg: $1,647/tonne</text>
+  <text x="353" y="292" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• Mirror match: 13.8 vs 13.4 kt</text>
+  <text x="353" y="346" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#047857">Steadiest, cleanest data</text>
+
+  <!-- Indonesia -->
+  <rect x="646" y="118" width="290" height="296" rx="12" fill="#fff7ed" stroke="#f97316" stroke-width="1.5" />
+  <rect x="646" y="118" width="290" height="48" rx="12" fill="#9a3412" />
+  <text x="664" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Indonesia (1.5% Share)</text>
+  <text x="664" y="198" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#7c2d12">7.2 kt · $10.3M</text>
+  <text x="664" y="232" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#c2410c">• 2019 → 2024: -40% (12.0 kt)</text>
+  <text x="664" y="262" font-family="system-ui, sans-serif" font-size="16" fill="#7c2d12">• 2024 Avg: $1,423/tonne</text>
+  <text x="664" y="292" font-family="system-ui, sans-serif" font-size="16" fill="#7c2d12">• Mirror: 7.2 vs 8.4 kt</text>
+  <text x="664" y="346" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#9a3412">Lowest unit value in trio</text>
+</svg>

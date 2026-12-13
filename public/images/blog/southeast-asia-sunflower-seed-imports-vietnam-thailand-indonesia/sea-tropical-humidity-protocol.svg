@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">Tropical Humidity &amp; Container Moisture Protection for Southeast Asia Routes</title>
+  <desc id="desc">Four-step moisture-protection protocol for shipping raw in-shell sunflower seeds from Bayannur to humid ports in Vietnam, Thailand, and Indonesia.</desc>
+  <rect width="960" height="420" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Humidity Protection Protocol for Southeast Asia FCL Routes</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Preventing Container Rain and Post-Arrival Moisture Drift at Tropical Ports</text>
+
+  <rect x="24" y="122" width="210" height="268" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="24" y="122" width="210" height="48" rx="12" fill="#eff6ff" />
+  <text x="40" y="152" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#1e3a8a">1. Pre-Load COA</text>
+  <text x="40" y="198" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Confirm low, even</text>
+  <text x="40" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  lot moisture before</text>
+  <text x="40" y="250" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  bagging (NSA &lt;10%)</text>
+  <text x="40" y="286" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• ISO 22000 QA</text>
+
+  <text x="241" y="258" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#2563eb">→</text>
+
+  <rect x="258" y="122" width="210" height="268" rx="12" fill="#ffffff" stroke="#0d9488" stroke-width="1.5" />
+  <rect x="258" y="122" width="210" height="48" rx="12" fill="#f0fdfa" />
+  <text x="274" y="152" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#115e59">2. Barrier Pack</text>
+  <text x="274" y="198" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• 25 kg multi-wall</text>
+  <text x="274" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  or liner-backed</text>
+  <text x="274" y="250" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  export bags</text>
+  <text x="274" y="286" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Or lined FIBC</text>
+
+  <text x="475" y="258" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#0d9488">→</text>
+
+  <rect x="492" y="122" width="210" height="268" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5" />
+  <rect x="492" y="122" width="210" height="48" rx="12" fill="#fffbeb" />
+  <text x="508" y="152" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#92400e">3. FCL Desiccant</text>
+  <text x="508" y="198" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Hang desiccant</text>
+  <text x="508" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  poles inside 20ft</text>
+  <text x="508" y="250" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  or 40ft dry box</text>
+  <text x="508" y="286" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Dry floor check</text>
+
+  <text x="709" y="258" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#d97706">→</text>
+
+  <rect x="726" y="122" width="210" height="268" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="726" y="122" width="210" height="48" rx="12" fill="#065f46" />
+  <text x="742" y="152" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#ffffff">4. Fast Rotation</text>
+  <text x="742" y="198" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• Elevate pallets off</text>
+  <text x="742" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">  damp floors</text>
+  <text x="742" y="250" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• FIFO roast plan</text>
+  <text x="742" y="286" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• Dry RH control</text>
+</svg>

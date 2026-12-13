@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">How to Write a Clear In-Shell Size Grading Clause (Screen Size vs Foreign Material)</title>
+  <desc id="desc">Three-step buyer guide for specifying screen size (20/64 inch = 7.94 mm), pairing size with cleaned foreign-material ceilings, and verifying via lot COA.</desc>
+  <rect width="960" height="420" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Writing a Clear Size Clause for In-Shell Confectionery RFQs</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Screen Size Measures Caliber Distribution — Pair It With Post-Cleaning Purity &amp; Moisture</text>
+
+  <rect x="24" y="118" width="290" height="276" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="24" y="118" width="290" height="48" rx="12" fill="#eff6ff" />
+  <text x="42" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">1. Define the Sieve</text>
+  <text x="42" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• 20/64 in = 7.94 mm</text>
+  <text x="42" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• State min % over screen</text>
+  <text x="42" y="252" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  (or count per 50 g)</text>
+  <text x="42" y="284" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Add max undersize %</text>
+  <text x="42" y="340" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#1d4ed8">Screen &gt; caliper spots</text>
+
+  <rect x="335" y="118" width="290" height="276" rx="12" fill="#fff7ed" stroke="#f97316" stroke-width="1.5" />
+  <rect x="335" y="118" width="290" height="48" rx="12" fill="#9a3412" />
+  <text x="353" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">2. Separate Raw vs Clean</text>
+  <text x="353" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#7c2d12">• Raw US nonoil intake</text>
+  <text x="353" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#7c2d12">  averaged 11.6% FM</text>
+  <text x="353" y="252" font-family="system-ui, sans-serif" font-size="16" fill="#7c2d12">  (vs 4.7% oil-type)</text>
+  <text x="353" y="284" font-family="system-ui, sans-serif" font-size="16" fill="#7c2d12">• Lock post-cleaning FM</text>
+  <text x="353" y="340" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#c2410c">Verify after 16-stage QA</text>
+
+  <rect x="646" y="118" width="290" height="276" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="646" y="118" width="290" height="48" rx="12" fill="#065f46" />
+  <text x="664" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">3. Match Bayannur Series</text>
+  <text x="664" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• 361 / 363 / TQ6 Series</text>
+  <text x="664" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Optical + X-ray sorting</text>
+  <text x="664" y="252" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Approve 2 kg golden</text>
+  <text x="664" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">  sample before loading</text>
+  <text x="664" y="340" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#047857">Exact specs on lot COA</text>
+</svg>

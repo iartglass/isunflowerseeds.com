@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" role="img" aria-labelledby="title desc">
+  <title id="title">Theoretical Tonnage of In-Shell Confectionery Sunflower Seeds in 20ft vs 40ft Containers</title>
+  <desc id="desc">Grouped bar comparison showing volume-limited capacity of 20ft (33.2 m3: 9.0–10.3 t) vs 40ft (67.7 m3: 18.4–20.9 t) dry containers at NSA 2020–2024 confection test weights (21.1–24.0 lb/bu).</desc>
+  <rect width="960" height="460" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">20ft vs 40ft Container Fill: In-Shell Confectionery Seed (Volume-Limited)</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Calculated From DSV Volumes (33.2 / 67.7 m³) &amp; NSA Test Weights (21.1–24.0 lb/bu · 272–309 kg/m³)</text>
+
+  <!-- 20ft Card -->
+  <rect x="24" y="118" width="444" height="318" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="24" y="118" width="444" height="50" rx="12" fill="#eff6ff" />
+  <text x="44" y="149" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">20ft Dry Container (33.2 m³ · 25 t Payload)</text>
+  <text x="44" y="198" font-family="system-ui, sans-serif" font-size="16" fill="#334155">At 21.1 lb/bu (2020 low): <tspan font-weight="700" fill="#0f172a">9.0 tonnes</tspan></text>
+  <rect x="44" y="210" width="216" height="20" rx="4" fill="#60a5fa" />
+  <text x="44" y="260" font-family="system-ui, sans-serif" font-size="16" fill="#334155">At 22.7 lb/bu (2024 avg): <tspan font-weight="700" fill="#1d4ed8">9.7 tonnes</tspan></text>
+  <rect x="44" y="272" width="233" height="20" rx="4" fill="#2563eb" />
+  <text x="44" y="322" font-family="system-ui, sans-serif" font-size="16" fill="#334155">At 24.0 lb/bu (2022 high): <tspan font-weight="700" fill="#0f172a">10.3 tonnes</tspan></text>
+  <rect x="44" y="334" width="247" height="20" rx="4" fill="#1e40af" />
+  <text x="44" y="394" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e3a8a">Bagged usable fill (80–90%): ~7.8–8.7 t</text>
+
+  <!-- 40ft Card -->
+  <rect x="492" y="118" width="444" height="318" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="492" y="118" width="444" height="50" rx="12" fill="#065f46" />
+  <text x="512" y="149" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">40ft Dry Container (67.7 m³ · 27.6 t Payload)</text>
+  <text x="512" y="198" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">At 21.1 lb/bu (2020 low): <tspan font-weight="700">18.4 tonnes</tspan></text>
+  <rect x="512" y="210" width="330" height="20" rx="4" fill="#34d399" />
+  <text x="512" y="260" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">At 22.7 lb/bu (2024 avg): <tspan font-weight="700" fill="#047857">19.8 tonnes</tspan></text>
+  <rect x="512" y="272" width="356" height="20" rx="4" fill="#10b981" />
+  <text x="512" y="322" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">At 24.0 lb/bu (2022 high): <tspan font-weight="700">20.9 tonnes</tspan></text>
+  <rect x="512" y="334" width="376" height="20" rx="4" fill="#047857" />
+  <text x="512" y="394" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#047857">Bagged usable fill (80–90%): ~15.8–17.8 t</text>
+</svg>

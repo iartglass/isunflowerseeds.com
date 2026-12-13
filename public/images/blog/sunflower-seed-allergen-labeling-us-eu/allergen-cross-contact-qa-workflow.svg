@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">Five-Step Allergen &amp; Cross-Contact Verification Workflow for Food Brands</title>
+  <desc id="desc">Five-step QA checklist for food brands launching sunflower seed snacks across US and EU markets: audit recipe ingredients, verify facility allergen matrix, document cleaning, align label format, and archive supplier declarations.</desc>
+  <rect width="960" height="420" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Allergen &amp; Cross-Contact QA Checklist for Dual-Market Brands</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Check Against the Longer EU-14 List First When Exporting Seasoned Sunflower Snacks</text>
+
+  <rect x="24" y="122" width="172" height="270" rx="10" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <text x="40" y="156" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#1e3a8a">1. Full Recipe</text>
+  <text x="40" y="190" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Screen every</text>
+  <text x="40" y="216" font-family="system-ui, sans-serif" font-size="16" fill="#334155">spice, oil, and</text>
+  <text x="40" y="242" font-family="system-ui, sans-serif" font-size="16" fill="#334155">glaze against</text>
+  <text x="40" y="268" font-family="system-ui, sans-serif" font-size="16" fill="#334155">US-9 &amp; EU-14.</text>
+
+  <rect x="209" y="122" width="172" height="270" rx="10" fill="#ffffff" stroke="#0d9488" stroke-width="1.5" />
+  <text x="225" y="156" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#115e59">2. Plant Audit</text>
+  <text x="225" y="190" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Verify whether</text>
+  <text x="225" y="216" font-family="system-ui, sans-serif" font-size="16" fill="#334155">peanuts, nuts,</text>
+  <text x="225" y="242" font-family="system-ui, sans-serif" font-size="16" fill="#334155">or sesame run</text>
+  <text x="225" y="268" font-family="system-ui, sans-serif" font-size="16" fill="#334155">on same lines.</text>
+
+  <rect x="394" y="122" width="172" height="270" rx="10" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5" />
+  <text x="410" y="156" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#92400e">3. Clean SOP</text>
+  <text x="410" y="190" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Log line-flush</text>
+  <text x="410" y="216" font-family="system-ui, sans-serif" font-size="16" fill="#334155">and allergen</text>
+  <text x="410" y="242" font-family="system-ui, sans-serif" font-size="16" fill="#334155">swab checks</text>
+  <text x="410" y="268" font-family="system-ui, sans-serif" font-size="16" fill="#334155">between runs.</text>
+
+  <rect x="579" y="122" width="172" height="270" rx="10" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.5" />
+  <text x="595" y="156" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#5b21b6">4. Label Sign</text>
+  <text x="595" y="190" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Format US</text>
+  <text x="595" y="216" font-family="system-ui, sans-serif" font-size="16" fill="#334155">"Contains" or</text>
+  <text x="595" y="242" font-family="system-ui, sans-serif" font-size="16" fill="#334155">EU bolded</text>
+  <text x="595" y="268" font-family="system-ui, sans-serif" font-size="16" fill="#334155">ingredient text.</text>
+
+  <rect x="764" y="122" width="172" height="270" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <text x="780" y="156" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#065f46">5. Archive</text>
+  <text x="780" y="190" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">File supplier</text>
+  <text x="780" y="216" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">ISO 22000 &amp;</text>
+  <text x="780" y="242" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">allergen letter</text>
+  <text x="780" y="268" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">with lot COA.</text>
+</svg>

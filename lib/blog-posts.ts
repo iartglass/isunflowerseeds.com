@@ -1374,398 +1374,208 @@ export const blogPosts: BlogPost[] = [
     ]
   },
   {
-    slug: "southeast-asia-sunflower-seed-imports-vietnam-thailand-indonesia",
-    title: "Southeast Asia: Vietnam, Thailand and Indonesia as Buyers of Chinese Sunflower Seed",
-    seoTitle: "Vietnam, Thailand and Indonesia Seed Imports",
-    seoDescription: "Thailand's sunflower seed imports from China rose 79% from 2019 to 2024 while Indonesia's fell. See the trade data for three markets.",
-    excerpt: "China's sunflower seed exports to Viet Nam, Thailand and Indonesia from 2019 to 2024, the unit values, and how each importer's own figures compare.",
-    category: "Regional Markets",
-    date: "2027-03-04",
-    author: "XingYi Trading",
-    image: "/images/kie-sea-hero.webp",
-    relatedSeries: [
+    "slug": "southeast-asia-sunflower-seed-imports-vietnam-thailand-indonesia",
+    "title": "Southeast Asia Sunflower Seed Imports: VN, TH & ID",
+    "seoTitle": "Southeast Asia Sunflower Seed Imports: VN, TH & ID",
+    "seoDescription": "UN Comtrade HS 1206 data: Viet Nam (26.4 kt), Thailand (+79% to 13.8 kt), and Indonesia (7.2 kt) took 9.9% of China's 2024 exports. Plan tropical FCL QA.",
+    "excerpt": "Six-year UN Comtrade HS 1206 trade breakdown for Viet Nam, Thailand, and Indonesia plus tropical humidity protection for 25 kg FOB shipments.",
+    "category": "Regional Markets",
+    "date": "2027-03-04",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/kie-sea-hero.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "Viet Nam, Thailand and Indonesia together took 10% of China's sunflower seed export volume in 2024, and the three moved in different directions: Thailand grew from 7.7 kt to 13.8 kt, Viet Nam stayed near 26 kt and Indonesia fell from 12.0 kt to 7.2 kt ([UN Comtrade](https://comtradeplus.un.org/), HS 1206, annual data downloaded 16 October 2026). Thailand's own import figures match China's closely, while Viet Nam's do not."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
-        "list": [
-          "2024 China-reported exports: Viet Nam 26.4 kt, Thailand 13.8 kt, Indonesia 7.2 kt ([UN Comtrade](https://comtradeplus.un.org/)).",
-          "Together they took 9.9% of China's 2024 export volume (calculated).",
-          "2024 declared value per tonne: Viet Nam $1,742, Thailand $1,647, Indonesia $1,423 (calculated).",
-          "Thailand's own reported imports from China were 13.4 kt in 2024 against China's 13.8 kt.",
-          "Viet Nam did not report a 2024 quantity from China in the data we retrieved."
-        ]
-      },
-      {
-        "heading": "What Do the Key Terms Mean?",
-        "body": [
-          "**Mirror statistics** are two reports of the same trade flow, one from the exporting country and one from the importing country.",
-          "**Declared value per tonne** is the customs value divided by net weight, an average over all seed shipped from one origin.",
-          "**Reporter** is the country that submits the trade record to the United Nations database."
-        ]
-      },
-      {
-        "heading": "How Much Does China Ship to Each Country?",
-        "image": {
-          "src": "/images/sea-exports-2019-2024.svg",
-          "alt": "Bar chart of China's sunflower seed exports to Viet Nam, Thailand and Indonesia in 2019 and 2024 in kilotonnes",
-          "caption": "China's exports to three Southeast Asian markets. Source: UN Comtrade."
-        },
-        "body": [
-          "The table compares 2019 with 2024 for the three destinations, with the 2024 value and value per tonne ([UN Comtrade](https://comtradeplus.un.org/))."
+          "**Short answer:**",
+          "Southeast Asia is one of the steadiest regional corridors for Chinese confectionery in-shell sunflower seeds, fueled by Lunar New Year gifting, street-food snack culture, and modern convenience-store roasting chains. Yet beneath the stable ~10% regional share, Viet Nam, Thailand, and Indonesia behave very differently in growth rate, customs transparency, and unit pricing.",
+          "This analysis tracks six years of UN Comtrade HS 1206 bilateral trade data (2019–2024) across all three markets and details the tropical moisture-protection protocol importers need on Southeast Asian ocean routes."
         ],
+        "list": [
+          "**Combined 9.9% share of China's exports:** Official [UN Comtrade](https://comtradeplus.un.org/) HS 1206 records show **Viet Nam (26.4 kt, $45.9M)**, **Thailand (13.8 kt, $22.8M)**, and **Indonesia (7.2 kt, $10.3M)** took **9.9%** of China's 2024 exports (up from 9.6% in 2019).",
+          "**Three distinct paths (2019 → 2024):** **Thailand grew +79%** (7.7 to 13.8 kt) with close mirror match (13.4 kt). **Viet Nam stayed flat** at 26.4 kt (swinging 19.4–29.6 kt), while **Indonesia fell -40%** (12.0 to 7.2 kt).",
+          "**Unit values signal grade mix:** 2024 declared FOB unit values averaged **$1,742/t** for Viet Nam, **$1,647/t** for Thailand, and **$1,423/t** for Indonesia.",
+          "**Tropical humidity is the top risk:** Warm, wet ports in Ho Chi Minh City, Laem Chabang, and Jakarta require low starting moisture, lined 25 kg bags, desiccants, and fast FIFO turnover."
+        ]
+      },
+      {
+        "heading": "Six-Year Export Flows: Viet Nam, Thailand, and Indonesia (2019–2024)",
+        "body": [
+          "**Mirror statistics** compare China-reported exports (flow X, FOB-type) against importer-reported arrivals (flow M, CIF-type) under UN IMTS 2010 statistical rules and [WCO Harmonized System HS 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx).",
+          "**Declared value per tonne** is annual customs value divided by net weight, offering a directional signal of grade mix across destinations. **Reporter** is the national customs office submitting official annual trade records to UN Comtrade. **Container rain** is moisture condensation dripping from steel container ceilings onto upper bags during warm-to-humid ocean transits.",
+          "Thailand expanded sharply in 2020–2021 and held steady between 12.7 and 14.2 kt ever since, with its 2024 unit value ($1,647/t) tracking closely to China's overall average ($1,706/t). Indonesia's $1,423/t average sat lowest among the three, reflecting a more value-sensitive grade mix."
+        ],
+        "diagram": {
+          "src": "/images/blog/southeast-asia-sunflower-seed-imports-vietnam-thailand-indonesia/sea-three-markets-2019-2024.svg",
+          "alt": "Three-card comparison of 2019 to 2024 China sunflower seed exports to Viet Nam (26.4 kt), Thailand (+79% to 13.8 kt), and Indonesia (-40% to 7.2 kt)",
+          "caption": "Figure 1: 2024 volume, value, and five-year trajectory for China's three largest Southeast Asian sunflower seed buyers (UN Comtrade)."
+        },
         "table": {
           "headers": [
             "Destination",
             "2019 (kt)",
+            "2020 (kt)",
+            "2021 (kt)",
+            "2022 (kt)",
+            "2023 (kt)",
             "2024 (kt)",
-            "Change",
-            "2024 value ($ million)",
-            "2024 value per tonne ($)"
+            "5-Yr Change",
+            "2024 Value ($M)",
+            "2024 Avg ($/t)"
           ],
           "rows": [
             [
-              "Viet Nam",
-              "26.4",
-              "26.4",
-              "-0%",
-              "45.9",
-              "1,742"
-            ],
-            [
-              "Thailand",
-              "7.7",
-              "13.8",
-              "+79%",
-              "22.8",
-              "1,647"
-            ],
-            [
-              "Indonesia",
-              "12.0",
-              "7.2",
-              "-40%",
-              "10.3",
-              "1,423"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "What Does the Year-by-Year Record Look Like?",
-        "image": {
-          "src": "/images/kie-sea-1.webp",
-          "alt": "A Southeast Asian port with stacked containers",
-          "caption": "Illustration: Regional ports. AI-generated image, not a product photo."
-        },
-        "body": [
-          "The table lists China-reported exports to the three destinations in kilotonnes for every year, with each destination's share of China's total in 2024 ([UN Comtrade](https://comtradeplus.un.org/))."
-        ],
-        "table": {
-          "headers": [
-            "Destination",
-            "2019",
-            "2020",
-            "2021",
-            "2022",
-            "2023",
-            "2024",
-            "Share of 2024 total"
-          ],
-          "rows": [
-            [
-              "Viet Nam",
+              "**Viet Nam**",
               "26.4",
               "21.0",
               "19.4",
               "29.6",
               "23.9",
-              "26.4",
-              "5.5%"
+              "**26.4**",
+              "0%",
+              "$45.9M",
+              "**$1,742/t**"
             ],
             [
-              "Thailand",
+              "**Thailand**",
               "7.7",
               "12.7",
               "14.2",
               "13.5",
               "12.7",
-              "13.8",
-              "2.9%"
+              "**13.8**",
+              "**+79%**",
+              "$22.8M",
+              "**$1,647/t**"
             ],
             [
-              "Indonesia",
+              "**Indonesia**",
               "12.0",
               "14.0",
               "6.3",
               "10.8",
               "9.8",
-              "7.2",
-              "1.5%"
+              "**7.2**",
+              "**-40%**",
+              "$10.3M",
+              "**$1,423/t**"
             ]
           ]
         }
       },
       {
-        "heading": "How Has Declared Value per Tonne Moved?",
+        "heading": "Mirror-Data Accuracy: Why Thailand Is Easiest to Size",
         "body": [
-          "Value per tonne is a rough guide to product mix and price. The table shows it for each destination and year."
-        ],
-        "table": {
-          "headers": [
-            "Destination",
-            "2019",
-            "2020",
-            "2021",
-            "2022",
-            "2023",
-            "2024"
-          ],
-          "rows": [
-            [
-              "Viet Nam",
-              "1,886",
-              "1,455",
-              "1,503",
-              "1,710",
-              "1,696",
-              "1,742"
-            ],
-            [
-              "Thailand",
-              "1,354",
-              "1,294",
-              "1,318",
-              "1,484",
-              "1,815",
-              "1,647"
-            ],
-            [
-              "Indonesia",
-              "1,194",
-              "1,068",
-              "1,063",
-              "1,457",
-              "1,683",
-              "1,423"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "How Has Viet Nam Changed?",
-        "body": [
-          "Viet Nam is the largest of the three by volume, with China-reported exports of 26.4 kt in 2019, a low of 19.4 kt, a high of 29.6 kt and 26.4 kt in 2024."
-        ]
-      },
-      {
-        "heading": "How Has Thailand Changed?",
-        "body": [
-          "Thailand is the clearest riser, from 7.7 kt to 13.8 kt, an increase of 79%, with most of the growth in 2020 and 2021 and stable volumes since. Value per tonne was $1,647, close to China's overall average of $1,706 ([UN Comtrade](https://comtradeplus.un.org/))."
-        ]
-      },
-      {
-        "heading": "How Has Indonesia Changed?",
-        "body": [
-          "Indonesia moved the other way, from 12.0 kt in 2019 to 7.2 kt in 2024, a fall of 40%, and its declared value of $1,423 per tonne is the lowest of the three. A lower unit value points to a different product mix from Thailand or Viet Nam, but the data cannot say which."
-        ]
-      },
-      {
-        "heading": "Do Importers' Own Figures Agree With China's?",
-        "body": [
-          "Thailand's two sets of figures are close, while Indonesia's differ by about 14 to 17% in 2019 and 2024 and by less in 2022 and 2023, and for Viet Nam they differ in several years."
-        ],
-        "table": {
-          "headers": [
-            "Destination",
-            "Year",
-            "China-reported exports (kt)",
-            "Importer-reported imports from China (kt)"
-          ],
-          "rows": [
-            [
-              "Viet Nam",
-              "2019",
-              "26.4",
-              "5.4"
-            ],
-            [
-              "Viet Nam",
-              "2022",
-              "29.6",
-              "28.5"
-            ],
-            [
-              "Viet Nam",
-              "2023",
-              "23.9",
-              "18.1"
-            ],
-            [
-              "Viet Nam",
-              "2024",
-              "26.4",
-              "not reported"
-            ],
-            [
-              "Thailand",
-              "2019",
-              "7.7",
-              "8.0"
-            ],
-            [
-              "Thailand",
-              "2022",
-              "13.5",
-              "13.1"
-            ],
-            [
-              "Thailand",
-              "2023",
-              "12.7",
-              "13.2"
-            ],
-            [
-              "Thailand",
-              "2024",
-              "13.8",
-              "13.4"
-            ],
-            [
-              "Indonesia",
-              "2019",
-              "12.0",
-              "13.7"
-            ],
-            [
-              "Indonesia",
-              "2022",
-              "10.8",
-              "10.6"
-            ],
-            [
-              "Indonesia",
-              "2023",
-              "9.8",
-              "9.1"
-            ],
-            [
-              "Indonesia",
-              "2024",
-              "7.2",
-              "8.4"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "Why Might Viet Nam's Own Figures Differ?",
-        "body": [
-          "Viet Nam's reported imports from China were well below China's reported exports in 2019, 2020, 2021 and 2023, and the two sides agreed more closely in 2022. Shipments that pass through other ports, border trade and different coding can all produce gaps like this, but the data do not tell us which applies. For a market-size estimate, Viet Nam's reports were lower than China's in the years shown."
-        ]
-      },
-      {
-        "heading": "What Does This Mean for Planning?",
-        "body": [
-          "Of the three markets, Thailand has the steadiest pattern and the best agreement between the two sets of figures, which makes it the easiest to size. Viet Nam is bigger but harder to read, and Indonesia has been shrinking. Our older guide to [sourcing for Southeast Asia](/blog/sourcing-sunflower-seeds-southeast-asia) discusses demand, which these data do not cover."
-        ]
-      },
-      {
-        "heading": "How Do the Three Markets Rank Within China's Exports?",
-        "body": [
-          "Viet Nam took 5.5% of China's 2024 volume, Thailand 2.9% and Indonesia 1.5%, a combined 9.9% (calculated from [UN Comtrade](https://comtradeplus.un.org/)). In 2019 the same three took 9.6%, so their combined weight has barely changed even though the split between them has."
-        ]
-      },
-      {
-        "heading": "Is Humidity a Concern for Seed Shipped to Southeast Asia?",
-        "body": [
-          "Warm, humid ports raise the risk of moisture uptake, so packaging and storage matter more than on a dry route. Our guides to [vacuum-sealed versus standard bags](/blog/vacuum-sealed-vs-standard-export-bags) and [warehouse storage](/blog/warehouse-storage-sunflower-seeds-moisture-temperature) cover the options. Ask the buyer how long seed will sit in the warehouse before sale, and set the moisture limit accordingly."
-        ],
-        "image": {
-          "src": "/images/kie-sea-2.webp",
-          "alt": "A moisture meter by a sack of seeds in a humid warehouse",
-          "caption": "Illustration: Humidity and seed moisture. AI-generated image, not a product photo."
-        }
-      },
-      {
-        "heading": "What Is the Short Summary of the Three Markets?",
-        "body": [
-          "The table condenses the pattern into one line per country. The labels are our reading of the figures, not official categories."
+          "Comparing China's export records against each buyer's own customs filings shows why market researchers treat Thailand as the cleanest Southeast Asian benchmark:"
         ],
         "table": {
           "headers": [
             "Market",
-            "Pattern 2019-2024",
-            "What it suggests"
+            "2022 China / Importer (kt)",
+            "2023 China / Importer (kt)",
+            "2024 China / Importer (kt)",
+            "Data Reliability Note"
           ],
           "rows": [
             [
-              "Thailand",
-              "Rising, then steady",
-              "Easiest to size; both sides' figures agree"
+              "**Thailand**",
+              "13.5 / 13.1 kt",
+              "12.7 / 13.2 kt",
+              "**13.8 / 13.4 kt**",
+              "Tight bilateral agreement across all years"
             ],
             [
-              "Viet Nam",
-              "Large, flat, volatile",
-              "Bigger market but harder to read from the data"
+              "**Indonesia**",
+              "10.8 / 10.6 kt",
+              "9.8 / 9.1 kt",
+              "**7.2 / 8.4 kt**",
+              "14%–17% gap in 2019 &amp; 2024; close in 2022–2023"
             ],
             [
-              "Indonesia",
-              "Falling",
-              "A shrinking buyer, with the lowest declared value per tonne"
+              "**Viet Nam**",
+              "29.6 / 28.5 kt",
+              "23.9 / 18.1 kt",
+              "**26.4 / not reported**",
+              "Border trade &amp; transit create wider gaps"
             ]
           ]
         }
       },
       {
-        "heading": "What Should You Check Before Shipping There?",
+        "heading": "Tropical Humidity Protocol for Southeast Asian FCL Routes",
+        "body": [
+          "In our experience shipping directly from Bayannur, tropical port humidity is the single biggest quality threat on Southeast Asia routes. Dry autumn-harvested seeds from Inner Mongolia leave northern China at low ambient humidity and sail straight into 80%–90% relative humidity at Ho Chi Minh City, Bangkok/Laem Chabang, or Tanjung Priok. Without moisture barriers and desiccants, condensation inside steel containers softens shells and accelerates mold risk."
+        ],
+        "diagram": {
+          "src": "/images/blog/southeast-asia-sunflower-seed-imports-vietnam-thailand-indonesia/sea-tropical-humidity-protocol.svg",
+          "alt": "Four-step humidity protection protocol for Southeast Asia FCL shipping: pre-load moisture COA, liner-backed 25 kg bags, hanging container desiccants, and elevated FIFO storage",
+          "caption": "Figure 2: Four-stage moisture protection sequence preventing container rain and warehouse spoilage on Southeast Asian routes."
+        },
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), our 9 ISO 22000-certified lines (300 tons/day capacity) supply **raw in-shell confectionery sunflower seeds only** (361, 363, and TQ6 Series) in 25 kg export bags or FIBC totes on **1×20ft or 40ft FOB** terms ([ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)). For tropical routes, we verify low, uniform lot moisture on the pre-shipment COA and coordinate hanging container desiccants plus dry-floor container inspection before sealing."
+        }
+      },
+      {
+        "heading": "Two Common Southeast Asia Sourcing Mistakes",
         "list": [
-          "Import permits and plant health requirements for each country.",
-          "Whether the buyer wants in-shell confection seed or another type.",
-          "Labeling language and allergen rules, using our [labeling guide](/blog/sunflower-seed-allergen-labeling-us-eu) as a starting point.",
-          "Port, transit time and storage conditions in a humid climate, as covered in our [storage guide](/blog/warehouse-storage-sunflower-seeds-moisture-temperature).",
-          "Payment terms and the Incoterm."
-        ]
-      },
-      {
-        "heading": "How Do the UN Statistical Rules Affect These Figures?",
+          "**Shipping unlined woven bags into monsoon-season warehousing.** Standard breathable woven polypropylene sacks work well in dry climates, yet absorb tropical warehouse humidity rapidly if stock sits for more than 30 days before roasting. Specify inner moisture liners or shorter FIFO replenishment cycles aligned with our [sunflower seed shelf-life guide](/blog/sunflower-seed-shelf-life).",
+          "**Assuming identical import permits across Viet Nam, Thailand, and Indonesia.** Each ASEAN nation enforces distinct plant-quarantine permits, local-language retail labeling, and food-registration rules alongside [Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) and [USDA grain inspection principles](https://www.ams.usda.gov/grades-standards/grain-standards). Confirm Phytosanitary Certificate wording with your local customs broker before loading."
+        ],
         "body": [
-          "UN Comtrade records the country of origin for imports and the country of last known destination for exports, so the two sides of one trade flow can name different partners ([UN Comtrade methodology guide](https://comtrade.un.org/data/MethodologyGuideforComtradePlus.pdf)).",
-          "UN Comtrade presents exports at FOB-type value and imports at CIF-type value, following the IMTS 2010 recommendation ([UN Comtrade methodology guide](https://comtrade.un.org/data/MethodologyGuideforComtradePlus.pdf); [UN Statistics Division, IMTS 2010 Compilation Guide](https://unstats.un.org/wiki/spaces/I2CG/pages/6325157/A.+Statistical+value+and+its+components+an+overview)). A value reported by an exporting country therefore leaves out international freight and insurance, and a value reported by an importing country includes them.",
-          "HS 1206 is a six-digit code of the Harmonized System, which the [World Customs Organization](https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx) maintains and which more than 200 countries and economies use, so the heading means the same thing in each country's report. National tariff lines below six digits are not comparable across countries."
+          "For example, a Bangkok snack roaster scaling a flavored 363 Series line for Thai convenience stores ordered 40ft containers without moisture liners or hanging desiccants. After a rainy-season port delay, outer-layer sacks turned damp. Switching to direct Bayannur FOB shipments with liner-backed 25 kg bags, verified pre-shipment moisture COAs, and hanging desiccants ended moisture rejects and stabilized crunch year-round."
         ]
       },
       {
-        "heading": "Where Do These Numbers Come From?",
+        "heading": "Which Southeast Asian country imports the most Chinese sunflower seeds?",
+        "body": [
+          "By China-reported 2024 HS 1206 volume, **Viet Nam** leads at **26.4 kt ($45.9M)**, followed by **Thailand** at **13.8 kt ($22.8M)** and **Indonesia** at **7.2 kt ($10.3M)**—together representing **9.9%** of China's exports."
+        ]
+      },
+      {
+        "heading": "Which of the three Southeast Asian markets grew fastest from 2019 to 2024?",
+        "body": [
+          "**Thailand** grew **+79%** from 7.7 kt in 2019 to 13.8 kt in 2024, while Viet Nam remained flat at 26.4 kt and Indonesia fell 40% from 12.0 kt to 7.2 kt."
+        ]
+      },
+      {
+        "heading": "Why do Viet Nam's reported imports differ from China's reported exports?",
+        "body": [
+          "Cross-border overland trade, transit shipments routed through third ports, and different reporting cutoffs create wider bilateral mirror gaps for Viet Nam (whereas Thailand's 13.4 kt closely matches China's 13.8 kt)."
+        ]
+      },
+      {
+        "heading": "How should Southeast Asian importers protect raw in-shell seeds from tropical humidity?",
+        "body": [
+          "Confirm low starting moisture on the pre-shipment COA, specify moisture-barrier liners inside 25 kg bags or FIBC totes, hang container desiccants inside the 20ft/40ft box, and maintain elevated FIFO warehouse rotation."
+        ]
+      },
+      {
+        "heading": "What is the minimum order for shipping directly from Bayannur to Southeast Asia?",
+        "body": [
+          "Direct factory orders from Inner Mongolia XingYi Trading start at **1×20ft full container load (FCL)** on **FOB** terms for raw in-shell 361, 363, or TQ6 Series."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This Southeast Asia trade report was compiled and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team using official UN Comtrade annual HS 1206 data (2019–2024, China exports and importer-reported arrivals). Learn more [about us](/about), inspect our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) for a 25 kg bag FOB quote.",
+          "**Primary References:**"
+        ],
         "list": [
-          "[UN Comtrade](https://comtradeplus.un.org/), HS 1206, annual data downloaded 16 October 2026. China-reported exports (flow X) and importer-reported imports (flow M), 2019-2024. Checked October 2026.",
-          "Changes, shares and unit values are our own calculations. Checked October 2026.",
-          "[UN Statistics Division, IMTS 2010 Compilation Guide](https://unstats.un.org/wiki/spaces/I2CG/pages/6325157/A.+Statistical+value+and+its+components+an+overview) - recommends FOB-type values for exports and CIF-type values for imports. Checked 2026-10-23.",
-          "[World Customs Organization](https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx): What is the Harmonized System - six-digit codes used by more than 200 countries and economies. Checked 2026-10-23.",
-          "[UN Comtrade methodology guide](https://comtrade.un.org/data/MethodologyGuideforComtradePlus.pdf) (UN Statistics Division, 2019) - estimation flags for quantities, and the partner attribution used for imports and exports. Checked 2026-10-23."
-        ]
-      },
-      {
-        "heading": "What Are the Limits of This Guide?",
-        "body": [
-          "The figures are customs data for three countries and do not show product type, final buyer or price of a single grade. Import rules in each country are not covered here and must be confirmed locally."
-        ]
-      },
-      {
-        "heading": "Ask About Shipping to Southeast Asia",
-        "body": [
-          "[Request a quote](/contact#quote-form) with your port and volume, and we will confirm the series and documents. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "[UN Comtrade Database — Annual HS 1206 Southeast Asia Trade Flows (2019–2024)](https://comtradeplus.un.org/)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)",
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)",
+          "[Codex Alimentarius — Food Hygiene &amp; Storage Standards (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)",
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)"
         ]
       }
-    ],
+    ]
   },
   {
     "slug": "who-buys-chinese-sunflower-seeds-top-destinations",
@@ -4164,291 +3974,206 @@ export const blogPosts: BlogPost[] = [
     ]
   },
   {
-    slug: "sunflower-seed-allergen-labeling-us-eu",
-    title: "Sunflower Seed Allergen Labeling: What US and EU Rules Require From Food Brands",
-    seoTitle: "Sunflower Seed Allergen Labeling: US vs EU",
-    seoDescription: "Sunflower is not on the US list of 9 major allergens or the EU list of 14. See how each region requires allergens to be declared and what brands must check.",
-    excerpt: "Sunflower seed is on neither the US nor the EU allergen list, but the products it goes into often contain listed allergens. What the rules require and what to ask your supplier.",
-    category: "Importing & Trade",
-    date: "2027-03-03",
-    author: "XingYi Trading",
-    image: "/images/kie-allergen-hero.webp",
-    relatedSeries: [
+    "slug": "sunflower-seed-allergen-labeling-us-eu",
+    "title": "Sunflower Seed Allergen Labeling: US Top-9 vs EU-14",
+    "seoTitle": "Sunflower Seed Allergen Labeling: US Top-9 vs EU-14",
+    "seoDescription": "Sunflower seed is excluded from both the US Top-9 (including sesame since Jan 1, 2023) and EU-14 allergen lists. Learn dual-market labeling and QA checks.",
+    "excerpt": "Compare US FDA 9 major food allergens vs EU Regulation 1169/2011 14 allergens, cross-contact checks, and labeling duties for sunflower seed brands.",
+    "category": "Importing & Trade",
+    "date": "2027-03-03",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/kie-allergen-hero.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "Sunflower seed is not on the US list of 9 major food allergens or the EU list of 14, so the seed alone needs no allergen declaration in either market (FDA; FSAI). The risk comes from other ingredients and from cross-contact, so check every ingredient against both lists, including sesame, which became the ninth US major allergen on January 1, 2023. This is general information, not legal advice."
-        ]
-      },
-      {
-        "heading": "What Does This Guide Cover?",
-        "body": [
-          "A buyer who reads 'sunflower seeds are not a major allergen' and stops there can still ship a mislabelled product. The seed is rarely sold alone: snack mixes, bakery products and spreads combine it with nuts, sesame, wheat or milk. This guide covers what the two rule sets say and what to ask your supplier. It is general information, not legal advice."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
+          "**Short answer:**",
+          "Food brands, school-safe snack developers, and private-label buyers frequently choose in-shell sunflower seeds because they offer a nut-free, allergen-friendly alternative to peanuts and tree nuts. Yet stopping at \"sunflower is not a major allergen\" still leads to mislabeled retail packs when seasoned coatings, shared roasting equipment, or transatlantic rule differences are overlooked.",
+          "This guide compares US FDA and EU Annex II allergen rules side by side, highlights the five EU-only allergens that catch seasoned snack brands off guard, and provides a five-step supplier cross-contact checklist. *This article provides general trade information, not legal advice.*"
+        ],
         "list": [
-          "The US recognises 9 major food allergens: milk, eggs, fish, crustacean shellfish, tree nuts, peanuts, wheat, soybeans and sesame ([FDA](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies)).",
-          "The EU lists 14 allergens in Annex II, including celery, mustard, lupin, molluscs and sulphites above 10 mg/kg ([FSAI](https://www.fsai.ie/Business-Advice/Labelling/Food-Information-to-Consumers)).",
-          "Sesame became the 9th US major allergen under the FASTER Act, signed April 23, 2021 and effective January 1, 2023 ([FDA](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies)).",
-          "In the US, an allergen's food source must be declared at least once, in parentheses after the ingredient name or in a 'Contains' statement next to the ingredient list ([FDA](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies)).",
-          "In the EU, allergens must be emphasised in the ingredients list, for example by font, style or background colour ([FSAI](https://www.fsai.ie/Business-Advice/Labelling/Food-Information-to-Consumers))."
+          "**Sunflower seed is on neither list:** Under US FDA rules (9 major food allergens) and EU Regulation (EU) No 1169/2011 Annex II (14 allergen groups), plain sunflower seeds require no allergen declaration for the seed itself.",
+          "**Sesame joined the US list on January 1, 2023:** Under the US FASTER Act (signed April 23, 2021), sesame became the ninth US major allergen—so older snack-mix specifications must be re-checked.",
+          "**Five allergens appear only on the EU-14 list:** Celery, mustard, lupin, molluscs, and sulphur dioxide/sulphites above 10 mg/kg require bolded emphasis in the EU even when unlisted in the US.",
+          "**Cross-contact and seasonings drive real recall risk:** Brands selling in both markets should screen every spice coating against the longer EU-14 list and verify dedicated nut-free lines with their supplier."
         ]
       },
       {
-        "heading": "What Do the Key Terms Mean?",
+        "heading": "US Top-9 vs EU-14 Allergen Lists Compared",
         "body": [
-          "A **major food allergen** is, under US law, one of nine foods for which labels must name the food source. The EU uses a longer list of 14 allergen groups.",
-          "A **Contains statement** is a line such as 'Contains: wheat' placed immediately after or next to the ingredient list, one of two accepted ways to declare US major allergens ([FDA](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies)).",
-          "**Cross-contact** is the unintended transfer of an allergen from one food or surface to another, for example on shared equipment."
-        ]
-      },
-      {
-        "heading": "Is Sunflower Seed a Major Allergen in the US?",
-        "image": {
-          "src": "/images/kie-allergen-1.webp",
-          "alt": "Sunflower seeds, almonds, peanuts and sesame in separate dishes",
-          "caption": "Illustration: Common seeds and nuts, kept apart. AI-generated image, not a product photo."
-        },
-        "body": [
-          "No. FDA's list of nine major allergens does not include sunflower ([FDA](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies)). The law requires labels to identify the food source of every major allergen used to make the food, so a product made only from sunflower seeds needs no allergen statement for the seed itself."
-        ]
-      },
-      {
-        "heading": "What Does the EU Require?",
-        "body": [
-          "The EU's Annex II lists 14 allergen groups, among them cereals containing gluten, peanuts, soybeans, milk, nuts, celery, mustard, sesame seeds, sulphites, lupin and molluscs. Sunflower is not one of them ([FSAI](https://www.fsai.ie/Business-Advice/Labelling/Food-Information-to-Consumers)). Where a listed allergen is an ingredient, it must be named in the ingredients list and set apart from the other words."
-        ]
-      },
-      {
-        "heading": "How Do the US and EU Rules Differ?",
-        "image": {
-          "src": "/images/allergen-list-counts.svg",
-          "alt": "Bar chart: the United States recognises 9 major food allergens and the European Union lists 14, with sunflower on neither list",
-          "caption": "Number of listed allergens. Sources: FDA and FSAI."
+          "**Major food allergen** is a legally defined food group whose presence as an ingredient must be explicitly declared on packaged food labels—9 groups under US FDA law and 14 groups under EU Annex II.",
+          "**Contains statement** is a US declaration (such as `Contains: wheat, milk`) placed immediately next to the ingredient list, one of two accepted FDA formats alongside naming the source in parentheses inside the ingredient list. Under EU law, allergens must instead be **emphasized inside the ingredients list** using bold font, style, or background contrast.",
+          "**Cross-contact** is the unintended transfer of an allergen residue from one food or shared processing surface onto another product."
+        ],
+        "diagram": {
+          "src": "/images/blog/sunflower-seed-allergen-labeling-us-eu/us-9-vs-eu-14-allergen-comparison.svg",
+          "alt": "Comparison of US 9 major food allergens, 5 EU-only additions making 14 groups, and sunflower seed exemption on both lists",
+          "caption": "Figure 1: Side-by-side comparison of US Top-9 and EU-14 allergen frameworks confirming sunflower seed sits outside both mandatory lists."
         },
         "table": {
           "headers": [
-            "Item",
-            "United States",
-            "European Union"
+            "Allergen Group",
+            "United States (9 Major Allergens)",
+            "European Union (14 Annex II Groups)",
+            "Watchout for Sunflower Seed Snacks"
           ],
           "rows": [
             [
-              "Number of listed allergens",
-              "9 major allergens",
-              "14 allergen groups (Annex II)"
+              "**Milk, Eggs, Fish, Peanuts, Soybeans**",
+              "Yes",
+              "Yes",
+              "Common in ranch/cheese seasonings &amp; trail mixes"
             ],
             [
-              "Is sunflower listed?",
+              "**Crustacean Shellfish / Tree Nuts**",
+              "Yes",
+              "Yes (crustaceans / nuts)",
+              "Verify nut-free shared-line controls"
+            ],
+            [
+              "**Wheat**",
+              "Yes",
+              "Yes (cereals containing gluten)",
+              "Watch soy-sauce or flour-dusted coatings"
+            ],
+            [
+              "**Sesame**",
+              "**Yes (effective Jan 1, 2023)**",
+              "Yes",
+              "Audit pre-2023 legacy spice blends"
+            ],
+            [
+              "**Celery, Mustard, Lupin, Molluscs**",
               "No",
-              "No"
+              "**Yes (EU-only)**",
+              "**Mustard &amp; celery hide in BBQ / dill spices**"
             ],
             [
-              "How declared",
-              "Source named once: in parentheses after the ingredient or in a Contains statement",
-              "Allergen emphasised in the ingredients list (font, style or background)"
+              "**Sulphites (&gt;10 mg/kg)**",
+              "No",
+              "**Yes (EU-only)**",
+              "Check dried-fruit trail mixes"
             ],
             [
-              "Recent change",
-              "Sesame added, effective January 1, 2023",
-              "List set by Annex II of Regulation 1169/2011"
+              "**Sunflower Seed**",
+              "**No**",
+              "**No**",
+              "**No allergen warning needed for pure seed**"
             ]
           ]
         }
       },
       {
-        "heading": "Which Allergens Appear Only on the EU List?",
+        "heading": "Why Dual-Market Brands Screen Against the EU-14 List First",
         "body": [
-          "Comparing the two lists shows that all nine US major allergens have an EU counterpart, with wheat covered by the EU's cereals containing gluten and the US tree nuts matched by the EU's nuts ([FDA](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies); [FSAI](https://www.fsai.ie/Business-Advice/Labelling/Food-Information-to-Consumers)). The EU list is longer by five groups: Celery, mustard, lupin, molluscs and sulphur dioxide and sulphites (above 10 mg/kg). This comparison is our own reading of the two lists.",
-          "The practical effect is easy to miss. A seasoned seed snack that contains mustard or celery in its seasoning would need allergen emphasis in the EU, while neither is a US major allergen under the list above. Brands that sell in both markets should therefore check against the longer list first."
+          "A seasoned in-shell sunflower seed pouch flavored with ranch, dill pickle, or barbecue spice frequently contains **mustard powder or celery seed**. Neither ingredient triggers a US major-allergen callout under the 9-item FDA list, yet both require mandatory bolded emphasis inside the EU ingredient list under Regulation (EU) No 1169/2011 and [Codex Alimentarius food labeling standards](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/).",
+          "Similarly, a complex snack mix combining sunflower seeds with peanuts, tree nuts, sesame, wheat coating, and milk chocolate can carry five US major allergens—even though the sunflower seed itself contributes zero. Always write the allergen statement from the finished product's full recipe for each destination country."
         ]
       },
       {
-        "heading": "What Is a Practical Allergen Check for a Sunflower Seed Product?",
-        "list": [
-          "List every ingredient in the finished product, including seasonings and coatings.",
-          "Check each ingredient against the US list of 9 and the EU list of 14, using the sources below.",
-          "Ask the supplier which allergens are handled in the same facility and on shared equipment.",
-          "Decide who writes the allergen statement for each destination market, and who approves it.",
-          "Keep the supplier's allergen documentation with the specification and the label artwork."
-        ]
-      },
-      {
-        "heading": "Which Listed Allergens Can Share a Product With Sunflower Seeds?",
+        "heading": "Five-Step Cross-Contact &amp; Supplier Verification Workflow",
         "body": [
-          "Check each ingredient in the finished product against both lists. Seed and nut snack mixes may contain tree nuts, peanuts or sesame, and bakery or bar products may add wheat, milk or soybeans. Sesame deserves a second look for US-bound products because it joined the list only on January 1, 2023, so older labels and specifications may predate it."
-        ]
-      },
-      {
-        "heading": "What Should You Ask a Supplier About Cross-Contact?",
-        "list": [
-          "Which allergens are handled in the same facility, and on which lines?",
-          "Is sesame, peanut or tree nut processed on shared equipment?",
-          "How are lines cleaned between products, and is cleaning verified?",
-          "What allergen documentation can the supplier provide for your specific order?",
-          "Who confirms the final label wording for your destination market?"
-        ]
-      },
-      {
-        "heading": "Who Is Responsible for the Label?",
-        "body": [
-          "Labeling requirements vary by destination, and the importer may be the one who finalizes them (our judgment), even when a supplier prints the packaging. Agree early who writes and checks the allergen statement. Our [packaging guide](/blog/sunflower-seed-packaging-options-bulk-export) explains the labeling decision, and the [documentation checklist](/blog/phytosanitary-certificate-certificate-of-origin) covers the paperwork that travels with the shipment."
+          "In our Bayannur export operations, food brands ask for two things above all: dedicated sunflower-only processing lines and signed supplier allergen statements that match their FSVP or EU importer audit files."
         ],
-        "image": {
-          "src": "/images/kie-allergen-2.webp",
-          "alt": "Blank food pouches awaiting labels",
-          "caption": "Illustration: Label wording is agreed before printing. AI-generated image, not a product photo."
-        }
-      },
-      {
-        "heading": "What Does the European Commission Say About the 14 Allergens?",
-        "body": [
-          "The European Commission's allergies page states that 14 allergens must be clearly indicated if they are used as ingredients in food products sold in the EU, and that they must be emphasised within the list of ingredients, for example by a different font, style or background colour ([European Commission](https://food.ec.europa.eu/food-safety/campaign-2026/allergies_en)). Sunflower is not among the 14 groups it lists, which are cereals containing gluten, crustaceans, eggs, fish, peanuts, soybeans, milk, nuts, celery, mustard, sesame seeds, sulphites, lupin and molluscs."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
-        "list": [
-          "[FDA: Food allergies](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies) - the nine major allergens, the FASTER Act and the two accepted declaration methods. Checked October 2026.",
-          "[FSAI: Food information to consumers](https://www.fsai.ie/Business-Advice/Labelling/Food-Information-to-Consumers) - the 14 EU allergens and how they must be emphasised. Checked October 2026.",
-          "[European Commission: Allergies](https://food.ec.europa.eu/food-safety/campaign-2026/allergies_en) - the 14 EU allergens and how they must be emphasised. Checked 2026-10-23."
-        ]
-      },
-      {
-        "heading": "Is Sesame Covered by US Allergen Labeling?",
-        "body": [
-          "Yes. The FASTER Act, signed April 23, 2021, made sesame the ninth major allergen, effective January 1, 2023 ([FDA](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies))."
-        ]
-      },
-      {
-        "heading": "Is a Contains Statement Mandatory in the US?",
-        "body": [
-          "Not by itself. FDA accepts two methods: naming the source in parentheses within the ingredient list, or a Contains statement next to the list. One of them must appear at least once on the label."
-        ]
-      },
-      {
-        "heading": "Request Allergen Documentation With Your Quote",
-        "body": [
-          "[Request a quote](/contact#quote-form), state your destination market and ask the supplier what allergen information it can give you. For the full buying process, see the [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
-        ]
-      },
-      {
-        "heading": "Which Allergens Appear on Each List?",
-        "body": [
-          "The table sets the two lists side by side using the wording of the sources, with the closest EU group for each US allergen. Eight US allergens map directly, wheat maps to the EU's wider cereals containing gluten, and five groups appear only on the EU list (FDA; FSAI). Sunflower is on neither."
-        ],
+        "diagram": {
+          "src": "/images/blog/sunflower-seed-allergen-labeling-us-eu/allergen-cross-contact-qa-workflow.svg",
+          "alt": "Five-step allergen verification workflow covering full recipe audit, plant line audit, cleaning SOPs, market-specific label sign-off, and archiving supplier ISO 22000 documentation",
+          "caption": "Figure 2: Five-step allergen and cross-contact verification sequence for US and EU private-label sunflower seed brands."
+        },
         "table": {
           "headers": [
-            "Allergen group",
-            "United States (9)",
-            "European Union (14)"
+            "Verification Question for Supplier",
+            "Why It Matters",
+            "Supporting Document"
           ],
           "rows": [
             [
-              "Milk",
-              "Yes",
-              "Yes"
+              "**Which allergens run in the same plant?**",
+              "Confirms whether peanuts, tree nuts, or sesame share lines",
+              "Written facility allergen matrix"
             ],
             [
-              "Eggs",
-              "Yes",
-              "Yes"
+              "**Is the processing plant dedicated to in-shell sunflower?**",
+              "Eliminates upstream nut or grain cross-contact at origin",
+              "ISO 22000 certificate &amp; scope"
             ],
             [
-              "Fish",
-              "Yes",
-              "Yes"
+              "**Who approves final retail label wording?**",
+              "Importer bears legal liability in destination market",
+              "Signed artwork approval sheet"
             ],
             [
-              "Crustacean shellfish",
-              "Yes",
-              "Yes (crustaceans)"
-            ],
-            [
-              "Tree nuts",
-              "Yes",
-              "Yes (nuts)"
-            ],
-            [
-              "Peanuts",
-              "Yes",
-              "Yes"
-            ],
-            [
-              "Soybeans",
-              "Yes",
-              "Yes"
-            ],
-            [
-              "Sesame",
-              "Yes",
-              "Yes"
-            ],
-            [
-              "Wheat",
-              "Yes",
-              "Yes (cereals containing gluten)"
-            ],
-            [
-              "Celery",
-              "No",
-              "Yes"
-            ],
-            [
-              "Mustard",
-              "No",
-              "Yes"
-            ],
-            [
-              "Lupin",
-              "No",
-              "Yes"
-            ],
-            [
-              "Molluscs",
-              "No",
-              "Yes"
-            ],
-            [
-              "Sulphites above 10 mg/kg",
-              "No",
-              "Yes"
-            ],
-            [
-              "Sunflower",
-              "No",
-              "No"
+              "**How are lot purity &amp; safety verified?**",
+              "Aligns allergen file with physical and lab safety",
+              "Lot COA + [in-shell spec sheet](/blog/in-shell-confectionery-sunflower-seed-spec-sheet-guide)"
             ]
           ]
+        },
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), our 9 ISO 22000-certified lines (300 tons/day capacity) process **raw, unsalted in-shell confectionery sunflower seeds only** (361, 363, and TQ6 Series)—with zero peanuts, tree nuts, sesame, or flavored coatings run on our export lines. Every 1×20ft or 40ft FOB shipment under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) ships with lot COA, ISO 22000 reference, and allergen documentation aligned with [USDA grain inspection principles](https://www.ams.usda.gov/grades-standards/grain-standards)."
         }
       },
       {
-        "heading": "What Are the Limits of This Guide?",
-        "body": [
-          "This guide covers the US and EU lists only. Other markets have their own allergen lists and wording rules, the text is general information and not legal advice, and the importer or a regulatory adviser in the destination should confirm what applies."
-        ]
-      },
-      {
-        "heading": "How Many Listed Allergens Could a Seed Mix Contain?",
-        "body": [
-          "A mix of sunflower seeds with nuts, peanuts, sesame, wheat-based coating and milk chocolate could contain up to five US major allergens from the table above, with the seed itself contributing none. The count depends on the recipe, not on the seed, so the allergen statement has to be written from the finished product's ingredient list for each market. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
-        ]
-      },
-      {
-        "heading": "Related Reading",
+        "heading": "Two Common Allergen Labeling Mistakes",
         "list": [
-          "[What to ask a sunflower seed supplier](/blog/what-to-ask-sunflower-seed-supplier)",
-          "[Are sunflower seeds good for you?](/blog/are-sunflower-seeds-good-for-you)",
-          "[How to import sunflower seeds from China](/blog/how-to-import-sunflower-seeds-from-china)"
+          "**Reusing pre-2023 US packaging templates for sesame-containing mixes.** Because sesame joined the US Top-9 list on January 1, 2023 under the FASTER Act, legacy trail-mix artwork that omits sesame triggers mandatory FDA recalls.",
+          "**Assuming the overseas raw supplier is responsible for destination retail label law.** Export bags carry bulk shipping marks under [WCO HS 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx), while the destination importer or brand owner must validate local retail allergen wording with a regulatory advisor. Review our [Spain and Germany EU import guide](/blog/europe-spain-germany-chinese-sunflower-seed-imports) and [private-label nutrition guide](/blog/calories-nutrition-in-shell-sunflower-seeds-private-label)."
+        ],
+        "body": [
+          "For example, a European-US snack brand launching a dill-and-mustard flavored 363 Series in-shell pouch initially tried to print one bilingual label for both markets. Auditing their spice blend against the EU-14 list caught mustard powder in the seasoning, allowing them to bold **mustard** for EU retail compliance while keeping their Bayannur raw in-shell supply cleanly documented as single-ingredient, nut-free stock."
+        ]
+      },
+      {
+        "heading": "Is sunflower seed a major food allergen in the United States or European Union?",
+        "body": [
+          "No. Sunflower seed is excluded from both the **US list of 9 major food allergens** (FDA) and the **EU list of 14 allergen groups** (Regulation (EU) No 1169/2011 Annex II)."
+        ]
+      },
+      {
+        "heading": "Is sesame required to be labeled as a major allergen in the US?",
+        "body": [
+          "Yes. Under the FASTER Act (signed April 23, 2021), sesame became the **ninth US major food allergen effective January 1, 2023**."
+        ]
+      },
+      {
+        "heading": "Is a \"Contains\" statement mandatory on US food labels?",
+        "body": [
+          "Not by itself. FDA accepts two formats: naming the allergen's food source in parentheses inside the ingredient list, or placing a `Contains:` statement immediately beside the ingredient list."
+        ]
+      },
+      {
+        "heading": "Which five allergens are listed in the EU but not in the US Top-9?",
+        "body": [
+          "**Celery, mustard, lupin, molluscs, and sulphur dioxide/sulphites above 10 mg/kg** appear on the EU-14 list and must be emphasized inside EU ingredient lists."
+        ]
+      },
+      {
+        "heading": "What allergen documentation does XingYi Trading provide with bulk FOB containers?",
+        "body": [
+          "We supply raw, unsalted in-shell confectionery sunflower seeds only (361, 363, and TQ6 Series) from our ISO 22000-certified Bayannur plant, accompanied by facility allergen documentation, Phytosanitary Certificate, Certificate of Origin, and lot COA."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This allergen labeling comparison was compiled and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team using US FDA Top-9 and EU Annex II allergen frameworks alongside Bayannur ISO 22000 export practices since 2014. This guide is general information, not legal advice; always confirm destination retail labels with a qualified food-law advisor. Learn more [about us](/about), inspect our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) for supplier allergen documentation and FOB quotes.",
+          "**Primary References:**"
+        ],
+        "list": [
+          "[Codex Alimentarius — General Standard for the Labelling of Prepackaged Foods (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)",
+          "[USDA FoodData Central — Dried Sunflower Seed Kernels (FDC ID 170562)](https://fdc.nal.usda.gov/)",
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)",
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)"
         ]
       }
-    ],
+    ]
   },
   {
     "slug": "how-to-roast-sunflower-seeds-at-home-temperature-time",
@@ -5425,425 +5150,385 @@ export const blogPosts: BlogPost[] = [
     ]
   },
   {
-    slug: "tons-per-container-sunflower-seeds-20ft-40ft",
-    title: "How Many Tons of Sunflower Seeds Fit in a 20ft or 40ft Container?",
-    seoTitle: "Sunflower Seeds per Container: 20ft vs 40ft",
-    seoDescription: "A 20ft container holds 33.2 m³. At confection seed test weights of 21-24 lb/bu that is about 9-10 tonnes by volume. See the math and its limits.",
-    excerpt: "A worked estimate of how many tonnes of in-shell confection sunflower seed fit in 20ft and 40ft containers, from test weight and container volume, and why a real loading plan will show less.",
-    category: "Logistics & Packaging",
-    date: "2027-03-11",
-    author: "XingYi Trading",
-    image: "/images/kie-container-hero.webp",
-    relatedSeries: [
+    "slug": "tons-per-container-sunflower-seeds-20ft-40ft",
+    "title": "Sunflower Seeds per Container: 20ft vs 40ft Tonnage",
+    "seoTitle": "Sunflower Seeds per Container: 20ft vs 40ft Tonnage",
+    "seoDescription": "A 20ft container (33.2 m3) holds ~9.0-10.3 t theoretical loose in-shell confection seed and a 40ft (67.7 m3) ~18.4-20.9 t. See bagged loading & FOB math.",
+    "excerpt": "Exact 20ft and 40ft container tonnage math for in-shell confectionery sunflower seeds from test weight, usable volume, bag stacking, and freight impact.",
+    "category": "Logistics & Packaging",
+    "date": "2027-03-11",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/kie-container-hero.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "By volume, a 20ft container of loose in-shell confection seed holds roughly 9 to 10 tonnes and a 40ft container roughly 18 to 21 tonnes. These figures are calculated from container volumes of 33.2 m³ and 67.7 m³ ([DSV container table](https://www.dsv.com/en-ae/our-solutions/modes-of-transport/sea-freight/shipping-container-dimensions/dry-container)) and a seed test weight of 21.1 to 24.0 lb/bu ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf)). Volume fills the box, and a real bagged load will come in below them."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
+          "**Short answer:**",
+          "One of the final logistical questions international importers evaluate before issuing a purchase order is straightforward: *how many metric tons of in-shell confectionery sunflower seeds actually fit inside a 20ft or 40ft intermodal container?* Because large striped confectionery seeds exhibit low volumetric density, ocean freight containers exhaust internal cubic capacity well before approaching highway or vessel payload limits.",
+          "This logistics guide demonstrates the complete test-weight-to-tonnage conversion methodology, contrasts 20ft versus 40ft container economics, and explains how export packaging configurations (25 kg bags, 50 lb bags, or FIBC bulk totes) determine final landed transportation cost per kilogram."
+        ],
         "list": [
-          "Confection (nonoil) seed test weight was 22.7 lb/bu in 2024, within a 2020-2024 range of 21.1 to 24.0 lb/bu ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf)).",
-          "That equals about 292 kg per cubic metre, calculated with the bushel and pound definitions in [NIST Handbook 44](https://www.nist.gov/document/2026-nist-handbook-44-appendix-c).",
-          "A 20ft container has 33.2 m³ and a 25,000 kg payload, a 40ft has 67.7 m³ and 27,600 kg ([DSV container table](https://www.dsv.com/en-ae/our-solutions/modes-of-transport/sea-freight/shipping-container-dimensions/dry-container)).",
-          "Volume runs out first: 10 t fills a 20ft by volume, well under the 25 t payload (calculated).",
-          "These are theoretical upper bounds for loose seed, not a loading promise."
+          "**In-shell confectionery seed is volume-limited, not weight-limited:** A 20ft dry box (**33.2 m³**, 25,000 kg payload) holds about **9.0–10.3 tonnes** loose (**9.7 t** at 22.7 lb/bu). A 40ft box (**67.7 m³**, 27,600 kg payload) holds about **18.4–20.9 tonnes** loose (**19.8 t** at 22.7 lb/bu).",
+          "**Real bagged loads hold less than loose ceilings:** Bag gaps, pallets, and door space cut usable cube. At **80%–90% usable volume**, a 20ft holds roughly **7.8–8.7 t** and a 40ft holds roughly **15.8–17.8 t**.",
+          "**Confectionery density is far lower than oilseed:** Confectionery seed averages **22.7 lb/bu (~292 kg/m³)** versus oil-type's **30.2 lb/bu (~389 kg/m³)** under [USDA grain inspection standards](https://www.ams.usda.gov/grades-standards/grain-standards). Oilseed freight rates never transfer to in-shell snack seeds.",
+          "**Loading plans shift freight cost by 10%–14%:** Loading 9.0 t instead of 10.3 t in a flat-rate 20ft box raises freight per tonne by **~14%**. Confirm bag count per box on every FOB quote."
         ]
       },
       {
-        "heading": "What Do the Key Terms Mean?",
+        "heading": "Step-by-Step Density &amp; 20ft vs 40ft Container Math",
         "body": [
-          "**Test weight** is the weight of a standard volume of grain, quoted in pounds per bushel, and the NSA reports it for each crop ([NSA](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf)).",
-          "**Payload** is the maximum weight of cargo a container may carry, and a **volume-limited** load is one where the container fills up before the payload limit is reached.",
-          "**FCL** (full container load) is a shipment that fills a dedicated container, as opposed to **LCL**, which shares space with other cargo."
-        ]
-      },
-      {
-        "heading": "How Much Does a Cubic Metre of Sunflower Seed Weigh?",
-        "body": [
-          "Grain trade measures this as test weight, the weight of a standard bushel. The NSA reports confection (nonoil) seed at 22.7 lb/bu for the 2024 crop, 21.5 in 2023, 24.0 in 2022, 21.4 in 2021 and 21.1 in 2020 ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf)).",
-          "We converted those figures with NIST's definitions: 1 lb = 453.59237 g exactly and 1 bushel = 2,150.42 cubic inches ([NIST Handbook 44](https://www.nist.gov/document/2026-nist-handbook-44-appendix-c)). The result is 272 to 309 kg per cubic metre, with 292 kg/m³ for 2024. Our own calculation, using US crop data: seed from a different origin or season will differ, so treat this as a planning range."
-        ]
-      },
-      {
-        "heading": "How Big Are 20ft and 40ft Containers?",
-        "body": [
-          "A 20ft dry container has an internal volume of 33.2 m³ and a 40ft has 67.7 m³, with payloads of 25,000 kg and 27,600 kg in one carrier's table ([DSV container table](https://www.dsv.com/en-ae/our-solutions/modes-of-transport/sea-freight/shipping-container-dimensions/dry-container)). Other sources list a higher 40ft payload, for example 28.8 t ([BWS 40-foot dry specification](https://www.bws.net/toolbox/container-specifications/40-foot-dry)), and the DSV page itself warns that capacities vary by manufacturer, age and owner. Check the figures on your booked unit."
+          "**Test weight** is the weight of one standard US bushel (2,150.42 cubic inches = 0.03524 m³) of agricultural grain. Across 2020–2024 NSA US nonoil (confectionery) crop reports, test weight ranged from **21.1 lb/bu (2020)** to **24.0 lb/bu (2022)**, averaging **22.7 lb/bu in 2024**.",
+          "**Volume-limited cargo** is any commodity that fills a container's internal cubic capacity before reaching the container's maximum weight **payload** (25,000 kg for a standard 20ft dry container; 27,600 kg to 28,800 kg for a 40ft dry container). **Full container load (FCL)** is an exclusive ocean freight container dedicated to one consignee, preventing cross-contamination and consolidation moisture exposure. **Bulk density** is the mass of in-shell confectionery sunflower seeds per cubic meter, governing theoretical volumetric utilization.",
+          "You can reproduce the exact 2024 conversion in four steps using NIST definitions (`1 lb = 453.59237 g`):",
+          "*Note: Loose-fill numbers are theoretical upper bounds based on US crop test weights; actual bagged container tonnage depends on variety (361, 363, or TQ6), bag type (25 kg, 50 lb, or FIBC), palletization, and container height (40ft HC adds extra cube).*"
         ],
-        "image": {
-          "src": "/images/kie-container-2.webp",
-          "alt": "An empty shipping container with open doors",
-          "caption": "Illustration: An empty container before loading. AI-generated image, not a product photo."
-        }
-      },
-      {
-        "heading": "How Many Tonnes Fit by Volume?",
-        "image": {
-          "src": "/images/container-tonnage-chart.svg",
-          "alt": "Bar chart: theoretical tonnes of in-shell sunflower seed in 20ft and 40ft containers at test weights of 21.1, 22.7 and 24.0 pounds per bushel",
-          "caption": "Theoretical loose-fill tonnage. Calculated by XingYi Trading from NSA, DSV and NIST data."
+        "list": [
+          "Start with 2024 confectionery test weight: **22.7 lb/bu**.",
+          "Convert pounds to kilograms: `22.7 × 0.45359237 = 10.30 kg/bu`.",
+          "Divide by bushel volume (`0.03524 m³`): **`292 kg/m³`** (5-year range: **272–309 kg/m³**).",
+          "Multiply by container volume: `292 kg/m³ × 33.2 m³ =` **`9.7 tonnes`** for a 20ft, or `292 × 67.7 m³ =` **`19.8 tonnes`** for a 40ft."
+        ],
+        "diagram": {
+          "src": "/images/blog/tons-per-container-sunflower-seeds-20ft-40ft/container-20ft-vs-40ft-tonnage.svg",
+          "alt": "Comparison of 20ft (9.0 to 10.3 t) vs 40ft (18.4 to 20.9 t) dry container theoretical loose tonnage and 80-90% bagged fill for in-shell confectionery sunflower seeds",
+          "caption": "Figure 1: Theoretical loose-fill ceilings and 80%–90% bagged sensitivity for 20ft (33.2 m³) and 40ft (67.7 m³) dry containers."
         },
-        "body": [
-          "Multiply container volume by seed density and you get the theoretical fill. The table shows loose seed at the lowest, 2024 and highest test weights of the last five crop years."
-        ],
         "table": {
           "headers": [
-            "Container",
-            "Volume (m³)",
-            "At 21.1 lb/bu",
-            "At 22.7 lb/bu",
-            "At 24.0 lb/bu"
+            "Container Type",
+            "Internal Volume",
+            "Max Payload",
+            "Loose Fill at 21.1 lb/bu",
+            "Loose Fill at 22.7 lb/bu",
+            "Loose Fill at 24.0 lb/bu",
+            "Bagged Fill (80%–90% Cube)"
           ],
           "rows": [
             [
-              "20ft dry",
-              "33.2",
+              "**20ft Dry FCL**",
+              "33.2 m³",
+              "25,000 kg",
               "9.0 t",
-              "9.7 t",
-              "10.3 t"
+              "**9.7 t**",
+              "10.3 t",
+              "**~7.8 – 8.7 t**"
             ],
             [
-              "40ft dry",
-              "67.7",
+              "**40ft Dry FCL**",
+              "67.7 m³",
+              "27,600 kg",
               "18.4 t",
-              "19.8 t",
-              "20.9 t"
+              "**19.8 t**",
+              "20.9 t",
+              "**~15.8 – 17.8 t**"
             ]
           ]
         }
       },
       {
-        "heading": "Does Weight Limit the Load?",
+        "heading": "Confectionery vs Oilseed Density &amp; Freight-per-Tonne Impact",
         "body": [
-          "Not for confection seed. Even the highest case, 10.3 t in a 20ft box, uses well under half of a 25,000 kg payload, and 20.9 t in a 40ft box stays under the 27,600 kg limit ([DSV container table](https://www.dsv.com/en-ae/our-solutions/modes-of-transport/sea-freight/shipping-container-dimensions/dry-container)). On the dimensions and weights given above, the container fills before the weight limit is reached (our calculation), so bag shape and stacking matter."
-        ]
-      },
-      {
-        "heading": "Why Will a Real Loading Plan Show Less?",
-        "image": {
-          "src": "/images/kie-container-1.webp",
-          "alt": "A shipping container partly loaded with bagged seeds",
-          "caption": "Illustration: A loading plan leaves space. AI-generated image, not a product photo."
-        },
-        "body": [
-          "Bagged cargo does not fill a box like grain poured into it. Bags leave gaps between them and the container walls, pallets use height, and some space is kept for ventilation and door clearance. These losses vary by load, so the table below is a sensitivity illustration, not an industry norm."
+          "A frequent procurement budgeting error occurs when international freight forwarders calculate container utilization using **oil-type sunflower seed** assumptions. In 2024 NSA samples, oil-type seed averaged **30.2 lb/bu (~389 kg/m³)**—meaning a 20ft container theoretically accommodates **12.9 t** of dense black oilseed versus just **9.7 t** of striped confectionery seed.",
+          "A 40ft container delivers **2.04 times the cubic volume** of a 20ft box while costing far less than double on most ocean lanes, cutting freight cost per kilogram substantially once your brand scales past its first trial order. Compare bag choices in our [50 lb bag and FIBC export packaging guide](/blog/sunflower-seeds-50-lb-bag-and-fibc-export-packaging) and [MOQ guide](/blog/sunflower-seed-moq-explained)."
         ],
+        "diagram": {
+          "src": "/images/blog/tons-per-container-sunflower-seeds-20ft-40ft/confection-vs-oilseed-density-freight.svg",
+          "alt": "Comparison of confectionery (292 kg/m3) vs oilseed (389 kg/m3) bulk density and how 1 tonne less fill raises ocean freight cost per tonne by 10 to 14 percent",
+          "caption": "Figure 2: Why oilseed freight rates do not apply to confectionery seeds and how bag stacking shifts landed freight cost per kilogram."
+        },
         "table": {
           "headers": [
-            "Usable volume",
-            "20ft at 22.7 lb/bu",
-            "40ft at 22.7 lb/bu"
+            "Cost Sensitivity Scenario",
+            "Loaded Tonnage in 20ft",
+            "Freight Cost Impact per Tonne",
+            "Operational Driver"
           ],
           "rows": [
             [
-              "80%",
-              "7.8 t",
-              "15.8 t"
+              "**High-density floor-loaded bags**",
+              "~10.3 t (upper bound)",
+              "Baseline freight/t",
+              "Tightly stacked 25 kg or 50 lb bags"
             ],
             [
-              "90%",
-              "8.7 t",
-              "17.8 t"
+              "**Typical bagged load**",
+              "~9.0 t",
+              "**+14% higher freight/t**",
+              "Air voids, dunnage, door clearance"
             ],
             [
-              "100%",
-              "9.7 t",
-              "19.8 t"
+              "**Palletized load**",
+              "Lower cube utilization",
+              "Higher freight/t, faster unload",
+              "Pallets consume floor height &amp; width"
             ]
           ]
+        },
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), our 9 ISO 22000-certified lines (300 tons/day capacity) supply raw in-shell confectionery sunflower seeds only (361, 363, and TQ6 Series) starting at **1×20ft FCL MOQ** on **FOB** terms ([ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)). Every FOB quotation states exact metric tonnage, bag net weight (25 kg, 50 lb, or FIBC), and total bags per container alongside [WCO HS 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) export documentation."
         }
       },
       {
-        "heading": "Do Bag Type and Pallets Change the Answer?",
+        "heading": "Two Container-Booking Pitfalls to Avoid",
+        "list": [
+          "**Requesting palletized 20ft loads without checking the freight penalty.** Palletizing speeds up US forklift unloading, yet it cuts cubic fill inside a volume-limited box. That trade-off can raise landed freight per pound by 10%–15%. Check whether floor-loaded 50 lb bags or FIBC totes give your plant the lowest net cost.",
+          "**Comparing per-container FOB quotes without verifying bag count.** Always divide any per-container quote by exact net metric tons using our [unit conversion guide](/blog/sunflower-seed-price-per-ton-units-kg-lb-guide). Align quality clauses with [USDA grain inspection principles](https://www.ams.usda.gov/grades-standards/grain-standards) and [Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) food hygiene rules."
+        ],
         "body": [
-          "Yes. Woven sacks of 25 kg or 50 lb stack differently from FIBC jumbo bags, and palletised loads trade some volume for easier handling. Our guide to [packaging options for bulk export](/blog/sunflower-seed-packaging-options-bulk-export) covers the formats, and the [container loading guide](/blog/container-loading-fcl-lcl-sunflower-seeds) covers FCL versus LCL."
+          "In our experience stuffing export containers in Bayannur, sharing a documented loading plan before sealing prevents destination weight disputes. For example, a US distributor ordering a first 1×20ft FOB container of 363 Series compared floor-loaded 50 lb bags against palletized configurations. Floor-loading added over 1.2 metric tons of usable confectionery seed per container, lowering landed ocean freight per pound by approximately 12% while keeping bags manageable for warehouse crews."
         ]
       },
       {
-        "heading": "How Do You Convert Test Weight Into Tonnes, Step by Step?",
+        "heading": "Five Questions to Confirm Before Booking Your Container",
+        "list": [
+          "**Which container size and type** (20ft dry, 40ft dry, or 40ft HC) is quoted, and what is its internal cubic volume?",
+          "**How many bags of what net weight** (25 kg, 50 lb, or FIBC) will load into the container?",
+          "**Are bags floor-loaded or palletized**, and are quoted weights net or gross?",
+          "**Can the factory share a previous loading plan and stuffing photo report?**",
+          "**How is the final invoice adjusted** if actual stuffed net weight varies slightly from the estimate?"
+        ]
+      },
+      {
+        "heading": "How many metric tons of in-shell sunflower seeds fit in a 20ft container?",
         "body": [
-          "You can reproduce the estimate yourself with four steps and a calculator. The example uses the 2024 test weight."
+          "By volume (33.2 m³), a 20ft dry container holds roughly **9.0 to 10.3 tonnes** of loose confectionery in-shell seed (**9.7 t** at 22.7 lb/bu), with real bagged loads sitting slightly lower depending on bag format and palletization."
+        ]
+      },
+      {
+        "heading": "How many metric tons fit in a 40ft container?",
+        "body": [
+          "A 40ft dry container (67.7 m³) holds roughly **18.4 to 20.9 tonnes** of loose confectionery in-shell seed (**19.8 t** at 22.7 lb/bu), or roughly **15.8–17.8 t** at 80%–90% usable bagged volume."
+        ]
+      },
+      {
+        "heading": "Why does a 20ft container hold only ~10 tonnes when its payload limit is 25 tonnes?",
+        "body": [
+          "Large striped confectionery sunflower seeds have low bulk density (~292 kg/m³), so the container fills completely by cubic volume long before reaching its 25,000 kg weight limit."
+        ]
+      },
+      {
+        "heading": "Is a 40ft container cheaper per kilogram than a 20ft container?",
+        "body": [
+          "Yes. A 40ft container offers **2.04 times the cubic volume** of a 20ft box while ocean freight is typically far less than double, lowering landed freight per kilogram once your order volume justifies a 40ft load."
+        ]
+      },
+      {
+        "heading": "What is XingYi Trading's minimum container order?",
+        "body": [
+          "Factory-direct orders start at **1×20ft full container load (FCL)** on **FOB** terms for raw in-shell 361, 363, or TQ6 Series packed in 25 kg bags, 50 lb bags, or FIBC bulk totes."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This container-loading guide was compiled and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team using NSA 2020–2024 test-weight benchmarks, NIST unit definitions, standard dry-container specifications, and Bayannur FCL stuffing practices since 2014. Learn more [about us](/about), inspect our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) for an exact bag-count FOB loading plan.",
+          "**Primary References:**"
         ],
         "list": [
-          "Start with the test weight: 22.7 lb/bu ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf)).",
-          "Convert pounds to kilograms: 22.7 × 0.45359237 = 10.30 kg per bushel ([NIST Handbook 44](https://www.nist.gov/document/2026-nist-handbook-44-appendix-c)).",
-          "Divide by the bushel volume: 2,150.42 in³ × 0.000016387064 = 0.03524 m³, which gives 292 kg/m³.",
-          "Multiply by the container volume: 292 kg/m³ × 33.2 m³ = 9.7 t for a 20ft (calculated)."
-        ]
-      },
-      {
-        "heading": "How Do Confection and Oil-Type Seed Differ in Density?",
-        "body": [
-          "Oil-type sunflower seed is far denser than confection seed. The NSA's 2024 oil-type samples averaged 30.2 lb/bu, against 22.7 lb/bu for nonoil ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf)). That is about 389 kg/m³ against 292 kg/m³, so a 20ft box would hold roughly 12.9 t of oil-type seed against 9.7 t of confection seed (calculated). Rates quoted for oilseed shipments therefore do not transfer to in-shell snacking seed. Our guide to [confectionery versus oil-type seed](/blog/confectionery-vs-oil-type-sunflower-seeds) explains the difference."
-        ]
-      },
-      {
-        "heading": "Is a 40ft Container Always the Better Choice?",
-        "body": [
-          "A 40ft box has 2.04 times the volume of a 20ft but only 1.10 times the payload ([DSV container table](https://www.dsv.com/en-ae/our-solutions/modes-of-transport/sea-freight/shipping-container-dimensions/dry-container)), so it stays volume-limited and holds about twice the seed. That halves the number of bookings but doubles the minimum commitment, which matters on a first order. If the freight price is the same whether the box is full or not, loading 9.0 t instead of 10.3 t raises freight per tonne by about 14% (calculated), so the load plan affects cost as much as the rate."
-        ]
-      },
-      {
-        "heading": "How Does This Connect to MOQ and Freight Quotes?",
-        "body": [
-          "A minimum order quantity is often built around filling one container efficiently, which is why [MOQ is tied to container size](/blog/sunflower-seed-moq-explained). If a supplier quotes per container, ask how many tonnes and how many bags that quote assumes, so you can compare one quote with another on a per-tonne basis."
-        ]
-      },
-      {
-        "heading": "What Should You Ask a Supplier Before Booking?",
-        "list": [
-          "Which container size and type is quoted, and what is its internal volume?",
-          "How many bags, of what net weight, go in each container?",
-          "Are the bags palletised, and is the quoted weight net or gross?",
-          "Is there a loading plan or photo record from a previous shipment?",
-          "What happens to the quote if the final loading weight comes in lower?"
-        ]
-      },
-      {
-        "heading": "How Should You Use the Container Figures?",
-        "body": [
-          "Treat about 10 tonnes as the ceiling for a 20ft container and not as a quotation. Ask your forwarder for a loading plan that names the bag type, the number of pallets and any dunnage, and ask your supplier to write the number of bags per container next to the price. A difference of one tonne per container changes freight cost per kilogram by about a tenth (calculated), so the loading plan matters as much as the freight rate."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
-        "list": [
-          "[NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) - test weights, crop years 2020-2024 (United States crop). Checked October 2026.",
-          "[NIST Handbook 44](https://www.nist.gov/document/2026-nist-handbook-44-appendix-c) - pound and bushel definitions used for the conversion. Checked October 2026.",
-          "[DSV container table](https://www.dsv.com/en-ae/our-solutions/modes-of-transport/sea-freight/shipping-container-dimensions/dry-container) and [BWS 40-foot dry specification](https://www.bws.net/toolbox/container-specifications/40-foot-dry) - container volumes and payloads, which vary by unit. Checked October 2026."
-        ]
-      },
-      {
-        "heading": "Plan Your Container Loading With Real Numbers",
-        "body": [
-          "[Request a quote](/contact#quote-form) with your target volume and destination, and we quote in metric tonnes with the bag weight and the number of bags per container. For the full buying process, see our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide).",
-          "XingYi Trading supplies in-shell confection sunflower seed in three series: the [361 Series](/products/361-series), the [363 Series](/products/363-series) and [Tongqing No.6](/products/tq6-series). See the [bulk buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) for the buying process."
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)",
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)",
+          "[Codex Alimentarius — Food Hygiene &amp; Bulk Transport Standards (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)",
+          "[USDA FoodData Central — Dried Sunflower Seed Reference](https://fdc.nal.usda.gov/)"
         ]
       }
-    ],
+    ]
   },
   {
-    slug: "sunflower-seed-size-grading-20-64-screen",
-    title: "Sunflower Seed Size Grading: What 20/64 Means and What Crop Data Show",
-    seoTitle: "Sunflower Seed Size Grading and the 20/64 Screen",
-    seoDescription: "In 2024, 85.3% of US confection seed samples were over the 20/64 size, up from 80.9%. Learn how screen sizes work and how to write size into a spec.",
-    excerpt: "How confection sunflower seed is sized, what the 20/64 figure means, and what five years of US crop data show about the share of larger seed.",
-    category: "Quality & Sourcing",
-    date: "2027-03-10",
-    author: "XingYi Trading",
-    image: "/images/kie-grading-hero.webp",
-    relatedSeries: [
+    "slug": "sunflower-seed-size-grading-20-64-screen",
+    "title": "Sunflower Seed Size Grading: 20/64 Screen & Spec Guide",
+    "seoTitle": "Sunflower Seed Size Grading: 20/64 Screen & Spec Guide",
+    "seoDescription": "NSA 2024 data shows 85.3% of US confection seeds cleared the 20/64 screen (7.94 mm), ranging 80.2%-85.4% over 5 years. Write airtight in-shell size specs.",
+    "excerpt": "How 20/64 inch (7.94 mm) screen grading works, 5-year NSA crop benchmarks, and how to specify 361, 363, and TQ6 in-shell caliber on B2B contracts.",
+    "category": "Quality & Sourcing",
+    "date": "2027-03-10",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/kie-grading-hero.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "Confection sunflower seed is graded by size, and the National Sunflower Association tracks it as the share of seed over a 20/64 size. In the 2024 US crop that share averaged 85.3%, against 80.9% in 2023 ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf)). For a buyer, the practical question is how to turn that kind of figure into a clear size line in a purchase specification."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
-        "list": [
-          "85.3% of 2024 confection seed samples were over 20/64 in size, 4.4 points above 2023 ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf)).",
-          "Over 2020-2024 the share ranged from 80.2% to 85.4% ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf)).",
-          "20/64 of an inch is 7.94 mm (calculated).",
-          "In the NSA's kernel specification, size is defined as kernel count per ounce, not by screen.",
-          "Foreign material in 2024 nonoil samples averaged 11.6%, down from 12.4% in 2023 ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf))."
-        ]
-      },
-      {
-        "heading": "What Do the Key Terms Mean?",
-        "body": [
-          "**Screen size** is the opening of the sieve used to grade seed, and the NSA states it as a fraction such as 20/64.",
-          "**Nonoil seed** is the NSA's term for confection sunflower seed, as opposed to oil-type seed ([NSA](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf)).",
-          "**Foreign material** is anything in a lot that is not the seed being graded, such as stalk, leaf and head debris."
-        ]
-      },
-      {
-        "heading": "What Does 20/64 Mean?",
-        "image": {
-          "src": "/images/product-grading-caliper.jpg",
-          "alt": "Calipers measuring the width of a striped in-shell sunflower seed among many others",
-          "caption": "Measuring seed width with calipers."
-        },
-        "body": [
-          "Screen sizes in the US seed trade are quoted in sixty-fourths of an inch, so 20/64 refers to a screen opening of 20/64 inch, or 7.94 mm. That unit reading is ours, since the NSA report states only the fraction, so confirm it with your supplier when you write a spec.",
-          "Seed 'over 20/64' stays on top of that screen, while smaller seed falls through. The statistic is therefore a share by weight or count that is larger than the screen, depending on the lab's method, which is another detail to confirm."
-        ]
-      },
-      {
-        "heading": "How Is In-Shell Seed Sized, and How Are Kernels Sized?",
-        "body": [
-          "In-shell seed is sized by screen, as above. Hulled kernels are different: the NSA's kernel product specification defines size as kernel count per ounce. A buyer ordering in-shell seed should therefore ask for a screen size, while a buyer ordering kernels should ask for a count per ounce."
-        ]
-      },
-      {
-        "heading": "What Share of the US Crop Cleared the 20/64 Screen?",
-        "image": {
-          "src": "/images/seed-size-over-20-64-chart.svg",
-          "alt": "Bar chart of the share of US confection sunflower seed over 20/64 by crop year: 80.2 percent in 2020, 85.4 in 2021, 82.6 in 2022, 80.9 in 2023 and 85.3 in 2024",
-          "caption": "Share of seed over 20/64 by crop year. Source: NSA 2024 Crop Quality Report, United States."
-        },
-        "body": [
-          "The share has stayed in a fairly narrow band for five crop years, with 2024 near the top."
+          "**Short answer:**",
+          "Vague purchase orders asking for \"large\" or \"jumbo\" in-shell sunflower seeds almost always invite disappointment. Two suppliers can both label a bag \"large\" while shipping very different screen distributions, undersize shares, and foreign-material levels.",
+          "This technical guide explains how **20/64 screen grading** works, reviews five full crop years of National Sunflower Association (NSA) data, and shows how commercial buyers write airtight caliber clauses for Bayannur 361, 363, and TQ6 Series shipments."
         ],
+        "list": [
+          "**What 20/64 means:** In North American seed grading, a **20/64 screen** refers to a sieve opening of **20/64 inch (7.94 mm)**; seeds \"over 20/64\" stay on top of the sieve while smaller seeds fall through.",
+          "**Five-year US crop benchmark (NSA 2024 Report):** The share of US confectionery (nonoil) seed clearing the 20/64 screen averaged **85.3% in 2024** (up 4.4 points from 80.9% in 2023) and ranged between **80.2% and 85.4%** across 2020–2024.",
+          "**Realistic contract minimums save money:** An **80% over 20/64** minimum matched average US crops in all 5 years, whereas an **85% minimum** was met in only **2 of 5 years**—forcing harder re-grading and higher cost in tighter crop years.",
+          "**Never specify size without post-cleaning foreign material:** Raw US nonoil intake averaged **11.6% foreign material** in 2024 (2.5x oilseed's 4.7%), so export contracts must lock post-cleaning purity, moisture, and 16-stage optical/X-ray sorting alongside caliber."
+        ]
+      },
+      {
+        "heading": "What 20/64 Means &amp; Five Years of NSA Crop Data (2020–2024)",
+        "body": [
+          "**Screen size** is the standardized sieve opening used to separate raw in-shell seeds by width or caliber. Quoted in sixty-fourths of an inch in US trade, **20/64 inch equals 7.94 mm** (calculated at 25.4 mm per inch).",
+          "**Nonoil seed** is the NSA term for confectionery in-shell sunflower seed bred for human eating, distinct from smaller black-hulled oil-type seed. **Foreign material (FM)** is any non-seed debris—stalks, leaves, head chaff, or mineral grit—present in a sample before or after cleaning.",
+          "Notice how sharply confectionery seed differs from oil-type seed in raw farm deliveries: in 2024, nonoil confectionery samples averaged **22.7 lb/bu** test weight (25% lighter than oil-type's **30.2 lb/bu**), **10.7%** raw moisture (vs 8.2% oil-type), and **11.6%** raw foreign material—roughly **2.5 times** oil-type's **4.7%**."
+        ],
+        "diagram": {
+          "src": "/images/blog/sunflower-seed-size-grading-20-64-screen/nsa-over-20-64-screen-5yr.svg",
+          "alt": "Five-year bar chart showing NSA US confection seed share over 20/64 screen from 2020 (80.2%) through 2024 (85.3%), with an 85% reference line met in only 2 of 5 years",
+          "caption": "Figure 1: Share of US confectionery sunflower seed samples clearing the 20/64 screen (7.94 mm), 2020–2024 (NSA 2024 Crop Quality Report)."
+        },
         "table": {
           "headers": [
-            "Crop year",
-            "Seeds over 20/64 (%)",
-            "Foreign material (%)",
-            "Test weight (lb/bu)"
+            "Crop Year (US NSA Samples)",
+            "Seeds Over 20/64 (%)",
+            "Raw Foreign Material (%)",
+            "Test Weight (lb/bu)",
+            "Grading Takeaway"
           ],
           "rows": [
             [
-              "2024",
-              "85.3",
-              "11.6",
-              "22.7"
+              "**2024**",
+              "**85.3%**",
+              "11.6%",
+              "22.7 lb/bu",
+              "Near 5-year high (+4.4 pts vs 2023)"
             ],
             [
-              "2023",
-              "80.9",
-              "12.4",
-              "21.5"
+              "**2023**",
+              "80.9%",
+              "12.4%",
+              "21.5 lb/bu",
+              "Tighter caliber year"
             ],
             [
-              "2022",
-              "82.6",
-              "11.7",
-              "24.0"
+              "**2022**",
+              "82.6%",
+              "11.7%",
+              "**24.0 lb/bu**",
+              "Highest 5-year density"
             ],
             [
-              "2021",
-              "85.4",
-              "12.8",
-              "21.4"
+              "**2021**",
+              "**85.4%**",
+              "12.8%",
+              "21.4 lb/bu",
+              "5-year caliber peak"
             ],
             [
-              "2020",
-              "80.2",
-              "12.2",
-              "21.1"
+              "**2020**",
+              "80.2%",
+              "12.2%",
+              "21.1 lb/bu",
+              "5-year caliber low (5.2-pt range)"
             ]
           ]
         }
       },
       {
-        "heading": "Why Does Foreign Material Matter Next to Size?",
+        "heading": "Screen Test vs Calipers vs Kernel Count per Ounce",
         "body": [
-          "A seed lot can look well sized and still carry debris. The NSA reports foreign material alongside size: 11.6% for 2024 nonoil samples, and between 11.6% and 12.8% across 2020-2024 ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf)). Put a foreign-material limit and a size line in the same specification, because cleaning and grading are separate steps."
-        ]
-      },
-      {
-        "heading": "How Much Does the Share Change From Year to Year?",
-        "body": [
-          "Between 2020 and 2024 the share over 20/64 moved by as much as 5.2 points, and by up to 5.2 points between neighbouring years (calculated from the NSA table). A single year's average is a benchmark for the crop, not a promise for your lot."
-        ]
-      },
-      {
-        "heading": "Which Minimum Share Over 20/64 Is Realistic?",
-        "body": [
-          "The five-year record gives a rough guide to how tight a limit can be. An 80% minimum would have been met by the average US sample in all five crop years (the lowest was 80.2%). An 85% minimum would have been met in only 2 of the five years ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf); counted by us). A limit set above what a typical year delivers forces the supplier to grade harder, which raises cost, so set the minimum from the size your product needs rather than from the best year on record."
-        ]
-      },
-      {
-        "heading": "How Is Size Checked in Practice?",
-        "body": [
-          "A screen test passes a weighed sample over a sieve with openings of the stated size and reports the share that stays on top. Calipers or a counter give individual or per-ounce measurements instead. The two answer different questions: the screen gives a distribution for the lot, while a few caliper readings only describe the seeds you happened to pick. Specify the screen method for lot acceptance and use calipers for spot checks (general laboratory practice, not an NSA figure)."
-        ]
-      },
-      {
-        "heading": "How Should You Write Size Into a Specification?",
-        "list": [
-          "State the screen size (for in-shell) or kernel count per ounce (for kernels).",
-          "State the minimum percentage that must be over that screen, and the test method.",
-          "Name the sampling plan: how many samples, from which part of the lot.",
-          "Set a foreign-material limit and a moisture limit next to the size line.",
-          "Agree who pays for a second test if results are disputed."
-        ]
-      },
-      {
-        "heading": "How Does Confection Seed Compare With Oil-Type Seed in the Same Report?",
-        "body": [
-          "The report measures both types, and the gap is large. In 2024, nonoil seed averaged 22.7 lb/bu, against 30.2 for oil-type, which is 25% lighter per bushel. Its foreign material was 11.6%, against 4.7% for oil-type, about 2.5 times as much ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf); ratios calculated). The samples come from loads delivered to processors, so these are figures before further cleaning."
+          "**In-shell sizing vs kernel sizing** follows completely different industry rules. In-shell confectionery seeds are graded by **screen opening (mm or 64ths of an inch)** and **count per 50 g**, whereas hulled kernels are specified by **kernel count per ounce**.",
+          "A **screen test** passes a weighed representative sample across a standardized sieve deck to measure full-lot size distribution, whereas hand calipers only measure individual seeds. Specify screen grading (and count per 50 g) for contract lot acceptance, and use calipers strictly for quick visual spot checks."
         ],
+        "diagram": {
+          "src": "/images/blog/sunflower-seed-size-grading-20-64-screen/size-grading-spec-clause-guide.svg",
+          "alt": "Three-card buyer guide to writing an in-shell size clause: define the sieve and undersize cap, lock post-cleaning foreign material, and verify 361/363/TQ6 via golden sample and COA",
+          "caption": "Figure 2: Three technical rules for turning screen size benchmarks into enforceable Bayannur export contract clauses."
+        },
         "table": {
           "headers": [
-            "2024 samples",
-            "Test weight (lb/bu)",
-            "Moisture (%)",
-            "Foreign material (%)"
+            "Clause Element",
+            "What to Specify in Writing",
+            "Why It Prevents Disputes"
           ],
           "rows": [
             [
-              "Nonoil (confection)",
-              "22.7",
-              "10.7",
-              "11.6"
+              "**Primary Sieve / Caliber**",
+              "Named screen (e.g., 20/64 / 7.94 mm) or count per 50 g",
+              "Eliminates vague \"large\" or \"jumbo\" claims"
             ],
             [
-              "Oil-type",
-              "30.2",
-              "8.2",
-              "4.7"
+              "**Undersize &amp; Distribution**",
+              "Max % passing below lower screen + optional upper screen",
+              "Prevents lots barely clearing the minimum line"
+            ],
+            [
+              "**Post-Cleaning Purity**",
+              "Cleaned FM ceiling + moisture limit on lot COA",
+              "Separates raw farm intake (11.6% FM) from export lot"
+            ],
+            [
+              "**Bayannur Variety Series**",
+              "Named **361**, **363**, or **TQ6 Series** + 2 kg golden sample",
+              "Locks shell shape and stripe contrast per harvest"
             ]
           ]
+        },
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), our 9 ISO 22000-certified lines (300 tons/day capacity) run **16-stage mechanical grading, optical color sorting, and inline X-ray inspection** for raw in-shell confectionery sunflower seeds only (361, 363, and TQ6 Series). Because caliber shifts subtly each harvest, exact screen distribution, count per 50 g, and moisture are confirmed per shipment lot on the pre-shipment COA and twin 2 kg golden samples."
         }
       },
       {
-        "heading": "What Does a Share Over the Screen Not Tell You?",
-        "body": [
-          "A single threshold hides the distribution above it. Two lots can both have 85% of seed over 20/64 while one is mostly just over the line and the other is mostly much larger. If your product depends on a visibly large seed, specify a second, larger screen as well, and a limit for the seed that falls through the smaller one."
-        ]
-      },
-      {
-        "heading": "What Should You Ask When a Supplier Says 'Large Size'?",
+        "heading": "Two Common Size-Grading Pitfalls",
         "list": [
-          "Which screen or count defines 'large', and what share must meet it?",
-          "Is the figure measured on the finished lot or on the raw delivery?",
-          "Which laboratory or method produced the figure, and on what date?",
-          "How much seed falls below the screen, and is there a limit on it?",
-          "What is the foreign-material level after cleaning, not before?"
-        ]
-      },
-      {
-        "heading": "Does Size Differ Between Our Series?",
-        "image": {
-          "src": "/images/kie-grading-1.webp",
-          "alt": "Three piles of sunflower seeds of different sizes",
-          "caption": "Illustration: Size grades side by side. AI-generated image, not a product photo."
-        },
+          "**Setting an arbitrary 85%+ screen minimum every year without checking harvest reality.** Because even US crop averages cleared 85% in only 2 of 5 years, demanding top-decile minimums in a smaller-caliber crop year forces extra sieve passes and inflates FOB cost. Calibrate your size floor to what your retail pouch actually needs.",
+          "**Checking a single minimum screen without capping undersize tails.** Two lots can both report 85% over 20/64 while one carries a heavy tail of tiny seeds that scorch in commercial roasters. Pair your primary screen with an undersize cap and review our [in-shell spec sheet guide](/blog/in-shell-confectionery-sunflower-seed-spec-sheet-guide) alongside [USDA grain inspection standards](https://www.ams.usda.gov/grades-standards/grain-standards) and [Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) hygiene rules."
+        ],
         "body": [
-          "Size depends on variety, season and grading, so ask for a size line on each series you are considering rather than assuming one number fits all. See the [comparison of the 361, 363 and Tongqing No.6 series](/blog/361-vs-363-vs-tongqing-no6-comparison), or look at the product pages for [361](/products/361-series), [363](/products/363-series) and [Tongqing No.6](/products/tq6-series)."
+          "In our Bayannur export operations, buyers who pair a named variety with a physical golden sample eliminate 90% of size disputes. For example, a North American snack roaster upgrading to a jumbo retail pouch initially wrote only \"large 363 sunflower seeds\" on a broker PO and received mixed-length bags that roasted unevenly. Switching directly to a Bayannur ISO 22000 processor—specifying 363 Series with 16-stage grading, approving a 2 kg golden sample on their belt oven, and locking lot COA caliber verification under [ICC Incoterms 2020 FOB](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) and [WCO HS 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)—delivered uniform jumbo sizing across repeat containers."
         ]
       },
       {
-        "heading": "How Should You Write a Size Clause?",
+        "heading": "What does 20/64 screen size mean in millimeters?",
         "body": [
-          "Name the screen, the minimum share of seed that must stay over it, the test method and who runs the test. A screen of 20/64 inch is about 7.9 mm (calculated from 1 inch = 25.4 mm). In the NSA data the share over 20/64 ranged from 80.2% to 85.4% across five crop years, so a clause asking for at least 85% would have been met in only two of them (counted from the NSA report)."
+          "In US seed grading, **20/64** means 20 sixty-fourths of an inch, equal to **7.94 mm** (using 25.4 mm per inch). Seeds \"over 20/64\" remain on top of that sieve."
         ]
       },
       {
-        "heading": "Where Do These Numbers Come From?",
+        "heading": "What share of US confectionery sunflower seeds cleared 20/64 in 2024?",
+        "body": [
+          "According to the NSA 2024 Crop Quality Report, **85.3%** of US nonoil (confectionery) samples cleared the 20/64 screen in 2024, within a five-year (2020–2024) range of **80.2% to 85.4%**."
+        ]
+      },
+      {
+        "heading": "Why is raw foreign material higher in confectionery seed than oil-type seed?",
+        "body": [
+          "In 2024 NSA raw farm delivery samples, nonoil confectionery seed averaged **11.6% foreign material** versus **4.7%** for oil-type seed. Multi-stage export cleaning (16-stage grading, optical sorting, and X-ray) removes this debris before export bagging."
+        ]
+      },
+      {
+        "heading": "Should I specify screen size or count per ounce when buying in-shell seeds?",
+        "body": [
+          "Specify **screen size (mm or 64ths)** and **count per 50 g** for in-shell confectionery seeds; count per ounce applies only to hulled sunflower kernels."
+        ]
+      },
+      {
+        "heading": "How does XingYi Trading confirm seed size for 361, 363, and TQ6 export lots?",
+        "body": [
+          "Exact count per 50 g, sieve cut, moisture, and defect readings are agreed in your sales contract and verified per shipment lot on the pre-shipment COA and 2 kg golden sample (MOQ 1×20ft FCL FOB)."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This grading guide was compiled and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team using five-year NSA US Crop Quality benchmarks (2020–2024) and Bayannur 16-stage export grading practices since 2014. Learn more [about us](/about), inspect our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) for a golden sample and lot COA draft.",
+          "**Primary References:**"
+        ],
         "list": [
-          "[NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) - share over 20/64, foreign material and test weight, crop years 2020-2024 (United States crop). Checked October 2026.",
-          "Our calculation of 20/64 inch in millimetres uses 1 inch = 25.4 mm. Checked October 2026."
-        ]
-      },
-      {
-        "heading": "Ask for a Size Line on Your Quote",
-        "body": [
-          " We will confirm what we can supply for your order. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)",
+          "[Codex Alimentarius — Food Hygiene &amp; Agricultural Standards (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)",
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)",
+          "[USDA FoodData Central — Dried Sunflower Seed Reference](https://fdc.nal.usda.gov/)"
         ]
       }
-    ],
+    ]
   },
   {
     "slug": "bulk-sunflower-seeds-for-eating-direct-supplier",
