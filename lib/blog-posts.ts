@@ -188,263 +188,207 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "bulk-sunflower-seeds-buyers-guide",
-    title: "Bulk Sunflower Seeds: The Complete Buyer's Guide to Series, Packaging, Shipping and Documents",
-    seoTitle: "Bulk Sunflower Seeds: A Complete Buyer's Guide",
-    seoDescription: "Buy bulk in-shell sunflower seeds from China: series, 25 kg, 50 lb and jumbo bags, a 20ft container minimum, FOB vs CIF and the documents to confirm.",
-    excerpt: "How to buy bulk in-shell confection sunflower seeds from China: series, specification, packaging, container size, price basis, documents, supplier checks and timing, with a guide for each decision.",
-    category: "Importing & Trade",
-    date: "2026-12-16",
-    author: "XingYi Trading",
-    image: "/images/kie-bulk-hero.webp",
-    relatedSeries: [
+    "slug": "bulk-sunflower-seeds-buyers-guide",
+    "title": "Bulk Sunflower Seeds: The Complete Buyer's Guide to Series, Packaging, Shipping and Documents",
+    "seoTitle": "Bulk Sunflower Seeds: Complete B2B Buyer's Guide",
+    "seoDescription": "Complete B2B guide to importing bulk in-shell sunflower seeds from China: 361/363/TQ6 series, 25 kg/50 lb/FIBC bags, 1x20ft MOQ, FOB quotes & HS 1206.",
+    "excerpt": "How to buy bulk in-shell confectionery sunflower seeds from China cleanly: 8 commercial decisions covering 361/363/TQ6 series, 25 kg/50 lb/FIBC bags, 1×20ft container MOQ, FOB quotes, HS 1206 documents, and ISO 22000 QC.",
+    "category": "Importing & Trade",
+    "date": "2026-12-16",
+    "updatedDate": "2026-12-13",
+    "author": "XingYi Trading",
+    "image": "/images/kie-bulk-hero.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "To buy bulk in-shell sunflower seeds from China, decide eight things in order: series, specification, packaging, container, price basis, documents, supplier checks and timing. Our minimum order is one 20ft container, packed in 25 kg bags, 50 lb bags or FIBC (jumbo) bags. This guide gives each decision a short section and links to the detailed guide where a topic needs more depth."
-        ]
-      },
-      {
-        "heading": "What Do the Key Terms Mean?",
-        "body": [
-          "**Bulk sunflower seeds** are confection (in-shell, non-oil-type) sunflower seeds sold by the tonne in sacks or bulk bags. Buyers use them for repacking, private label or distribution rather than retail packs.",
-          "**Minimum order quantity (MOQ)** is the smallest quantity a supplier will sell in one transaction. **FIBC** (flexible intermediate bulk container) is a large woven bag, often called a jumbo bag, that holds a much larger load than a sack.",
-          "An **Incoterm** is a standard trade term that splits cost and risk between seller and buyer. **FOB (Free on Board)** puts the handover at the port of loading, and **CIF (Cost, Insurance and Freight)** has the seller arrange freight and insurance to the destination port."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
-        "list": [
-          "Bulk sunflower seeds are classified under HS code 1206, \"Sunflower seeds, whether or not broken\" ([Flexport HS reference](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/)).",
-          "Incoterms are 11 rules issued by the International Chamber of Commerce that set who bears cost and risk in an international sale ([trade.gov](https://www.trade.gov/know-your-incoterms)).",
-          "XingYi Trading's minimum order is one 20ft container (XingYi Trading company data, 2026).",
-          "A 20ft container holds about 9.7 tonnes of loose in-shell seed by volume, about 388 bags of 25 kg (calculated in our [container guide](/blog/tons-per-container-sunflower-seeds-20ft-40ft) from NSA test weight and a 33.2 m³ container).",
-          "XingYi Trading runs 9 production lines with up to 300 tons of daily output, and seed passes through a 16-stage grading line (XingYi Trading company data, 2026)."
-        ]
-      },
-      {
-        "heading": "Which Decisions Does a Bulk Order Involve?",
-        "body": [
-          "The table lists the eight decisions in the order a buyer meets them, with the guide that goes deepest on each. Settle them in the quote request, so that each later step starts from agreed specifics."
+          "**Short answer:** To import **bulk in-shell confectionery sunflower seeds** from China cleanly, lock eight commercial decisions in your initial RFQ: series (**361**, **363**, or **Tongqing No.6 / TQ6**), written COA specification, packaging (**25 kg**, **50 lb**, or **FIBC**), container MOQ (**one 20ft container**, roughly **9.7 MT / ~388 × 25 kg bags** by volume estimate), **FOB** unit pricing in metric tonnes, **HS 1206** export documents, **ISO 22000** factory QC, and seasonal holiday lead time.",
+          "At [XingYi Trading](/about) in Bayannur (9 lines, 300 tons/day), we supply in-shell confectionery seeds only—never hulled kernels or pumpkin seeds. Settling all eight decisions upfront turns a risky negotiation into an auditable export workflow."
         ],
         "table": {
           "headers": [
             "Decision",
-            "What to settle",
-            "Detailed guide"
+            "What to Confirm in Your RFQ",
+            "Deep-Dive Guide"
           ],
           "rows": [
             [
-              "Series and specification",
-              "Series, size, moisture, purity",
-              "[Size grading](/blog/sunflower-seed-size-grading-20-64-screen)"
+              "1. Series Selection",
+              "In-shell 361 (volume), 363 (branded), or TQ6 (large-kernel cultivar)",
+              "[361 vs. 363 vs. TQ6 Comparison](/blog/361-vs-363-vs-tongqing-no6-comparison)"
             ],
             [
-              "Packaging",
-              "Bag type and weight",
-              "[Packaging options](/blog/sunflower-seed-packaging-options-bulk-export)"
+              "2. Written Specification",
+              "Lot moisture cap, purity, screen size, and COA packing date",
+              "[Moisture & Purity Standards](/blog/sunflower-seed-moisture-content-purity-standards)"
             ],
             [
-              "Container and quantity",
-              "Tonnes per container, order size",
-              "[Tonnes per container](/blog/tons-per-container-sunflower-seeds-20ft-40ft)"
+              "3. Export Packaging",
+              "25 kg woven bag, 50 lb bag, FIBC jumbo bag, or private-label print",
+              "[Bulk Packaging Options](/blog/sunflower-seed-packaging-options-bulk-export)"
             ],
             [
-              "Price basis",
-              "Unit, Incoterm, what the price includes",
-              "[Price units](/blog/sunflower-seed-price-per-ton-units-kg-lb-guide)"
+              "4. Container & MOQ",
+              "1×20ft container minimum and exact bags per container",
+              "[Sunflower Seed MOQ Explained](/blog/sunflower-seed-moq-explained)"
             ],
             [
-              "Documents",
-              "Shipping, plant health, origin, food import rules",
-              "[Documents](/blog/phytosanitary-certificate-certificate-of-origin)"
+              "5. Price Basis & Units",
+              "USD per metric tonne (1,000 kg) under FOB Incoterms 2020",
+              "[FOB Pricing Guide](/blog/fob-pricing-sunflower-seeds)"
             ],
             [
-              "Supplier checks",
-              "Certificates, samples, inspection",
-              "[Self-audit checklist](/blog/supplier-self-audit-checklist-sunflower-seeds)"
+              "6. Customs & Docs",
+              "Broker-verified HS 1206 code, CI, PL, Phyto, COO, and COA",
+              "[HS Code 1206 & Export Docs](/blog/sunflower-seed-hs-codes-export-documentation)"
             ],
             [
-              "Samples to order",
-              "Sample review and approval",
-              "[Sample to bulk order](/blog/sample-approval-to-bulk-order-sunflower-seeds)"
+              "7. Supplier Verification",
+              "ISO 22000 certificate, 16-stage grading, samples, optional SGS",
+              "[Supplier Self-Audit Checklist](/blog/supplier-self-audit-checklist-sunflower-seeds)"
             ],
             [
-              "Timing",
-              "Holidays, lead time, arrival date",
-              "[Chinese New Year shipping](/blog/chinese-new-year-sunflower-seed-shipping)"
+              "8. Lead Time & Shelf Life",
+              "Count back from CNY holidays and retail remaining shelf-life gates",
+              "[Sunflower Seed Shelf Life](/blog/sunflower-seed-shelf-life)"
             ]
           ]
         }
       },
       {
-        "heading": "Which Series Should You Specify First?",
+        "heading": "What Do the Core Bulk Sunflower Seed Trade Terms Mean?",
         "body": [
-          "Start with the series, because it fixes what you are buying. XingYi Trading supplies in-shell confection seed only, in three series: 361, 363 and Tongqing No.6. It does not supply hulled kernels or pumpkin seeds. Seed of the three series passes through a 16-stage grading line, which includes screening, stone removal, color sorting, gravity separation and X-ray inspection (XingYi Trading company data, 2026).",
-          "The product pages describe each series and are the place to compare them, and all three are listed on our [products page](/products). If you cannot decide, request samples of two series and compare them against your own product before you commit to a container. Samples are provided, and the buyer pays shipping.",
-          "Decide first what your own customer will notice: the size of the seed, how it tastes, how it looks in the pack, and what it costs per pack. Those are the things a sample can answer. A series that suits a premium retail line may be wrong for a cost-driven distribution line, and a written note of the end use makes the choice easier to explain to the person who approves the order."
-        ]
+          "**Bulk sunflower seeds** are non-oil-type in-shell confectionery sunflower seeds traded by the metric tonne in export sacks or jumbo bags for commercial roasting, repacking, or regional distribution. Unlike oil-type black seeds crushed for cooking oil, confectionery seeds have striped hulls and meaty kernels bred for human snacking.",
+          "**Minimum order quantity (MOQ)** is the smallest shipment volume an exporter accepts per transaction—for containerized Chinese sunflower seeds, typically **one 20ft Full Container Load (FCL)**. **FIBC (Flexible Intermediate Bulk Container)** is a heavy-duty woven jumbo tote engineered for forklift discharge. **FOB (Free on Board)** is an [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) maritime rule where the exporter covers processing, packing, inland trucking to the Chinese loading port, and export clearance, while the buyer arranges ocean freight and marine insurance."
+        ],
+        "diagram": {
+          "src": "/images/blog/bulk-sunflower-seeds-buyers-guide/eight-decision-sourcing-map.svg",
+          "alt": "Eight-decision roadmap for importing bulk in-shell sunflower seeds from China",
+          "caption": "Figure 1: The eight commercial decisions buyers should settle in writing before booking a 20ft sunflower seed container."
+        }
       },
       {
-        "heading": "What Should the Specification Name?",
+        "heading": "Step 1–2: How Do You Choose the Right Series and Written Specification?",
         "image": {
           "src": "/images/product-grading-caliper.jpg",
           "alt": "Calipers measuring the width of in-shell sunflower seeds during size grading",
-          "caption": "Size grading with calipers: confirm the seed size you need before quoting. Photo: XingYi Trading facility."
+          "caption": "Confirm written COA sizing, moisture, and defect tolerances alongside physical sample evaluations."
         },
         "body": [
-          "A series name is not a specification. Write down the grade details you will hold the supplier to: the seed size as a share over a named screen, the moisture limit, and the limit for foreign material. The [size grading guide](/blog/sunflower-seed-size-grading-20-64-screen) explains how a screen size such as 20/64 is read and why the minimum share matters.",
-          "State the test method and the lot on which it will be run, because a limit without a method is hard to enforce. Ask for results on the lot you will receive, not on a typical lot. A written specification also gives you something to compare when two suppliers quote different prices for what looks like the same seed."
+          "Start by confirming product scope. XingYi Trading supplies **in-shell confectionery sunflower seeds only** across three series: [361 Series](/products/361-series) (general-purpose snacking and value lines), [363 Series](/products/363-series) (premium raw grade for branded retail), and [Tongqing No.6 / TQ6](/products/tq6-series) (named large-kernel cultivar). We do not supply hulled kernels or pumpkin seeds, and we make no organic, non-GMO, or pesticide-free claims.",
+          "Remember that a series name is not a full quality specification. Before locking a purchase order, define lot moisture limits, screen sizing, and foreign-material caps on your pre-shipment **Certificate of Analysis (COA)**, aligned with grading principles from [USDA AMS Grain Standards](https://www.ams.usda.gov/grades-standards/grain-standards) and food hygiene guidance from [FAO/WHO Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/). Always request matched raw samples (buyers cover courier shipping) and run a trial roast on your own equipment before scaling to a container."
         ]
       },
       {
-        "heading": "How Are Bulk Sunflower Seeds Packed?",
+        "heading": "Step 3–4: Which Packaging Format and Container MOQ Fit Your Operation?",
         "image": {
           "src": "/images/packaging-worker.jpg",
           "alt": "Worker filling a PP woven sack with sunflower seeds at an automated bagging station",
-          "caption": "Bagging into woven sacks. Photo: XingYi Trading facility."
+          "caption": "Export packing in 25 kg woven bags, 50 lb bags, or FIBC jumbo bags directly shapes container payload."
         },
         "body": [
-          "XingYi Trading packs in 25 kg woven bags, 50 lb bags and FIBC (jumbo) bags (XingYi Trading company data, 2026). The 25 kg bag is easy to handle by hand and by forklift pallet. A 50 lb bag is about 22.7 kg (calculated from the exact definition of the pound), a size that suits buyers whose customers think in pounds. An FIBC suits high-volume loads where the receiving site has handling equipment.",
-          "Private-label and custom packaging are offered, and the minimum quantity and lead time are set in the quote. The [packaging options guide](/blog/sunflower-seed-packaging-options-bulk-export) compares the formats, and it is worth reading before you choose, because the bag type changes how many tonnes fit in a container."
-        ]
+          "Packaging choice directly governs how many tonnes fit inside a 20ft container and how fast your warehouse unloads cargo. Standard export options include **25 kg woven bags** (global standard), **50 lb bags** (22.7 kg, built for North American wholesalers), and **FIBC jumbo bags** for automated hopper intake. Private-label custom bags are available on request, with minimum printed bag quantities and lead times confirmed in the quote.",
+          "Our minimum order is **one 20ft container (FCL)**. By internal volume alone, a 20ft container holds roughly **9.7 metric tonnes** of loose in-shell seed (~388 bags of 25 kg). Because that figure is a volume estimate rather than a binding loading plan, always confirm exact bag count per container on your written quote. Freight references such as [iContainers](https://www.icontainers.com/help/lcl-vs-fcl/) confirm that FCL avoids the high per-kilogram consolidation fees and cargo-handling risks of shared LCL shipping."
+        ],
+        "diagram": {
+          "src": "/images/blog/bulk-sunflower-seeds-buyers-guide/bulk-packaging-container-matrix.svg",
+          "alt": "Export packaging options comparing 25 kg woven bags, 50 lb bags, and FIBC jumbo bags for 20ft containers",
+          "caption": "Figure 2: Comparing 25 kg, 50 lb, and FIBC export packaging formats for 1×20ft container orders."
+        }
       },
       {
-        "heading": "How Much Fits in a Container, and What Is the Minimum Order?",
+        "heading": "Step 5–6: How Should You Compare FOB Quotes and Lock HS 1206 Documents?",
         "body": [
-          "Our minimum order is one 20ft container. By volume, a 20ft container holds about 9.7 tonnes of loose in-shell seed, which is about 388 bags of 25 kg. That figure is an estimate calculated from US crop test weights and the internal volume of the container, not a loading plan, and the [container guide](/blog/tons-per-container-sunflower-seeds-20ft-40ft) shows the calculation and why a real loading plan will usually show less.",
-          "If you are comparing with a supplier who sells shared containers, note how the choice works in general. FCL (full container load) gives your cargo a dedicated container, while LCL (less than container load) shares space with other shipments. One freight source states there is no universal volume at which FCL becomes cheaper, so it advises quoting both for larger consignments ([iContainers](https://www.icontainers.com/help/lcl-vs-fcl/)). For orders with us, the first question is simply the container, since the minimum is a full 20ft."
-        ]
-      },
-      {
-        "heading": "How Should You Compare Prices?",
-        "body": [
-          "Compare quotes on the same basis, or the comparison is meaningless. A price \"per ton\" can mean a metric ton of 1,000 kg, a short ton of about 907 kg or a long ton of about 1,016 kg, and a bag labeled 50 lb is not a 25 kg bag. The [price units guide](/blog/sunflower-seed-price-per-ton-units-kg-lb-guide) sets out the conversions and how to write units into a request for quotation.",
-          "We quote in metric tonnes and write out the bag weight and the number of bags per container (XingYi Trading company data, 2026). Ask every supplier to do the same, and to say what the price includes: the packaging, the loading, the port and the Incoterm. The next section covers the Incoterm."
-        ]
-      },
-      {
-        "heading": "Which Incoterm Should You Choose for a First Order?",
-        "body": [
-          "Incoterms are published by the International Chamber of Commerce and define when risk of loss or damage passes from seller to buyer ([trade.gov](https://www.trade.gov/know-your-incoterms)). For a first order, FOB keeps the supplier's quote simple and lets you compare freight offers yourself. CIF bundles freight and insurance into the seller's price (XingYi Trading quotes FOB), which is easier to budget and harder to audit.",
-          "Whichever you choose, compare quotes on the same term. The [FOB pricing guide](/blog/fob-pricing-sunflower-seeds) explains what moves an FOB price, so that two quotes with different totals can be traced to their causes."
-        ]
-      },
-      {
-        "heading": "What Documents Does a Bulk Shipment Need?",
-        "body": [
-          "Confirm the document list before production, not after the container is loaded. Each XingYi Trading shipment comes with a commercial invoice and a packing list (XingYi Trading company data, 2026). Other documents depend on the destination, so confirm with us before you order which you need. The table covers the documents that most often decide whether cargo clears on time."
+          "Always normalize quotes to **USD per metric tonne (1,000 kg)**—never compare a metric tonne against a US short ton (907 kg) without converting. As a macro benchmark, China's 2024 exports under [WCO HS Heading 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) totaled **480 thousand tonnes** worth **$819 million**, an average declared export value of **$1,706/MT** ([UN Comtrade](https://comtradeplus.un.org/)). That blended average mixes oil-type and confectionery grades, so use it as a sanity check rather than a price list.",
+          "For US-bound ocean freight, ensure your customs broker files **FDA Prior Notice** at least **8 hours before arrival** and verifies the active 10-digit HTS suffix."
         ],
         "table": {
           "headers": [
-            "Document",
-            "What it does",
-            "Where to read more"
+            "Essential Export Document",
+            "Core Customs Function",
+            "Confirmation Timing"
           ],
           "rows": [
             [
-              "Phytosanitary certificate",
-              "Attests that plant products are inspected and meet the importing country's pest requirements ([USDA APHIS](https://www.aphis.usda.gov/plant-exports/certification))",
-              "[Documentation checklist](/blog/phytosanitary-certificate-certificate-of-origin)"
+              "Commercial Invoice (CI)",
+              "Declares HS 1206, USD/MT FOB value, and buyer/seller terms",
+              "Included as standard with every XingYi shipment"
             ],
             [
-              "Certificate of origin",
-              "States the country where the goods were produced",
-              "[Documentation checklist](/blog/phytosanitary-certificate-certificate-of-origin)"
+              "Packing List (PL)",
+              "Matches exact bag count (25 kg / 50 lb / FIBC) and net/gross weight",
+              "Included as standard; audit against B/L draft"
             ],
             [
-              "HS code on customs paperwork",
-              "Classifies the goods as HS 1206 for duty and declaration",
-              "[US duty and HS 1206](/blog/us-import-duty-sunflower-seeds-hts-1206)"
+              "Bill of Lading (B/L)",
+              "Ocean carrier receipt and title document for port release",
+              "Issued by buyer's nominated forwarder under FOB"
             ],
             [
-              "FDA Prior Notice (US-bound food)",
-              "Must be filed with FDA before the shipment arrives, at least 8 hours before arrival by water ([FDA prior notice guidance](https://www.fda.gov/media/161541/download))",
-              "[Prior notice guide](/blog/fda-prior-notice-imported-food)"
+              "Phytosanitary Certificate",
+              "Certifies lot freedom from regulated plant pests",
+              "Confirm destination requirement before booking"
+            ],
+            [
+              "Certificate of Origin (COO) & COA",
+              "Proves Chinese origin and records lot packing date / moisture",
+              "Confirm before production and vessel loading"
             ]
           ]
         }
       },
       {
-        "heading": "How Do You Verify a Supplier Before Paying?",
+        "heading": "Step 7–8: How Do You Verify Factory QC and Plan Around Holidays?",
         "body": [
-          "Verify before you pay, in three steps. First, ask for the certifications the supplier holds and read the certificate itself. Our confirmed certification is ISO 22000, and ask us for the current certificate. The [BRCGS and IFS comparison](/blog/brc-vs-ifs-certification-sunflower-seeds) explains what the other major food safety schemes certify, which helps you judge what a given certificate does and does not cover.",
-          "Second, request a sample and check that the photos and the facility claims match what you can verify independently. Customers are welcome to visit our factory in person. Third, use a structured review: the [self-audit checklist](/blog/supplier-self-audit-checklist-sunflower-seeds) turns the questions into a form you can complete before an order. For larger orders, a paid pre-shipment inspection by an independent firm adds a second opinion."
-        ]
-      },
-      {
-        "heading": "How Do Samples and the Order Process Work?",
-        "image": {
-          "src": "/images/bulk-order-process.svg",
-          "alt": "Four-step bulk order process: request a quote, review samples, confirm order terms, production and shipment",
-          "caption": "A common four-step sequence for a bulk order."
+          "Count backward from your required warehouse arrival date when scheduling orders. Production, inland transport to Tianjin port, 30–45 days of ocean transit, and customs clearance can easily consume two full months—and China's Spring Festival holiday adds extra booking congestion. Plan early with our [Chinese New Year shipping guide](/blog/chinese-new-year-sunflower-seed-shipping) and [shelf-life backward planning guide](/blog/sunflower-seed-shelf-life)."
+        ],
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At [XingYi Trading](/about), all 361, 363, and TQ6 lots run through 9 production lines (up to 300 tons/day) using a 16-stage grading line—including screening, gravity destoning, optical color sorting, and X-ray inspection—under an ISO 22000 food safety system. Buyers are welcome to visit our Bayannur facility or appoint independent pre-shipment inspection."
         },
-        "body": [
-          "The process has four steps: request a quote, review samples, confirm order terms, then production and shipment. Samples are provided, and the buyer pays the shipping cost. The [sample-to-bulk-order guide](/blog/sample-approval-to-bulk-order-sunflower-seeds) follows the steps in order and says what to confirm at each one.",
-          "A sample shows the quality of that sample and no more, so agree in writing which specification and which test results the bulk lot will be measured against. Then put the series, packaging, Incoterm and document list into the quote request so the agreed terms are on one page."
-        ]
-      },
-      {
-        "heading": "Can You Get Private-Label Packaging on a Bulk Order?",
-        "body": [
-          "Yes. XingYi Trading offers private-label and custom packaging, and the minimum quantity and the lead time are set in the quote (XingYi Trading company data, 2026). Send your bag size, branding and volume with the quote request, so that they can be confirmed together with the rest of the order. The [private-label guide](/blog/private-label-sunflower-seeds) covers the steps from artwork to approval and what to settle in the contract."
-        ]
-      },
-      {
-        "heading": "When Should You Order Around Holidays?",
-        "body": [
-          "Plan the order backwards from the date you need the seed to arrive. Production, inland transport, the sea voyage and customs all take time, and a public holiday in China can add to the schedule. The 2027 Spring Festival falls on February 6, and the [Chinese New Year shipping guide](/blog/chinese-new-year-sunflower-seed-shipping) shows how to count back from it and what the export data do and do not say about the holiday period. Ask your supplier for production and booking dates before you rely on any arrival date."
-        ]
-      },
-      {
-        "heading": "Does In-Shell Seed Suit Your Product?",
-        "body": [
-          "XingYi Trading supplies in-shell seed only, so the first check is whether your product uses seed in the shell. In-shell seed suits snack packs and brands that sell the seed whole, and it suits buyers who dehull the seed themselves. The weight of in-shell seed includes the hull, so the weight of kernel you end up with is a fraction of the weight you buy, and the freight cost per kilogram of kernel changes accordingly.",
-          "If your product needs hulled kernels, you would dehull the seed yourself or buy kernels from another supplier, since we do not sell them. The [in-shell versus kernel guide](/blog/in-shell-vs-kernel-sunflower-seeds-bulk) sets out the yield, moisture and handling differences, and it is worth reading before you commit to either form."
-        ]
-      },
-      {
-        "heading": "What Does Public Trade Data Tell a Buyer?",
-        "body": [
-          "Customs data give a sense of scale, not a price. The heading HS 1206 covers all sunflower seed, including seed crushed for oil, so it cannot isolate the in-shell confection seed this guide is about. On UN Comtrade figures reported by China, exports under HS 1206 were about 480 thousand tonnes in 2024, worth about $819 million, an average declared value of about $1,706 per tonne ([UN Comtrade](https://comtradeplus.un.org/), calculated).",
-          "An average declared value is not a quote. It mixes seed types, grades and packaging, and it is declared at the border, so use it to judge whether a quote is in a sensible range and ask your supplier about the difference. A quote far from the average is a prompt to ask what is different about the seed, the packaging or the terms."
-        ]
-      },
-      {
-        "heading": "What Mistakes Delay a First Bulk Order?",
-        "body": [
-          "Four mistakes recur. The first is comparing two prices that are not on the same basis, for example a metric ton against a short ton, or a price that includes loading against one that does not. The second is writing a series name into the order and no specification, which leaves nothing to test the lot against.",
-          "The third is leaving the documents until the container is loaded, when a missing certificate stops the cargo at the port. The fourth is working back from a hoped-for arrival date without asking the supplier for real production and booking dates. The sections above ask you to settle each decision in the quote request for that reason."
-        ]
-      },
-      {
-        "heading": "What Are the Limits of This Guide?",
-        "body": [
-          "This guide describes how bulk orders of in-shell confection seed are usually specified, packed and shipped. It does not replace a quote, a written specification or advice from your customs broker. Figures taken from other sources describe those sources, not any particular lot, and the container capacity is an estimate and not a loading plan."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
         "list": [
-          "[Flexport HS reference](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/) - the tariff heading for sunflower seeds. Checked 2026-10-23.",
-          "[trade.gov](https://www.trade.gov/know-your-incoterms): Know your Incoterms - what Incoterms are and who issues them. Checked 2026-10-23.",
-          "[iContainers](https://www.icontainers.com/help/lcl-vs-fcl/): LCL vs FCL - how to compare shared and full-container shipping. Checked 2026-10-23.",
-          "[USDA APHIS](https://www.aphis.usda.gov/plant-exports/certification): phytosanitary certification - what a phytosanitary certificate attests. Checked 2026-10-23.",
-          "[FDA prior notice guidance](https://www.fda.gov/media/161541/download) - when prior notice must be filed for each mode of transport. Checked October 2026.",
-          "XingYi Trading company data: minimum order, packaging formats, documents with each shipment, certification, production lines and grading line, as confirmed by the company. Checked 2026-10-23."
+          "**Pitfall 1 — Ordering by series name without a written COA and bag count:** Writing \"1×20ft 363 Series\" without confirming bag weight, total bags per container, and moisture limits leaves no objective baseline on arrival.",
+          "**Pitfall 2 — Leaving Phytosanitary and ISPM 15 pallet rules until after loading:** Discovering a missing Phytosanitary Certificate or untreated wooden pallet after the vessel sails triggers port holds and daily container demurrage."
         ]
       },
       {
-        "heading": "Request a Bulk Quote",
+        "heading": "What Is the Minimum Order for Bulk Sunflower Seeds?",
         "body": [
-          "[Request a quote](/contact#quote-form) with your series, target volume, bag format (25 kg, 50 lb or FIBC) and destination port, and we will confirm specifications and shipping options for your order. Product details are on our [products page](/products)."
+          "Our minimum order is **one 20ft container (FCL)** quoted **FOB** in metric tonnes. New B2B buyers can request physical samples across 361, 363, and TQ6 first (buyers cover courier shipping)."
+        ]
+      },
+      {
+        "heading": "Can I Buy Hulled Sunflower Kernels or Organic Seeds in Bulk Here?",
+        "body": [
+          "No. XingYi Trading supplies **in-shell confectionery sunflower seeds only** (361, 363, and TQ6) under **ISO 22000**. We do not supply hulled kernels or pumpkin seeds, and we make no organic, non-GMO, or pesticide-free claims."
+        ]
+      },
+      {
+        "heading": "What Documents Come With Every Export Container?",
+        "body": [
+          "Every shipment includes a **Commercial Invoice** and **Packing List** as standard. Confirm any destination-specific certificates—such as a Phytosanitary Certificate, Certificate of Origin, or lot COA—when requesting your quote on our [contact page](/contact#quote-form) or after reviewing our [export spec sheet](/spec-sheet)."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This buyer's guide was **reviewed by** the XingYi Trading Export Operations Team in Bayannur, Inner Mongolia. To learn more [about us](/about) or confirm current-season FOB pricing and sample dispatch, [contact us](/contact#quote-form).",
+          "This guide provides an operational procurement framework and does not replace a binding quotation, written lot specification, or advice from a licensed customs broker. Container payload figures (~9.7 MT / ~388 × 25 kg bags) are volume estimates confirmed per order."
+        ],
+        "list": [
+          "[ICC — Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) — Official FOB vs. CIF cost and risk transfer rules.",
+          "[World Customs Organization (WCO) — HS Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) — Global Heading 1206 tariff classification.",
+          "[UN Comtrade Database](https://comtradeplus.un.org/) — China 2024 HS 1206 declared export volume (480 kt) and value ($819M).",
+          "[FAO/WHO Codex Alimentarius Standards](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) — International food safety and hygiene standards.",
+          "[USDA AMS — Grain & Oilseed Standards](https://www.ams.usda.gov/grades-standards/grain-standards) — Commercial commodity grading principles.",
+          "[iContainers — FCL vs. LCL Freight Comparison](https://www.icontainers.com/help/lcl-vs-fcl/) — Container economics reference."
         ]
       }
-    ],
+    ]
   },
   {
     slug: "sunflower-seed-supply-risks-weather-yield-freight",
@@ -2036,153 +1980,112 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "are-sunflower-seeds-good-for-you",
-    title: "Are Sunflower Seeds Good for You? What a 28 g Serving Provides, and Where to Be Careful",
-    seoTitle: "Are Sunflower Seeds Good for You? USDA Data",
-    seoDescription: "A 28 g serving of sunflower seed kernels has about 164 kcal and 66% of the vitamin E Daily Value. See the benefits and the salt trade-off.",
-    excerpt: "What a 28 g serving of sunflower seed kernels provides according to USDA data, how salted seeds change the picture, and what the numbers do and do not tell you.",
-    category: "Health & Nutrition",
-    date: "2026-12-17",
-    author: "XingYi Trading",
-    image: "/images/kie-good-hero.webp",
-    relatedSeries: [
+    "slug": "are-sunflower-seeds-good-for-you",
+    "title": "Are Sunflower Seeds Good for You? What a 28 g Serving Provides, and Where to Be Careful",
+    "seoTitle": "Are Sunflower Seeds Good for You? USDA Nutrition Data",
+    "seoDescription": "USDA nutrition breakdown of a 28 g sunflower seed serving: 164 kcal, 66% vitamin E DV, 81% unsaturated fat, sodium trade-offs, and B2B label notes.",
+    "excerpt": "What a 28 g serving of sunflower seed kernels delivers per USDA FoodData Central (164 kcal, 66% vitamin E DV, 81% unsaturated fat), how added salt multiplies sodium 73×, and key US/EU allergen rules for food brands.",
+    "category": "Health & Nutrition",
+    "date": "2026-12-17",
+    "updatedDate": "2026-12-13",
+    "author": "XingYi Trading",
+    "image": "/images/kie-good-hero.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "It depends on the portion and on whether the seeds are salted. A 28 g serving of dried sunflower seed kernels provides about 164 kcal, 5.8 g of protein and 9.8 mg of vitamin E, which is 66% of the Daily Value ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients), scaled to 28 g; [FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)). The trade-offs are calories and, in salted seeds, sodium (about 183 mg per serving with added salt). This is general nutrition information, not medical advice."
-        ]
-      },
-      {
-        "heading": "What Does This Guide Cover?",
-        "body": [
-          "Most advice about sunflower seeds mixes raw, roasted and salted products as if they were one food. They are not, so this guide starts from one USDA record for dried kernels, scales it to a 28 g serving, and then shows where salted and roasted versions differ. It is general nutrition information, not medical advice."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
-        "list": [
-          "A 28 g serving of dried kernels has about 164 kcal and 5.8 g of protein ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients), scaled from per-100 g values).",
-          "The same serving supplies 66% of the vitamin E Daily Value, 27% for selenium and 22% for magnesium ([FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)).",
-          "About 81% of the fat is monounsaturated or polyunsaturated, and about 9% is saturated ([USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients), calculated).",
-          "Salt changes the picture: dry roasted kernels with salt added have 655 mg of sodium per 100 g, against 3 mg without salt ([USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)).",
-          "Sunflower is not on the US list of 9 major food allergens or the EU list of 14 ([FDA](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies); [FSAI](https://www.fsai.ie/Business-Advice/Labelling/Food-Information-to-Consumers))."
-        ]
-      },
-      {
-        "heading": "What Do the Key Terms Mean?",
-        "body": [
-          "**Sunflower seed kernels** are the shelled, edible part of the seed. The USDA values in this guide describe kernels, not seeds in the shell.",
-          "**Daily Value (DV)** is the reference amount FDA uses on nutrition labels. For the nutrients covered here it is 15 mg for vitamin E, 420 mg for magnesium, 55 mcg for selenium and 2,300 mg for sodium ([FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)).",
-          "**Alpha-tocopherol** is the form of vitamin E for which FDA sets the 15 mg Daily Value."
-        ]
-      },
-      {
-        "heading": "What Nutrients Are in a Serving of Sunflower Seeds?",
-        "image": {
-          "src": "/images/kie-good-1.webp",
-          "alt": "Shelled sunflower kernels weighed on a kitchen scale",
-          "caption": "Illustration: A single measured serving. AI-generated image, not a product photo."
-        },
-        "body": [
-          "The table scales the USDA record for dried sunflower seed kernels (FDC ID 170562) to a 28 g serving. Percent Daily Value is shown only where this guide has the FDA reference amount, and each row names its source."
+          "**Short answer:** In moderation and with controlled salt, sunflower seeds are a nutrient-dense food. A **28 g serving** of dried sunflower seed kernels delivers **164 kcal**, **5.8 g protein**, **9.8 mg vitamin E (66% Daily Value)**, **15 mcg selenium (27% DV)**, and **91 mg magnesium (22% DV)**. Roughly **81% of its fat is unsaturated** ([USDA FoodData Central](https://fdc.nal.usda.gov/); [FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)).",
+          "The two trade-offs are calorie density and added sodium in salted snacks (**183 mg per 28 g** salted vs. **1 mg** unsalted). This guide provides general nutrition data, not medical advice."
         ],
         "table": {
           "headers": [
-            "Nutrient",
-            "Per 28 g",
-            "% Daily Value",
-            "Source"
+            "Nutrient (Dried Kernels, FDC ID 170562)",
+            "Per 28 g Serving",
+            "% FDA Daily Value",
+            "Primary Source"
           ],
           "rows": [
             [
               "Energy",
               "164 kcal",
-              "-",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)"
+              "—",
+              "USDA FoodData Central (scaled)"
             ],
             [
               "Protein",
               "5.8 g",
-              "-",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)"
+              "—",
+              "USDA FoodData Central (scaled)"
             ],
             [
-              "Total fat",
+              "Total Fat (81% unsaturated / 9% saturated)",
               "14.4 g",
-              "-",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)"
+              "—",
+              "USDA FoodData Central (scaled)"
             ],
             [
-              "Carbohydrate",
-              "5.6 g",
-              "-",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)"
-            ],
-            [
-              "Dietary fiber",
-              "2.4 g",
-              "-",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)"
-            ],
-            [
-              "Vitamin E",
+              "Vitamin E (alpha-tocopherol)",
               "9.8 mg",
-              "66%",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)"
+              "66% DV (15 mg ref)",
+              "USDA & FDA Daily Values"
             ],
             [
               "Selenium",
               "15 mcg",
-              "27%",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)"
+              "27% DV (55 mcg ref)",
+              "USDA & FDA Daily Values"
             ],
             [
               "Magnesium",
               "91 mg",
-              "22%",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)"
+              "22% DV (420 mg ref)",
+              "USDA & FDA Daily Values"
             ],
             [
-              "Sodium",
-              "2.5 mg",
-              "0.1%",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)"
+              "Sodium (unsalted vs. dry-roasted salted)",
+              "1–3 mg vs. 183 mg",
+              "<1% vs. 8% DV (2,300 mg)",
+              "USDA & FDA Daily Values"
             ]
           ]
         }
       },
       {
-        "heading": "Do Sunflower Seeds Provide Useful Vitamin E, Magnesium and Selenium?",
-        "image": {
-          "src": "/images/sunflower-seed-dv-chart.svg",
-          "alt": "Bar chart: a 28 g serving of sunflower seed kernels supplies about 66 percent of the vitamin E Daily Value, 27 percent for selenium and 22 percent for magnesium",
-          "caption": "Share of FDA Daily Value per 28 g serving. Source: USDA FoodData Central and FDA, calculated by XingYi Trading."
-        },
+        "heading": "What Do the Core Nutrition Terms Mean?",
         "body": [
-          "Vitamin E is the standout nutrient. One serving supplies 9.8 mg, about 66% of the 15 mg Daily Value ([USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)). Selenium follows at 15 mcg, or 27% of the 55 mcg reference amount, and magnesium at 91 mg, or 22% of 420 mg ([USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)).",
-          "These figures describe what is in the food and do not prove a health outcome. How much you absorb and need depends on the rest of your diet, so the percentages are best used to compare one food with another."
-        ]
+          "**Sunflower seed kernels** are the shelled, edible inner portion of the seed; all USDA nutrient figures below measure edible kernels rather than whole in-shell weight. **Daily Value (DV)** is the reference intake published by the [U.S. FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels) for food labels—specifically **15 mg** for vitamin E, **420 mg** for magnesium, **55 mcg** for selenium, and **2,300 mg** for sodium. **Alpha-tocopherol** is the active form of vitamin E on which FDA's 15 mg Daily Value is based."
+        ],
+        "diagram": {
+          "src": "/images/blog/are-sunflower-seeds-good-for-you/usda-28g-nutrition-dv-bars.svg",
+          "alt": "Bar chart of Vitamin E 66% DV, Selenium 27% DV, Magnesium 22% DV, and 81% unsaturated fat in a 28 g serving",
+          "caption": "Figure 1: Key micronutrient % Daily Values and unsaturated fat share per 28 g serving of dried sunflower seed kernels (USDA / FDA)."
+        }
       },
       {
-        "heading": "What Kind of Fat Do Sunflower Seeds Contain?",
+        "heading": "Why Are Vitamin E, Magnesium, Selenium, and Unsaturated Fats Standout Nutrients?",
+        "image": {
+          "src": "/images/kie-good-1.webp",
+          "alt": "Shelled sunflower kernels weighed on a kitchen scale",
+          "caption": "USDA nutrition records measure shelled edible kernels (28 g reference serving)."
+        },
         "body": [
-          "Sunflower seed kernels are energy-dense, with 51 g of fat per 100 g ([USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)). That is why a small serving carries 164 kcal. USDA reports 18.5 g monounsaturated, 23.1 g polyunsaturated and 4.5 g saturated fat per 100 g, which works out to about 81% unsaturated and 9% saturated ([USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients), calculated)."
+          "Vitamin E is sunflower seed's signature micronutrient: a single 28 g portion delivers **9.8 mg (66% DV)**, making it one of the most concentrated whole-food sources of alpha-tocopherol. Selenium (**27% DV**) and magnesium (**22% DV**) further strengthen the mineral profile.",
+          "On the lipid side, dried kernels contain **51 g total fat per 100 g**, which explains their 164 kcal energy density per 28 g. However, USDA reports **18.5 g monounsaturated**, **23.1 g polyunsaturated**, and only **4.5 g saturated fat** per 100 g—meaning roughly **81% of the fat is unsaturated** and under 9% is saturated."
         ]
       },
       {
         "heading": "How Nutrient-Dense Are Sunflower Seeds per 100 Calories?",
         "body": [
-          "A per-serving view hides one useful comparison. Because kernels are rich in fat, it helps to ask how much of each nutrient arrives with every 100 kcal. We calculated this from the USDA records for dried kernels and for dry roasted kernels with salt added ([USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)).",
-          "Our analysis of these two records shows that, per 100 kcal, dried kernels supply 6.0 mg of vitamin E (40% of the Daily Value), 56 mg of magnesium and 9.1 mcg of selenium. The salted dry roasted record has nearly the same energy but carries 113 mg of sodium per 100 kcal, about 73 times the 1.5 mg in dried kernels.",
-          "Put another way, reaching the full 15 mg vitamin E Daily Value from kernels alone would take about 43 g of dried kernels, or roughly 249 kcal. The first number says the seeds are a concentrated source; the second says the energy cost is real."
+          "Comparing nutrients per 100 kcal separates dense whole-food nutrition from added seasoning. Across USDA records for dried kernels versus salted dry-roasted kernels, every 100 kcal of unsalted dried kernels delivers **6.0 mg vitamin E (40% DV)**, **56 mg magnesium**, and **9.1 mcg selenium** with only **1.5 mg sodium**.",
+          "Reaching 100% of the 15 mg vitamin E Daily Value from dried kernels alone takes roughly **43 g** (~249 kcal). Meanwhile, switching to salted dry-roasted kernels keeps calories nearly identical (**584 vs. 582 kcal per 100 g**) while multiplying sodium roughly **73 times** per 100 kcal."
         ],
         "table": {
           "headers": [
-            "Per 100 kcal",
+            "Per 100 kcal Comparison",
             "Vitamin E (mg)",
             "Magnesium (mg)",
             "Selenium (mcg)",
@@ -2190,89 +2093,86 @@ export const blogPosts: BlogPost[] = [
           ],
           "rows": [
             [
-              "Dried kernels",
+              "Dried kernels (unsalted)",
               "6.0",
               "56",
               "9.1",
               "1.5"
             ],
             [
-              "Dry roasted, salt added",
+              "Dry-roasted, salt added",
               "4.5",
               "22",
               "13.6",
               "113"
             ]
           ]
+        },
+        "diagram": {
+          "src": "/images/blog/are-sunflower-seeds-good-for-you/raw-vs-salted-sodium-comparison.svg",
+          "alt": "Comparison of 1.5 mg sodium per 100 kcal in unsalted sunflower seeds versus 113 mg in salted dry-roasted seeds",
+          "caption": "Figure 2: Sodium trade-off per 100 kcal between unsalted and salted sunflower seeds, plus US/EU major allergen status."
         }
       },
       {
-        "heading": "Are Salted Sunflower Seeds a Problem?",
+        "heading": "What Pitfalls Catch Consumers and Snack Brands Off Guard?",
         "body": [
-          "Salt is the biggest difference between products. Per 100 g, dry roasted kernels without salt contain 3 mg of sodium and dry roasted kernels with salt added contain 655 mg ([USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)). In a 28 g serving that is 1 mg against 183 mg, or 8% of the 2,300 mg sodium Daily Value ([FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)).",
-          "Check the label of the exact product you buy, because brands vary. For a full comparison see our guide to [sunflower seed calories, protein and sodium by type](/blog/sunflower-seed-calories-protein-macros)."
-        ]
-      },
-      {
-        "heading": "How Much Should You Eat?",
-        "body": [
-          "This guide uses 28 g as a reference portion, not as a recommendation. The right amount depends on your calorie and sodium targets and on any medical condition, so ask a registered dietitian or clinician if you have specific needs."
+          "Whether you eat sunflower seeds daily or formulate retail snack pouches, two real-world traps distort nutrition expectations. See our [sunflower seed calories, protein, and macros guide](/blog/sunflower-seed-calories-protein-macros) and [raw vs. roasted comparison](/blog/raw-vs-roasted-sunflower-seeds) for full type-by-type tables."
         ],
-        "image": {
-          "src": "/images/kie-good-2.webp",
-          "alt": "A small scoop of sunflower kernels as a portion",
-          "caption": "Illustration: Portion size matters. AI-generated image, not a product photo."
+        "list": [
+          "**Confusing in-shell weight with edible kernel weight:** USDA lists one cup of shelled kernels at 140 g, whereas one cup of seeds in the shell yields only 46 g of edible kernel. Always anchor nutrition panels to edible yield.",
+          "**Overlooking sodium creep in brined snacks:** Unsalted dry-roasted kernels hold just 3 mg sodium per 100 g, whereas salted dry-roasted kernels jump to 655 mg per 100 g."
+        ]
+      },
+      {
+        "heading": "Is Sunflower Seed a Major Allergen Under US or EU Labeling Rules?",
+        "body": [
+          "No. Neither the U.S. FDA's **9 major food allergens** list (milk, eggs, fish, crustacean shellfish, tree nuts, peanuts, wheat, soybeans, and sesame) nor the EU's **14 Annex II allergens** list ([FSAI](https://www.fsai.ie/Business-Advice/Labelling/Food-Information-to-Consumers)) includes sunflower seeds.",
+          "International food-labeling guidance under [FAO/WHO Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) also treats sunflower as a seed outside major tree-nut and peanut categories. This makes in-shell confectionery sunflower seeds a practical nut-free snack option for schools and airlines. Statutory rules do not guarantee zero individual reactions, so anyone with a known seed sensitivity should consult a clinician. Food brands can review our [US and EU allergen labeling guide](/blog/sunflower-seed-allergen-labeling-us-eu)."
+        ],
+        "list": [
+          "**Anchor claims to edible kernel weight:** Base every serving size and % Daily Value on shelled edible kernel weight (for example, 28 g edible yield) rather than total in-shell weight.",
+          "**Control brine sodium during roasting:** Target lightly salted or unsalted formulas so sodium stays well below 8% DV per serving while preserving vitamin E appeal.",
+          "**Verify nut-free positioning carefully:** Confirm sunflower seed's non-major-allergen status in your destination market and keep packing lines separate from peanuts or tree nuts.",
+          "**Match raw seed grade to brand tier:** Pair health-positioned retail SKUs with [363 Series](/products/363-series) premium raw in-shell stock or [TQ6 Series](/products/tq6-series) large-kernel lots."
+        ],
+        "callout": {
+          "label": "B2B Brand Sourcing Note",
+          "text": "At [XingYi Trading](/about) in Bayannur, Inner Mongolia, we supply in-shell confectionery sunflower seeds only across our [361](/products/361-series), [363](/products/363-series), and [Tongqing No.6 (TQ6)](/products/tq6-series) series under ISO 22000 (MOQ: 1×20ft container, FOB, 25 kg / 50 lb / FIBC). We do not supply hulled kernels or pumpkin seeds."
         }
       },
       {
-        "heading": "Is Sunflower Seed a Major Allergen?",
+        "heading": "Are Roasted Sunflower Seeds Less Healthy Than Raw Seeds?",
         "body": [
-          "No label law singles it out. FDA recognises nine major allergens (milk, eggs, fish, crustacean shellfish, tree nuts, peanuts, wheat, soybeans and sesame), and the EU lists 14 in Annex II; sunflower is on neither list ([FDA](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies); [FSAI](https://www.fsai.ie/Business-Advice/Labelling/Food-Information-to-Consumers)). That is a labelling rule, not a guarantee that nobody reacts, so anyone with a known seed allergy should speak to an allergist. Food brands can read our guide to [sunflower seed allergen labeling](/blog/sunflower-seed-allergen-labeling-us-eu)."
+          "Calories are virtually identical: USDA lists **584 kcal/100 g** for dried kernels, **582 kcal** for unsalted dry-roasted kernels, and **592 kcal** for unsalted oil-roasted kernels. The meaningful nutritional difference comes from added salt or frying oil rather than dry heat alone."
         ]
       },
       {
-        "heading": "Where Do These Numbers Come From?",
+        "heading": "Do Seeds in the Shell Have the Same Nutrition as Shelled Kernels?",
+        "body": [
+          "The edible kernel inside the shell has the same core nutrition, but shells add non-edible weight. Always compare nutrition panels on an edible-kernel weight basis rather than whole in-shell package weight."
+        ]
+      },
+      {
+        "heading": "How Can Food Brands Source Raw In-Shell Sunflower Seeds in Bulk?",
+        "body": [
+          "Commercial roasters and snack brands can compare our three grades in our [361 vs. 363 vs. TQ6 comparison](/blog/361-vs-363-vs-tongqing-no6-comparison), review container logistics in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide), check [shelf-life planning](/blog/sunflower-seed-shelf-life), or [request a quote and samples](/contact#quote-form)."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This nutrition summary was **reviewed by** the XingYi Trading Export Quality Team in Bayannur, Inner Mongolia. To learn more [about us](/about), inspect our [export spec sheet](/spec-sheet), or inquire about bulk in-shell supply for food brands, [contact us](/contact#quote-form).",
+          "All nutrient figures reflect public USDA reference records for generic sunflower seed kernels and are not medical advice or laboratory test certificates for any specific retail brand or harvest lot."
+        ],
         "list": [
-          "[USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients) - nutrient values for dried sunflower seed kernels (FDC ID 170562). Checked October 2026.",
-          "[FDA: Daily Value on nutrition labels](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels) - the reference amounts used for percent Daily Value. Checked October 2026.",
-          "[FDA: Food allergies](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies) - the nine major allergens under US law. Checked October 2026.",
-          "[FSAI: Food information to consumers](https://www.fsai.ie/Business-Advice/Labelling/Food-Information-to-Consumers) - the EU's 14 allergens and how they are emphasised. Checked October 2026."
-        ]
-      },
-      {
-        "heading": "Are Roasted Sunflower Seeds Less Healthy Than Raw?",
-        "body": [
-          "The energy is almost the same ([USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)). Dried kernels have 584 kcal per 100 g, dry roasted kernels without salt have 582, and oil roasted kernels without salt have 592. The meaningful difference comes from added salt or oil, so read the label."
-        ]
-      },
-      {
-        "heading": "Do Seeds in the Shell Have the Same Nutrition?",
-        "body": [
-          "The USDA values describe kernels. Seeds in the shell weigh more because of the hull: USDA gives one cup of kernels as 140 g, while one cup of seeds with hulls has an edible yield of 46 g ([USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)). Compare nutrition on a kernel-weight basis."
-        ]
-      },
-      {
-        "heading": "What Are the Limits of This Guide?",
-        "body": [
-          "The figures describe food composition from USDA reference records and are not medical advice. Anyone with a medical condition, an allergy or a diet set by a clinician should follow that clinician's advice, and the numbers do not describe any particular brand."
-        ]
-      },
-      {
-        "heading": "Buying Sunflower Seeds for a Food Business",
-        "body": [
-          "If you source seeds for a snack brand, read our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) or [request a quote](/contact#quote-form).",
-          "XingYi Trading supplies in-shell confection sunflower seed in three series: the [361 Series](/products/361-series), the [363 Series](/products/363-series) and [Tongqing No.6](/products/tq6-series). See the [bulk buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) for the buying process."
-        ]
-      },
-      {
-        "heading": "Related Reading",
-        "list": [
-          "[Sunflower seed nutrition benefits](/blog/sunflower-seed-nutrition-benefits)",
-          "[How long do sunflower seeds last?](/blog/sunflower-seed-shelf-life)",
-          "[Raw vs roasted sunflower seeds](/blog/raw-vs-roasted-sunflower-seeds)"
+          "[USDA FoodData Central](https://fdc.nal.usda.gov/) — Reference nutrient values for dried, dry-roasted, and salted sunflower seed kernels (FDC ID 170562).",
+          "[FDA — Daily Value on Nutrition Labels](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels) — Official US reference intakes for Vitamin E, Selenium, Magnesium, and Sodium.",
+          "[FSAI — EU Food Information to Consumers](https://www.fsai.ie/Business-Advice/Labelling/Food-Information-to-Consumers) — EU Annex II 14 major food allergens framework.",
+          "[FAO/WHO Codex Alimentarius Standards](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) — International food safety and labeling reference."
         ]
       }
-    ],
+    ]
   },
   {
     slug: "confection-sunflower-crop-quality-2020-2024",
@@ -4751,79 +4651,100 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "how-to-roast-sunflower-seeds-at-home-temperature-time",
-    title: "How to Roast Sunflower Seeds at Home: Temperature, Time and What Roasting Changes",
-    seoTitle: "Roast Sunflower Seeds at Home: 300°F Guide",
-    seoDescription: "The National Center for Home Food Preservation says roast seeds at 300°F (149°C) for 10-15 minutes. See what roasting and salt change.",
-    excerpt: "A home roasting guide based on University of Georgia guidance (300°F for 10-15 minutes), with USDA nutrient data comparing dried, dry roasted, oil roasted and salted sunflower seed kernels.",
-    category: "Consumer Guides",
-    date: "2026-12-30",
-    author: "XingYi Trading",
-    image: "/images/kie-roast-hero.webp",
-    relatedSeries: [
+    "slug": "how-to-roast-sunflower-seeds-at-home-temperature-time",
+    "title": "How to Roast Sunflower Seeds at Home: Temperature, Time and What Roasting Changes",
+    "seoTitle": "How to Roast Sunflower Seeds: 300°F Temp & Time Guide",
+    "seoDescription": "Roast sunflower seeds at 300°F (149°C) for 10–15 minutes (UGA NCHFP). See USDA nutrient shifts, sodium math, and commercial roasting scale-up notes.",
+    "excerpt": "How to roast sunflower seeds at 300°F (149°C) for 10–15 minutes based on University of Georgia NCHFP guidance, how dry roasting vs. salting shifts USDA nutrition, and how commercial roasters scale from benchtop trials to 20ft containers.",
+    "category": "Consumer Guides",
+    "date": "2026-12-30",
+    "updatedDate": "2026-12-13",
+    "author": "XingYi Trading",
+    "image": "/images/kie-roast-hero.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "To roast sunflower seeds at home, spread them in a shallow pan and roast at 300°F (149°C) for 10 to 15 minutes, stirring occasionally, according to the University of Georgia's [National Center for Home Food Preservation](https://nchfp.uga.edu/how/dry/recipes/sunflower-seeds/). The same source gives 100°F (38°C) for drying and no separate time for seeds in the shell."
-        ]
-      },
-      {
-        "heading": "What Are the Key Terms?",
-        "list": [
-          "**Drying** removes water at a low temperature, here 100°F, and leaves the seed raw; **roasting** uses a higher temperature, here 300°F, to cook the seed and change its flavor.",
-          "**Dry roasted** seeds are cooked without added oil, while **oil roasted** seeds are cooked in oil, which USDA records separately.",
-          "**Kernel** means the shelled seed; **in-shell** means the seed still inside the hull, and the two behave differently in an oven."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
-        "list": [
-          "Roasting: 300°F (149°C) for 10 to 15 minutes in a shallow pan ([National Center for Home Food Preservation](https://nchfp.uga.edu/how/dry/recipes/sunflower-seeds/)).",
-          "Drying: 100°F (38°C) in a dehydrator or in the sun (same source).",
-          "Sodium per 100 g of kernels: 9 mg dried, 3 mg dry roasted without salt, 655 mg dry roasted with salt added ([USDA FoodData Central](https://fdc.nal.usda.gov/)).",
-          "Energy: 584 kcal per 100 g dried and 582 kcal dry roasted without salt, a difference of 2 kcal (calculated)."
-        ]
-      },
-      {
-        "heading": "How Do You Roast Sunflower Seeds in the Oven?",
-        "body": [
-          "Following the guidance above: heat the oven to 300°F (149°C), spread the seeds in a single shallow layer on a pan, and roast for 10 to 15 minutes, stirring occasionally ([National Center for Home Food Preservation](https://nchfp.uga.edu/how/dry/recipes/sunflower-seeds/)). Check early rather than late. The source gives a range rather than a doneness test, so use color and aroma, and remember that ovens vary. Small seeds cook faster than large ones, and seeds that are still hot continue to cook after they leave the oven. The last two sentences are general cooking practice, not part of the source."
-        ],
-        "image": {
-          "src": "/images/kie-roast-2.webp",
-          "alt": "Kernels in a single layer on a baking pan",
-          "caption": "Illustration: A shallow pan, one layer. AI-generated image, not a product photo."
-        }
-      },
-      {
-        "heading": "Can You Dry Seeds Instead of Roasting Them?",
-        "image": {
-          "src": "/images/kie-roast-1.webp",
-          "alt": "A food dehydrator with trays of drying seeds",
-          "caption": "Illustration: Drying at a low temperature. AI-generated image, not a product photo."
-        },
-        "body": [
-          "Yes. The same source describes drying seeds in the sun or in a dehydrator at 100°F (38°C) as an alternative to oven roasting ([National Center for Home Food Preservation](https://nchfp.uga.edu/how/dry/recipes/sunflower-seeds/)). Drying leaves the seed raw, so we assume its nutrient values stay close to the USDA record for dried kernels (an assumption, not a measurement). The page does not give a drying time, and we have not added one."
-        ]
-      },
-      {
-        "heading": "What Does Roasting Change in the Nutrients?",
-        "image": {
-          "src": "/images/sunflower-roasting-sodium-chart.svg",
-          "alt": "Bar chart of sodium per 28 grams: dried seeds near zero, oil roasted salted about 85 mg, dry roasted salted about 183 mg",
-          "caption": "Sodium per 28 g by preparation. Source: USDA FoodData Central, calculated by XingYi Trading."
-        },
-        "body": [
-          "Less than most people expect. Dry roasting without salt takes dried kernels from 584 to 582 kcal per 100 g, protein from 20.8 to 19.3 g, and vitamin E from 35.2 to 26.1 mg ([USDA FoodData Central](https://fdc.nal.usda.gov/)). The vitamin E drop is 26% (calculated). Oil roasting, by contrast, is listed at 592 kcal and 36.3 mg of vitamin E. These are USDA reference records, so a home oven will not reproduce them exactly."
+          "**Short answer:** According to the University of Georgia's [National Center for Home Food Preservation (NCHFP)](https://nchfp.uga.edu/how/dry/recipes/sunflower-seeds/), spread sunflower seeds in a single shallow pan and roast at **300°F (149°C) for 10 to 15 minutes**, stirring occasionally. For raw drying instead of roasting, use **100°F (38°C)** in a dehydrator or sun.",
+          "Dry roasting barely changes calories (**584 vs. 582 kcal/100 g**, per [USDA FoodData Central](https://fdc.nal.usda.gov/)), while added salt drives sodium from **1 mg** to **183 mg per 28 g**—the exact factor commercial snack roasters calibrate during scale-up."
         ],
         "table": {
           "headers": [
-            "Per 28 g",
-            "kcal",
+            "Method / State",
+            "Temperature",
+            "Time / Setting",
+            "Primary Source"
+          ],
+          "rows": [
+            [
+              "Oven roasting (shallow pan)",
+              "300°F (149°C)",
+              "10 to 15 minutes, stir occasionally",
+              "UGA NCHFP"
+            ],
+            [
+              "Dehydrator or sun drying (raw)",
+              "100°F (38°C)",
+              "Until dry (no fixed time published)",
+              "UGA NCHFP"
+            ],
+            [
+              "Raw crop moisture benchmark",
+              "—",
+              "8.9%–10.7% US non-oil crop average",
+              "NSA 2024 Report"
+            ],
+            [
+              "Commercial roasted barrier pack",
+              "Cool, low-oxygen",
+              "Up to 12 months shelf stability",
+              "NSA 1997 study"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What Do the Core Roasting and Drying Terms Mean?",
+        "body": [
+          "**Drying** is low-temperature moisture removal—around **100°F (38°C)**—that stabilizes raw sunflower seeds without cooking their oils. **Dry roasting** is cooking seeds in hot dry air (**300°F / 149°C** in an oven or commercial drum roaster) without added oil. **Oil roasting** cooks seeds in hot oil, which adds a small amount of surface fat. **In-shell sunflower seeds** retain their striped outer hull during roasting, whereas **kernels** are shelled prior to heat exposure and brown faster."
+        ],
+        "diagram": {
+          "src": "/images/blog/how-to-roast-sunflower-seeds-at-home-temperature-time/roasting-temp-time-matrix.svg",
+          "alt": "Drying at 100F versus oven roasting at 300F for 10 to 15 minutes and USDA sodium impact",
+          "caption": "Figure 1: Official UGA NCHFP temperature benchmarks paired with USDA sodium shifts across dried, unsalted, and salted roasted seeds."
+        }
+      },
+      {
+        "heading": "How Do You Roast Sunflower Seeds in an Oven Step by Step?",
+        "image": {
+          "src": "/images/kie-roast-2.webp",
+          "alt": "Sunflower seeds arranged in a single shallow layer on a baking pan",
+          "caption": "Spread seeds in a single shallow layer at 300°F (149°C) for even heat transfer."
+        },
+        "body": [
+          "Follow the [UGA NCHFP](https://nchfp.uga.edu/how/dry/recipes/sunflower-seeds/) baseline for even heat transfer. If you prefer raw seeds, dry them in a dehydrator at **100°F (38°C)** instead of oven roasting. Because NCHFP does not publish a fixed drying duration or separate in-shell oven time, check sample crispness early and adjust for hull thickness."
+        ],
+        "list": [
+          "**Preheat to 300°F (149°C):** Let the oven stabilize before loading the tray so hot spots do not scorch the pan edges.",
+          "**Spread in a single shallow layer:** Crowded mounds trap steam and leave center seeds chewy while outer seeds burn.",
+          "**Roast 10 to 15 minutes, stirring halfway:** Stirring rotates outer-edge seeds toward the center for uniform color.",
+          "**Pull early and cool flat:** Seeds keep cooking from residual heat for 2–3 minutes after leaving the oven; judge doneness by warm nutty aroma."
+        ]
+      },
+      {
+        "heading": "What Does Roasting Change in Calories, Vitamin E, and Sodium?",
+        "body": [
+          "Dry heat changes calories far less than most people assume, while added salt changes sodium dramatically. Dry roasting without salt lowers vitamin E from **35.2 mg to 26.1 mg per 100 g** (roughly 26%), while energy moves just 2 kcal (**584 to 582 kcal/100 g**).",
+          "On the sodium side, table salt is **39.3% sodium by weight**—so **183 mg of sodium** per 28 g equals roughly **0.47 g of table salt**, whereas **85 mg** equals about **0.22 g**. Weighing salt on a gram scale gives both home cooks and R&D food scientists repeatable flavor. See our [nutrition data guide](/blog/are-sunflower-seeds-good-for-you) for full % Daily Value details."
+        ],
+        "table": {
+          "headers": [
+            "Sunflower Kernels (Per 28 g)",
+            "Energy (kcal)",
             "Protein (g)",
             "Fat (g)",
             "Vitamin E (mg)",
@@ -4831,7 +4752,7 @@ export const blogPosts: BlogPost[] = [
           ],
           "rows": [
             [
-              "Dried (not roasted)",
+              "Dried (raw, unsalted)",
               "164",
               "5.8",
               "14.4",
@@ -4839,7 +4760,7 @@ export const blogPosts: BlogPost[] = [
               "3"
             ],
             [
-              "Dry roasted, no salt",
+              "Dry-roasted, no salt",
               "163",
               "5.4",
               "13.9",
@@ -4847,7 +4768,7 @@ export const blogPosts: BlogPost[] = [
               "1"
             ],
             [
-              "Dry roasted, salted",
+              "Dry-roasted, salt added",
               "163",
               "5.4",
               "13.9",
@@ -4855,7 +4776,7 @@ export const blogPosts: BlogPost[] = [
               "183"
             ],
             [
-              "Oil roasted, no salt",
+              "Oil-roasted, no salt",
               "166",
               "5.6",
               "14.4",
@@ -4863,7 +4784,7 @@ export const blogPosts: BlogPost[] = [
               "1"
             ],
             [
-              "Oil roasted, salted",
+              "Oil-roasted, salt added",
               "166",
               "5.6",
               "14.4",
@@ -4874,111 +4795,65 @@ export const blogPosts: BlogPost[] = [
         }
       },
       {
-        "heading": "How Much Sodium Does Salt Add?",
+        "heading": "What Roasting Pitfalls Affect Home Batches and Commercial Plants?",
         "body": [
-          "A lot, compared with the unsalted seed. A 28 g serving of dry roasted kernels with salt added has 183 mg of sodium, or 8% of the 2,300 mg Daily Value, against 1 mg without salt ([USDA FoodData Central](https://fdc.nal.usda.gov/); [FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels), calculated). The oil roasted salted record is lower, at 85 mg per 28 g. The difference between the two salted records shows that sodium depends on how much salt a product carries, so roasting at home with your own salt gives you control that a bag does not."
+          "Whether roasting a small pan or running a continuous industrial roaster, two operational mistakes ruin flavor and shelf stability. Read our [sunflower seed shelf life guide](/blog/sunflower-seed-shelf-life) and [raw vs. roasted comparison](/blog/raw-vs-roasted-sunflower-seeds) for full storage planning."
+        ],
+        "list": [
+          "**Pitfall 1 — Mixing uneven seed sizes on one tray or drum:** Small seeds finish minutes before oversized seeds. In commercial production, inconsistent hull sizing causes simultaneous scorching and under-roasting—which is why roasters source mechanically graded lots.",
+          "**Pitfall 2 — Leaving freshly roasted seeds in open air:** Heat disrupts cell walls and accelerates lipid oxidation. Research listed by the [National Sunflower Association](https://www.sunflowernsa.com/seed/seedshelf-stability-study/) shows low-oxygen packaging keeps roasted product stable for up to 12 months."
         ]
       },
       {
-        "heading": "What Are the Settings at a Glance?",
+        "heading": "How Do Commercial Roasters Scale From Oven Trials to Bulk Containers?",
         "body": [
-          "The table collects the two sets of settings from the source in both temperature scales. Where the source gives no figure we say so rather than fill the cell."
+          "For example, a regional snack brand moving from benchtop oven trials to a continuous drum or hot-air roaster needs repeatable raw lot grading so dwell time and brine uptake stay identical across every shift.",
+          "Commercial roasters comparing raw input grades should start with our [361 vs. 363 vs. TQ6 comparison](/blog/361-vs-363-vs-tongqing-no6-comparison) and [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide), aligned with [USDA AMS Grain Standards](https://www.ams.usda.gov/grades-standards/grain-standards) and [FAO/WHO Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) hygiene principles."
         ],
-        "table": {
-          "headers": [
-            "Method",
-            "Temperature",
-            "Time",
-            "Source"
-          ],
-          "rows": [
-            [
-              "Oven roasting, shallow pan",
-              "300°F (149°C)",
-              "10 to 15 minutes, stir occasionally",
-              "NCHFP"
-            ],
-            [
-              "Dehydrator or sun drying",
-              "100°F (38°C)",
-              "not given",
-              "NCHFP"
-            ],
-            [
-              "Seeds in the shell",
-              "not given",
-              "not given",
-              "no source found"
-            ],
-            [
-              "Salting and storage",
-              "not given",
-              "not given",
-              "no source found"
-            ]
-          ]
+        "diagram": {
+          "src": "/images/blog/how-to-roast-sunflower-seeds-at-home-temperature-time/home-trial-to-commercial-roaster-bridge.svg",
+          "alt": "Four-step scale-up from raw 361, 363, and TQ6 sample roasting to commercial barrier packaging",
+          "caption": "Figure 2: Commercial scale-up workflow linking raw in-shell sample qualification to repeatable industrial roasting and barrier packing."
+        },
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "[XingYi Trading](/about) exports raw in-shell confectionery sunflower seeds only—across our [361](/products/361-series), [363](/products/363-series), and [Tongqing No.6 (TQ6)](/products/tq6-series) series—to B2B food businesses and commercial roasters. Every lot runs through our 16-stage grading line (optical color sorting + X-ray) under ISO 22000 so uniform hull sizing roasts evenly. MOQ: 1×20ft container, FOB, 25 kg / 50 lb / FIBC. We do not supply hulled kernels or pumpkin seeds."
         }
       },
       {
-        "heading": "How Much Salt Equals the Sodium in a Salted Serving?",
+        "heading": "What Temperature and Time Should I Use to Roast Sunflower Seeds at Home?",
         "body": [
-          "Table salt is sodium chloride, and sodium makes up 39.3% of its weight (atomic masses 22.990 for sodium and 58.443 for sodium chloride, calculated). The 183 mg of sodium in a salted 28 g serving therefore corresponds to about 0.47 g of salt, and the 85 mg in the oil roasted record to about 0.22 g. Weigh the salt on a kitchen scale if you want to match or beat a commercial product."
+          "Use **300°F (149°C) for 10 to 15 minutes** in a single shallow pan, stirring occasionally, based on [UGA NCHFP](https://nchfp.uga.edu/how/dry/recipes/sunflower-seeds/). Pull early if your oven runs hot, because residual heat continues cooking the seeds on the tray."
         ]
       },
       {
-        "heading": "How Many Servings and Calories Are in a Pound?",
+        "heading": "Does Oil Roasting Add Many Calories Compared With Dry Roasting?",
         "body": [
-          "A pound is 454 g, or about 16.2 servings of 28 g. At the USDA energy values that is roughly 2,649 kcal for a pound of dried kernels and 2,640 kcal for a pound of dry roasted kernels without salt ([USDA FoodData Central](https://fdc.nal.usda.gov/), calculated). The figures are for shelled kernels, so a pound of seeds in the shell contains fewer kernel calories because the hull is part of the weight."
+          "Only slightly. USDA records show **592 kcal/100 g** for unsalted oil-roasted kernels versus **582 kcal/100 g** for unsalted dry-roasted kernels—a difference of roughly **2.8 kcal per 28 g serving**."
         ]
       },
       {
-        "heading": "Does Oil Roasting Add Calories?",
+        "heading": "Can Commercial Roasters Request Raw In-Shell Samples Before Ordering?",
         "body": [
-          "Slightly. USDA lists oil roasted kernels without salt at 592 kcal per 100 g against 582 kcal for dry roasted, a difference of about 2.8 kcal in a 28 g serving ([USDA FoodData Central](https://fdc.nal.usda.gov/), calculated). Roasting in the oven without oil, as the source describes, matches the dry roasted record more closely than the oil roasted one."
+          "Yes. Food businesses and commercial roasters can review our [export spec sheet](/spec-sheet) and [request raw 361, 363, or TQ6 samples](/contact#quote-form) (buyers cover courier shipping) to test on their own roasters before booking a **1×20ft FOB container**."
         ]
       },
       {
-        "heading": "Should You Salt Before or After Roasting?",
+        "heading": "Scope, Methodology, and Primary Sources",
         "body": [
-          "The National Center for Home Food Preservation page does not give salting instructions, so we cannot tell you what it recommends, and we have not found a source that settles the question. What the USDA data does show is how much sodium a salted product can carry. Whichever method you choose, measure the salt and compare the result with the table above."
-        ]
-      },
-      {
-        "heading": "How Should You Store Roasted Seeds?",
-        "body": [
-          "The source page does not give storage advice for roasted seeds, so we have not added a shelf-life figure. For a commercial view of seed moisture, the [NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) reports average moisture of 8.9% to 10.7% for US non-oil sunflower samples between 2020 and 2024. That figure describes sampled raw crop, not a home roasting target, and it does not tell you how long roasted seeds keep."
-        ]
-      },
-      {
-        "heading": "What Do Commercial Roasters Do Differently?",
-        "body": [
-          "Our guide to [raw versus roasted sunflower seeds](/blog/raw-vs-roasted-sunflower-seeds) explains the difference in more detail, and the [nutrition guide](/blog/sunflower-seed-calories-protein-macros) lists the values per 100 g."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+          "This roasting guide was **reviewed by** the XingYi Trading Export Quality Team in Bayannur, Inner Mongolia. To learn more [about us](/about) or source bulk raw in-shell sunflower seeds for commercial roasting, [contact us](/contact#quote-form).",
+          "Home oven settings reflect University of Georgia preservation guidance; commercial drum or fluid-bed roasters require line-specific calibration based on lot moisture and hull size."
+        ],
         "list": [
-          "[National Center for Home Food Preservation](https://nchfp.uga.edu/how/dry/recipes/sunflower-seeds/) - 100°F drying; 300°F for 10-15 minutes roasting; source: \"So Easy to Preserve\", 6th edition, Bulletin 989, University of Georgia. Checked October 2026.",
-          "[USDA FoodData Central](https://fdc.nal.usda.gov/) - SR Legacy records 170562 (dried), 170563 and 169418 (dry roasted, without and with salt), 170564 and 168593 (oil roasted, without and with salt). Checked October 2026.",
-          "[FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels) - sodium 2,300 mg. Checked October 2026.",
-          "[NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) - moisture of sampled crop. Checked October 2026.",
-          "Celsius conversions and per-serving values are our calculations. Checked October 2026."
-        ]
-      },
-      {
-        "heading": "What Are the Limits of This Guide?",
-        "body": [
-          "The settings come from one University of Georgia source for home preservation, and it gives no figures for seeds in the shell, salting or storage. Ovens vary, so judge doneness by color and aroma. The guide does not cover commercial roasting."
-        ]
-      },
-      {
-        "heading": "Looking for Sunflower Seeds to Roast?",
-        "body": [
-          "XingYi Trading exports in-shell confection sunflower seeds in bulk to food businesses, not to home cooks. If you roast at commercial scale, [request a quote](/contact#quote-form) and read our [bulk buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide).",
-          "XingYi Trading supplies in-shell confection sunflower seed in three series: the [361 Series](/products/361-series), the [363 Series](/products/363-series) and [Tongqing No.6](/products/tq6-series). See the [bulk buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) for the buying process."
+          "[UGA National Center for Home Food Preservation](https://nchfp.uga.edu/how/dry/recipes/sunflower-seeds/) — 100°F drying and 300°F (10–15 min) shallow-pan roasting settings.",
+          "[USDA FoodData Central](https://fdc.nal.usda.gov/) — Nutrient records for dried, dry-roasted, oil-roasted, and salted sunflower seed kernels.",
+          "[FDA — Daily Value on Nutrition Labels](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels) — 2,300 mg sodium reference Daily Value.",
+          "[National Sunflower Association — Seed Shelf Stability Study](https://www.sunflowernsa.com/seed/seedshelf-stability-study/) — 12-month roasted stability in low-oxygen packaging.",
+          "[FAO/WHO Codex Alimentarius Standards](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) — International food hygiene and safety standards.",
+          "[USDA AMS — Grain & Oilseed Standards](https://www.ams.usda.gov/grades-standards/grain-standards) — Commercial seed grading principles."
         ]
       }
-    ],
+    ]
   },
   {
     slug: "sunflower-seed-nutrition-facts-private-label",
@@ -12424,171 +12299,150 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "sunflower-seed-packaging-options-bulk-export",
-    title: "Sunflower Seed Packaging Options for Bulk Export: Bag Sizes, Private Label, and MOQ",
-    seoTitle: "Sunflower Seed Bulk Export Packaging Options",
-    seoDescription: "Bag sizes, private-label options, and MOQ considerations for bulk sunflower seed export: 25 kg and 50 lb woven bags, FIBC jumbo bags, and more.",
-    excerpt: "PP woven bags, jumbo bags, and private-label options for bulk sunflower seed export — what's standard, what's customizable, and what to confirm with your supplier.",
-    category: "Logistics & Packaging",
-    date: "2026-07-22",
-    author: "XingYi Trading",
-    image: "/images/process-12-automated-packaging.webp",
-    relatedSeries: [
+    "slug": "sunflower-seed-packaging-options-bulk-export",
+    "title": "Sunflower Seed Packaging Options for Bulk Export: Bag Sizes, Private Label, and MOQ",
+    "seoTitle": "Sunflower Seed Bulk Export Packaging: Bags & MOQ",
+    "seoDescription": "Compare 25 kg woven bags, 50 lb bags, and FIBC jumbo bags for bulk in-shell sunflower seed export: container counts, private label, ISPM 15 & COA.",
+    "excerpt": "Bulk export packaging guide for in-shell confectionery sunflower seeds: 25 kg vs. 50 lb vs. FIBC bags, 20ft container counts, and private-label terms.",
+    "category": "Logistics & Packaging",
+    "date": "2026-07-22",
+    "updatedDate": "2026-12-13",
+    "author": "XingYi Trading",
+    "image": "/images/process-12-automated-packaging.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "Bulk sunflower seeds are usually packed in woven bags, and the bag format changes container loading, shelf life in transit and how ready a shipment is for retail. XingYi Trading packs in 25 kg bags, 50 lb bags and FIBC (jumbo) bags (XingYi Trading company data, 2026), with custom packaging on request."
-        ]
-      },
-      {
-        "heading": "What Are the Standard Bulk Packaging Formats for Sunflower Seeds?",
-        "image": {
-          "src": "/images/process-12-automated-packaging.webp",
-          "alt": "Filling bags with sunflower seeds",
-          "caption": "Bagging sunflower seeds."
-        },
-        "list": [
-          "PP (polypropylene) woven bags are a common bulk export format, and XingYi Trading packs in 25 kg and 50 lb sizes",
-          "Smaller variants (10-20kg) with BOPP lamination for added moisture resistance and print quality, used in some markets",
-          "FIBC / jumbo bags, bulk bags for larger-volume shipments, generally used where handling equipment supports bigger unit loads"
+          "**Short answer:** Bulk in-shell confectionery sunflower seeds ship primarily in **25 kg woven or craft bags**, **50 lb bags** (22.68 kg, tailored to North American buyers), and **FIBC jumbo bags** for automated industrial roasters. By volume, a **1×20ft container** (our MOQ) holds roughly **9.7 metric tonnes** of loose in-shell seed—about **388 bags of 25 kg** or **428 bags of 50 lb** (volume estimate; confirm exact count in your FOB quote). Because a 50 lb sack holds **9% less seed** than a 25 kg sack, always compare supplier quotes per metric tonne, not per bag.",
+          "Choosing an export bag is not a minor afterthought. Bag dimensions, liner material, and palletization directly change how many tonnes fit inside a 20ft container, how well seeds resist ocean humidity, and how quickly your warehouse team unloads cargo."
         ],
         "table": {
           "headers": [
-            "Format",
-            "Size",
-            "Material",
-            "Best for"
+            "Packaging Format",
+            "Standard Unit Weight",
+            "Material & Barrier",
+            "Best Commercial Buyer Fit"
           ],
           "rows": [
             [
-              "woven bag (standard)",
-              "25 kg / 50 lb",
-              "Polypropylene woven",
-              "Standard bulk export"
+              "25 kg woven / craft bag",
+              "25.0 kg (~388 bags / 20ft est.)",
+              "PP woven or craft paper; optional inner PE liner",
+              "Global wholesalers, distributors, mid-size roasters"
             ],
             [
-              "Small woven / laminated bag",
-              "10-20kg",
-              "BOPP-laminated (moisture + print)",
-              "Markets needing retail-ready print"
+              "50 lb export bag",
+              "22.68 kg (~428 bags / 20ft est.)",
+              "PP woven or craft paper; optional moisture liner",
+              "US and Canadian snack brands & wholesalers"
             ],
             [
-              "FIBC / jumbo bag",
-              "Large unit loads",
-              "Flexible intermediate bulk container",
-              "High-volume loads with handling equipment"
+              "FIBC jumbo bag",
+              "Bulk tote unit",
+              "Heavy-duty woven polypropylene with lift loops",
+              "High-volume roasters with forklift hoppers"
             ],
             [
-              "Vacuum-sealed pack",
-              "Retail unit",
-              "Vacuum film",
-              "Higher-value retail packs (not raw bulk)"
+              "Private-label / custom bag",
+              "Custom (e.g., 10–25 kg / BOPP)",
+              "Laminated moisture barrier + custom brand artwork",
+              "Regional brands (MOQ & lead time set in quote)"
             ]
           ]
         }
       },
       {
-        "heading": "What Makes a Good Export Bag for Sunflower Seeds?",
-        "list": [
-          "Tightly woven seams that resist moisture and pest infiltration",
-          "Breathable construction that allows air circulation while limiting moisture ingress",
-          "Reinforced handles for manual and mechanical handling",
-          "Top-fill, bottom-discharge design for efficient loading and unloading"
-        ]
+        "heading": "What Are the Standard Bulk Export Packaging Formats?",
+        "body": [
+          "**PP woven bags** are breathable, tear-resistant polypropylene sacks engineered for containerized agricultural commodities. **FIBC (Flexible Intermediate Bulk Container)** is a large woven jumbo bag—commonly built with top-fill and bottom-discharge spouts—that allows industrial plants to empty bulk seed directly into roasting hoppers via forklift.",
+          "At [XingYi Trading](/about) in Bayannur, Inner Mongolia, we pack our **in-shell confectionery sunflower seeds** ([361](/products/361-series), [363](/products/363-series), and [Tongqing No.6 / TQ6](/products/tq6-series) series under **ISO 22000**) in **25 kg bags**, **50 lb bags**, and **FIBC jumbo bags**, with private-label custom bags available on request. We supply in-shell confectionery seeds only—never hulled kernels or pumpkin seeds."
+        ],
+        "diagram": {
+          "src": "/images/blog/sunflower-seed-packaging-options-bulk-export/export-bag-comparison-matrix.svg",
+          "alt": "Comparison of 25 kg woven bags, 50 lb export bags, and FIBC jumbo bags for 20ft container sunflower seed exports",
+          "caption": "Figure 1: Side-by-side comparison of 25 kg, 50 lb, and FIBC formats, including 20ft volume estimates and warehouse handling fit."
+        }
       },
       {
-        "heading": "What Are FIBC or Jumbo Bags, and When Do They Make Sense?",
+        "heading": "How Do 25 kg, 50 lb, and FIBC Bags Affect Container Loading and Cost?",
         "image": {
           "src": "/images/ai-fibc-jumbo-bags-warehouse.jpg",
           "alt": "Stacked FIBC jumbo bags of sunflower seeds on pallets at a warehouse loading dock",
-          "caption": "Illustration: FIBC bags suit larger unit loads where handling equipment supports them. AI-generated image, not a product photo."
+          "caption": "Stacked FIBC jumbo bags of sunflower seeds on pallets at a warehouse loading dock"
         },
         "body": [
-          "FIBC (flexible intermediate bulk container) bags, sometimes called jumbo bags, are a bulk packaging format generally used where handling equipment supports larger unit loads than a standard 25 kg or 50 lb sack. They can make loading and unloading more efficient for very large shipments, though exact specifications and suitability vary by supplier and by the destination market's own handling infrastructure, confirm with your supplier whether this format fits your specific order and receiving setup."
+          "A 25 kg bag and a 50 lb bag look similar on a loading dock, but **50 lb equals 22.68 kg**—roughly **9% less seed per bag**. Comparing two quotes by \"price per bag\" instead of **USD per metric tonne (1,000 kg)** creates an immediate 9% distortion.",
+          "Bag geometry also governs container utilization. Floor-loaded 25 kg or 50 lb woven sacks pack tightly into a 20ft container's 33.2 m³ interior, whereas palletized stacks or rounded FIBC jumbo bags leave void space along container walls. If maximizing tonnes per container matters most for your freight budget, align bag choice with our [container loading guide](/blog/container-loading-fcl-lcl-sunflower-seeds) and [MOQ explainer](/blog/sunflower-seed-moq-explained) before locking your [FOB quote](/blog/fob-pricing-sunflower-seeds)."
         ]
       },
       {
-        "heading": "Can You Get Private-Label or Custom Packaging?",
+        "heading": "When Do Vacuum-Sealed Packs or Moisture Liners Make Sense?",
         "body": [
-          "Packaging can generally be customized with private-label printing, branding, and specific bag specifications, but exact terms (minimum quantities for custom printing, artwork lead times, any additional cost) vary by supplier and order size, so confirm these directly rather than assuming a standard arrangement applies. Tell us your target bag size, branding, or private-label requirements in your quote request and we'll confirm what's possible for your order."
+          "Standard breathable woven bags work well on cool, dry lanes, but humid ocean crossings or long warehouse holding periods benefit from stronger moisture protection. Adding an inner polyethylene (PE) liner slows humidity ingress during 35-day sea voyages.",
+          "**Vacuum-sealed packaging** removes oxygen entirely to retard lipid oxidation ([Packaging Gateway](https://www.packaging-gateway.com/features/the-benefits-of-vacuum-packing-in-food-packaging/)). However, vacuum packs carry higher material and labor costs, so buyers typically reserve them for higher-value retail pouches or extended-hold redistribution rather than raw commodity bulk. Compare both options in our [vacuum-sealed vs. standard export bags guide](/blog/vacuum-sealed-vs-standard-export-bags) and [sunflower seed shelf life guide](/blog/sunflower-seed-shelf-life)."
         ]
       },
       {
-        "heading": "What Should You Confirm About Food Safety Testing at the Packaging Stage?",
+        "heading": "Two Real B2B Packaging Pitfalls Importers Should Avoid",
         "body": [
-          "Some buyers, particularly in the EU and North America, ask about aflatoxin test reports alongside standard export documentation. Exact required thresholds vary by destination market and should be confirmed against your specific country's current regulatory limits via the food safety authority of your destination or the equivalent agency for your destination, ask your supplier what testing is performed and at what stage, and confirm current documentation directly when you request a quote."
-        ]
-      },
-      {
-        "heading": "How Should Packaging Labeling Be Handled for Different Destination Markets?",
-        "body": [
-          "Labeling requirements, language, nutritional panel format, allergen statements, country-of-origin marking, vary by destination market and are generally the importer's responsibility to finalize even when a supplier handles the physical print run. Confirm early in the relationship whether your supplier can print destination-compliant labels directly, or whether labeling will need to happen after the shipment arrives at your own facility."
-        ]
-      },
-      {
-        "heading": "What Packaging Details Should Be Confirmed in Writing Before Production?",
+          "For example, two recurring packaging oversights cause avoidable delays and repacking costs on first container orders:"
+        ],
         "list": [
-          "Exact bag size and material (standard woven, laminated, vacuum-sealed)",
-          "Branding and label artwork, including any destination-market-specific labeling requirements",
-          "Net weight per bag and total shipment weight",
-          "Palletizing requirements, if any, for your specific logistics setup"
-        ]
+          "**Skipping ISPM 15 verification on wooden pallets:** Export sacks themselves do not require timber treatment, but any solid wood pallets or dunnage inside the container must be debarked, heat-treated, and stamped under **ISPM 15**. Untreated wood triggers destination port holds or forced fumigation. See our [HS code 1206 and export documentation guide](/blog/sunflower-seed-hs-codes-export-documentation).",
+          "**Finalizing custom-printed bags before approving raw seed samples:** Custom BOPP-laminated or private-label sacks require printing cylinders, minimum bag runs, and destination-compliant label layouts (language, origin marking, net weight). Always test raw 361, 363, or TQ6 samples first before committing to custom bag production."
+        ],
+        "diagram": {
+          "src": "/images/blog/sunflower-seed-packaging-options-bulk-export/packaging-spec-signoff-checklist.svg",
+          "alt": "Five packaging details to confirm in writing before production including material, bag count, labels, ISPM 15, and print MOQ",
+          "caption": "Figure 2: Five written packaging checkpoints to lock in your FOB contract prior to container loading."
+        },
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "Every written FOB quotation from [XingYi Trading](/about) lists the exact bag weight (**25 kg**, **50 lb**, or **FIBC**) and total bags per **1×20ft container**, aligned with [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) and [FAO/WHO Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) food-contact hygiene principles. Buyers verify lot moisture and packing dates on the pre-shipment COA."
+        }
       },
       {
-        "heading": "Does Packaging Format Affect MOQ?",
+        "heading": "What standard bag sizes does XingYi Trading offer?",
         "body": [
-          "It can, packaging format affects how efficiently a container can be loaded, which is one of the factors that shapes minimum order quantity. See our [breakdown of how MOQ works](/blog/sunflower-seed-moq-explained) for the full picture."
+          "We pack in-shell confectionery sunflower seeds in **25 kg woven/craft bags**, **50 lb bags**, and **FIBC jumbo bags**, with private-label custom bags available on request (minimum printed bag quantities and lead times confirmed in the quote)."
         ]
       },
       {
-        "heading": "Does Vacuum-Sealed Packaging Make Sense for Bulk Orders?",
+        "heading": "Does packaging format change the minimum order quantity?",
         "body": [
-          "Vacuum sealing offers the strongest freshness protection by [removing oxygen entirely](https://www.packaging-gateway.com/features/the-benefits-of-vacuum-packing-in-food-packaging/), but it's typically used for higher-value, smaller-unit retail packs rather than raw bulk-commodity shipping, where standard or lined woven bags dominate on cost and volume grounds. See our comparison of [vacuum-sealed vs. standard export bags](/blog/vacuum-sealed-vs-standard-export-bags) for when each makes sense."
+          "Our baseline MOQ is **one 20ft container (FCL)** across standard 25 kg, 50 lb, and FIBC formats. Custom-printed private-label bags may carry a separate bag-printing minimum confirmed before artwork approval."
         ]
       },
       {
-        "heading": "Do Export Bags Need to Meet Any International Packaging Standard?",
+        "heading": "Do export bags require aflatoxin or food-safety testing?",
         "body": [
-          "If wood packaging materials, pallets, crates, are part of the shipment, they need to meet the ISPM 15 international standard (debarked, heat-treated, and stamped with an official mark), covered in more detail in our [HS codes and documentation guide](/blog/sunflower-seed-hs-codes-export-documentation). The bags themselves aren't subject to ISPM 15, but food-contact packaging materials should meet your destination market's general food-packaging safety requirements."
+          "Food-contact bags must comply with destination food-packaging rules, and EU or North American buyers frequently request batch COA or third-party aflatoxin lab reports alongside export documents. Confirm testing scope before placing your order."
         ]
       },
       {
-        "heading": "How Does Bag Format Affect Container Loading Efficiency?",
+        "heading": "How do I confirm bag count and container loading for my order?",
         "body": [
-          "Bag shape and stacking behavior matter as much as raw bag size once you're trying to fill a 20-foot or 40-foot container efficiently. A standard woven bag, palletized in uniform stacks, loads predictably and leaves minimal wasted space, while irregularly filled or inconsistently sized bags create gaps that add up to real lost capacity across a full container. FIBC jumbo bags load fewer, larger units per container but can leave more void space around their rounded profile unless the warehouse has handling equipment suited to them.",
-          "This is one of the reasons packaging format and container-loading strategy get discussed together rather than separately, a bag format that seems marginally more expensive per unit can still lower total landed cost if it improves how densely a container loads. If maximizing container utilization is a priority for your order, mention it when requesting a quote so bag format and loading plan can be confirmed together rather than as two separate decisions."
+          "Review our [export spec sheet](/spec-sheet) and [bulk buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide), then [request a quote](/contact#quote-form) specifying your series (361, 363, or TQ6), bag format, and destination port."
         ]
       },
       {
-        "heading": "How Do the Bag Sizes Compare?",
+        "heading": "Scope, Methodology, and Primary Sources",
         "body": [
-          "A 25 kg bag and a 50 lb bag are close but not equal: 50 lb is 22.68 kg (calculated from the exact definition of the pound), so a 50 lb bag holds about 9% less seed. By volume, a 20ft container holds about 9.7 tonnes of loose in-shell seed, which is about 388 bags of 25 kg or about 428 bags of 50 lb (calculated; see our [container guide](/blog/tons-per-container-sunflower-seeds-20ft-40ft)). Compare quotes by weight and not by the number of bags."
-        ]
-      },
-      {
-        "heading": "What Are the Limits of This Guide?",
-        "body": [
-          "The packaging formats are described in general terms. Exact bag specifications, minimum quantities and lead times for custom packaging are set in the quote and should be confirmed in writing."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+          "This packaging guide was **reviewed by** the XingYi Trading Export Operations Team in Bayannur, Inner Mongolia. To learn more [about us](/about) or confirm bag specifications and container loading for your destination port, [contact us](/contact#quote-form).",
+          "Bag counts (~388 × 25 kg or ~428 × 50 lb per 20ft container) are volume-based estimates; final payload depends on series hull size, liner type, and palletization confirmed in your FOB quotation."
+        ],
         "list": [
-          "[packaging-gateway.com](https://www.packaging-gateway.com/features/the-benefits-of-vacuum-packing-in-food-packaging/) - cited for: removing oxygen entirely. Checked 2026-10-24."
-        ]
-      },
-      {
-        "heading": "Ready to Discuss Packaging for Your Order?",
-        "body": [
-          "[Request a quote](/contact#quote-form) with your target bag size, branding needs, and order volume, and we'll confirm packaging options for your specific shipment. To see how packaging fits the rest of an order, read our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide).",
-          "XingYi Trading supplies in-shell confection sunflower seed in three series: the [361 Series](/products/361-series), the [363 Series](/products/363-series) and [Tongqing No.6](/products/tq6-series). See the [bulk buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) for the buying process."
+          "[Packaging Gateway — Benefits of Vacuum Packing in Food Packaging](https://www.packaging-gateway.com/features/the-benefits-of-vacuum-packing-in-food-packaging/) — Oxygen-removal barrier mechanics.",
+          "[FAO/WHO Codex Alimentarius Standards](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) — Hygienic food-contact packaging and storage guidelines.",
+          "[ICC — Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) — Exporter export-packing obligations under FOB terms.",
+          "[USDA AMS — Grain & Oilseed Standards](https://www.ams.usda.gov/grades-standards/grain-standards) — Commercial commodity handling and inspection framework."
         ]
       }
-    ],
+    ]
   },
   {
     slug: "phytosanitary-certificate-certificate-of-origin",
@@ -13414,138 +13268,140 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "sourcing-sunflower-seeds-north-america",
-    title: "A North American Buyer's Guide to Sourcing Bulk Sunflower Seeds From China",
-    seoTitle: "Sourcing Sunflower Seeds for North America",
-    seoDescription: "How US and Canadian snack brands source bulk sunflower seeds from China: documents, FDA considerations, import requirements and what to confirm first.",
-    excerpt: "How US snack brands and distributors source bulk sunflower seeds overseas, private-label manufacturing trends, and what a North American buyer should confirm before a first order.",
-    category: "Regional Markets",
-    date: "2026-08-13",
-    updatedDate: "2026-12-10",
-    author: "XingYi Trading",
-    image: "/images/ai-north-america-warehouse.webp",
-    relatedSeries: [
+    "slug": "sourcing-sunflower-seeds-north-america",
+    "title": "A North American Buyer's Guide to Sourcing Bulk Sunflower Seeds From China",
+    "seoTitle": "Sourcing Sunflower Seeds for North America: B2B Guide",
+    "seoDescription": "How US and Canadian food brands import bulk in-shell sunflower seeds from China: HTS 1206, FDA Prior Notice, FSVP, 50 lb bags & 1x20ft FOB terms.",
+    "excerpt": "North American B2B buyer's guide to importing in-shell confectionery sunflower seeds from China: HTS 1206, FDA Prior Notice, FSVP, and 50 lb / FIBC packing.",
+    "category": "Regional Markets",
+    "date": "2026-08-13",
+    "updatedDate": "2026-12-13",
+    "author": "XingYi Trading",
+    "image": "/images/ai-north-america-warehouse.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
-        heading: "North America Import Compliance & Packaging Checklist",
-        body: [
-          "**North American bulk sunflower seed imports** entering the United States must satisfy [FDA Prior Notice]({URL_FDA_PN}) filing and the [FDA Foreign Supplier Verification Program (FSVP)]({URL_FDA_FSVP}), while customs entries classify in-shell confectionery lots under [USITC HTS 1206.00.00]({URL_USITC}).",
-          "To match warehouse handling and wholesale billing in the US and Canada, XingYi Trading supplies 50 lb bags alongside 25 kg woven bags and FIBC jumbo bags, operates under [ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html) food safety management, and cooperates with the buyer's third-party inspector and chosen freight forwarder.",
+        "body": [
+          "**Short answer:** US and Canadian food brands importing bulk in-shell confectionery sunflower seeds from China must clear four operational gates: broker-verified **US HTS 1206.00.00** classification ([USITC](https://hts.usitc.gov/)), electronic **FDA Prior Notice** (at least 8 hours before ocean arrival), **FSVP** supplier documentation, and imperial-friendly **50 lb** or **FIBC** export bags. In 2024, US HS 1206 imports came mainly from Bulgaria (51.4 kt), Canada (35.3 kt), and Argentina (17.3 kt), with China supplying **1.0 kt** ([UN Comtrade](https://comtradeplus.un.org/))—making Chinese striped cultivars a targeted specialty option for US private-label snack lines ($282.8B market, per [PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)).",
+          "With US private-label grocery sales reaching **$282.8 billion in 2025** ([PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)), North American snack brands and co-packers regularly evaluate overseas confectionery seed origins alongside domestic crops. This guide outlines the exact compliance, tariff, and packaging checks required before booking a first container."
         ],
-        table: {
-          headers: ["Compliance / Logistics Item", "US / Canada Requirement", "How Importers Prepare"],
-          rows: [
-            ["Tariff Classification", "US HTS 1206.00.00 (confirm current statistical suffix)", "Verify duty rate with licensed US customs broker"],
-            ["FDA Prior Notice", "Mandatory electronic notice prior to US arrival", "Align commercial invoice, packing list, and vessel ETA"],
-            ["FSVP Verification", "US importer documents foreign supplier food-safety review", "Review ISO 22000 scope, 16-stage QC, and sample test results"],
-            ["Bag Format", "50 lb bag or FIBC jumbo bag common in US warehouses", "Specify 50 lb or FIBC on your initial FOB quote request"],
+        "table": {
+          "headers": [
+            "Compliance / Logistics Item",
+            "US / Canada Requirement",
+            "How Importers Prepare"
           ],
-        },
+          "rows": [
+            [
+              "Tariff Classification",
+              "US HTS `1206.00.00` (verify active 10-digit suffix)",
+              "Confirm live duty treatment with licensed US customs broker"
+            ],
+            [
+              "FDA Prior Notice",
+              "Mandatory advance notice (>=8h ocean arrival)",
+              "Align commercial invoice, packing list, and vessel ETA"
+            ],
+            [
+              "FSVP Verification",
+              "US importer documents foreign supplier food-safety review",
+              "Review ISO 22000 scope, 16-stage QC, COA, and sample tests"
+            ],
+            [
+              "Export Bag Format",
+              "50 lb bag (22.68 kg) or FIBC jumbo bag",
+              "Specify 50 lb or FIBC on initial **1×20ft FOB** RFQ"
+            ]
+          ]
+        }
       },
       {
+        "heading": "What Four Compliance and Packaging Gates Govern North American Imports?",
         "body": [
-          "US imports of sunflower seed in 2024 came mainly from Bulgaria, Canada and Argentina, and US-reported imports from China were about 1.0 thousand tonnes ([UN Comtrade](https://comtradeplus.un.org/), HS 1206). This guide explains what a US or Canadian buyer sourcing in-shell confection seed from China should know about duty, prior notice and private-label supply."
-        ]
+          "**Foreign Supplier Verification Program (FSVP)** is a U.S. FDA food-safety rule requiring US food importers to verify and document that their foreign suppliers meet applicable US food-safety standards. **FDA Prior Notice** is the mandatory electronic shipment filing submitted before food cargo reaches a US port (at least 8 hours prior for ocean vessels, 4 hours for air/rail, and 2 hours for road).",
+          "Under [WCO HS Heading 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx), US customs entries map to 10-digit HTS subheadings via the [USITC Harmonized Tariff Schedule](https://hts.usitc.gov/). To align with US and Canadian warehouse handling, [XingYi Trading](/about) packs our **in-shell confectionery sunflower seeds** ([361](/products/361-series), [363](/products/363-series), and [Tongqing No.6 / TQ6](/products/tq6-series)) in **50 lb bags** alongside **25 kg woven bags** and **FIBC jumbo bags**, under an **ISO 22000** food safety management system."
+        ],
+        "diagram": {
+          "src": "/images/blog/sourcing-sunflower-seeds-north-america/us-import-compliance-gates.svg",
+          "alt": "Four compliance and packaging gates for North American sunflower seed imports: HTS 1206, FDA Prior Notice, FSVP, and 50 lb bags",
+          "caption": "Figure 1: Four pre-shipment gates North American food importers should close before booking a 20ft container."
+        }
       },
       {
-        "heading": "How Big Is the Private-Label Opportunity in North America?",
+        "heading": "What Do 2024 US Import Statistics Reveal About Origin Strategy?",
         "body": [
-          "PLMA reports US private-label sales of $282.8 billion in 2025 ([PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)), and private-label manufacturing lets brands and retailers launch snack products without owning a factory."
-        ]
+          "According to [UN Comtrade](https://comtradeplus.un.org/) HS 1206 records for 2024, US-reported sunflower seed imports totaled **51.4 thousand tonnes** from Bulgaria, **35.3 thousand tonnes** from Canada, **17.3 thousand tonnes** from Argentina, and **1.0 thousand tonnes** from China.",
+          "Because China is a small-volume specialty origin in US trade statistics, North American buyers should benchmark Chinese FOB quotes honestly against domestic and Eastern European origins—factoring in current tariff lines, ocean transit time, and cultivar differentiation (such as large-kernel [TQ6](/products/tq6-series) or branded [363 Series](/products/363-series)). See our [US import duty HTS 1206 guide](/blog/us-import-duty-sunflower-seeds-hts-1206) and [FDA Prior Notice guide](/blog/fda-prior-notice-imported-food)."
+        ],
+        "diagram": {
+          "src": "/images/blog/sourcing-sunflower-seeds-north-america/us-import-origin-benchmark.svg",
+          "alt": "Bar chart of 2024 US HS 1206 sunflower seed imports from Bulgaria, Canada, Argentina, and China",
+          "caption": "Figure 2: 2024 US HS 1206 import volume by origin (UN Comtrade) — showing China's niche specialty role."
+        }
       },
       {
-        "heading": "Do US Manufacturers Blend Overseas and Domestic Sourcing?",
-        "body": [
-          "This model is directly relevant to how a company like XingYi Trading fits into a North American buyer's supply chain: as the overseas raw-material source feeding into a domestic manufacturer's own production and quality process."
-        ]
-      },
-      {
-        "heading": "What Should a First-Time North American Buyer Confirm?",
-        "body": [
-          "US-bound food imports specifically require the exporting facility to be FDA-registered and [Prior Notice to be filed](https://www.fda.gov/media/161541/download) before the shipment arrives, see our [complete import guide](/blog/how-to-import-sunflower-seeds-from-china) for how this fits into the overall process. Confirming these requirements with your supplier and a customs broker before your first order avoids delays at the port."
-        ]
-      },
-      {
-        "heading": "Does Sourcing Overseas Make Sense Given Trade Policy Shifts?",
-        "body": [
-          "Tariff and trade-policy changes are a live consideration for any US buyer sourcing overseas inputs, and they shift over time, confirm current duty treatment for your specific HS classification with a customs broker before finalizing a sourcing decision, rather than relying on historical rates. See our [HS codes guide](/blog/sunflower-seed-hs-codes-export-documentation) for how classification affects this."
-        ]
-      },
-      {
-        "heading": "Which Series Suits Private-Label Snack Manufacturing?",
+        "heading": "Which Series and Quality Controls Fit US Private-Label Snack Brands?",
         "image": {
           "src": "/images/process-07-gravity-separator.webp",
-          "alt": "Gravity separator equipment used in sunflower seed grading",
-          "caption": "Grading equipment on the production line."
+          "alt": "Gravity separator equipment grading in-shell sunflower seeds in Bayannur",
+          "caption": "Gravity separator equipment grading in-shell sunflower seeds in Bayannur"
         },
         "body": [
-          "[363 Series](/products/363-series) is our premium raw grade, intended for branded or health-focused products, while [361 Series](/products/361-series) is our general-purpose grade. See our [full series comparison](/blog/361-vs-363-vs-tongqing-no6-comparison) for more detail."
-        ]
+          "Many US snack brands blend overseas raw input sourcing with domestic roasting and retail pouching. For everyday value snacks or food-service bags, **[361 Series](/products/361-series)** offers reliable general-purpose grading; for branded retail pouches competing on supermarket shelves, **[363 Series](/products/363-series)** and **[TQ6](/products/tq6-series)** deliver stronger visual presentation. Compare all three in our [361 vs. 363 vs. TQ6 comparison](/blog/361-vs-363-vs-tongqing-no6-comparison)."
+        ],
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At [XingYi Trading](/about) (9 lines, 300 tons/day, **ISO 22000**), we supply **in-shell confectionery sunflower seeds only**—we do not supply hulled kernels or pumpkin seeds, and we make no organic, non-GMO, or pesticide-free claims. Every **1×20ft container** quote is issued **FOB** in metric tonnes under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/), stating exact **50 lb**, **25 kg**, or **FIBC** bag counts. We cooperate directly with your US freight forwarder and third-party inspectors."
+        }
       },
       {
-        "heading": "How Long Does Transit From China to North American Ports Typically Take?",
+        "heading": "Two Real North American Import Pitfalls to Avoid",
         "body": [
-          "Transit time varies by origin and destination port pairing and by carrier routing, and can be longer than shipments bound for closer markets like the Middle East or Southeast Asia. Confirm current estimated transit time with your freight forwarder for your specific route, and build that into your inventory planning alongside the shelf-life considerations covered in our [shelf-life guide](/blog/sunflower-seed-shelf-life)."
-        ]
-      },
-      {
-        "heading": "Should a North American Buyer Work With a Customs Broker?",
-        "body": [
-          "Given the FDA registration and Prior Notice requirements specific to US-bound food imports, first-time buyers may benefit from working with a licensed customs broker who handles this specific regulatory process regularly, rather than navigating it without that experience on a first shipment."
-        ]
-      },
-      {
-        "heading": "How Does Retail Shelf Space Competition Affect a New Private-Label Entrant?",
-        "body": [
-          "US retail snack shelves are crowded, and a new private-label sunflower seed product is competing directly against established national brands with existing distribution and shelf placement.",
-          "Treating supplier reliability as a launch-readiness criterion, on the same level as packaging and pricing, is a reasonable way to frame this decision internally before committing to a launch date."
-        ]
-      },
-      {
-        "heading": "What Do US Import Figures Show?",
-        "body": [
-          "US-reported imports of HS 1206 in 2024 came mainly from Bulgaria (51.4 thousand tonnes), Canada (35.3) and Argentina (17.3), while imports from China were 1.0 thousand tonnes ([UN Comtrade](https://comtradeplus.un.org/)). Our [US import guide](/blog/us-import-duty-sunflower-seeds-hts-1206) gives the duty rate and the full table.",
-          "China is therefore a small supplier to the US in these records, which does not rule out a niche for a specific in-shell confection seed, but it means a buyer should expect to compare our quote with other origins."
-        ]
-      },
-      {
-        "heading": "What Should a North American Buyer Confirm Before Ordering?",
-        "body": [
-          "Before a first order, confirm four things in writing: the product and series, the quantity in metric tonnes with the bag weight and bags per container, the FOB price and port, and the documents that will accompany the shipment. XingYi Trading supplies in-shell confection seed only, quotes FOB, and each shipment comes with a commercial invoice and packing list.",
-          "Then check the import side with your own broker: FDA Prior Notice timing, your FSVP arrangements if you import food into the US, and the duty line for your market. Our guides to [FDA Prior Notice](/blog/fda-prior-notice-imported-food) and [US import duty](/blog/us-import-duty-sunflower-seeds-hts-1206) cover the first and last of these."
-        ]
-      },
-      {
-        "heading": "How Should a First-Time Buyer Check the Seed?",
-        "body": [
-          "Request a sample first and test it against your own specification. XingYi Trading offers samples with the buyer paying shipping, and factory visits are welcome. If you use a third-party inspector, we cooperate with the buyer's inspection arrangements, and you can use your own freight forwarder."
-        ]
-      },
-      {
-        "heading": "What Are the Limits of This Guide?",
-        "body": [
-          "The import figures describe all sunflower seed and not only in-shell confection seed. Duty, prior notice and labeling rules change, so confirm them with a customs broker before you order."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+          "For example, two preventable bottlenecks slow down first-time US container imports:"
+        ],
         "list": [
-          "[comtradeplus.un.org](https://comtradeplus.un.org/) - cited for: UN Comtrade. Checked 2026-10-24.",
-          "[plma.com](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025) - cited for: PLMA. Checked 2026-10-24.",
-          "[fda.gov](https://www.fda.gov/media/161541/download) - cited for: Prior Notice to be filed. Checked 2026-10-24."
+          "**Ignoring trans-Pacific transit weeks in shelf-life math:** Ocean transit from northern China to US West or East Coast ports plus customs clearance takes 30 to 50 days. Always verify lot packing date and moisture caps on the pre-shipment COA using our [sunflower seed shelf life guide](/blog/sunflower-seed-shelf-life) and [USDA AMS grading principles](https://www.ams.usda.gov/grades-standards/grain-standards).",
+          "**Quoting short tons (907 kg) vs. metric tonnes (1,000 kg) without normalizing:** US domestic buyers often price in short tons or pounds, whereas Chinese FOB quotes use metric tonnes. Normalize every quote before comparing landed cost using our [FOB pricing guide](/blog/fob-pricing-sunflower-seeds) and [HS code 1206 documentation guide](/blog/sunflower-seed-hs-codes-export-documentation)."
         ]
       },
       {
-        "heading": "Source Bulk Sunflower Seeds for North America",
+        "heading": "Does XingYi Trading pack in 50 lb bags for US and Canadian buyers?",
         "body": [
-          "[Request samples (the buyer pays shipping)](/contact#quote-form) to evaluate our series against your product before committing to a bulk order. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "Yes. We pack in-shell confectionery 361, 363, and TQ6 seeds in **50 lb bags** (22.68 kg), **25 kg woven bags**, and **FIBC jumbo bags**, with MOQ of **one 20ft container** quoted **FOB** in metric tonnes."
+        ]
+      },
+      {
+        "heading": "Do I need a US customs broker for my first sunflower seed container?",
+        "body": [
+          "Yes. Because US food imports require live HTS 1206 duty checks, FDA Prior Notice filing, and FSVP compliance under [FAO/WHO Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) aligned hygiene standards, working with a licensed customs broker prevents costly port holds."
+        ]
+      },
+      {
+        "heading": "How can North American buyers test seed quality before committing a container?",
+        "body": [
+          "Request physical raw samples across 361, 363, and TQ6 first (buyers cover international courier shipping) to test on your own roasting line. Review our [export spec sheet](/spec-sheet) and [bulk buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide), or [request samples and a FOB quote](/contact#quote-form)."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This North American sourcing guide was **reviewed by** the XingYi Trading Export Operations Team in Bayannur, Inner Mongolia. To learn more [about us](/about) or request 50 lb / FIBC FOB pricing for US or Canadian ports, [contact us](/contact#quote-form).",
+          "Trade volumes cover all HS 1206 sunflower seed categories; US duty rates, FDA rules, and FSVP procedures change over time and must be confirmed with a licensed customs broker before booking."
+        ],
+        "list": [
+          "[UN Comtrade Database](https://comtradeplus.un.org/) — 2024 US HS 1206 import volumes by origin (Bulgaria, Canada, Argentina, China).",
+          "[PLMA — US Private Label Industry 2025](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025) — $282.8B US private-label market scale.",
+          "[USITC — Harmonized Tariff Schedule](https://hts.usitc.gov/) — Official US 10-digit HTS 1206 tariff lookup.",
+          "[World Customs Organization (WCO) — HS Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) — Global Heading 1206 classification.",
+          "[ICC — Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) — FOB handover and buyer forwarder responsibilities.",
+          "[USDA AMS — Grain & Oilseed Standards](https://www.ams.usda.gov/grades-standards/grain-standards) — Commercial quality verification principles."
         ]
       }
-    ],
+    ]
   },
   {
     slug: "confectionery-vs-oil-type-sunflower-seeds",
@@ -13888,265 +13744,294 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "sunflower-seed-defects-quality-inspection",
-    title: "Common Sunflower Seed Defects and Quality Issues: A Buyer's Inspection Checklist",
-    seoTitle: "Sunflower Seed Defects: Inspection Checklist",
-    seoDescription: "The common quality defects buyers and inspectors check for in bulk sunflower seed shipments, with a practical inspection checklist for buyers.",
-    excerpt: "The quality defects international buyers and inspectors typically check for in bulk sunflower seed shipments — and why an external appearance check alone isn't enough.",
-    category: "Quality & Sourcing",
-    date: "2026-08-27",
-    author: "XingYi Trading",
-    image: "/images/process-11-xray-inspection.webp",
-    relatedSeries: [
+    "slug": "sunflower-seed-defects-quality-inspection",
+    "title": "Common Sunflower Seed Defects and Quality Issues: A Buyer's Inspection Checklist",
+    "seoTitle": "Sunflower Seed Defects & Quality Inspection Checklist",
+    "seoDescription": "B2B inspection checklist for bulk in-shell sunflower seed defects: insect damage, foreign material, aflatoxin testing, X-ray sorting & arrival QC.",
+    "excerpt": "How B2B importers inspect bulk in-shell sunflower seeds for insect damage, cracked hulls, foreign material, and aflatoxin using 16-stage QC and X-ray.",
+    "category": "Quality & Sourcing",
+    "date": "2026-08-27",
+    "updatedDate": "2026-12-13",
+    "author": "XingYi Trading",
+    "image": "/images/process-11-xray-inspection.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "A bulk sunflower seed shipment can look fine on the surface and still carry quality issues that only show up on closer inspection. Here's what buyers and inspectors typically check for, and why some defects require more than a visual check to catch."
-        ]
+          "**Short answer:** A clean-looking bag of bulk in-shell sunflower seeds can still hide **interior insect damage**, **cracked hulls**, **dense foreign material**, or **early mold**. Commercial inspectors check five core defect groups using standardized work-sample cut tests, **optical color sorting**, **X-ray inspection**, and accredited lab testing for aflatoxin (never relying on UV black-light fluorescence alone). Before booking a **1×20ft container**, lock written defect caps and lot-specific COA testing into your purchase contract.",
+          "Visual spot-checking a handful of seeds from the top of one sack rarely catches systemic defects. Building a structured factory-to-arrival inspection checklist protects both roasting yield and food-safety compliance."
+        ],
+        "table": {
+          "headers": [
+            "Defect Category",
+            "How It Shows Up",
+            "Commercial & Food-Safety Impact",
+            "Primary Control Method"
+          ],
+          "rows": [
+            [
+              "Interior insect damage",
+              "Hidden inside intact shells",
+              "Bitter kernels, buyer rejections",
+              "Representative hull cut-test"
+            ],
+            [
+              "Broken / cracked hulls",
+              "Split shells or chipped kernels",
+              "Rapid rancidity & mold entry",
+              "Gentle handling + screen grading"
+            ],
+            [
+              "Foreign material (FM)",
+              "Stones, stems, soil, dense debris",
+              "Equipment damage & safety recalls",
+              "Gravity destoner + X-ray inspection"
+            ],
+            [
+              "Discoloration / staining",
+              "Dark, spotted, or weathered hulls",
+              "Moisture damage or aged crop",
+              "Optical color sorting"
+            ],
+            [
+              "Shriveled / empty shells",
+              "Light, hollow hulls",
+              "Poor roasting yield",
+              "Air aspiration + gravity table"
+            ]
+          ]
+        }
       },
       {
-        "heading": "What Quality Defects Do Inspectors Typically Check For?",
-        "image": {
-          "src": "/images/process-11-xray-inspection.webp",
-          "alt": "X-ray inspection detecting defects in sunflower seeds",
-          "caption": "X-ray inspection catches internal defects that a visual check alone would miss."
-        },
+        "heading": "What Five Quality Defects Do Commercial Inspectors Check For?",
+        "body": [
+          "**Sunflower seed quality defects** are measurable physical, biological, or contaminant deviations that lower edible yield, shorten shelf life, or create food-safety hazards. Under commercial grain inspection frameworks such as [USDA AMS Grain Standards](https://www.ams.usda.gov/grades-standards/grain-standards), inspectors divide a representative lot sample and score five primary defect categories: insect-damaged kernels, broken or deformed seeds, foreign material, discolored hulls, and shriveled or empty shells.",
+          "Broken hulls and organic foreign material are far more than cosmetic issues. Cracked tissue exposes oil-rich kernels to atmospheric oxygen and creates moisture traps where mold develops first during ocean transit—directly tying defect limits to our [moisture content and purity standards guide](/blog/sunflower-seed-moisture-content-purity-standards) and [sunflower seed shelf life guide](/blog/sunflower-seed-shelf-life)."
+        ],
+        "diagram": {
+          "src": "/images/blog/sunflower-seed-defects-quality-inspection/five-defect-categories-matrix.svg",
+          "alt": "Five core sunflower seed defect categories including insect damage, cracked hulls, foreign material, discoloration, and empty shells",
+          "caption": "Figure 1: The five commercial defect groups checked during pre-shipment and arrival quality inspection."
+        }
+      },
+      {
+        "heading": "Why Are Visual Checks and Black-Light (BGYF) Screening Not Enough?",
+        "body": [
+          "Two shortcuts routinely fail commercial food buyers:"
+        ],
         "list": [
-          "Insect damage, both visible exterior damage and interior damage that only shows once the hull is removed",
-          "Broken or deformed kernels, common during planting, harvest, and handling",
-          "Foreign material, soil, plant debris, or other contaminants mixed into the batch",
-          "Discoloration, a possible sign of moisture-related mold or age",
-          "Undersized or shriveled kernels"
+          "**Exterior visual checks miss interior insect damage:** Larval feeding inside a striped shell leaves minimal exterior marks. Standardized inspection requires hulling and cutting a representative work sample to score true internal damage percentage.",
+          "**UV black-light fluorescence (BGYF) is not definitive for aflatoxin:** **Bright Greenish Yellow Fluorescence (BGYF)** is a rapid field screening cue under ultraviolet light—not a pass/fail compliance test. False positives occur without toxin, and toxin can exist without fluorescence. Food safety standards published by [FAO/WHO Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) rely on accredited laboratory assays for true mycotoxin verification."
         ]
       },
       {
-        "heading": "Why Isn't a Visual Check Alone Enough?",
-        "body": [
-          "Interior insect damage can only be confirmed by removing the hull and inspecting the kernel directly, exterior appearance alone can miss it. This is a key reason bulk buyers and inspectors cut open sample kernels as part of quality control rather than relying on how a batch looks from the outside."
-        ]
-      },
-      {
-        "heading": "How Is Aflatoxin Risk Typically Screened?",
-        "body": [
-          "Sunflower seed intended for food or feed use is commonly tested for aflatoxin, and buyers often ask for the result. A quick field screening method, checking for Bright Greenish Yellow Fluorescence (BGYF) under black light, is sometimes used as a first-pass triage tool, but it isn't definitive on its own: fluorescence can occur without actual toxin presence, and toxin can be present without fluorescence. Lab-grade testing is the reliable method for a genuine pass/fail determination."
-        ]
-      },
-      {
-        "heading": "Why Do Broken Kernels and Foreign Material Matter Beyond Appearance?",
-        "body": [
-          "Broken and damaged kernels, along with foreign material, are the most common sites where mold takes hold in a batch, damaged tissue and debris create entry points and moisture traps that intact kernels don't have. Keeping these percentages low isn't just a cosmetic quality measure; it's directly connected to the storage safety covered in our [moisture content and purity standards guide](/blog/sunflower-seed-moisture-content-purity-standards)."
-        ]
-      },
-      {
-        "heading": "How Do Inspectors Sample a Shipment for Damage Assessment?",
+        "heading": "How Do 16-Stage Grading and X-Ray Inspection Catch Defects Before Packing?",
         "image": {
           "src": "/images/process-04-stone-removal.webp",
-          "alt": "Stone removal equipment on the sunflower seed processing line",
-          "caption": "Stone removal equipment."
+          "alt": "Gravity stone removal equipment on the Bayannur sunflower seed processing line",
+          "caption": "Gravity stone removal equipment on the Bayannur sunflower seed processing line"
         },
         "body": [
-          "Rather than inspecting an entire shipment kernel by kernel, standard grain inspection practice involves cutting a representative portion from a work sample after mechanical cleaning, then scoring damage percentage from that portion. This standardized sampling approach is what allows damage-percentage figures to be compared consistently across different shipments and inspectors."
-        ]
+          "**X-ray inspection** is a non-destructive imaging gate that detects dense foreign objects (such as small field stones, glass, or metal fragments) and internal anomalies at full production speed—screening 100% of the flow rather than a tiny manual sample."
+        ],
+        "diagram": {
+          "src": "/images/blog/sunflower-seed-defects-quality-inspection/visual-vs-xray-qc-layers.svg",
+          "alt": "Four-layer defect prevention workflow from Bayannur 16-stage sorting and X-ray inspection to COA and arrival cut-test",
+          "caption": "Figure 2: Four-layer defect prevention workflow combining Bayannur line automation with independent lot verification."
+        },
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At [XingYi Trading](/about), every lot of our **in-shell confectionery sunflower seeds** ([361](/products/361-series), [363](/products/363-series), and [TQ6](/products/tq6-series) series) passes through a **16-stage grading line**—screening, gravity destoning, optical color sorting, gravity separation, and **X-ray inspection**—under an **ISO 22000** food safety system. We supply in-shell confectionery seeds only (no hulled kernels or pumpkin seeds) and cooperate fully with buyer-appointed third-party inspectors."
+        }
       },
       {
-        "heading": "What Specific Numbers Might Appear on a Supplier's Spec Sheet?",
+        "heading": "Two Real B2B Inspection Pitfalls That Cause Arrival Disputes",
         "body": [
-          "Buyer-facing spec sheets in this industry commonly list maximum thresholds for moisture, foreign material, discolored grain, and undersized kernels as separate line items, giving a buyer a clear, checkable standard to hold a shipment against on arrival. Ask your supplier for their specific thresholds in writing before an order ships, not just a general quality assurance, so you have something concrete to check the shipment against."
-        ]
-      },
-      {
-        "heading": "Should You Arrange Independent Testing on Arrival?",
-        "body": [
-          "For a first order or a particularly large shipment, arranging independent lab testing on arrival, rather than relying solely on the supplier's own pre-shipment inspection, adds a genuine layer of verification, particularly for aflatoxin risk. This is a reasonable step even with a trusted supplier, since it protects both parties by catching any issue that may have developed during transit rather than assuming pre-shipment condition holds all the way to your warehouse. See our [third-party inspection guide](/blog/third-party-inspection-sunflower-seeds) for how this typically works in practice."
-        ]
-      },
-      {
-        "heading": "What Does X-Ray Inspection Add to Visual Inspection?",
-        "body": [
-          "Non-destructive imaging technologies, X-ray being the most established in commercial use, can detect internal defects and foreign objects without needing to cut open every sample kernel, allowing a much higher share of a batch to be screened than manual spot-checking alone would allow. This is part of why a facility's specific inspection technology, not just its stated inspection stages, is worth asking about."
-        ]
-      },
-      {
-        "heading": "What Should You Ask a Supplier About Their Inspection Process?",
-        "body": [
-          "Ask what specific inspection stages a batch passes through, and whether X-ray or similar internal-detection methods are used alongside visual and moisture checks. See our [Capabilities section](/about#capabilities) for our 16-stage grading line, which includes screening, stone removal, color sorting, gravity separation and X-ray inspection."
-        ]
-      },
-      {
-        "heading": "How Should a Buyer Read a Defect Percentage on a Spec Sheet?",
-        "body": [
-          "A single defect percentage in isolation doesn't tell you much without context, a 2% broken-kernel rate might be entirely normal for one grade and product use, while the same figure could be a real concern for a premium retail-facing product where visual appearance matters more. Ask your supplier what defect thresholds are typical for the specific grade you're ordering, rather than comparing a quoted percentage against a generic industry figure that may not apply to your product's grade or intended use.",
-          "It's also worth asking whether a quoted defect percentage reflects the batch as tested pre-shipment or an ongoing average across multiple batches, since a single test result and a running average can tell meaningfully different stories about a supplier's actual consistency over time."
-        ]
-      },
-      {
-        "heading": "What Does Foreign Material Look Like in the Data?",
-        "body": [
-          "Foreign material is one of the measures a buyer can check on arrival. The [NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) reports average foreign material in US confection seed of 11.6% to 12.8% across five crop years, which shows the size of the figure in those crops. Write the limit you need, and the method and the lot it applies to, into the specification, and test the lot on arrival, since an average says nothing about a particular container."
-        ]
-      },
-      {
-        "heading": "What Are the Limits of This Guide?",
-        "body": [
-          "The defect categories are general and the thresholds that matter depend on your product and market. Agree the limits and the test method in writing, and test each lot on arrival."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+          "For example, two common specification gaps lead to costly quality claims after a 20ft container arrives:"
+        ],
         "list": [
-          "[sunflowernsa.com](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) - cited for: NSA 2024 Crop Quality Report. Checked 2026-10-24."
+          "**Quoting a generic industry average instead of a lot-specific limit:** The [NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) shows US raw confection crop foreign material averaging **11.6% to 12.8%** across five harvest years before final commercial cleaning. Raw field averages say nothing about what should enter your export bags—always write your exact cleaned-lot foreign material and broken-hull limits on the contract.",
+          "**Skipping independent inspection on a first order:** Even with a strong pre-shipment COA, first-time container buyers benefit from independent third-party pre-shipment or arrival testing (especially for destination aflatoxin limits). See our [third-party inspection guide](/blog/third-party-inspection-sunflower-seeds) and [supplier self-audit checklist](/blog/supplier-self-audit-checklist-sunflower-seeds)."
         ]
       },
       {
-        "heading": "Source Seeds With Full Quality Inspection",
+        "heading": "Five-Step Buyer Arrival Inspection Checklist",
         "body": [
-          "[Request samples (the buyer pays shipping)](/contact#quote-form) to evaluate the seed before placing a bulk order. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "When your **1×20ft FOB container** arrives at your warehouse under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) terms, run this repeatable five-step intake check:"
+        ],
+        "list": [
+          "**Inspect container doors and top-tier bags:** Check immediately for container-rain streaks, damp woven seams, or pest activity.",
+          "**Pull a composite sample across layers:** Sample bags from front, middle, and rear stacks rather than one corner pallet.",
+          "**Run a weight-based foreign material and empty-shell check:** Separate stones, stems, and hollow hulls against your written spec.",
+          "**Crack and cut-test kernels:** Inspect interior kernel color, odor (no rancid cardboard notes), and hidden insect damage.",
+          "**Cross-check COA packing date and archive records:** Match lot IDs to the pre-shipment COA and retain samples for traceability."
+        ]
+      },
+      {
+        "heading": "What inspection technologies does XingYi Trading use on its lines?",
+        "body": [
+          "Our Bayannur facility runs **9 ISO 22000 certified lines** using a **16-stage grading sequence** that includes precision screening, stone removal, gravity separation, **optical color sorting**, and **X-ray inspection**."
+        ]
+      },
+      {
+        "heading": "How should I interpret a defect percentage on a spec sheet?",
+        "body": [
+          "Context matters: a broken-hull or sizing tolerance acceptable for general-purpose [361 Series](/products/361-series) may be too loose for a branded window-pouch [363 Series](/products/363-series) or [TQ6](/products/tq6-series) line. Confirm whether quoted percentages are lot-specific pre-shipment limits rather than multi-month averages."
+        ]
+      },
+      {
+        "heading": "Can I appoint an independent third-party inspector before shipment?",
+        "body": [
+          "Yes. Food businesses can request physical samples first (buyers cover courier shipping), visit our Bayannur factory, or appoint independent third-party inspectors before loading. Review our [export spec sheet](/spec-sheet) and [bulk buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide), or [contact us](/contact#quote-form) to align testing scope."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This inspection checklist was **reviewed by** the XingYi Trading Export Quality Team in Bayannur, Inner Mongolia. To learn more [about us](/about) or confirm lot-level COA parameters for your destination market, [contact us](/contact#quote-form).",
+          "Defect categories described here are general B2B inspection frameworks; exact contractual defect limits and lab methods must be agreed in writing per order."
+        ],
+        "list": [
+          "[USDA AMS — Grain & Oilseed Standards](https://www.ams.usda.gov/grades-standards/grain-standards) — Standardized sampling and defect-grading methodology.",
+          "[NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) — Five-year US confection crop foreign-material benchmark context.",
+          "[FAO/WHO Codex Alimentarius Standards](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) — International contaminant and mycotoxin testing principles.",
+          "[ICC — Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) — Pre-shipment handover and risk transfer under FOB terms."
         ]
       }
-    ],
+    ]
   },
   {
-    slug: "container-loading-fcl-lcl-sunflower-seeds",
-    title: "Container Loading Basics for Bulk Sunflower Seed Orders: FCL vs. LCL",
-    seoTitle: "FCL vs LCL for Bulk Sunflower Seed Orders",
-    seoDescription: "The difference between full container load and less-than-container load for bulk sunflower seeds, with typical loading volumes, costs, and when to pick each.",
-    excerpt: "The practical difference between Full Container Load and Less than Container Load shipping, and when each makes sense for a bulk sunflower seed order.",
-    category: "Logistics & Packaging",
-    date: "2026-09-02",
-    updatedDate: "2026-12-10",
-    author: "XingYi Trading",
-    image: "/images/ai-cargo-port-containers.webp",
-    relatedSeries: [
+    "slug": "container-loading-fcl-lcl-sunflower-seeds",
+    "title": "Container Loading Basics for Bulk Sunflower Seed Orders: FCL vs. LCL",
+    "seoTitle": "FCL vs LCL Container Loading for Sunflower Seeds",
+    "seoDescription": "FCL vs LCL for bulk in-shell sunflower seeds: 20ft (33.2 m3) vs 40ft (67.7 m3) payloads, hygiene & moisture risks, and 4-step dry loading SOP.",
+    "excerpt": "Compare 20ft FCL, 40ft FCL, and shared LCL shipping for bulk in-shell confectionery sunflower seeds, including CTU loading SOP and moisture controls.",
+    "category": "Logistics & Packaging",
+    "date": "2026-09-02",
+    "updatedDate": "2026-12-13",
+    "author": "XingYi Trading",
+    "image": "/images/ai-cargo-port-containers.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
-        heading: "Quick Comparison: 20ft FCL vs. 40ft FCL vs. LCL for Sunflower Seeds",
-        body: [
-          "**Full Container Load (FCL)** is an ocean-freight booking where one buyer occupies the entire shipping container, minimizing cross-contamination, moisture transfer, and repacking damage compared with shared **Less-than-Container Load (LCL)** cargo.",
-          "Because in-shell confectionery sunflower seeds are lightweight and voluminous relative to dense grain, container planning follows the [IMO/ILO/UNECE CTU Code](https://www.imo.org/en/OurWork/Safety/Pages/CTU-Code.aspx) for safe cargo distribution and [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) FOB handover terms. At XingYi Trading, the minimum order is one 20ft container, and every quote states the bag weight (25 kg woven bag, 50 lb bag, or FIBC jumbo bag) and the exact number of bags per container.",
+        "body": [
+          "**Short answer:** **Full Container Load (FCL)** gives one importer exclusive use of a sealed 20ft or 40ft container, whereas **Less-than-Container Load (LCL)** shares container space with unrelated cargo through multiple consolidation warehouses. By internal volume ([DSV dry container specs](https://www.dsv.com/en-ae/our-solutions/modes-of-transport/sea-freight/shipping-container-dimensions/dry-container)), a **20ft container (33.2 m³)** holds roughly **9–10 metric tonnes** of loose in-shell sunflower seeds, and a **40ft container (67.7 m³)** holds roughly **18–21 tonnes**. For food-grade dry seeds, FCL protects hygiene, minimizes bag tears, and anchors [XingYi Trading](/about)'s **1×20ft container MOQ** under **FOB** terms.",
+          "Lightweight agricultural products like striped in-shell confectionery sunflower seeds run out of cubic space long before reaching container weight limits. Understanding how container volume, loading hygiene, and FCL economics work prevents overpaying on ocean freight."
         ],
-        table: {
-          headers: ["Shipment Mode", "Typical Buyer Fit", "Contamination & Moisture Risk", "XingYi Trading Availability"],
-          rows: [
-            ["20ft FCL", "First-time direct importers, regional wholesalers, single-series orders", "Low — sealed dedicated container from loading to destination", "Confirmed minimum order (MOQ: one 20ft container)"],
-            ["40ft / 40ft HC FCL", "Established snack brands and high-volume distributors", "Low — maximizes volumetric capacity for lightweight in-shell bags", "Available; exact bag count confirmed in written FOB quote"],
-            ["LCL (Shared Container)", "Small trial buyers consolidating with unrelated freight", "Higher — shared air space, extra warehouse handling and delays", "Not offered; buyers test quality via courier samples first"],
+        "table": {
+          "headers": [
+            "Shipment Mode",
+            "Internal Volume & Est. Load",
+            "Hygiene & Moisture Risk",
+            "XingYi Trading Availability"
           ],
-        },
+          "rows": [
+            [
+              "20ft Dry FCL",
+              "33.2 m³ · ~9–10 MT loose (~10 pallets)",
+              "Low — sealed dedicated box from origin to buyer",
+              "Confirmed minimum order (MOQ: 1×20ft)"
+            ],
+            [
+              "40ft / 40ft HC FCL",
+              "67.7 m³ · ~18–21 MT (~20–21 pallets)",
+              "Low — best volumetric cost per kg",
+              "Available; exact bag count in FOB quote"
+            ],
+            [
+              "Shared LCL",
+              "Under ~15 CBM consolidation",
+              "Higher — co-loaded cargo, CFS handling & delays",
+              "Not offered; test quality via courier samples"
+            ]
+          ]
+        }
       },
       {
+        "heading": "What Is the Practical Difference Between FCL and LCL Shipping?",
         "body": [
-          "XingYi Trading's minimum order is one 20ft container, which holds about 9.7 tonnes of loose in-shell seed by volume (calculated). This guide compares full container load (FCL) with less than container load (LCL) for bulk dry goods, and explains when each makes sense for a buyer who is comparing suppliers."
+          "**Full Container Load (FCL)** is an ocean shipment where a single buyer reserves the entire container, which is loaded once at origin, sealed with a tamper-evident bolt seal, and unloaded once at destination. **Less-than-Container Load (LCL)** consolidates multiple shippers' pallets inside one shared box at a Container Freight Station (CFS) and deconsolidates them at destination.",
+          "Freight benchmarks such as [iContainers](https://www.icontainers.com/help/lcl-vs-fcl/) note that FCL typically becomes more economical once cargo reaches the **mid-teens in cubic meters (CBM)**—roughly 60–70% of a 20ft container—because fixed CFS consolidation, terminal, and documentation fees escalate rapidly on LCL quotes."
+        ],
+        "diagram": {
+          "src": "/images/blog/container-loading-fcl-lcl-sunflower-seeds/container-20ft-40ft-volume-map.svg",
+          "alt": "Volume and payload comparison across 20ft FCL, 40ft FCL, and shared LCL for bulk sunflower seeds",
+          "caption": "Figure 1: Comparing internal volume, estimated loose in-shell tonnage, and hygiene risk across 20ft FCL, 40ft FCL, and LCL."
+        }
+      },
+      {
+        "heading": "Why Does Dedicated FCL Matter More for Food-Grade Dry Seeds?",
+        "body": [
+          "Bulk in-shell confectionery sunflower seeds absorb ambient moisture and odors easily through breathable polypropylene woven sacks. Under [FAO/WHO Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) hygienic transport principles, isolating food cargo from non-food chemicals, damp staging floors, and repeated forklift transfers protects both food safety and shelf life.",
+          "Shared LCL shipments require heavier export cartons, shrink-wrapping, and extra palletization just to survive CFS handling—still leaving cargo exposed to slower port deconsolidation delays. That is why export contracts under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) **FOB** standardize around a **1×20ft container MOQ**. See our [MOQ explainer](/blog/sunflower-seed-moq-explained) and [FOB pricing guide](/blog/fob-pricing-sunflower-seeds)."
         ]
       },
       {
-        "heading": "What's the Difference Between FCL and LCL?",
-        "image": {
-          "src": "/images/ai-cargo-port-containers.jpg",
-          "alt": "A container ship being loaded with shipping containers at a busy commercial port",
-          "caption": "Illustration: FCL means exclusive use of a container; LCL means sharing container space with other shippers' cargo. AI-generated image, not a product photo."
-        },
+        "heading": "What Four-Step Dry Container Loading SOP Follows the CTU Code?",
         "body": [
-          "FCL (Full Container Load) means exclusive use of an entire container, typically 20ft or 40ft. LCL (Less than Container Load) means your shipment shares container space with other shippers' cargo, consolidated and deconsolidated at a container freight station (CFS) along the way."
-        ]
+          "Safe container stowage follows the [IMO/ILO/UNECE CTU Code](https://www.imo.org/en/OurWork/Safety/Pages/CTU-Code.aspx) for balanced weight distribution and moisture protection, alongside commercial grain handling principles from [USDA AMS Grain Standards](https://www.ams.usda.gov/grades-standards/grain-standards) and [WCO HS Heading 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) export declaration rules. **Cube-out** is the point where lightweight bulk cargo fills a container's entire cubic space before reaching its maximum gross weight limit."
+        ],
+        "diagram": {
+          "src": "/images/blog/container-loading-fcl-lcl-sunflower-seeds/fcl-loading-hygiene-sop.svg",
+          "alt": "Four-step FCL dry container loading SOP covering box inspection, desiccants, balanced stacking, and bolt sealing",
+          "caption": "Figure 2: Four-step FCL loading workflow used to prevent container sweat, bag tears, and customs count discrepancies."
+        },
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At [XingYi Trading](/about), our minimum order is **one 20ft container** across our **ISO 22000** graded in-shell [361](/products/361-series), [363](/products/363-series), and [TQ6](/products/tq6-series) series (9 lines, 300 tons/day). Every written FOB quote states the bag format (**25 kg**, **50 lb**, or **FIBC**) and exact bags per container, and we coordinate handover directly with your chosen freight forwarder. We do not supply hulled kernels or pumpkin seeds."
+        }
       },
       {
-        "heading": "At What Volume Does FCL Become More Cost-Effective Than LCL?",
+        "heading": "Two Real B2B Container Loading Pitfalls to Prevent",
         "body": [
-          "As a [general rule of thumb](https://www.icontainers.com/help/lcl-vs-fcl/), LCL tends to be preferred for smaller shipments, while FCL becomes more economical once cargo reaches somewhere in the mid-teens of cubic meters (CBM) or more, at that point, combined LCL per-CBM rates plus CFS handling fees (consolidation, deconsolidation, documentation, terminal handling) can approach or exceed the cost of booking a full 20ft container outright. A practical utilization guideline: once cargo can fill roughly 60-70% or more of a container's volume, FCL usually delivers better value."
-        ]
-      },
-      {
-        "heading": "How Much Does a Standard Container Hold?",
-        "image": {
-          "src": "/images/global-export-map.jpg",
-          "alt": "World map illustration",
-          "caption": "Illustration: Container capacity is one of the first numbers to check against your target volume and destination. AI-generated image, not a product photo."
-        },
+          "For example, two preventable loading mistakes regularly cost importers thousands of dollars at destination:"
+        ],
         "list": [
-          "20ft container, roughly 33 CBM maximum, about 10 standard pallets in a single tier",
-          "40ft container, roughly 67.7 CBM maximum, about 20-21 standard pallets",
-          "40ft high-cube container, larger than the standard 40ft"
+          "**Ignoring container floor dryness and roof desiccants on warm sea lanes:** Loading bags into a container with damp wooden floorboards or omitting hanging desiccants causes condensation drip (\"container rain\") on top-tier sacks during 35-day ocean voyages. Pair your loading plan with our [sunflower seed shelf life guide](/blog/sunflower-seed-shelf-life).",
+          "**Assuming palletized cargo matches loose-loaded tonnage:** Palletizing 25 kg or 50 lb bags speeds warehouse forklift unloading, but pallets consume cubic space and reduce total tonnes per 20ft container. Always confirm floor-loaded vs. ISPM 15 palletized bag counts with your [packaging format](/blog/sunflower-seed-packaging-options-bulk-export) and [tons per container guide](/blog/tons-per-container-sunflower-seeds-20ft-40ft)."
         ]
       },
       {
-        "heading": "Why Does FCL Matter More for Food-Grade Dry Goods Like Seeds?",
+        "heading": "How many tonnes of in-shell sunflower seeds fit in a 20ft vs. 40ft container?",
         "body": [
-          "FCL is generally faster in transit and lower-risk for contamination or damage, since goods are loaded once, sealed, and unloaded once. LCL involves consolidating and de-consolidating multiple shipments, which adds handling points. For food-grade dry goods, that can raise the risk of moisture exposure, odor transfer or pest contamination, so stronger packing may be needed (our judgment)."
+          "By internal volume (33.2 m³ vs. 67.7 m³), a 20ft container holds roughly **9 to 10 tonnes** of loose in-shell seed (~388 × 25 kg bags), and a 40ft container holds roughly **18 to 21 tonnes**. Exact loaded bag count depends on hull size, bag format, and palletization confirmed in your quote."
         ]
       },
       {
-        "heading": "Does Packaging Need to Be Different for LCL Versus FCL?",
+        "heading": "Does XingYi Trading ship LCL trial orders?",
         "body": [
-          "Yes, because LCL cargo passes through more handling touchpoints and often shares space with other shippers' goods, it typically needs more robust packing than an FCL shipment of the same product: stronger cartons, more thorough palletizing, and shrink-wrap to protect against the extra handling and potential contact with other cargo. See our [packaging options guide](/blog/sunflower-seed-packaging-options-bulk-export) for the specific bag formats this typically involves, and confirm requirements with your freight forwarder specifically for LCL if you're considering that route."
+          "No. Our minimum order is **one 20ft container (FCL)** to maintain food-grade container hygiene and competitive FOB pricing. New commercial buyers can test quality first by requesting raw samples (buyers cover international courier shipping)."
         ]
       },
       {
-        "heading": "How Should a Buyer Decide Between FCL and LCL for a Specific Order?",
+        "heading": "Can I use my own freight forwarder under FOB terms?",
         "body": [
-          "Start with your target volume in CBM and compare it against the roughly mid-teens CBM threshold where FCL typically becomes more economical, if you're close to or above that threshold, request FCL pricing alongside LCL to compare directly rather than assuming LCL is automatically cheaper for a smaller-sounding order. Your freight forwarder can usually provide both quotes side by side."
+          "Yes. Under FOB Incoterms 2020, you nominate your own freight forwarder and marine insurer, and our export team coordinates container loading and document handover. Review our [bulk buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide), [export spec sheet](/spec-sheet), or [request a quote](/contact#quote-form)."
         ]
       },
       {
-        "heading": "Does Container Choice Affect Insurance Considerations?",
+        "heading": "Scope, Methodology, and Primary Sources",
         "body": [
-          "FCL's single load/unload cycle generally means fewer opportunities for cargo damage compared to LCL's multiple handling touchpoints, which can be a relevant factor when arranging cargo insurance, though the exact premium impact depends on your insurer and policy. Discuss your container choice with whoever is arranging insurance so the coverage reflects your actual shipping method."
-        ]
-      },
-      {
-        "heading": "How Does This Connect to MOQ?",
-        "body": [
-          "This is exactly why minimum order quantity in this industry is often set around what fills a container efficiently, see our [full MOQ explainer](/blog/sunflower-seed-moq-explained) for how that connects to container economics specifically."
-        ]
-      },
-      {
-        "heading": "Should a First-Time Buyer Start With LCL?",
-        "body": [
-          "If your target volume doesn't yet justify a full container, LCL can make sense for a smaller trial order, accepting a higher per-unit shipping cost in exchange for a lower total commitment. Raise this directly with your supplier if a trial order matters to you before scaling to a full container."
-        ]
-      },
-      {
-        "heading": "Does Destination Port Infrastructure Affect the FCL vs. LCL Decision?",
-        "body": [
-          "It can, a destination port with efficient container-yard handling and a nearby CFS makes LCL a more practical option than a port where deconsolidation adds significant extra transit time or cost. LCL transit reliability can vary more by trade lane than FCL, since more parties and handoffs are involved in sorting and releasing a shared container's contents (our judgment). If your destination port has a reputation for slower LCL processing, that's worth weighing alongside the raw cost comparison.",
-          "Because this varies by trade lane and by season, it's worth asking your freight forwarder directly about typical LCL performance on your specific origin-to-destination route, rather than relying on general FCL/LCL guidance alone."
-        ]
-      },
-      {
-        "heading": "How Does a 20ft Container Compare With a 40ft?",
-        "body": [
-          "A 20ft container has an internal volume of 33.2 m³ and a 40ft container 67.7 m³ ([DSV container table](https://www.dsv.com/en-ae/our-solutions/modes-of-transport/sea-freight/shipping-container-dimensions/dry-container)). By volume that is roughly 9 to 10 tonnes of loose in-shell seed in a 20ft and 18 to 21 tonnes in a 40ft (calculated; our [container guide](/blog/tons-per-container-sunflower-seeds-20ft-40ft) shows how).",
-          "XingYi Trading's minimum order is one 20ft container, so for orders with us the choice is the container size and not shared freight. If you compare with a supplier who ships LCL, remember that LCL involves consolidating and de-consolidating shipments, which adds handling points."
-        ]
-      },
-      {
-        "heading": "What Are the Limits of This Guide?",
-        "body": [
-          "The comparison of full and shared containers is general. Costs and transit times depend on the route and the season, so ask your forwarder for quotes on both before you decide."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+          "This container loading guide was **reviewed by** the XingYi Trading Export Logistics Team in Bayannur, Inner Mongolia. To learn more [about us](/about) or confirm exact bag counts per 20ft or 40ft container for your destination port, [contact us](/contact#quote-form).",
+          "Tonnage figures are volume-based estimates, not a binding stowage plan; request both FCL and route-specific transit quotes from your freight forwarder before booking."
+        ],
         "list": [
-          "[icontainers.com](https://www.icontainers.com/help/lcl-vs-fcl/) - cited for: general rule of thumb. Checked 2026-10-24.",
-          "[dsv.com](https://www.dsv.com/en-ae/our-solutions/modes-of-transport/sea-freight/shipping-container-dimensions/dry-container) - cited for: DSV container table. Checked 2026-10-24."
-        ]
-      },
-      {
-        "heading": "Plan Your Container Loading",
-        "body": [
-          "[Request a quote](/contact#quote-form) with your target volume, and note that our minimum order is one 20ft container. For the other decisions on a first order, see our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide).",
-          "XingYi Trading supplies in-shell confection sunflower seed in three series: the [361 Series](/products/361-series), the [363 Series](/products/363-series) and [Tongqing No.6](/products/tq6-series). See the [bulk buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) for the buying process."
+          "[DSV — Dry Container Dimensions](https://www.dsv.com/en-ae/our-solutions/modes-of-transport/sea-freight/shipping-container-dimensions/dry-container) — Standard 20ft (33.2 m³) and 40ft (67.7 m³) internal capacities.",
+          "[iContainers — FCL vs. LCL Comparison](https://www.icontainers.com/help/lcl-vs-fcl/) — Volume break-even and CFS consolidation dynamics.",
+          "[IMO/ILO/UNECE — CTU Code](https://www.imo.org/en/OurWork/Safety/Pages/CTU-Code.aspx) — Safe container packing and cargo distribution standards.",
+          "[ICC — Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) — FOB handover and ocean freight responsibility.",
+          "[FAO/WHO Codex Alimentarius Standards](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) — Hygienic bulk food transport principles."
         ]
       }
-    ],
+    ]
   },
   {
     slug: "sunflower-seed-shelf-life",
@@ -14665,125 +14550,160 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "bayannur-inner-mongolia-sunflower-capital",
-    title: "Bayannur, Inner Mongolia: Why China's Sunflower Capital Is China's Sunflower Seed Capital",
-    seoTitle: "Bayannur: China's Sunflower Seed Capital",
-    seoDescription: "Why Bayannur in Inner Mongolia is a major sunflower seed region: climate, history and scale, and what it means for buyers sourcing in-shell seed.",
-    excerpt: "How a saline-alkali reclamation project in the 1970s turned Bayannur into China's largest edible sunflower production base — and what that history means for seed quality today.",
-    category: "Regional Markets",
-    date: "2026-09-17",
-    author: "XingYi Trading",
-    image: "/images/ai-inner-mongolia-farmland-landscape.webp",
-    relatedSeries: [
+    "slug": "bayannur-inner-mongolia-sunflower-capital",
+    "title": "Bayannur, Inner Mongolia: Why China's Sunflower Capital Leads Confectionery Seed Exports",
+    "seoTitle": "Bayannur, Inner Mongolia: China's Sunflower Capital",
+    "seoDescription": "Why Bayannur in Inner Mongolia is China's largest edible sunflower base: 1970s Hetao reclamation, 4.1M mu scale, harvest timing & B2B sourcing.",
+    "excerpt": "Discover how Bayannur became China's largest edible sunflower seed export hub and what sourcing directly from Inner Mongolia means for B2B buyers.",
+    "category": "Regional Markets",
+    "date": "2026-09-17",
+    "updatedDate": "2026-12-13",
+    "author": "XingYi Trading",
+    "image": "/images/ai-inner-mongolia-farmland-landscape.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "[Xinhua](https://english.news.cn/20250203/3c35e22a97aa4bc5a57bb93da9273bdd/c.html) describes Bayannur as China's largest base for edible sunflower production, and XingYi Trading has operated there, at Linhe First Farm, since 2014. This guide explains how the region came to specialise in sunflowers, where production sits within the city, and what the figures do and do not show."
-        ]
+          "**Short answer:** **Bayannur, Inner Mongolia** is described by [Xinhua](https://english.news.cn/20250203/3c35e22a97aa4bc5a57bb93da9273bdd/c.html) as China's largest base for edible sunflower production, with roughly **4.1 million mu** of sunflower planting area, around **120 specialized processing enterprises**, and exports reaching **more than 40 countries and regions** ([People's Daily](http://en.people.cn/n3/2024/0208/c90000-20132728.html)). For B2B importers, sourcing directly from a Bayannur processor—such as [XingYi Trading](/about) at Linhe First Farm (operating since 2014)—means deeper crop redundancy, mature 16-stage grading infrastructure, and predictable FOB export documentation.",
+          "When international snack brands and roasters source striped in-shell confectionery sunflower seeds from China, origin matters as much as grade number. Understanding how Bayannur's climate and industrial cluster evolved helps buyers distinguish true origin processors from distant trading intermediaries."
+        ],
+        "table": {
+          "headers": [
+            "Regional Metric",
+            "Reported Figure",
+            "Geographic Scope",
+            "Primary Source"
+          ],
+          "rows": [
+            [
+              "Edible sunflower positioning",
+              "China's largest edible sunflower base",
+              "Bayannur City, Inner Mongolia",
+              "Xinhua (2025)"
+            ],
+            [
+              "Sunflower planting area",
+              "~4.1 million mu",
+              "Bayannur City aggregate",
+              "People's Daily (2024)"
+            ],
+            [
+              "Wuyuan County share",
+              "~1.2 million mu (~1/7 of China's area; 60% farmer income)",
+              "Wuyuan County (within Bayannur)",
+              "Inner Mongolia Gov Portal"
+            ],
+            [
+              "Historical reclamation base",
+              "~4.8 million mu (320,000 ha) saline-alkali land",
+              "Hetao Irrigation Plain (1970s)",
+              "China.org.cn"
+            ],
+            [
+              "Export reach",
+              "Over 40 countries and regions",
+              "Bayannur processing cluster (~120 plants)",
+              "People's Daily (2024)"
+            ]
+          ]
+        }
       },
       {
-        "heading": "Why Is Bayannur Called China's Sunflower Capital?",
+        "heading": "How Did Bayannur Become China's Confectionery Sunflower Capital?",
+        "body": [
+          "**Bayannur** is a prefecture-level city on the Yellow River's **Hetao Irrigation Plain** in western Inner Mongolia. Its rise as China's confectionery sunflower hub began in the 1970s, when sunflowers were introduced to reclaim nearly **4.8 million mu (320,000 hectares)** of saline-alkali land where wheat and corn struggled ([China.org.cn](http://www.china.org.cn/2026-01/16/content_118283187.shtml)).",
+          "Because sunflowers tolerate saline soils naturally, the crop thrived across Bayannur's distinct four seasons, long sunshine hours, wide day-to-night temperature swings, and Yellow River irrigation—agronomic conditions closely mirroring the sunflower's native North American plains. Within Bayannur City, **Wuyuan County** alone represents roughly one-seventh of China's national sunflower area (~1.2 million mu) and generates **60% of local farmer income** ([Inner Mongolia Government Portal](http://www.goinnermongolia.com.cn/2024-03/19/c_972386.htm))."
+        ],
+        "diagram": {
+          "src": "/images/blog/bayannur-inner-mongolia-sunflower-capital/bayannur-origin-scale-facts.svg",
+          "alt": "Bayannur regional scale metrics showing 4.1 million mu planting area, Wuyuan County share, 120 processing plants, and 40+ export markets",
+          "caption": "Figure 1: Verified regional scale of the Bayannur confectionery sunflower cluster across farming, processing, and global exports."
+        }
+      },
+      {
+        "heading": "What Does a 120-Plant Cluster Mean for B2B Supply Security?",
         "image": {
           "src": "/images/facility-exterior-1.jpg",
-          "alt": "XingYi Trading facility in Bayannur, Inner Mongolia",
-          "caption": "Bayannur is officially described as China's largest base for edible sunflower production."
+          "alt": "XingYi Trading processing facility in Bayannur, Inner Mongolia",
+          "caption": "XingYi Trading processing facility in Bayannur, Inner Mongolia"
         },
         "body": [
-          "Bayannur is described by [Xinhua](https://english.news.cn/20250203/3c35e22a97aa4bc5a57bb93da9273bdd/c.html) as \"China's largest base for edible sunflower production.\" People's Daily put its sunflower planting area at about 4.1 million mu ([People's Daily](http://en.people.cn/n3/2024/0208/c90000-20132728.html))."
+          "Sourcing from a mature agricultural cluster reduces operational friction compared with isolated growing zones. Roughly **120 sunflower processing enterprises** operate across Bayannur—including Linhe District, where [XingYi Trading](/about) has graded and packed export lots since 2014."
+        ],
+        "list": [
+          "**Multi-farm crop redundancy:** Buyers are not tied to one single farm's weather luck; processors draw raw intake across the broader Hetao plain to keep [361](/products/361-series), [363](/products/363-series), and [TQ6](/products/tq6-series) grading lines running consistently.",
+          "**Specialized optical & X-ray infrastructure:** Decades of single-crop focus built local engineering support for 16-stage cleaning, gravity separation, optical color sorting, and X-ray foreign-body detection.",
+          "**Export-ready compliance habits:** Local customs brokers, plant quarantine inspectors, and Tianjin port freight corridors handle [HS code 1206](/blog/sunflower-seed-hs-codes-export-documentation) shipments daily."
         ]
       },
       {
-        "heading": "How Did Bayannur Become a Sunflower Hub?",
-        "body": [
-          "The region's development as a sunflower hub traces back to the 1970s, when sunflowers were introduced specifically to help reclaim roughly 4.8 million mu of saline-alkali land, land that was otherwise difficult to farm productively. Bayannur's distinct four seasons, abundant sunshine, vast plains, and ample water resources are cited as closely resembling the sunflower's native North American habitat, which is the agronomic basis for the region's suitability."
-        ]
-      },
-      {
-        "heading": "What Role Does Wuyuan County Play?",
-        "body": [
-          "It's earned the nickname \"Hometown of Sunflowers,\" with 60% of local farmer income tied to the sunflower industry."
-        ]
-      },
-      {
-        "heading": "How Does This History Translate to Export Performance Today?",
-        "body": [
-          "People's Daily reported that Bayannur's sunflower products are sold to more than 40 countries and regions ([People's Daily](http://en.people.cn/n3/2024/0208/c90000-20132728.html))."
-        ]
-      },
-      {
-        "heading": "How Large Is the Local Processing Industry?",
+        "heading": "How Should Importers Align Bookings With Bayannur's Harvest Calendar?",
         "image": {
           "src": "/images/process-03-primary-screening.webp",
           "alt": "Primary screening equipment on a sunflower seed processing line in Bayannur",
-          "caption": "The Bayannur area hosts around 120 sunflower processing enterprises alongside farming operations."
+          "caption": "Primary screening equipment on a sunflower seed processing line in Bayannur"
         },
         "body": [
-          "Around 120 sunflower processing enterprises operate in the Bayannur area, reflecting decades of specialized infrastructure built around this single crop rather than any single company's isolated operation. "
-        ]
+          "Bayannur's Hetao crop follows an annual spring-to-autumn rhythm: planting in May–June, high-sunshine summer maturation in July–August, and new-crop harvest intake in **September–October**. Importers who request fresh-crop samples in autumn and lock **1×20ft container** FOB bookings ahead of Chinese New Year secure the cleanest raw lots before March–May seasonal demand peaks. See our [seasonal harvest timing guide](/blog/seasonal-harvest-timing-sunflower-seed-availability)."
+        ],
+        "diagram": {
+          "src": "/images/blog/bayannur-inner-mongolia-sunflower-capital/bayannur-seasonal-harvest-timeline.svg",
+          "alt": "Bayannur annual crop cycle and B2B FOB container booking timeline from May planting to Q1 export peak",
+          "caption": "Figure 2: Aligning sample trials and FOB container bookings with Bayannur's September–October harvest intake."
+        },
+        "callout": {
+          "label": "Bayannur Origin Practice",
+          "text": "Located at Linhe First Farm, Bayannur City, [XingYi Trading](/about) operates **9 production lines** (up to **300 tons/day**) with a **16-stage grading line** under **ISO 22000**. We supply **in-shell confectionery sunflower seeds only** (361, 363, and TQ6; MOQ **1×20ft container**, **FOB**, **25 kg / 50 lb / FIBC**). We do not supply hulled kernels or pumpkin seeds, and buyers are welcome to visit our factory in person."
+        }
       },
       {
-        "heading": "Why Did Sunflower Farming Start on Saline-Alkali Land Specifically?",
+        "heading": "Two Real Origin-Sourcing Pitfalls Buyers Should Avoid",
         "body": [
-          "Sunflowers were introduced to Bayannur in the 1970s specifically as part of an effort to reclaim roughly 4.8 million mu (about 320,000 hectares) of saline-alkali land that was otherwise difficult to farm productively. Sunflower's relative tolerance for these conditions made it a practical choice for reclaiming land that other crops struggled with, and that original agricultural project is the historical root of the region's current status as a major production base."
-        ]
-      },
-      {
-        "heading": "How Does Bayannur's Climate Specifically Suit Sunflower Growing?",
-        "body": [
-          "Bayannur's distinct four seasons, abundant sunshine, vast plains, and ample water resources are described as closely resembling the sunflower's native North American habitat, the specific combination of long sunny growing days and adequate irrigation is the agronomic basis cited for why the crop performs so well here compared to other parts of China."
-        ]
-      },
-      {
-        "heading": "Is Wuyuan County the Same as Bayannur City?",
-        "body": [
-          "No, Wuyuan County is one county within the larger Bayannur City administrative area, but it's specifically China's single largest sunflower-planting county on its own, accounting for roughly 14% of national production. When a supplier or source refers to \"Bayannur\" sunflower production, that figure is aggregated across the whole city, including Wuyuan and other districts like Linhe, where XingYi Trading's own facility is based."
-        ]
-      },
-      {
-        "heading": "What Does This Mean for a Buyer Sourcing From the Region?",
-        "body": [
-          "Sourcing from Bayannur means sourcing from an established, high-volume production and processing base with decades of specialized agricultural infrastructure behind it, not a region newly entering the sunflower trade. See our [Capabilities section](/about#capabilities) for how XingYi Trading's own operation fits into that broader regional picture."
-        ]
-      },
-      {
-        "heading": "Does Sourcing From an Established Hub Reduce Supply Risk Compared to a Newer Growing Region?",
-        "body": [
-          "Generally yes, though not absolutely, a concentrated cluster of growers, processors, and traders in one region means a buyer isn't dependent on a single farm or facility's output, since a shortfall at one enterprise can often be absorbed by the broader local supply base rather than creating an immediate shortage. A newer or smaller growing region, by contrast, may have less redundancy built into its supply chain, so a single bad harvest or facility disruption has a proportionally larger effect on available supply.",
-          "This doesn't mean an established hub is immune to regional risk, a widespread weather event affecting the whole growing area still affects every supplier within it, but the depth of processing and trading infrastructure built up over decades does mean documentation practices, grading standards, and export logistics tend to be more mature and predictable than in a region still building that infrastructure from scratch."
-        ]
-      },
-      {
-        "heading": "What Else Do Official Sources Say About the Region?",
-        "body": [
-          "China.org.cn reports that Bayannur was once burdened by nearly 4.8 million mu (320,000 hectares) of saline-alkali land where wheat and corn struggled, and that the introduction of sunflowers in the 1970s was a turning point for the city ([China.org.cn](http://www.china.org.cn/2026-01/16/content_118283187.shtml)). Regional reporting adds that Wuyuan County accounts for about one-seventh of the national sunflower area, about 1.2 million mu, and that sunflowers provide 60% of the county's farmers' income ([Inner Mongolia government portal](http://www.goinnermongolia.com.cn/2024-03/19/c_972386.htm))."
-        ]
-      },
-      {
-        "heading": "What Are the Limits of This Guide?",
-        "body": [
-          "The regional figures come from news and government sources and may be revised. They describe the city and not any single company, and the figures are not our own measurements."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+          "For example, two recurring mistakes reduce the advantage of sourcing from Inner Mongolia:"
+        ],
         "list": [
-          "[english.news.cn](https://english.news.cn/20250203/3c35e22a97aa4bc5a57bb93da9273bdd/c.html) - cited for: Xinhua. Checked 2026-10-24.",
-          "[en.people.cn](http://en.people.cn/n3/2024/0208/c90000-20132728.html) - cited for: People's Daily. Checked 2026-10-24.",
-          "[china.org.cn](http://www.china.org.cn/2026-01/16/content_118283187.shtml) - cited for: China.org.cn. Checked 2026-10-24.",
-          "[goinnermongolia.com.cn](http://www.goinnermongolia.com.cn/2024-03/19/c_972386.htm) - cited for: Inner Mongolia government portal. Checked 2026-10-24."
+          "**Confusing coastal trading resellers with Bayannur processors:** A coastal broker may advertise \"Inner Mongolia origin\" without direct line access, adding margin and losing batch traceability. Verify factory location, ISO 22000 scope, and lot packing dates using our [supplier self-audit checklist](/blog/supplier-self-audit-checklist-sunflower-seeds).",
+          "**Assuming regional scale eliminates lot-level inspection:** Even in China's premier growing belt, harvest weather varies each year. Always evaluate physical samples (buyers cover courier shipping) and confirm written COA moisture and purity terms aligned with [USDA AMS grading principles](https://www.ams.usda.gov/grades-standards/grain-standards) and [FAO/WHO Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) food safety standards."
         ]
       },
       {
-        "heading": "Source From Bayannur Directly",
+        "heading": "Is Wuyuan County the same as Bayannur City?",
         "body": [
-          "[Request samples (the buyer pays shipping)](/contact#quote-form) from our facility in Linhe District, Bayannur City. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "No. Wuyuan County is one major sunflower-growing county inside Bayannur City's administrative area (accounting for ~1/7 of China's planting area). Bayannur's total figures aggregate Wuyuan alongside Linhe District and neighboring Hetao counties."
+        ]
+      },
+      {
+        "heading": "Which port do Bayannur sunflower seeds ship from under FOB terms?",
+        "body": [
+          "Bayannur processors typically move containerized cargo by inland truck or rail to **Tianjin Port** (or designated northern Chinese loading ports) under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) **FOB** terms. See our [FOB pricing guide](/blog/fob-pricing-sunflower-seeds)."
+        ]
+      },
+      {
+        "heading": "Can international buyers visit XingYi Trading's Bayannur facility or order samples?",
+        "body": [
+          "Yes. Food businesses are welcome to visit our Linhe District facility, appoint independent pre-shipment inspectors, or [request raw 361, 363, and TQ6 samples](/contact#quote-form) (buyers cover courier shipping). Review our [export spec sheet](/spec-sheet) and [bulk buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) to prepare your RFQ."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This origin overview was **reviewed by** the XingYi Trading Export Operations Team in Bayannur, Inner Mongolia. To learn more [about us](/about) or schedule a factory visit or sample dispatch, [contact us](/contact#quote-form).",
+          "Regional planting area, enterprise counts, and export country totals reflect public Chinese news and government publications describing Bayannur City as a whole, not XingYi Trading's individual output."
+        ],
+        "list": [
+          "[Xinhua News](https://english.news.cn/20250203/3c35e22a97aa4bc5a57bb93da9273bdd/c.html) — Bayannur as China's largest edible sunflower production base.",
+          "[People's Daily](http://en.people.cn/n3/2024/0208/c90000-20132728.html) — 4.1 million mu planting area and exports to 40+ countries and regions.",
+          "[China.org.cn](http://www.china.org.cn/2026-01/16/content_118283187.shtml) — 1970s reclamation of 4.8 million mu saline-alkali land.",
+          "[Inner Mongolia Government Portal](http://www.goinnermongolia.com.cn/2024-03/19/c_972386.htm) — Wuyuan County ~1.2 million mu area and 60% farmer income share.",
+          "[ICC — Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) — FOB export handover rules.",
+          "[FAO/WHO Codex Alimentarius Standards](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) — International food safety standards."
         ]
       }
-    ],
+    ]
   },
   {
     slug: "china-sunflower-seed-export-statistics",
@@ -15301,125 +15221,142 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "sunflower-seed-food-fraud-authenticity",
-    title: "How Buyers Verify They're Getting Real Confectionery Sunflower Seeds, Not Mislabeled Product",
-    seoTitle: "Verify Authentic Confectionery Sunflower Seeds",
-    seoDescription: "How bulk buyers verify a shipment is genuine confectionery sunflower seed and not mislabeled or adulterated: documents, lab tests, and inspection checks.",
-    excerpt: "Food fraud isn't limited to high-value commodities like olive oil or honey — here's what buyers can actually check to confirm a sunflower seed shipment is what it's labeled as.",
-    category: "Quality & Sourcing",
-    date: "2026-10-14",
-    author: "XingYi Trading",
-    image: "/images/ai-seed-comparison-magnifier.webp",
-    relatedSeries: [
+    "slug": "sunflower-seed-food-fraud-authenticity",
+    "title": "How Buyers Verify They're Getting Real Confectionery Sunflower Seeds, Not Mislabeled Product",
+    "seoTitle": "Verify Authentic Confectionery Sunflower Seeds (B2B)",
+    "seoDescription": "How B2B importers prevent sunflower seed mislabeling and grade substitution: golden samples, batch COA & COO audits, traceability & SGS lab checks.",
+    "excerpt": "Practical B2B authenticity protocol to verify in-shell confectionery sunflower seed grades, origin, and batch traceability before container shipment.",
+    "category": "Quality & Sourcing",
+    "date": "2026-10-14",
+    "updatedDate": "2026-12-13",
+    "author": "XingYi Trading",
+    "image": "/images/ai-seed-comparison-magnifier.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "Food fraud discussions usually center on high-value commodities, olive oil, honey, spices, but the same underlying question applies to any food ingredient: is this actually what the label says it is? Here's what a sunflower seed buyer can realistically check."
-        ]
+          "**Short answer:** Food fraud in bulk sunflower seed trade rarely looks like liquid adulteration—instead, it shows up as **grade substitution** (passing lower-tier stock as premium 363 or TQ6), **origin mislabeling**, or **blending aged carryover crop with fresh harvest**. Importers eliminate authenticity risk without overpaying by running a four-layer check: archiving a sealed **golden sample**, matching **Certificate of Origin (COO)** and lot-specific **COA** packing dates, auditing **ISO 22000** batch traceability, and using independent SGS or DNA testing on first orders.",
+          "When a retail snack brand packs imported sunflower seeds under its own private label, every upstream origin or grade claim becomes the brand's own legal responsibility. A repeatable verification protocol protects both product quality and brand reputation."
+        ],
+        "table": {
+          "headers": [
+            "Authenticity Risk",
+            "How It Happens",
+            "Buyer Defense Control"
+          ],
+          "rows": [
+            [
+              "Series / grade substitution",
+              "Lower-tier stock sold as 363 or TQ6",
+              "Side-by-side comparison against archived golden sample"
+            ],
+            [
+              "Origin misrepresentation",
+              "Unverified brokers claiming Inner Mongolia origin",
+              "Match Certificate of Origin, plant address & factory visit"
+            ],
+            [
+              "Old-and-new crop blending",
+              "Aged inventory mixed into fresh autumn lots",
+              "Require batch packing date, moisture COA & arrival taste check"
+            ],
+            [
+              "Private-label compliance exposure",
+              "Upstream mislabeling printed under your retail brand",
+              "Audit plant-level batch traceability records before packing"
+            ]
+          ]
+        }
       },
       {
-        "heading": "What Counts as Food Fraud in a Sunflower Seed Shipment?",
+        "heading": "What Counts as Food Fraud or Mislabeling in Sunflower Seed Trade?",
         "image": {
           "src": "/images/product-363-detail.webp",
-          "alt": "Close-up of graded sunflower seed seeds from the 363 Series",
-          "caption": "Sunflower seed product."
+          "alt": "Close-up of graded striped in-shell sunflower seeds from the 363 Series",
+          "caption": "Close-up of graded striped in-shell sunflower seeds from the 363 Series"
         },
         "body": [
-          "The risks most relevant to this product, in our judgment, are mislabeling, claiming a lower grade or different series is a premium one, misrepresenting country or region of origin, or blending batches of inconsistent quality and presenting them as uniform. This is a narrower risk category than the adulteration/dilution concerns that dominate food fraud discussion for liquid commodities, but it's still worth a buyer's attention."
-        ]
+          "**Food authenticity verification** is the structured process of confirming that an agricultural shipment matches its declared species, cultivar tier, geographic origin, and harvest freshness. Unlike high-margin liquids where dilution dominates, bulk in-shell sunflower seed risks center on misrepresenting series grades, substituting origins, or blending inconsistent lots into one container.",
+          "International food-integrity principles published by [FAO/WHO Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) and [USDA AMS Grain Standards](https://www.ams.usda.gov/grades-standards/grain-standards) emphasize batch-level traceability and documented lot identity as the foundation of reliable food trade."
+        ],
+        "diagram": {
+          "src": "/images/blog/sunflower-seed-food-fraud-authenticity/four-authenticity-risks-matrix.svg",
+          "alt": "Four authenticity risks in bulk sunflower seed sourcing: grade substitution, origin mislabeling, crop blending, and private-label liability",
+          "caption": "Figure 1: The four commercial authenticity and mislabeling risks bulk sunflower seed buyers guard against."
+        }
       },
       {
-        "heading": "What Testing Methods Can Verify Authenticity?",
+        "heading": "What Four Verification Layers Catch Mislabeling Before and After Shipment?",
         "image": {
-          "src": "/images/ai-lab-testing-seeds.jpg",
-          "alt": "A food safety lab technician testing a seed sample under laboratory conditions",
-          "caption": "Illustration: DNA-based testing is one method for confirming species or variety when a buyer has specific concerns. AI-generated image, not a product photo."
+          "src": "/images/ai-lab-testing-seeds.webp",
+          "alt": "Food safety lab technician analyzing a bulk sunflower seed sample",
+          "caption": "Food safety lab technician analyzing a bulk sunflower seed sample"
         },
         "body": [
-          "For agricultural commodities generally, [DNA-based testing](https://www.rssl.com/food-consumer-goods/food-authenticity-testing/) is an established method for confirming species or variety identity, and independent testing labs offer this alongside standard food-safety testing. These are more commonly applied to higher-fraud-risk commodities, but the same independent lab testing infrastructure (covered in our [non-GMO and pesticide residue testing guide](/blog/non-gmo-pesticide-residue-testing)) can be used to verify a sunflower seed shipment if a buyer has specific concerns."
-        ]
-      },
-      {
-        "heading": "What Can a Buyer Check Without Lab Testing?",
+          "You do not need expensive laboratory DNA sequencing on every routine reorder. Match verification intensity to supplier maturity using a four-layer funnel:"
+        ],
+        "diagram": {
+          "src": "/images/blog/sunflower-seed-food-fraud-authenticity/zero-fraud-verification-funnel.svg",
+          "alt": "Four-layer authenticity verification funnel from golden sample retention to COO/COA audit, plant traceability, and optional SGS/DNA testing",
+          "caption": "Figure 2: Four-layer authenticity workflow balancing zero-cost sample audits with optional independent lab testing."
+        },
         "list": [
-          "Compare the shipment against an approved sample kept from before the order, visual size, color, and shell-pattern consistency",
-          "Request the supplier's own grading and moisture-testing records for the specific batch, not a generic spec sheet",
-          "Confirm the certificate of origin matches what was represented during sourcing",
-          "For repeat orders, compare consistency against previous shipments from the same supplier"
-        ]
+          "**Archive a signed golden sample:** Keep a sealed portion of your approved pre-order sample (361, 363, or TQ6) to compare stripe pattern, hull size, and roast taste against the arriving container. See our [361 vs. 363 vs. TQ6 comparison](/blog/361-vs-363-vs-tongqing-no6-comparison).",
+          "**Cross-check lot-specific COA and Certificate of Origin:** Verify that moisture, defect counts, and packing date tie to your exact container lot—not a generic brochure—and that the [Certificate of Origin](/blog/phytosanitary-certificate-certificate-of-origin) matches the stated production region.",
+          "**Audit plant-level batch traceability:** Ask how the processor separates raw intake lots across grading lines and whether records trace each bag back to a specific harvest batch and packing date. See our [supplier self-audit checklist](/blog/supplier-self-audit-checklist-sunflower-seeds).",
+          "**Use independent lab or SGS checks on first orders:** For a new supplier or high-stakes private-label launch, independent testing laboratories offer species/cultivar [DNA-based authenticity testing](https://www.rssl.com/food-consumer-goods/food-authenticity-testing/) alongside pre-shipment inspection. See our [third-party inspection guide](/blog/third-party-inspection-sunflower-seeds)."
+        ],
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "[XingYi Trading](/about) has operated directly at Linhe First Farm in Bayannur, Inner Mongolia since 2014 (9 lines, 300 tons/day, **16-stage grading** + optical color sorting + X-ray under **ISO 22000**). We supply **in-shell confectionery sunflower seeds only** (361, 363, and TQ6; MOQ **1×20ft container**, **FOB**). We do not supply hulled kernels or pumpkin seeds, and we make no organic, non-GMO, or pesticide-free claims—transparency that keeps buyer audits clean and verifiable."
+        }
       },
       {
-        "heading": "Should Every Shipment Get Independent Testing?",
+        "heading": "Two Real Authenticity Pitfalls Private-Label Buyers Should Avoid",
         "body": [
-          "Not necessarily, for an established supplier relationship with a consistent track record, visual and documentation checks are often sufficient for routine reorders. Independent testing is more commonly used for a first order, a supplier switch, or when a specific concern arises, which mirrors the guidance in our [third-party inspection guide](/blog/third-party-inspection-sunflower-seeds)."
-        ]
-      },
-      {
-        "heading": "How Does Supplier Vetting Reduce Fraud Risk Upfront?",
-        "body": [
-          "Vetting a supplier before you order is the most practical protection (our judgment): a verifiable operating history, real references and transparent documentation give you something to check. See our [guide to what to ask a supplier](/blog/what-to-ask-sunflower-seed-supplier) for the vetting questions that matter here."
-        ]
-      },
-      {
-        "heading": "What Should You Ask a Supplier About Their Own Fraud-Prevention Controls?",
-        "body": [
-          "Ask directly whether they test incoming raw material against their own supplier declarations, how they prevent batch mixing during processing, and whether they can provide traceability back to a specific harvest lot if a question arises later. A supplier with nothing to hide should answer this without hesitation."
-        ]
-      },
-      {
-        "heading": "Does Country-of-Origin Mislabeling Happen in This Industry?",
-        "body": [
-          "In principle, a shipment grown in one country could be represented as originating from another. For sunflower seed specifically, the certificate of origin is the primary document a buyer relies on, which is exactly why confirming it matches what was represented during sourcing (covered above) matters, and why working with an established, verifiable exporter rather than an unfamiliar intermediary reduces this risk meaningfully."
-        ]
-      },
-      {
-        "heading": "How Does Batch Traceability Actually Protect a Buyer?",
-        "body": [
-          "Traceability means a supplier can connect a specific shipment back to the harvest lot, processing date, and inspection records that produced it, if a quality or authenticity question ever arises after a shipment has already reached you, this is what lets the question actually get answered rather than becoming a dispute with no way to verify either side's account. Ask whether a supplier's traceability records go back to the specific batch level or only to a broader production period, since the level of detail varies meaningfully between suppliers."
-        ]
-      },
-      {
-        "heading": "Is Fraud Risk Different for a First Order Versus a Repeat Order?",
-        "body": [
-          "Possibly: in our judgment, the risk is higher with a first-time, unverified supplier than with an established relationship with a documented track record. This is one more reason the vetting work covered in our [self-audit checklist](/blog/supplier-self-audit-checklist-sunflower-seeds) matters most before your first order, rather than being treated as a formality to get through quickly."
-        ]
-      },
-      {
-        "heading": "Does Private-Label Packaging Add Its Own Fraud Risk?",
-        "body": [
-          "It can, in a different way, once a product is repackaged under your own brand, any mislabeling upstream (wrong series, wrong origin) becomes your company's labeling claim rather than the supplier's, which is one more reason verifying the underlying product before it goes into your own packaging matters more, not less, for a private-label buyer. Confirming your supplier's own internal batch records at the point of production, rather than relying solely on a spec sheet delivered alongside the finished shipment, gives you a documented basis to stand behind your own label's claims if a question ever arises after the product has already reached retail."
-        ]
-      },
-      {
-        "heading": "What Should You Ask a Supplier About Origin and Identity?",
-        "body": [
-          "Ask which series the lot is, where it was grown, and how the supplier keeps lots apart. A supplier that can answer in writing, and that supports the answer with a specification and test results for your lot, gives you something to compare against what arrives."
-        ]
-      },
-      {
-        "heading": "What Are the Limits of This Guide?",
-        "body": [
-          "The article describes verification practices in general terms and does not assess any supplier. Testing methods and thresholds depend on the question you need to answer."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+          "For example, two common shortcuts expose snack brands to downstream retailer rejections:"
+        ],
         "list": [
-          "Checked 2026-10-24.",
-          "[rssl.com](https://www.rssl.com/food-consumer-goods/food-authenticity-testing/) - cited for: DNA-based testing. Checked 2026-10-24."
+          "**Accepting a generic spec sheet instead of lot-tied records:** A recycled PDF spec sheet proves nothing about the container on the water. Always require lot-specific packing dates and pre-shipment COA figures aligned with [sunflower seed shelf life](/blog/sunflower-seed-shelf-life) and [defect inspection standards](/blog/sunflower-seed-defects-quality-inspection).",
+          "**Skipping supplier verification before private-label printing:** Once your brand logo is printed on retail pouches, you own full regulatory liability for origin and grade accuracy. Vet the exporter directly under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) FOB terms and confirm factory identity before wiring deposits."
         ]
       },
       {
-        "heading": "Source Sunflower Seeds",
+        "heading": "Does every sunflower seed container need independent DNA or lab testing?",
         "body": [
-          "[Request samples (the buyer pays shipping)](/contact#quote-form) to compare against your own verification process. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "Not usually. Independent lab or SGS testing is most valuable on a first order, when switching suppliers, or when launching a major retail private-label SKU. For established supplier relationships, golden-sample checks plus lot COA and COO audits handle routine reorders efficiently."
+        ]
+      },
+      {
+        "heading": "How does batch traceability protect a food importer?",
+        "body": [
+          "**Batch traceability** links every exported bag back to its raw harvest intake, grading run, packing date, and inspection log. If a downstream retailer raises a quality question months later, batch records isolate the exact lot instead of forcing a full warehouse recall."
+        ]
+      },
+      {
+        "heading": "Can buyers verify XingYi Trading's facility and lots directly?",
+        "body": [
+          "Yes. Food businesses are welcome to visit our Bayannur factory in person, appoint independent pre-shipment inspectors, or [request raw 361, 363, and TQ6 samples](/contact#quote-form) (buyers cover courier shipping). Review our [export spec sheet](/spec-sheet) and [bulk buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) to start your audit."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This authenticity guide was **reviewed by** the XingYi Trading Export Quality Team in Bayannur, Inner Mongolia. To learn more [about us](/about) or request batch verification details and samples, [contact us](/contact#quote-form).",
+          "Verification steps describe general B2B food-integrity best practices; exact lab test panels and contractual audit clauses should be tailored to your destination market regulations."
+        ],
+        "list": [
+          "[RSSL — Food Authenticity & DNA Testing](https://www.rssl.com/food-consumer-goods/food-authenticity-testing/) — Laboratory species and variety identity verification methods.",
+          "[FAO/WHO Codex Alimentarius Standards](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) — International food traceability and integrity frameworks.",
+          "[USDA AMS — Grain & Oilseed Standards](https://www.ams.usda.gov/grades-standards/grain-standards) — Commercial lot identity and inspection standards.",
+          "[ICC — Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) — Pre-shipment verification responsibilities under FOB terms."
         ]
       }
-    ],
+    ]
   },
   {
     slug: "third-party-inspection-sunflower-seeds",

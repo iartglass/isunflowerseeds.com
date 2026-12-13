@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 410" role="img" aria-labelledby="contVolTitle contVolDesc">
+  <title id="contVolTitle">20ft FCL vs. 40ft FCL vs. LCL Volume and Payload Comparison</title>
+  <desc id="contVolDesc">Comparison of 20ft container (33.2 m3, ~9 to 10 MT loose in-shell), 40ft container (67.7 m3, ~18 to 21 MT), and shared LCL consolidation for bulk sunflower seed imports.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #475569; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .card-hi { fill: #fffbeb; stroke: #f59e0b; stroke-width: 2; }
+      .h3 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 18px; font-weight: 700; fill: #0f172a; }
+      .big { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #334155; }
+    </style>
+  </defs>
+  <rect width="920" height="410" rx="16" class="bg" />
+  <rect x="16" y="16" width="888" height="378" rx="14" class="panel" />
+  <text x="44" y="58" class="title">Container Volume &amp; Payload: 20ft FCL vs. 40ft FCL vs. LCL</text>
+  <text x="44" y="86" class="subtitle">In-shell sunflower seeds cube out before weight limits — container volume sets practical tonnage</text>
+
+  <rect x="44" y="114" width="264" height="226" rx="12" class="card-hi" />
+  <text x="62" y="148" class="h3">20ft Dry FCL (MOQ)</text>
+  <text x="62" y="186" class="big">33.2 m³ · ~9–10 MT</text>
+  <text x="62" y="218" class="body">~10 standard pallets</text>
+  <text x="62" y="244" class="body">Sealed dedicated box</text>
+  <text x="62" y="270" class="body">XingYi confirmed MOQ</text>
+  <text x="62" y="302" class="subtitle">Best for first FCL order</text>
+
+  <rect x="328" y="114" width="264" height="226" rx="12" class="card" />
+  <text x="346" y="148" class="h3">40ft / 40ft HC FCL</text>
+  <text x="346" y="186" class="big">67.7 m³ · ~18–21 MT</text>
+  <text x="346" y="218" class="body">~20–21 standard pallets</text>
+  <text x="346" y="244" class="body">Lowest ocean cost/kg</text>
+  <text x="346" y="270" class="body">Available on FOB quote</text>
+  <text x="346" y="302" class="subtitle">Best for volume roasters</text>
+
+  <rect x="612" y="114" width="264" height="226" rx="12" class="card" />
+  <text x="630" y="148" class="h3">Shared LCL Cargo</text>
+  <text x="630" y="186" class="big">&lt; 15 CBM Breakpoint</text>
+  <text x="630" y="218" class="body">Shared non-food space</text>
+  <text x="630" y="244" class="body">Extra CFS handling fees</text>
+  <text x="630" y="270" class="body">Higher moisture/tear risk</text>
+  <text x="630" y="302" class="subtitle">Not offered by XingYi</text>
+
+  <text x="44" y="372" class="subtitle">Sources: DSV dry container dimensions (33.2 m³ / 67.7 m³) &amp; iContainers FCL/LCL volume guidelines.</text>
+</svg>

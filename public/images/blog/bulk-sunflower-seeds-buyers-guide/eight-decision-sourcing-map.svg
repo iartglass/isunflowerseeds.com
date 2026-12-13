@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 450" role="img" aria-labelledby="eightDecTitle eightDecDesc">
+  <title id="eightDecTitle">Eight-Decision Roadmap for Importing Bulk In-Shell Sunflower Seeds From China</title>
+  <desc id="eightDecDesc">Structured 8-step B2B procurement roadmap covering series selection, written specs, packaging format, 1x20ft MOQ, FOB quote comparison, HS 1206 documents, factory QC verification, and holiday lead-time planning.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #475569; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .badge { fill: #f59e0b; }
+      .num { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #111827; }
+      .h3 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 17px; font-weight: 700; fill: #0f172a; }
+      .body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #334155; }
+    </style>
+  </defs>
+
+  <rect width="920" height="450" rx="16" class="bg" />
+  <rect x="16" y="16" width="888" height="418" rx="14" class="panel" />
+
+  <text x="44" y="58" class="title">8 Decisions to Lock Before Booking a Bulk Sunflower Seed Container</text>
+  <text x="44" y="86" class="subtitle">Settle all eight items in your initial RFQ to eliminate port holds, unit-price traps, and roast mismatches</text>
+
+  <!-- Row 1: Steps 1-4 -->
+  <rect x="44" y="114" width="198" height="132" rx="12" class="card" />
+  <rect x="58" y="128" width="44" height="26" rx="13" class="badge" />
+  <text x="70" y="147" class="num">01</text>
+  <text x="112" y="147" class="h3">Series</text>
+  <text x="58" y="180" class="body">Pick 361, 363,</text>
+  <text x="58" y="204" class="body">or TQ6 in-shell</text>
+  <text x="58" y="228" class="body">by buyer fit.</text>
+
+  <rect x="254" y="114" width="198" height="132" rx="12" class="card" />
+  <rect x="268" y="128" width="44" height="26" rx="13" class="badge" />
+  <text x="280" y="147" class="num">02</text>
+  <text x="322" y="147" class="h3">Spec &amp; COA</text>
+  <text x="268" y="180" class="body">Define moisture,</text>
+  <text x="268" y="204" class="body">screen size &amp;</text>
+  <text x="268" y="228" class="body">packing date.</text>
+
+  <rect x="464" y="114" width="198" height="132" rx="12" class="card" />
+  <rect x="478" y="128" width="44" height="26" rx="13" class="badge" />
+  <text x="490" y="147" class="num">03</text>
+  <text x="532" y="147" class="h3">Packaging</text>
+  <text x="478" y="180" class="body">25 kg, 50 lb, or</text>
+  <text x="478" y="204" class="body">FIBC bags (+</text>
+  <text x="478" y="228" class="body">private label).</text>
+
+  <rect x="674" y="114" width="202" height="132" rx="12" class="card" />
+  <rect x="688" y="128" width="44" height="26" rx="13" class="badge" />
+  <text x="700" y="147" class="num">04</text>
+  <text x="742" y="147" class="h3">Container</text>
+  <text x="688" y="180" class="body">1×20ft MOQ</text>
+  <text x="688" y="204" class="body">(~9.7 MT est.) &amp;</text>
+  <text x="688" y="228" class="body">bags/container.</text>
+
+  <!-- Row 2: Steps 5-8 -->
+  <rect x="44" y="262" width="198" height="132" rx="12" class="card" />
+  <rect x="58" y="276" width="44" height="26" rx="13" class="badge" />
+  <text x="70" y="295" class="num">05</text>
+  <text x="112" y="295" class="h3">FOB Price</text>
+  <text x="58" y="328" class="body">Compare USD/MT</text>
+  <text x="58" y="352" class="body">(1,000 kg) &amp;</text>
+  <text x="58" y="376" class="body">quote validity.</text>
+
+  <rect x="254" y="262" width="198" height="132" rx="12" class="card" />
+  <rect x="268" y="276" width="44" height="26" rx="13" class="badge" />
+  <text x="280" y="295" class="num">06</text>
+  <text x="322" y="295" class="h3">HS &amp; Docs</text>
+  <text x="268" y="328" class="body">Confirm HS 1206,</text>
+  <text x="268" y="352" class="body">CI, PL, Phyto,</text>
+  <text x="268" y="376" class="body">COO &amp; COA.</text>
+
+  <rect x="464" y="262" width="198" height="132" rx="12" class="card" />
+  <rect x="478" y="276" width="44" height="26" rx="13" class="badge" />
+  <text x="490" y="295" class="num">07</text>
+  <text x="532" y="295" class="h3">Supplier QC</text>
+  <text x="478" y="328" class="body">Verify ISO 22000,</text>
+  <text x="478" y="352" class="body">16-stage line &amp;</text>
+  <text x="478" y="376" class="body">sample roast.</text>
+
+  <rect x="674" y="262" width="202" height="132" rx="12" class="card" />
+  <rect x="688" y="276" width="44" height="26" rx="13" class="badge" />
+  <text x="700" y="295" class="num">08</text>
+  <text x="742" y="295" class="h3">Timing</text>
+  <text x="688" y="328" class="body">Count back from</text>
+  <text x="688" y="352" class="body">CNY &amp; Q1–Q2</text>
+  <text x="688" y="376" class="body">peak demand.</text>
+
+  <text x="44" y="422" class="subtitle">XingYi Trading baseline: Bayannur, Inner Mongolia · 9 lines (300 tons/day) · In-shell 361 / 363 / TQ6 only.</text>
+</svg>

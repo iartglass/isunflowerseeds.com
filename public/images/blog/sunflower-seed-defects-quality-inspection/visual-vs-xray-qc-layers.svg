@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" role="img" aria-labelledby="qcLayerTitle qcLayerDesc">
+  <title id="qcLayerTitle">Four-Layer Quality Control Defense for Bulk Sunflower Seed Imports</title>
+  <desc id="qcLayerDesc">Four-stage QC chain: Bayannur 16-stage mechanical and optical grading, in-line X-ray foreign-body detection, pre-shipment COA and optional SGS audit, and buyer arrival cut-test.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #475569; }
+      .box { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .step { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #111827; }
+      .h3 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 17px; font-weight: 700; fill: #0f172a; }
+      .body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #334155; }
+      .arrow { stroke: #64748b; stroke-width: 2.5; fill: none; }
+    </style>
+  </defs>
+  <rect width="920" height="390" rx="16" class="bg" />
+  <rect x="16" y="16" width="888" height="358" rx="14" class="panel" />
+  <text x="44" y="58" class="title">4-Layer Defect Prevention Workflow (Factory to Arrival)</text>
+  <text x="44" y="86" class="subtitle">Combine automated line controls with independent sampling before and after ocean transit</text>
+
+  <rect x="44" y="116" width="190" height="206" rx="12" class="box" />
+  <rect x="60" y="132" width="104" height="28" rx="14" fill="#f59e0b" />
+  <text x="72" y="152" class="step">Layer 1</text>
+  <text x="60" y="188" class="h3">16-Stage Sort</text>
+  <text x="60" y="216" class="body">Screening,</text>
+  <text x="60" y="240" class="body">gravity table,</text>
+  <text x="60" y="264" class="body">destoning &amp;</text>
+  <text x="60" y="288" class="body">color sorting.</text>
+
+  <line x1="234" y1="219" x2="256" y2="219" class="arrow" />
+  <polygon points="256,213 266,219 256,225" fill="#64748b" />
+
+  <rect x="266" y="116" width="190" height="206" rx="12" class="box" />
+  <rect x="282" y="132" width="104" height="28" rx="14" fill="#f59e0b" />
+  <text x="294" y="152" class="step">Layer 2</text>
+  <text x="282" y="188" class="h3">X-Ray Line</text>
+  <text x="282" y="216" class="body">Non-destructive</text>
+  <text x="282" y="240" class="body">dense-object &amp;</text>
+  <text x="282" y="264" class="body">internal flaw</text>
+  <text x="282" y="288" class="body">detection.</text>
+
+  <line x1="456" y1="219" x2="478" y2="219" class="arrow" />
+  <polygon points="478,213 488,219 478,225" fill="#64748b" />
+
+  <rect x="488" y="116" width="190" height="206" rx="12" class="box" />
+  <rect x="504" y="132" width="104" height="28" rx="14" fill="#f59e0b" />
+  <text x="516" y="152" class="step">Layer 3</text>
+  <text x="504" y="188" class="h3">COA / SGS</text>
+  <text x="504" y="216" class="body">Pre-shipment</text>
+  <text x="504" y="240" class="body">lot COA &amp;</text>
+  <text x="504" y="264" class="body">optional lab</text>
+  <text x="504" y="288" class="body">aflatoxin test.</text>
+
+  <line x1="678" y1="219" x2="700" y2="219" class="arrow" />
+  <polygon points="700,213 710,219 700,225" fill="#64748b" />
+
+  <rect x="710" y="116" width="170" height="206" rx="12" class="box" />
+  <rect x="726" y="132" width="104" height="28" rx="14" fill="#f59e0b" />
+  <text x="738" y="152" class="step">Layer 4</text>
+  <text x="726" y="188" class="h3">Arrival QC</text>
+  <text x="726" y="216" class="body">Top &amp; center</text>
+  <text x="726" y="240" class="body">bag sampling,</text>
+  <text x="726" y="264" class="body">hull cut-test &amp;</text>
+  <text x="726" y="288" class="body">taste check.</text>
+
+  <text x="44" y="356" class="subtitle">XingYi Trading operates 9 ISO 22000 certified lines in Bayannur and cooperates with buyer-appointed inspectors.</text>
+</svg>

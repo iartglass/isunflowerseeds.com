@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" role="img" aria-labelledby="roastTempTitle roastTempDesc">
+  <title id="roastTempTitle">Sunflower Seed Drying vs. Oven Roasting Temperatures and Sodium Shifts</title>
+  <desc id="roastTempDesc">Comparison chart showing University of Georgia NCHFP settings (100F drying vs 300F 10 to 15 minute shallow-pan roasting) alongside USDA sodium differences across unsalted and salted roasted seeds.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #475569; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .card-hi { fill: #fffbeb; stroke: #f59e0b; stroke-width: 2; }
+      .h3 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 18px; font-weight: 700; fill: #0f172a; }
+      .big { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 26px; font-weight: 700; fill: #0f172a; }
+      .body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #334155; }
+    </style>
+  </defs>
+
+  <rect width="920" height="400" rx="16" class="bg" />
+  <rect x="16" y="16" width="888" height="368" rx="14" class="panel" />
+
+  <text x="44" y="58" class="title">Drying vs. Oven Roasting Benchmarks (UGA NCHFP &amp; USDA)</text>
+  <text x="44" y="86" class="subtitle">Low-heat drying keeps seeds raw; 300°F oven roasting develops crunch while salt drives sodium</text>
+
+  <rect x="44" y="114" width="264" height="222" rx="12" class="card" />
+  <text x="62" y="148" class="h3">Dehydrator Drying</text>
+  <text x="62" y="190" class="big">100°F (38°C)</text>
+  <text x="62" y="224" class="body">Removes moisture gently;</text>
+  <text x="62" y="248" class="body">seed stays raw.</text>
+  <text x="62" y="284" class="body">Dried sodium: 3 mg / 28 g</text>
+  <text x="62" y="310" class="subtitle">Source: UGA NCHFP</text>
+
+  <rect x="328" y="114" width="264" height="222" rx="12" class="card-hi" />
+  <text x="346" y="148" class="h3">Dry Oven Roasting</text>
+  <text x="346" y="190" class="big">300°F (149°C)</text>
+  <text x="346" y="224" class="body">10–15 min shallow pan,</text>
+  <text x="346" y="248" class="body">stirring occasionally.</text>
+  <text x="346" y="284" class="body">Unsalted Na: 1 mg / 28 g</text>
+  <text x="346" y="310" class="subtitle">Source: UGA NCHFP / USDA</text>
+
+  <rect x="612" y="114" width="264" height="222" rx="12" class="card" />
+  <text x="630" y="148" class="h3">Salted Dry-Roasted</text>
+  <text x="630" y="190" class="big">183 mg Na / 28 g</text>
+  <text x="630" y="224" class="body">Equals ~0.47 g table salt</text>
+  <text x="630" y="248" class="body">(8% FDA Daily Value).</text>
+  <text x="630" y="284" class="body">Oil-roasted salted: 85 mg</text>
+  <text x="630" y="310" class="subtitle">Weigh salt for consistency</text>
+
+  <text x="44" y="368" class="subtitle">Note: Home ovens vary and seeds keep cooking from residual heat after removal — inspect aroma &amp; color early.</text>
+</svg>

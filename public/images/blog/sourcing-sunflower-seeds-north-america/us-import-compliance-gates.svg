@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" role="img" aria-labelledby="naCompTitle naCompDesc">
+  <title id="naCompTitle">Four Compliance and Packaging Gates for North American Sunflower Seed Imports</title>
+  <desc id="naCompDesc">Four-gate North American import workflow covering US HTS 1206.00.00 verification, FDA Prior Notice (>=8 hours ocean), FSVP foreign supplier review, and 50 lb / FIBC export packaging.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #475569; }
+      .box { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .step { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #111827; }
+      .h3 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 17px; font-weight: 700; fill: #0f172a; }
+      .body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #334155; }
+      .arrow { stroke: #64748b; stroke-width: 2.5; fill: none; }
+    </style>
+  </defs>
+  <rect width="920" height="390" rx="16" class="bg" />
+  <rect x="16" y="16" width="888" height="358" rx="14" class="panel" />
+  <text x="44" y="58" class="title">4 Gates for Importing Sunflower Seeds Into North America</text>
+  <text x="44" y="86" class="subtitle">Align broker tariff checks, FDA filings, FSVP records, and 50 lb / FIBC packing before vessel booking</text>
+
+  <rect x="44" y="116" width="190" height="206" rx="12" class="box" />
+  <rect x="60" y="132" width="90" height="28" rx="14" fill="#f59e0b" />
+  <text x="74" y="152" class="step">Gate 1</text>
+  <text x="60" y="188" class="h3">HTS 1206</text>
+  <text x="60" y="216" class="body">Verify live 10-</text>
+  <text x="60" y="240" class="body">digit US HTS &amp;</text>
+  <text x="60" y="264" class="body">duty rate via</text>
+  <text x="60" y="288" class="body">customs broker.</text>
+
+  <line x1="234" y1="219" x2="256" y2="219" class="arrow" />
+  <polygon points="256,213 266,219 256,225" fill="#64748b" />
+
+  <rect x="266" y="116" width="190" height="206" rx="12" class="box" />
+  <rect x="282" y="132" width="90" height="28" rx="14" fill="#f59e0b" />
+  <text x="296" y="152" class="step">Gate 2</text>
+  <text x="282" y="188" class="h3">FDA Notice</text>
+  <text x="282" y="216" class="body">File electronic</text>
+  <text x="282" y="240" class="body">Prior Notice</text>
+  <text x="282" y="264" class="body">&gt;=8h before</text>
+  <text x="282" y="288" class="body">ocean arrival.</text>
+
+  <line x1="456" y1="219" x2="478" y2="219" class="arrow" />
+  <polygon points="478,213 488,219 478,225" fill="#64748b" />
+
+  <rect x="488" y="116" width="190" height="206" rx="12" class="box" />
+  <rect x="504" y="132" width="90" height="28" rx="14" fill="#f59e0b" />
+  <text x="518" y="152" class="step">Gate 3</text>
+  <text x="504" y="188" class="h3">FSVP File</text>
+  <text x="504" y="216" class="body">Document ISO</text>
+  <text x="504" y="240" class="body">22000, 16-stage</text>
+  <text x="504" y="264" class="body">QC, COA &amp; lab</text>
+  <text x="504" y="288" class="body">sample tests.</text>
+
+  <line x1="678" y1="219" x2="700" y2="219" class="arrow" />
+  <polygon points="700,213 710,219 700,225" fill="#64748b" />
+
+  <rect x="710" y="116" width="170" height="206" rx="12" class="box" />
+  <rect x="726" y="132" width="90" height="28" rx="14" fill="#f59e0b" />
+  <text x="740" y="152" class="step">Gate 4</text>
+  <text x="726" y="188" class="h3">50 lb / FIBC</text>
+  <text x="726" y="216" class="body">Match North</text>
+  <text x="726" y="240" class="body">American 50 lb</text>
+  <text x="726" y="264" class="body">or FIBC bags on</text>
+  <text x="726" y="288" class="body">1×20ft FOB.</text>
+
+  <text x="44" y="356" class="subtitle">Sources: USITC HTS 1206, FDA Prior Notice guidance &amp; XingYi Trading 50 lb / FIBC export specifications.</text>
+</svg>

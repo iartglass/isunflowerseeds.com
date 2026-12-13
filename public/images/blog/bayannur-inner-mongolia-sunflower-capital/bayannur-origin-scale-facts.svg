@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" role="img" aria-labelledby="bayFactsTitle bayFactsDesc">
+  <title id="bayFactsTitle">Bayannur, Inner Mongolia: China's Confectionery Sunflower Production Scale</title>
+  <desc id="bayFactsDesc">Four verified regional metrics for Bayannur based on Xinhua, People's Daily, and Inner Mongolia government reports: 4.1 million mu planting area, ~120 processing enterprises, Wuyuan County's 1/7 national share, and exports to 40+ countries.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #475569; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .card-hi { fill: #fffbeb; stroke: #f59e0b; stroke-width: 2; }
+      .big { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 26px; font-weight: 700; fill: #0f172a; }
+      .h3 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 17px; font-weight: 700; fill: #0f172a; }
+      .body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #334155; }
+    </style>
+  </defs>
+  <rect width="920" height="400" rx="16" class="bg" />
+  <rect x="16" y="16" width="888" height="368" rx="14" class="panel" />
+  <text x="44" y="58" class="title">Bayannur Regional Cluster at a Glance (Official Data)</text>
+  <text x="44" y="86" class="subtitle">China's largest edible sunflower base — built since the 1970s Hetao saline-alkali reclamation</text>
+
+  <rect x="44" y="114" width="198" height="206" rx="12" class="card-hi" />
+  <text x="60" y="156" class="big">4.1M mu</text>
+  <text x="60" y="190" class="h3">Planting Area</text>
+  <text x="60" y="218" class="body">Largest edible</text>
+  <text x="60" y="242" class="body">sunflower base</text>
+  <text x="60" y="266" class="body">in China</text>
+  <text x="60" y="294" class="subtitle">People's Daily</text>
+
+  <rect x="254" y="114" width="198" height="206" rx="12" class="card" />
+  <text x="270" y="156" class="big">~1/7 National</text>
+  <text x="270" y="190" class="h3">Wuyuan County</text>
+  <text x="270" y="218" class="body">~1.2M mu area;</text>
+  <text x="270" y="242" class="body">60% of local</text>
+  <text x="270" y="266" class="body">farmer income</text>
+  <text x="270" y="294" class="subtitle">IM Gov Portal</text>
+
+  <rect x="464" y="114" width="198" height="206" rx="12" class="card" />
+  <text x="480" y="156" class="big">~120 Plants</text>
+  <text x="480" y="190" class="h3">Cluster Depth</text>
+  <text x="480" y="218" class="body">Specialized</text>
+  <text x="480" y="242" class="body">grading, color</text>
+  <text x="480" y="266" class="body">sort &amp; logistics</text>
+  <text x="480" y="294" class="subtitle">Regional Cluster</text>
+
+  <rect x="674" y="114" width="202" height="206" rx="12" class="card" />
+  <text x="690" y="156" class="big">40+ Markets</text>
+  <text x="690" y="190" class="h3">Global Export</text>
+  <text x="690" y="218" class="body">Shipped worldwide</text>
+  <text x="690" y="242" class="body">via Tianjin &amp;</text>
+  <text x="690" y="266" class="body">Chinese ports</text>
+  <text x="690" y="294" class="subtitle">People's Daily</text>
+
+  <text x="44" y="356" class="subtitle">XingYi Trading operates at Linhe First Farm, Bayannur since 2014 (9 lines · 300 tons/day · ISO 22000).</text>
+</svg>
