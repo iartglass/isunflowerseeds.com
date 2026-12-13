@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+  <title id="title">China Sunflower Seed Exports to Spain and Germany (2019–2024, UN Comtrade)</title>
+  <desc id="desc">Two-market growth comparison showing China exports to Spain growing 2.6x (14.2 to 36.8 kt, $75.5M) and Germany growing 3.6x (3.9 to 13.9 kt, $23.0M) from 2019 to 2024.</desc>
+  <rect width="960" height="440" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">EU Growth Markets: Spain (+21% CAGR) &amp; Germany (+29% CAGR)</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">China-Reported HS 1206 Exports (2019 → 2024) &amp; Importer-Reported Volume Shares</text>
+
+  <!-- Spain Card -->
+  <rect x="24" y="118" width="444" height="296" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="24" y="118" width="444" height="50" rx="12" fill="#065f46" />
+  <text x="44" y="149" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Spain (China #4 Global Market)</text>
+  <text x="44" y="198" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#064e3b">2019 → 2024: 14.2 kt → 36.8 kt (2.6x)</text>
+  <text x="44" y="232" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• 2024 Value: $75.5M (3.2x vs $23.5M)</text>
+  <text x="44" y="262" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• Declared FOB Avg: $2,049/t ($1,660 in 2019)</text>
+  <text x="44" y="292" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• Spain's #2 supplier by value ($73M vs FR $115M)</text>
+  <text x="44" y="322" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• China share: 11% of Spain's 313 kt total</text>
+  <text x="44" y="376" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#047857">Mirror data match: 36.8 kt vs 34.8 kt</text>
+
+  <!-- Germany Card -->
+  <rect x="492" y="118" width="444" height="296" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="492" y="118" width="444" height="50" rx="12" fill="#eff6ff" />
+  <text x="512" y="149" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">Germany (China #9 Global Market)</text>
+  <text x="512" y="198" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#0f172a">2019 → 2024: 3.9 kt → 13.9 kt (3.6x)</text>
+  <text x="512" y="232" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• 2024 Value: $23.0M (4.4x vs $5.2M)</text>
+  <text x="512" y="262" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Declared FOB Avg: $1,650/t ($1,337 in 2019)</text>
+  <text x="512" y="292" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• #3 by value ($26M) after BG $73M &amp; FR $50M</text>
+  <text x="512" y="322" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• China share: 4.2% of Germany's 327 kt total</text>
+  <text x="512" y="376" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">Exact mirror match: 13.9 kt both sides</text>
+</svg>

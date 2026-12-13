@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">China Sunflower Seed Export Market Shift (2019 vs 2024): Fastest Risers vs Contractions</title>
+  <desc id="desc">Two-panel comparison highlighting 2019–2024 risers (Russia 23.5x, Uzbekistan 6.4x, Germany 3.6x, Spain 2.6x) versus contractions (Türkiye -82%, UAE -63%, Indonesia -40%).</desc>
+  <rect width="960" height="420" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Five-Year Destination Reshuffle (2019 → 2024, UN Comtrade)</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">How Policy, Transit Corridors, and Confectionery Demand Reshaped Top Buyers</text>
+
+  <!-- Left: Fastest Risers -->
+  <rect x="24" y="118" width="444" height="276" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="24" y="118" width="444" height="48" rx="12" fill="#065f46" />
+  <text x="44" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Fastest-Growing Destinations (2019 → 2024)</text>
+  <text x="44" y="198" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#064e3b">• Russia: 2.3 kt → 53.4 kt (23.5x, #12 → #3)</text>
+  <text x="44" y="234" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#064e3b">• Uzbekistan: 4.5 kt → 29.2 kt (6.4x, #10 → #5)</text>
+  <text x="44" y="270" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#064e3b">• Germany: 3.9 kt → 13.9 kt (3.6x, #11 → #9)</text>
+  <text x="44" y="306" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#064e3b">• Spain: 14.2 kt → 36.8 kt (2.6x, #7 → #4)</text>
+  <text x="44" y="356" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">Spain leads unit value at $2,049/tonne</text>
+
+  <!-- Right: Sharpest Contractions -->
+  <rect x="492" y="118" width="444" height="276" rx="12" fill="#fff7ed" stroke="#f97316" stroke-width="1.5" />
+  <rect x="492" y="118" width="444" height="48" rx="12" fill="#9a3412" />
+  <text x="512" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Sharpest Volume Contractions (2019 → 2024)</text>
+  <text x="512" y="198" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#7c2d12">• Türkiye: 125.3 kt → 21.9 kt (-82%, #1 → #7)</text>
+  <text x="512" y="234" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#7c2d12">• UAE: 44.3 kt → 16.4 kt (-63%, #2 → #8)</text>
+  <text x="512" y="270" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#7c2d12">• Indonesia: 12.0 kt → 7.2 kt (-40%, #8 → #12)</text>
+  <text x="512" y="306" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#7c2d12">• Saudi Arabia: 15.0 kt → 11.5 kt (-23%)</text>
+  <text x="512" y="356" font-family="system-ui, sans-serif" font-size="16" fill="#9a3412">68 long-tail markets share ~112 kt (~1.7 kt avg)</text>
+</svg>

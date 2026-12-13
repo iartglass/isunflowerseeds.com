@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+  <title id="title">US Store Brand Growth (PLMA / Circana 2021–2025): $282.8B Sales &amp; Share Expansion</title>
+  <desc id="desc">Visual summary of PLMA 2025 store brand milestones: $282.8B dollar sales (+3.3% vs +1.2% national brands), 21.3% dollar share (up from 19.1%), and 23.5% unit share (up from 21.6%).</desc>
+  <rect width="960" height="440" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">US Private-Label Momentum (PLMA / Circana Unify+, 2021–2025)</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Store Brands Reached $282.8B in 2025 (+3.3% YoY vs +1.2% National Brands · +$64.8B Since 2021)</text>
+
+  <!-- KPI 1 -->
+  <rect x="24" y="118" width="290" height="296" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="24" y="118" width="290" height="48" rx="12" fill="#065f46" />
+  <text x="42" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">2025 Dollar Sales</text>
+  <text x="42" y="208" font-family="system-ui, sans-serif" font-size="30" font-weight="700" fill="#064e3b">$282.8B</text>
+  <text x="42" y="244" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#047857">+3.3% YoY (+$9B+)</text>
+  <text x="42" y="274" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">vs +1.2% National Brands</text>
+  <text x="42" y="314" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">+30% (+$64.8B) since 2021</text>
+  <text x="42" y="370" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">All US retail outlets</text>
+
+  <!-- KPI 2 -->
+  <rect x="335" y="118" width="290" height="296" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="335" y="118" width="290" height="48" rx="12" fill="#eff6ff" />
+  <text x="353" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">Dollar &amp; Unit Share</text>
+  <text x="353" y="208" font-family="system-ui, sans-serif" font-size="30" font-weight="700" fill="#1d4ed8">21.3% / 23.5%</text>
+  <text x="353" y="244" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Dollar share: 19.1% → 21.3%</text>
+  <text x="353" y="274" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Unit share: 21.6% → 23.5%</text>
+  <text x="353" y="314" font-family="system-ui, sans-serif" font-size="16" fill="#334155">68.7B units (+0.6% YoY)</text>
+  <text x="353" y="370" font-family="system-ui, sans-serif" font-size="16" fill="#1e3a8a">National units fell -0.6%</text>
+
+  <!-- KPI 3 -->
+  <rect x="646" y="118" width="290" height="296" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5" />
+  <rect x="646" y="118" width="290" height="48" rx="12" fill="#fffbeb" />
+  <text x="664" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#92400e">Category Context</text>
+  <text x="664" y="204" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#0f172a">General Food: +1.6%</text>
+  <text x="664" y="242" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• General food units: +0.2%</text>
+  <text x="664" y="272" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Refrigerated led: +6.1%</text>
+  <text x="664" y="312" font-family="system-ui, sans-serif" font-size="16" fill="#92400e">• Seeds not broken out</text>
+  <text x="664" y="338" font-family="system-ui, sans-serif" font-size="16" fill="#92400e">  separately in release</text>
+  <text x="664" y="370" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#b45309">Verify via retailer POS</text>
+</svg>

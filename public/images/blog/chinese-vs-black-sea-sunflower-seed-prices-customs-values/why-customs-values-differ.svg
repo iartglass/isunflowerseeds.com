@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">Why Chinese and Black Sea HS 1206 Values Differ by $1,200–$1,800 per Tonne</title>
+  <desc id="desc">Three-factor breakdown explaining why Chinese customs values sit far above Black Sea values: confectionery vs oilseed product mix, food-grade optical sorting, and CIF ocean freight distance.</desc>
+  <rect width="960" height="420" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">What Explains the $1,200–$1,800/t Customs Value Gap?</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Never Benchmark Graded Confectionery In-Shell Quotes Against Bulk Crushing Oilseed</text>
+
+  <rect x="24" y="118" width="290" height="276" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="24" y="118" width="290" height="48" rx="12" fill="#065f46" />
+  <text x="42" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">1. Product Mix (Leading)</text>
+  <text x="42" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• China exports heavily</text>
+  <text x="42" y="222" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">  in-shell confection seed</text>
+  <text x="42" y="254" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Black Sea bulk vessels</text>
+  <text x="42" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">  are oilseed-heavy</text>
+  <text x="42" y="336" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#047857">Same HS 1206 code</text>
+
+  <rect x="335" y="118" width="290" height="276" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="335" y="118" width="290" height="48" rx="12" fill="#eff6ff" />
+  <text x="353" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">2. Processing &amp; Pack</text>
+  <text x="353" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• 16-stage size grading</text>
+  <text x="353" y="222" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Optical + X-ray QA</text>
+  <text x="353" y="254" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Food-grade 25 kg /</text>
+  <text x="353" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  50 lb / FIBC bagging</text>
+  <text x="353" y="336" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#1d4ed8">ISO 22000 food grade</text>
+
+  <rect x="646" y="118" width="290" height="276" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5" />
+  <rect x="646" y="118" width="290" height="48" rx="12" fill="#fffbeb" />
+  <text x="664" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#92400e">3. CIF Freight Distance</text>
+  <text x="664" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• UN imports = CIF basis</text>
+  <text x="664" y="222" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Longer sea route from</text>
+  <text x="664" y="248" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  China adds freight</text>
+  <text x="664" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Compare FOB + freight</text>
+  <text x="664" y="336" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#b45309">Check Incoterms 2020</text>
+</svg>

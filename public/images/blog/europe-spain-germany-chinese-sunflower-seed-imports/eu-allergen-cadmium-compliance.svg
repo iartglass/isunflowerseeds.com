@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">EU Import Compliance Checklist for Chinese Sunflower Seeds: Allergens, Cadmium, and Docs</title>
+  <desc id="desc">Three-pillar EU import compliance overview covering EU-14 allergen status, EFSA 0.50 mg/kg cadmium reference check, and national language plus phytosanitary docs.</desc>
+  <rect width="960" height="420" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">EU Compliance Pillars for Spain &amp; Germany Sunflower Seed Imports</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Key Regulatory Checks Before Booking 1x20ft or 40ft FOB Containers to EU Ports</text>
+
+  <rect x="24" y="118" width="290" height="276" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="24" y="118" width="290" height="48" rx="12" fill="#065f46" />
+  <text x="42" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">1. EU-14 Allergens</text>
+  <text x="42" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Reg (EU) 1169/2011</text>
+  <text x="42" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Sunflower is NOT on</text>
+  <text x="42" y="250" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">  the EU-14 allergen list</text>
+  <text x="42" y="282" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Declare cross-contact</text>
+  <text x="42" y="336" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#047857">Allergen statement</text>
+
+  <rect x="335" y="118" width="290" height="276" rx="12" fill="#fff7ed" stroke="#f97316" stroke-width="1.5" />
+  <rect x="335" y="118" width="290" height="48" rx="12" fill="#9a3412" />
+  <text x="353" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">2. Cadmium Limit</text>
+  <text x="353" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#7c2d12">• EFSA reference table:</text>
+  <text x="353" y="224" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#9a3412">  0.50 mg/kg max level</text>
+  <text x="353" y="256" font-family="system-ui, sans-serif" font-size="16" fill="#7c2d12">• Confirm current EU</text>
+  <text x="353" y="282" font-family="system-ui, sans-serif" font-size="16" fill="#7c2d12">  contaminant text</text>
+  <text x="353" y="336" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#c2410c">Test per shipment lot</text>
+
+  <rect x="646" y="118" width="290" height="276" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="646" y="118" width="290" height="48" rx="12" fill="#eff6ff" />
+  <text x="664" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">3. Docs &amp; Language</text>
+  <text x="664" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Phytosanitary Cert</text>
+  <text x="664" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Certificate of Origin</text>
+  <text x="664" y="256" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Lot COA + ISO 22000</text>
+  <text x="664" y="282" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Local ES / DE text</text>
+  <text x="664" y="336" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#1d4ed8">Check CN 8-digit code</text>
+</svg>

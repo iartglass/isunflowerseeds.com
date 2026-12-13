@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+  <title id="title">Packaged Sunflower Seeds Market: Private-Label Cost Stack vs National Brands</title>
+  <desc id="desc">Visual cost-stack breakdown comparing direct Bayannur raw in-shell container sourcing plus local roasting and pouching against national-brand retail shelf pricing.</desc>
+  <rect width="960" height="440" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Packaged Sunflower Seeds Market: Private-Label Cost Stack</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">How Store Brands Benchmark Against National In-Shell Pouches Using Direct Bayannur FOB Supply</text>
+
+  <!-- Step 1 -->
+  <rect x="24" y="120" width="210" height="292" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="24" y="120" width="210" height="50" rx="12" fill="#065f46" />
+  <text x="40" y="151" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#ffffff">1. Raw FOB Seed</text>
+  <text x="40" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Bayannur 363/TQ6</text>
+  <text x="40" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• 1x20ft / 40ft FCL</text>
+  <text x="40" y="252" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• 50 lb / FIBC totes</text>
+  <text x="40" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• ISO 22000 + X-ray</text>
+  <text x="40" y="340" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#047857">Zero broker layer</text>
+
+  <text x="241" y="266" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#059669">+</text>
+
+  <!-- Step 2 -->
+  <rect x="258" y="120" width="210" height="292" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="258" y="120" width="210" height="50" rx="12" fill="#eff6ff" />
+  <text x="274" y="151" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#1e3a8a">2. Freight &amp; Duty</text>
+  <text x="274" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Ocean FCL freight</text>
+  <text x="274" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• HTS 1206 check</text>
+  <text x="274" y="252" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• FDA Prior Notice</text>
+  <text x="274" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Port drayage</text>
+  <text x="274" y="340" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#1d4ed8">Predictable landed</text>
+
+  <text x="475" y="266" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#2563eb">+</text>
+
+  <!-- Step 3 -->
+  <rect x="492" y="120" width="210" height="292" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5" />
+  <rect x="492" y="120" width="210" height="50" rx="12" fill="#fffbeb" />
+  <text x="508" y="151" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#92400e">3. Local Co-Pack</text>
+  <text x="508" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Brine &amp; dry roast</text>
+  <text x="508" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• BBQ / Ranch / Salt</text>
+  <text x="508" y="252" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• 5.25 oz / 149 g bag</text>
+  <text x="508" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• N2-flushed film</text>
+  <text x="508" y="340" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#b45309">Peak freshness</text>
+
+  <text x="709" y="266" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#d97706">=</text>
+
+  <!-- Step 4 -->
+  <rect x="726" y="120" width="210" height="292" rx="12" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.5" />
+  <rect x="726" y="120" width="210" height="50" rx="12" fill="#f5f3ff" />
+  <text x="742" y="151" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#5b21b6">4. Retail Margin</text>
+  <text x="742" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• 15–25% below</text>
+  <text x="742" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  national brand SRP</text>
+  <text x="742" y="252" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Higher grocer GM</text>
+  <text x="742" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Nut-free positioning</text>
+  <text x="742" y="340" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#6d28d9">Scalable reorders</text>
+</svg>

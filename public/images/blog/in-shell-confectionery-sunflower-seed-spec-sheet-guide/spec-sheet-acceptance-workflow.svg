@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">Pre-Shipment Lot Acceptance Workflow: From Spec Sheet to Container Seal</title>
+  <desc id="desc">Four-step QA sign-off workflow linking buyer spec sheet clauses to golden-sample approval, lot COA testing, and pre-loading inspection photos.</desc>
+  <rect width="960" height="420" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Turning a Spec Sheet Into Zero-Dispute Container Delivery</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">How Importers Verify Contract Tolerances Before Releasing Final FOB Balance</text>
+
+  <rect x="24" y="122" width="210" height="268" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="24" y="122" width="210" height="48" rx="12" fill="#eff6ff" />
+  <text x="40" y="152" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#1e3a8a">1. Attach to PO</text>
+  <text x="40" y="198" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Embed spec sheet</text>
+  <text x="40" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  into sales contract</text>
+  <text x="40" y="256" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Define test method</text>
+  <text x="40" y="282" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  for each defect</text>
+
+  <text x="241" y="258" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#2563eb">→</text>
+
+  <rect x="258" y="122" width="210" height="268" rx="12" fill="#ffffff" stroke="#0d9488" stroke-width="1.5" />
+  <rect x="258" y="122" width="210" height="48" rx="12" fill="#f0fdfa" />
+  <text x="274" y="152" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#115e59">2. Golden Sample</text>
+  <text x="274" y="198" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Retain sealed 2 kg</text>
+  <text x="274" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  lot sample on both</text>
+  <text x="274" y="250" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  buyer &amp; factory</text>
+  <text x="274" y="282" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Pilot roast check</text>
+
+  <text x="475" y="258" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#0d9488">→</text>
+
+  <rect x="492" y="122" width="210" height="268" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5" />
+  <rect x="492" y="122" width="210" height="48" rx="12" fill="#fffbeb" />
+  <text x="508" y="152" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#92400e">3. Lot COA + X-Ray</text>
+  <text x="508" y="198" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Verify actual lot</text>
+  <text x="508" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  moisture &amp; caliber</text>
+  <text x="508" y="256" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Confirm ISO 22000</text>
+  <text x="508" y="282" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  batch traceability</text>
+
+  <text x="709" y="258" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#d97706">→</text>
+
+  <rect x="726" y="122" width="210" height="268" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="726" y="122" width="210" height="48" rx="12" fill="#065f46" />
+  <text x="742" y="152" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#ffffff">4. Stuff &amp; Seal</text>
+  <text x="742" y="198" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• Bag-count &amp; seal</text>
+  <text x="742" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">  photo report</text>
+  <text x="742" y="256" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• Desiccant check</text>
+  <text x="742" y="282" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• Issue B/L &amp; Phyto</text>
+</svg>

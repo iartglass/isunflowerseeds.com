@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">Five-Stage Store-Brand Sunflower Seed Launch Roadmap</title>
+  <desc id="desc">Five-step private-label onboarding roadmap: written specification, twin golden samples, packaging artwork and MOQ, pilot lot COA, and scheduled FOB FCL replenishment.</desc>
+  <rect width="960" height="420" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Five-Stage Store-Brand Sunflower Seed Program Roadmap</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Documenting Every Gate From Spec Sheet to Scheduled Bayannur 1x20ft / 40ft FOB Orders</text>
+
+  <!-- 5 cards -->
+  <rect x="24" y="122" width="172" height="270" rx="10" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <text x="40" y="156" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#1e3a8a">1. Spec</text>
+  <text x="40" y="190" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Lock 361 / 363</text>
+  <text x="40" y="216" font-family="system-ui, sans-serif" font-size="16" fill="#334155">or TQ6 series</text>
+  <text x="40" y="248" font-family="system-ui, sans-serif" font-size="16" fill="#334155">and test</text>
+  <text x="40" y="274" font-family="system-ui, sans-serif" font-size="16" fill="#334155">methods.</text>
+
+  <rect x="209" y="122" width="172" height="270" rx="10" fill="#ffffff" stroke="#0d9488" stroke-width="1.5" />
+  <text x="225" y="156" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#115e59">2. Samples</text>
+  <text x="225" y="190" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Approve twin</text>
+  <text x="225" y="216" font-family="system-ui, sans-serif" font-size="16" fill="#334155">golden samples</text>
+  <text x="225" y="248" font-family="system-ui, sans-serif" font-size="16" fill="#334155">on buyer's</text>
+  <text x="225" y="274" font-family="system-ui, sans-serif" font-size="16" fill="#334155">roaster line.</text>
+
+  <rect x="394" y="122" width="172" height="270" rx="10" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5" />
+  <text x="410" y="156" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#92400e">3. Packaging</text>
+  <text x="410" y="190" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Align film print</text>
+  <text x="410" y="216" font-family="system-ui, sans-serif" font-size="16" fill="#334155">MOQ, label</text>
+  <text x="410" y="248" font-family="system-ui, sans-serif" font-size="16" fill="#334155">text, and</text>
+  <text x="410" y="274" font-family="system-ui, sans-serif" font-size="16" fill="#334155">allergen claim.</text>
+
+  <rect x="579" y="122" width="172" height="270" rx="10" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.5" />
+  <text x="595" y="156" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#5b21b6">4. Pilot FCL</text>
+  <text x="595" y="190" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Ship 1x20ft</text>
+  <text x="595" y="216" font-family="system-ui, sans-serif" font-size="16" fill="#334155">FOB trial with</text>
+  <text x="595" y="248" font-family="system-ui, sans-serif" font-size="16" fill="#334155">lot COA and</text>
+  <text x="595" y="274" font-family="system-ui, sans-serif" font-size="16" fill="#334155">retailer signoff.</text>
+
+  <rect x="764" y="122" width="172" height="270" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <text x="780" y="156" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#065f46">5. Scale</text>
+  <text x="780" y="190" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">Book Q1/Q3</text>
+  <text x="780" y="216" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">FOB windows</text>
+  <text x="780" y="248" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">under ISO</text>
+  <text x="780" y="274" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">22000 supply.</text>
+</svg>

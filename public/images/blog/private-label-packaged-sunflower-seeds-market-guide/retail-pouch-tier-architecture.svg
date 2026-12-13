@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">Retail Pouch Architecture: Matching Bayannur Series to Convenience and Grocery Tiers</title>
+  <desc id="desc">Three-tier retail pouch blueprint aligning 361, 363, and TQ6 in-shell sunflower seeds with value grocery, national-brand equivalent, and premium jumbo snack segments.</desc>
+  <rect width="960" height="420" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Private-Label Pouch Architecture by Retail Channel</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Selecting Variety, Pack Weight, and Flavor Lineup to Compete on US &amp; EU Snack Aisles</text>
+
+  <rect x="24" y="118" width="290" height="276" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="24" y="118" width="290" height="48" rx="12" fill="#eff6ff" />
+  <text x="42" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">Value Grocery (361)</text>
+  <text x="42" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Original Salted &amp; Raw</text>
+  <text x="42" y="226" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• 10 oz – 16 oz family bag</text>
+  <text x="42" y="256" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Opening price point</text>
+  <text x="42" y="320" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#1d4ed8">High volume turnover</text>
+
+  <rect x="335" y="118" width="290" height="276" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="335" y="118" width="290" height="48" rx="12" fill="#065f46" />
+  <text x="353" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">National-Eq (363)</text>
+  <text x="353" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Salted, Ranch, BBQ, Dill</text>
+  <text x="353" y="226" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• 5.25 oz peg-hook pouch</text>
+  <text x="353" y="256" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Matches national caliber</text>
+  <text x="353" y="320" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#047857">Core C-store anchor</text>
+
+  <rect x="646" y="118" width="290" height="276" rx="12" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.5" />
+  <rect x="646" y="118" width="290" height="48" rx="12" fill="#f5f3ff" />
+  <text x="664" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#5b21b6">Jumbo Reserve (TQ6)</text>
+  <text x="664" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Unsalted &amp; Sea Salt</text>
+  <text x="664" y="226" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Resealable stand-up bag</text>
+  <text x="664" y="256" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Natural &amp; specialty tier</text>
+  <text x="664" y="320" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#6d28d9">Highest unit margin</text>
+</svg>

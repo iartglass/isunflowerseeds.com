@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Top 12 Destinations for Chinese Sunflower Seed Exports in 2024 (UN Comtrade HS 1206)</title>
+  <desc id="desc">Horizontal bar chart of China's top 12 sunflower seed export destinations by 2024 volume and value: Iran 76.5 kt, Iraq 60.7 kt, Russia 53.4 kt, Spain 36.8 kt, Uzbekistan 29.2 kt, Viet Nam 26.4 kt, Türkiye 21.9 kt, UAE 16.4 kt, Germany 13.9 kt, Thailand 13.8 kt, Saudi Arabia 11.5 kt, Indonesia 7.2 kt.</desc>
+  <rect width="960" height="540" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Top 12 Destinations for Chinese Sunflower Seeds (2024, HS 1206)</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Top 12 = 77% of China's 480.2 kt Total Exports Across 80 Reported Partners (UN Comtrade)</text>
+
+  <rect x="24" y="114" width="912" height="404" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <!-- Max 76.5 kt = 420px; x=200 -->
+  <text x="44" y="148" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">1. Iran</text>
+  <rect x="196" y="131" width="420" height="22" rx="4" fill="#1d4ed8" />
+  <text x="628" y="148" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#0f172a">76.5 kt · $131.1M (15.9%)</text>
+
+  <text x="44" y="180" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">2. Iraq</text>
+  <rect x="196" y="163" width="333" height="22" rx="4" fill="#2563eb" />
+  <text x="541" y="180" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#0f172a">60.7 kt · $106.8M (12.6%)</text>
+
+  <text x="44" y="212" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">3. Russia</text>
+  <rect x="196" y="195" width="293" height="22" rx="4" fill="#3b82f6" />
+  <text x="501" y="212" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#0f172a">53.4 kt · $82.2M (23.5x vs 2019)</text>
+
+  <text x="44" y="244" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">4. Spain</text>
+  <rect x="196" y="227" width="202" height="22" rx="4" fill="#10b981" />
+  <text x="410" y="244" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#065f46">36.8 kt · $75.5M ($2,049/t avg)</text>
+
+  <text x="44" y="276" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">5. Uzbekistan</text>
+  <rect x="196" y="259" width="160" height="22" rx="4" fill="#0d9488" />
+  <text x="368" y="276" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#0f172a">29.2 kt · $53.9M (6.4x vs 2019)</text>
+
+  <text x="44" y="308" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">6. Viet Nam</text>
+  <rect x="196" y="291" width="145" height="22" rx="4" fill="#0ea5e9" />
+  <text x="353" y="308" font-family="system-ui, sans-serif" font-size="16" fill="#0f172a">26.4 kt · $45.9M (1.0x)</text>
+
+  <text x="44" y="340" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">7. Türkiye</text>
+  <rect x="196" y="323" width="120" height="22" rx="4" fill="#f97316" />
+  <text x="328" y="340" font-family="system-ui, sans-serif" font-size="16" fill="#9a3412">21.9 kt · $36.8M (-82% vs 2019)</text>
+
+  <text x="44" y="372" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">8. UAE</text>
+  <rect x="196" y="355" width="90" height="22" rx="4" fill="#f59e0b" />
+  <text x="298" y="372" font-family="system-ui, sans-serif" font-size="16" fill="#92400e">16.4 kt · $27.7M (-63% vs 2019)</text>
+
+  <text x="44" y="404" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">9. Germany</text>
+  <rect x="196" y="387" width="76" height="22" rx="4" fill="#10b981" />
+  <text x="284" y="404" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">13.9 kt · $23.0M (3.6x vs 2019)</text>
+
+  <text x="44" y="436" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">10. Thailand</text>
+  <rect x="196" y="419" width="76" height="22" rx="4" fill="#0ea5e9" />
+  <text x="284" y="436" font-family="system-ui, sans-serif" font-size="16" fill="#0f172a">13.8 kt · $22.8M (1.8x)</text>
+
+  <text x="44" y="468" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">11. Saudi Arabia</text>
+  <rect x="196" y="451" width="63" height="22" rx="4" fill="#64748b" />
+  <text x="271" y="468" font-family="system-ui, sans-serif" font-size="16" fill="#334155">11.5 kt · $19.7M (0.8x)</text>
+
+  <text x="44" y="500" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">12. Indonesia</text>
+  <rect x="196" y="483" width="40" height="22" rx="4" fill="#64748b" />
+  <text x="248" y="500" font-family="system-ui, sans-serif" font-size="16" fill="#334155">7.2 kt · $10.3M (0.6x)</text>
+</svg>

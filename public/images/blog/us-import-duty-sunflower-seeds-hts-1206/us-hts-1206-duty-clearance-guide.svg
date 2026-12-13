@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">US HTS 1206.00.00 Duty Structure and Chapter 99 / FDA Entry Checklist</title>
+  <desc id="desc">Three-step US customs verification guide showing HTS 1206.00.00 General Free vs Column 2 (4.4 cents/kg), Chapter 99 China additional tariff check, and FDA Prior Notice plus FSVP compliance.</desc>
+  <rect width="960" height="420" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">US Customs &amp; FDA Clearance Structure for HTS 1206.00.00</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Always Verify General Rate, Chapter 99 China Origin Provisions, and 10-Digit Suffix With Broker</text>
+
+  <rect x="24" y="118" width="290" height="276" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="24" y="118" width="290" height="48" rx="12" fill="#065f46" />
+  <text x="42" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">1. Base HTS 1206.00.00</text>
+  <text x="42" y="196" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#064e3b">General (Col 1): Free</text>
+  <text x="42" y="226" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">Column 2: 4.4¢/kg ($44/t)</text>
+  <text x="42" y="256" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• 7 statistical suffixes</text>
+  <text x="42" y="282" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">  (.20 / .31 / .65–.90)</text>
+  <text x="42" y="336" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#047857">Confirm 10-digit line</text>
+
+  <rect x="335" y="118" width="290" height="276" rx="12" fill="#fff7ed" stroke="#f97316" stroke-width="1.5" />
+  <rect x="335" y="118" width="290" height="48" rx="12" fill="#9a3412" />
+  <text x="353" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">2. Chapter 99 Check</text>
+  <text x="353" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#7c2d12">• General Free does NOT</text>
+  <text x="353" y="222" font-family="system-ui, sans-serif" font-size="16" fill="#7c2d12">  include extra Chapter 99</text>
+  <text x="353" y="248" font-family="system-ui, sans-serif" font-size="16" fill="#7c2d12">  origin tariffs on China</text>
+  <text x="353" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#7c2d12">• Re-verify before every PO</text>
+  <text x="353" y="336" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#c2410c">Keep dated broker quote</text>
+
+  <rect x="646" y="118" width="290" height="276" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="646" y="118" width="290" height="48" rx="12" fill="#eff6ff" />
+  <text x="664" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">3. FDA &amp; FSVP Entry</text>
+  <text x="664" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• File FDA Prior Notice</text>
+  <text x="664" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Maintain FSVP supplier</text>
+  <text x="664" y="250" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  file (ISO 22000 + COA)</text>
+  <text x="664" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Phytosanitary + ISF</text>
+  <text x="664" y="336" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#1d4ed8">50 lb / FIBC US ready</text>
+</svg>

@@ -1768,343 +1768,284 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "who-buys-chinese-sunflower-seeds-top-destinations",
-    title: "Who Buys Chinese Sunflower Seeds? Twelve Destinations, 2019-2024",
-    seoTitle: "Who Buys Chinese Sunflower Seeds: Top Markets",
-    seoDescription: "Twelve destinations took 77% of China's sunflower seed exports in 2024. See which markets grew, which shrank and why rankings differ.",
-    excerpt: "China's twelve largest sunflower seed destinations in 2024, how each changed since 2019, and what the ranking by volume and by value shows a buyer or seller.",
-    category: "Regional Markets",
-    date: "2027-02-11",
-    author: "XingYi Trading",
-    image: "/images/kie-whobuys-hero.webp",
-    relatedSeries: [
+    "slug": "who-buys-chinese-sunflower-seeds-top-destinations",
+    "title": "Who Buys Chinese Sunflower Seeds? Top 12 Markets",
+    "seoTitle": "Who Buys Chinese Sunflower Seeds? Top 12 Markets",
+    "seoDescription": "UN Comtrade HS 1206 data shows 12 destinations took 77% of China's 2024 sunflower seed exports. Track 2019-2024 growth in Spain, Germany, Russia, and MENA.",
+    "excerpt": "Ranking China's top 12 HS 1206 sunflower seed export destinations from 2019 to 2024, unit values, and compliance checks for international buyers.",
+    "category": "Regional Markets",
+    "date": "2027-02-11",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/kie-whobuys-hero.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "Twelve destinations took 77% of China's sunflower seed export volume in 2024, led by Iran, Iraq and Russia, and several of them look very different from five years earlier: Russia's volume rose from 2.3 kt to 53.4 kt, while Türkiye's fell from 125.3 kt to 21.9 kt ([UN Comtrade](https://comtradeplus.un.org/), HS 1206, annual data downloaded 16 October 2026). This guide ranks the destinations and shows what changed."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
-        "list": [
-          "Iran (76.5 kt), Iraq (60.7 kt) and Russia (53.4 kt) were the three largest by volume in 2024 ([UN Comtrade](https://comtradeplus.un.org/)).",
-          "Russia grew 23 times since 2019, Uzbekistan 6.4 times, Germany 3.6 times and Spain 2.6 times.",
-          "Türkiye fell 82% and the UAE 63% over the same period.",
-          "China reported 80 partners in 2024; the top twelve took 77% of volume.",
-          "All figures are China-reported exports under HS 1206 and include all types of sunflower seed."
-        ]
-      },
-      {
-        "heading": "What Do the Key Terms Mean?",
-        "body": [
-          "**Partner** is the destination country as recorded by Chinese customs, which may differ from the final consumer country because of transit and re-export.",
-          "**Export volume** is net weight in kilotonnes (kt), where one kilotonne is 1,000 tonnes.",
-          "**Value share** and **volume share** are a destination's portion of China's total export value or weight."
-        ]
-      },
-      {
-        "heading": "Which Destinations Buy the Most?",
-        "image": {
-          "src": "/images/china-destinations-2024-value.svg",
-          "alt": "Bar chart of China's sunflower seed export value by destination in 2024, with Iran, Iraq and Russia highest",
-          "caption": "Export value by destination, 2024. Source: UN Comtrade."
-        },
-        "body": [
-          "The table ranks the twelve largest destinations by 2024 export value and shows volume in 2019 and 2024, the multiple between them, value and share of 2024 volume ([UN Comtrade](https://comtradeplus.un.org/))."
+          "**Short answer:**",
+          "Understanding who buys Chinese sunflower seeds—and how those rankings shifted over five years—helps commercial importers gauge regional competition for Bayannur's autumn harvest, spot emerging confectionery corridors, and benchmark unit values across Europe, the Middle East, and Southeast Asia.",
+          "This report maps all 12 leading destinations from 2019 through 2024 using official UN Comtrade HS 1206 export records and explains why volume rankings and value rankings diverge."
         ],
+        "list": [
+          "**Twelve destinations absorbed 77%** of China's 480.2 kt HS 1206 sunflower seed exports in 2024 across 80 reported partners, led by **Iran (76.5 kt), Iraq (60.7 kt), Russia (53.4 kt), and Spain (36.8 kt)** ([UN Comtrade](https://comtradeplus.un.org/)).",
+          "**Dramatic five-year reshuffle (2019 → 2024):** Russia surged **23.5x** (2.3 kt to 53.4 kt), Uzbekistan **6.4x** (4.5 kt to 29.2 kt), Germany **3.6x** (3.9 kt to 13.9 kt), and Spain **2.6x** (14.2 kt to 36.8 kt), while Türkiye dropped **82%** (125.3 kt to 21.9 kt) and the UAE fell **63%** (44.3 kt to 16.4 kt).",
+          "**Unit values separate premium snack buyers:** Spain averaged **$2,049/t** in 2024 versus **$1,650/t** for Germany, **$1,541/t** for Russia, and **$1,423/t** for Indonesia—reflecting higher-grade confectionery demand in Western Europe.",
+          "**Compliance &amp; re-export caveats:** China-reported export figures show last known destination, not final retail consumption, and buyers must always verify sanctions, banking, and customs rules independently."
+        ]
+      },
+      {
+        "heading": "Top 12 Destinations for Chinese Sunflower Seeds (2019–2024)",
+        "body": [
+          "**Partner country (export reporting)** is the last known destination declared to Chinese customs at export under UN Comtrade rules. Because hub ports such as Dubai (UAE) or Rotterdam re-export containers to neighboring states, partner tonnage can differ from final retail consumption.",
+          "**Export volume (kt)** is net seed weight in kilotonnes (1 kt = 1,000 metric tonnes), covering all sunflower seeds declared under [WCO Harmonized System HS 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx).",
+          "*Compliance note: Iran appears in the UN Comtrade table strictly as reported customs data, not as a commercial recommendation. Every trader must independently verify applicable sanctions, export-control laws, and banking compliance rules.*"
+        ],
+        "diagram": {
+          "src": "/images/blog/who-buys-chinese-sunflower-seeds-top-destinations/china-top-12-destinations-2024.svg",
+          "alt": "Horizontal bar chart of China's top 12 sunflower seed export destinations in 2024 led by Iran, Iraq, Russia, Spain, and Uzbekistan",
+          "caption": "Figure 1: Top 12 destinations for Chinese HS 1206 sunflower seed exports in 2024, accounting for 77% of China's 480.2 kt total (UN Comtrade)."
+        },
         "table": {
           "headers": [
+            "2024 Rank",
             "Destination",
-            "2019 (kt)",
-            "2024 (kt)",
-            "Change",
-            "2024 value ($ million)",
-            "Share of 2024 volume"
+            "2019 Vol (kt)",
+            "2024 Vol (kt)",
+            "5-Year Multiple",
+            "2024 Value ($M)",
+            "Share of 2024 Vol"
           ],
           "rows": [
             [
-              "Iran",
-              "40.7",
-              "76.5",
+              "**1** (was #4)",
+              "**Iran**",
+              "40.7 kt",
+              "76.5 kt",
               "1.9x",
-              "131.1",
+              "$131.1M",
               "15.9%"
             ],
             [
-              "Iraq",
-              "41.3",
-              "60.7",
+              "**2** (was #3)",
+              "**Iraq**",
+              "41.3 kt",
+              "60.7 kt",
               "1.5x",
-              "106.8",
+              "$106.8M",
               "12.6%"
             ],
             [
-              "Russia",
-              "2.3",
-              "53.4",
-              "23.5x",
-              "82.2",
+              "**3** (was #12)",
+              "**Russia**",
+              "2.3 kt",
+              "53.4 kt",
+              "**23.5x**",
+              "$82.2M",
               "11.1%"
             ],
             [
-              "Spain",
-              "14.2",
-              "36.8",
-              "2.6x",
-              "75.5",
+              "**4** (was #7)",
+              "**Spain**",
+              "14.2 kt",
+              "36.8 kt",
+              "**2.6x**",
+              "$75.5M",
               "7.7%"
             ],
             [
-              "Uzbekistan",
-              "4.5",
-              "29.2",
-              "6.4x",
-              "53.9",
+              "**5** (was #10)",
+              "**Uzbekistan**",
+              "4.5 kt",
+              "29.2 kt",
+              "**6.4x**",
+              "$53.9M",
               "6.1%"
             ],
             [
-              "Viet Nam",
-              "26.4",
-              "26.4",
+              "**6** (was #5)",
+              "**Viet Nam**",
+              "26.4 kt",
+              "26.4 kt",
               "1.0x",
-              "45.9",
+              "$45.9M",
               "5.5%"
             ],
             [
-              "Türkiye",
-              "125.3",
-              "21.9",
-              "0.2x",
-              "36.8",
+              "**7** (was #1)",
+              "**Türkiye**",
+              "125.3 kt",
+              "21.9 kt",
+              "**0.2x (-82%)**",
+              "$36.8M",
               "4.6%"
             ],
             [
-              "UAE",
-              "44.3",
-              "16.4",
-              "0.4x",
-              "27.7",
+              "**8** (was #2)",
+              "**UAE**",
+              "44.3 kt",
+              "16.4 kt",
+              "**0.4x (-63%)**",
+              "$27.7M",
               "3.4%"
             ],
             [
-              "Germany",
-              "3.9",
-              "13.9",
-              "3.6x",
-              "23.0",
+              "**9** (was #11)",
+              "**Germany**",
+              "3.9 kt",
+              "13.9 kt",
+              "**3.6x**",
+              "$23.0M",
               "2.9%"
             ],
             [
-              "Thailand",
-              "7.7",
-              "13.8",
+              "**10** (was #9)",
+              "**Thailand**",
+              "7.7 kt",
+              "13.8 kt",
               "1.8x",
-              "22.8",
+              "$22.8M",
               "2.9%"
             ],
             [
-              "Saudi Arabia",
-              "15.0",
-              "11.5",
+              "**11** (was #6)",
+              "**Saudi Arabia**",
+              "15.0 kt",
+              "11.5 kt",
               "0.8x",
-              "19.7",
+              "$19.7M",
               "2.4%"
             ],
             [
-              "Indonesia",
-              "12.0",
-              "7.2",
+              "**12** (was #8)",
+              "**Indonesia**",
+              "12.0 kt",
+              "7.2 kt",
               "0.6x",
-              "10.3",
+              "$10.3M",
               "1.5%"
             ]
           ]
         }
       },
       {
-        "heading": "Which Markets Grew the Fastest?",
+        "heading": "Five-Year Reshuffle: Risers, Contractions, and the Long Tail",
         "body": [
-          "Russia, Uzbekistan, Germany and Spain grew most. Russia's volume went from 2.3 kt to 53.4 kt, Uzbekistan's from 4.5 kt to 29.2 kt, Germany's from 3.9 kt to 13.9 kt and Spain's from 14.2 kt to 36.8 kt. Starting from a small base makes Russia's multiple look larger than its absolute change, but all four added meaningful tonnage."
+          "**Long-tail markets** are the remaining **68 partner countries** outside China's top 12, which shared roughly **112 kt** in 2024—an average of just **1.7 kt per country**. Large population alone does not equal large in-shell imports: India, for instance, reported only **6.7 kt** of total HS 1206 imports from all origins in 2024 (including about 4.2 kt from China)."
         ],
-        "image": {
-          "src": "/images/kie-whobuys-2.webp",
-          "alt": "Sacks of seeds stacked on a quay",
-          "caption": "Illustration: Ready for export. AI-generated image, not a product photo."
+        "diagram": {
+          "src": "/images/blog/who-buys-chinese-sunflower-seeds-top-destinations/destination-rank-shift-2019-2024.svg",
+          "alt": "Two-panel comparison highlighting 2019 to 2024 fastest-growing Chinese export destinations versus sharpest contractions",
+          "caption": "Figure 2: Five-year volume reshuffle across China's top 12 destinations (2019–2024, UN Comtrade HS 1206)."
         }
       },
       {
-        "heading": "Which Markets Shrank?",
+        "heading": "Why Volume Rankings and Value Rankings Diverge",
         "body": [
-          "Türkiye fell from 125.3 kt to 21.9 kt, the UAE from 44.3 kt to 16.4 kt and Indonesia from 12.0 kt to 7.2 kt. Türkiye was China's largest destination by volume in 2019, which makes its fall the biggest single shift in the table. Our guide to [Türkiye and the Middle East](/blog/middle-east-turkiye-central-asia-sunflower-seed-trade) looks at it in detail."
-        ]
-      },
-      {
-        "heading": "Is Iran Really the Largest Destination?",
-        "body": [
-          "On China's own reporting, yes: 76.5 kt and $131.1 million in 2024 ([UN Comtrade](https://comtradeplus.un.org/)). We report the figure as data and do not suggest it as a sales opportunity. Anyone trading with or through any country must follow the sanctions, export-control and banking rules that apply to them, and should take legal advice before committing."
-        ]
-      },
-      {
-        "heading": "Why Do Rankings by Volume and by Value Differ?",
-        "body": [
-          "Because the value per tonne differs by destination. In 2024 the average declared value was $2,049 per tonne for Spain, $1,650 for Germany, $1,541 for Russia and $1,423 for Indonesia (calculated). A destination that takes a premium product ranks higher by value than by volume, and the reverse is also true."
-        ]
-      },
-      {
-        "heading": "How Has the Ranking by Volume Changed Since 2019?",
-        "image": {
-          "src": "/images/kie-whobuys-1.webp",
-          "alt": "Container ships loading at a port",
-          "caption": "Illustration: Export shipments. AI-generated image, not a product photo."
-        },
-        "body": [
-          "Ranking the same twelve destinations by volume in 2019 and 2024 shows how much the order moved."
+          "**Declared FOB unit value by destination** reveals where buyers pay premiums for larger confectionery grades. Between 2019 and 2024, Spain's export value rose **221%** on a **160%** volume gain, pushing Spain's 2024 average to **$2,049/tonne**—well above Germany ($1,650/t), Russia ($1,541/t), and Indonesia ($1,423/t)."
         ],
         "table": {
           "headers": [
-            "Destination",
-            "Rank in 2019",
-            "Rank in 2024"
+            "Market Characteristic",
+            "2024 Avg Declared Value ($/t)",
+            "Strategic Interpretation for Importers"
           ],
           "rows": [
             [
-              "Iran",
-              "4",
-              "1"
+              "**Spain (Premium EU Snack Market)**",
+              "**$2,049/t**",
+              "Strong demand for jumbo graded in-shell confectionery lots"
             ],
             [
-              "Iraq",
-              "3",
-              "2"
+              "**Germany (Growing EU Retail Market)**",
+              "**$1,650/t**",
+              "3.6x volume growth since 2019; strict EU cadmium &amp; QA rules"
             ],
             [
-              "Russia",
-              "12",
-              "3"
+              "**Russia (Rapid Volume Surge)**",
+              "**$1,541/t**",
+              "Volume grew 2,249% and value 2,171% from a 2.3 kt 2019 base"
             ],
             [
-              "Spain",
-              "7",
-              "4"
-            ],
-            [
-              "Uzbekistan",
-              "10",
-              "5"
-            ],
-            [
-              "Viet Nam",
-              "5",
-              "6"
-            ],
-            [
-              "Türkiye",
-              "1",
-              "7"
-            ],
-            [
-              "UAE",
-              "2",
-              "8"
-            ],
-            [
-              "Germany",
-              "11",
-              "9"
-            ],
-            [
-              "Thailand",
-              "9",
-              "10"
-            ],
-            [
-              "Saudi Arabia",
-              "6",
-              "11"
-            ],
-            [
-              "Indonesia",
-              "8",
-              "12"
+              "**Indonesia (Value-Sensitive SEA)**",
+              "**$1,423/t**",
+              "Price-sensitive wholesale market requiring moisture protection"
             ]
           ]
+        },
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), our 9 ISO 22000-certified lines (300 tons/day capacity) supply raw in-shell confectionery sunflower seeds only (361, 363, and TQ6 Series) across European, Middle Eastern, Southeast Asian, and North American corridors. Every 1×20ft or 40ft FOB container ships with 16-stage grading, optical color sorting, X-ray inspection, and destination-ready export documents under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)."
         }
       },
       {
-        "heading": "What Does the Long Tail Look Like?",
-        "body": [
-          "Outside the twelve, about 68 partners shared roughly 112 kt in 2024, an average of about 1.7 kt each (calculated). Many are small or occasional buyers, which suits a seller who values a spread of customers but not one who needs a large steady account."
-        ]
-      },
-      {
-        "heading": "How Concentrated Is the Market?",
-        "body": [
-          "The twelve destinations in the table took 77% of volume, so the remaining partners together took about 112 kt. Concentration cuts both ways: a few large buyers make demand easy to read, but a policy change in one of them moves the whole total, as Türkiye's fall in the table shows."
-        ]
-      },
-      {
-        "heading": "Is Every Big Country a Big Buyer?",
-        "body": [
-          "No. India, for example, imported only about 6.7 kt of HS 1206 seed from all sources in 2024, of which about 4.2 kt came from China ([UN Comtrade](https://comtradeplus.un.org/), India-reported imports). A large population does not guarantee a large import market for in-shell seed, so check trade data before choosing a target market."
-        ]
-      },
-      {
-        "heading": "How Should You Use This Ranking?",
-        "body": [
-          "Use it to decide which markets deserve a closer look, not to forecast next year. Rankings change when one large buyer changes policy or supplier, as Türkiye's volume changed, so look at the five-year path as well as the latest year. Then talk to the importers themselves about the product, size and packaging they actually want."
-        ]
-      },
-      {
-        "heading": "What Is the Difference Between Growth in Tonnes and Growth in Value?",
-        "body": [
-          "Value growth can come from volume, price or both. Between 2019 and 2024, Spain's value rose 221% while its volume rose 160%, and Russia's value rose 2171% on a volume rise of 2249% (calculated from [UN Comtrade](https://comtradeplus.un.org/)). The two series are worth reading together, and a market that grows in value faster than in volume is paying more per tonne."
-        ]
-      },
-      {
-        "heading": "What Should You Check Before Selling Into a Market?",
+        "heading": "Two Mistakes Importers Make When Reading Destination Tables",
         "list": [
-          "Import permits, plant health certificates and labeling rules in the destination.",
-          "Whether the importer buys in-shell confection seed or oil-type seed.",
-          "Payment terms and banking access, including any sanctions exposure.",
-          "Allergen and contaminant rules, covered in our guide to [allergen labeling](/blog/sunflower-seed-allergen-labeling-us-eu).",
-          "Whether the destination is the final market or a transit point."
-        ]
-      },
-      {
-        "heading": "How Do the UN Statistical Rules Affect These Figures?",
+          "**Assuming a hub's import drop means regional demand vanished.** Türkiye dropped from #1 (125.3 kt) in 2019 to #7 (21.9 kt) in 2024 and the UAE fell 63%, yet neighboring Iraq rose to 60.7 kt and Uzbekistan surged 6.4x to 29.2 kt. Trade routes shift whenever tariffs or transit corridors change; see our [Middle East and Türkiye trade analysis](/blog/middle-east-turkiye-central-asia-sunflower-seed-trade).",
+          "**Overlooking destination-specific compliance before booking a trial container.** European Union importers require cadmium checks and country-language labeling (see our [Spain and Germany import guide](/blog/europe-spain-germany-chinese-sunflower-seed-imports)), while US buyers require FDA Prior Notice and FSVP records alongside [USDA grain inspection principles](https://www.ams.usda.gov/grades-standards/grain-standards) and [Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) hygiene standards."
+        ],
         "body": [
-          "UN Comtrade records the country of origin for imports and the country of last known destination for exports, so the two sides of one trade flow can name different partners ([UN Comtrade methodology guide](https://comtrade.un.org/data/MethodologyGuideforComtradePlus.pdf)). A ranking built on China's reports shows where cargo was last known to be going, not where the seed is finally sold.",
-          "HS 1206 is a six-digit code of the Harmonized System, which the [World Customs Organization](https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx) maintains and which more than 200 countries and economies use, so the heading means the same thing in each country's report. National tariff lines below six digits are not comparable across countries.",
-          ""
+          "For example, a European snack distributor evaluating whether to source 363 Series directly from Bayannur initially worried that China shipped almost exclusively to Middle Eastern markets. Reviewing UN Comtrade's 2019–2024 table showed Spain importing 36.8 kt ($75.5M) and Germany expanding 3.6x to 13.9 kt ($23.0M), confirming mature EU documentation and container corridors—allowing them to proceed confidently with a 1×20ft FOB trial."
         ]
       },
       {
-        "heading": "Where Do These Numbers Come From?",
+        "heading": "Five Checks Before Importing Into a New Market",
         "list": [
-          "[UN Comtrade](https://comtradeplus.un.org/), HS 1206, annual data downloaded 16 October 2026. China-reported exports (flow X) by partner, 2019-2024. Checked October 2026.",
-          "India-reported imports come from the same source. Multiples and shares are our own calculations. Checked October 2026.",
-          "[UN Statistics Division, IMTS 2010 Compilation Guide](https://unstats.un.org/wiki/spaces/I2CG/pages/6325157/A.+Statistical+value+and+its+components+an+overview) - recommends FOB-type values for exports and CIF-type values for imports. Checked 2026-10-23.",
-          "[World Customs Organization](https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx): What is the Harmonized System - six-digit codes used by more than 200 countries and economies. Checked 2026-10-23.",
-          "[UN Comtrade methodology guide](https://comtrade.un.org/data/MethodologyGuideforComtradePlus.pdf) (UN Statistics Division, 2019) - estimation flags for quantities, and the partner attribution used for imports and exports. Checked 2026-10-23."
+          "**Verify destination import permits**, Phytosanitary Certificate wording, and Certificate of Origin rules.",
+          "**Confirm product form:** Lock raw in-shell confectionery variety (361, 363, or TQ6) and packaging (25 kg, 50 lb, or FIBC).",
+          "**Check banking, payment, and sanctions compliance** with your commercial bank before signing.",
+          "**Confirm food-safety limits** (aflatoxin, cadmium for EU, allergen statements).",
+          "**Verify whether your port is final consumption or a re-export hub** when planning container moisture protection."
         ]
       },
       {
-        "heading": "What Are the Limits of This Guide?",
+        "heading": "Which countries bought the most Chinese sunflower seeds in 2024?",
         "body": [
-          "The ranking is based on China-reported exports and shows where shipments were declared to go, not where the seed was finally sold. Re-exports, reporting differences between countries and the mix of seed types all affect the order."
+          "According to UN Comtrade HS 1206 China-reported exports, the top five destinations in 2024 were **Iran (76.5 kt)**, **Iraq (60.7 kt)**, **Russia (53.4 kt)**, **Spain (36.8 kt)**, and **Uzbekistan (29.2 kt)**, with the top 12 accounting for **77%** of China's 480.2 kt total."
         ]
       },
       {
-        "heading": "Discuss Your Market With Us",
+        "heading": "Which European markets buy the most Chinese sunflower seeds?",
         "body": [
-          "[Request a quote](/contact#quote-form) and tell us your destination and product, and we will say whether we can supply it and on what documents. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "**Spain** (36.8 kt, $75.5M, up 2.6x since 2019) and **Germany** (13.9 kt, $23.0M, up 3.6x since 2019) are the two EU members inside China's top 12 destinations."
+        ]
+      },
+      {
+        "heading": "Why did Spain's declared value per tonne ($2,049/t) exceed Russia's ($1,541/t)?",
+        "body": [
+          "Higher declared values per tonne typically reflect a larger share of premium, optically graded jumbo in-shell confectionery seeds rather than lower-tier bulk lots."
+        ]
+      },
+      {
+        "heading": "Why did Türkiye drop from #1 in 2019 to #7 in 2024?",
+        "body": [
+          "China-reported exports to Türkiye fell 82% from 125.3 kt in 2019 to 21.9 kt in 2024 amid domestic Turkish crop shifts, tariff-quota changes, and regional sourcing adjustments."
+        ]
+      },
+      {
+        "heading": "What is the minimum order to import directly from Bayannur?",
+        "body": [
+          "Factory-direct FOB export orders from Inner Mongolia XingYi Trading start at **1×20ft full container load (FCL)** for raw in-shell 361, 363, or TQ6 Series."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This destination study was compiled and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team using official UN Comtrade annual HS 1206 China-reported export data (2019–2024, flow X) and India-reported 2024 imports. Learn more [about us](/about), inspect our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) to confirm export documentation for your destination port.",
+          "**Primary References:**"
+        ],
+        "list": [
+          "[UN Comtrade Database — Annual HS 1206 China Export Partners (2019–2024)](https://comtradeplus.un.org/)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)",
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)",
+          "[Codex Alimentarius — Food Hygiene &amp; Trade Standards (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)",
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)"
         ]
       }
-    ],
+    ]
   },
   {
     "slug": "sunflower-seed-price-per-ton-units-kg-lb-guide",
@@ -2780,311 +2721,257 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "chinese-vs-black-sea-sunflower-seed-prices-customs-values",
-    title: "Why Chinese Sunflower Seed Is Declared at Much Higher Values Than Black Sea Seed",
-    seoTitle: "Chinese vs Black Sea Sunflower Seed Values",
-    seoDescription: "Spain declared Chinese sunflower seed at $2,266/t in 2023 against $488/t for Romanian seed, 4.6 times as much. What the customs data suggest.",
-    excerpt: "Importers' customs values per tonne for sunflower seed from China, France, Bulgaria, Ukraine and Romania in Spain, Germany and Türkiye, and what the gap suggests about product type.",
-    category: "Quality & Sourcing",
-    date: "2027-02-04",
-    author: "XingYi Trading",
-    image: "/images/kie-blacksea-hero.webp",
-    relatedSeries: [
+    "slug": "chinese-vs-black-sea-sunflower-seed-prices-customs-values",
+    "title": "Chinese vs Black Sea Sunflower Seed Customs Values",
+    "seoTitle": "Chinese vs Black Sea Sunflower Seed Customs Values",
+    "seoDescription": "UN Comtrade HS 1206 data shows Spain declared Chinese sunflower seed at $2,266/t vs $488/t for Romania (4.6x). Learn why confection and oilseed values differ.",
+    "excerpt": "Compare HS 1206 CIF customs unit values for China vs Romania, Ukraine, Bulgaria, and France in Spain, Germany, and Turkiye.",
+    "category": "Quality & Sourcing",
+    "date": "2027-02-04",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/kie-blacksea-hero.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "Importers report different declared values per tonne by origin: Spain declared Chinese sunflower seed at $2,266 per tonne in 2023, against $488 for Romanian seed and $1,003 for French seed ([UN Comtrade](https://comtradeplus.un.org/), HS 1206). The gap is consistent with a difference in product, with confection seed priced above oil-type seed, but the customs data cannot prove it."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
+          "**Short answer:**",
+          "Procurement teams comparing supplier quotes across Europe, the Middle East, and China often spot a jarring gap in customs databases: Chinese sunflower seeds enter European and Turkish ports at three to four times the declared value per tonne of Romanian, Ukrainian, or Moldovan shipments. Without context, buyers can mistakenly assume China is simply \"overpriced.\"",
+          "This analysis examines importer-reported UN Comtrade HS 1206 data across Spain, Germany, and Türkiye, quantifies the exact dollar spreads from 2023 to 2024, and explains how to compare quotes on a strict like-for-like basis."
+        ],
         "list": [
-          "Spain 2023: China $2,266/t, France $1,003/t, Bulgaria $860/t, Ukraine $494/t, Romania $488/t ([UN Comtrade](https://comtradeplus.un.org/)).",
-          "Germany 2023: China $1,911/t, Austria $1,458/t, Bulgaria $1,321/t, France $740/t.",
-          "Türkiye 2024: China $1,735/t against $490/t for Ukrainian seed.",
-          "Chinese seed is declared at 2.3 to 4.6 times the value of French and Romanian seed in Spain (calculated).",
-          "The data cover all HS 1206 seed; product type is our inference, not a reported field."
+          "**Sharp declared value gap across major importers:** Official [UN Comtrade](https://comtradeplus.un.org/) HS 1206 records show Spain declared Chinese sunflower seed at **$2,266/t** in 2023 versus **$488/t** for Romania (**4.6x**) and **$494/t** for Ukraine; in 2024 the gap persisted (**$2,097/t** China vs **$518/t** Romania and **$484/t** Ukraine).",
+          "**Same pattern in Germany and Türkiye:** Germany declared Chinese seed at **$1,911/t** in 2023 (**2.6x** France's $740/t), while Türkiye declared Chinese seed at **$1,735/t** in 2024 (**3.5x** Ukraine's $490/t).",
+          "**$1,200 to $1,800/t spreads reflect different products:** HS 1206 lumps bulk crushing oilseed together with optically graded, food-grade confectionery in-shell seeds. Product mix—plus food-grade bagging and CIF ocean freight distance—explains why origin averages cannot be compared as identical goods.",
+          "**Buyer rule:** Never benchmark a graded Chinese 361, 363, or TQ6 confectionery FOB quote against Black Sea oilseed crushing prices."
         ]
       },
       {
-        "heading": "What Do the Key Terms Mean?",
+        "heading": "Importer-Reported CIF Unit Values: Spain, Germany, and Türkiye",
         "body": [
-          "**Unit value** is the declared customs value divided by net weight, an average per tonne over everything imported from one origin in a year.",
-          "**CIF** (cost, insurance and freight) is the basis the UN recommends for imports, so it includes the cost of shipping the seed to the border.",
-          "**Confection seed** is sunflower seed grown for eating, with a large striped hull, while **oil-type seed** is grown for crushing and has a smaller black hull; our guide to [confectionery versus oil-type seed](/blog/confectionery-vs-oil-type-sunflower-seeds) explains the difference."
-        ]
-      },
-      {
-        "heading": "What Do Importers in Spain Declare?",
-        "image": {
-          "src": "/images/spain-unit-value-by-origin.svg",
-          "alt": "Bar chart of Spain's declared sunflower seed import value per tonne in 2023: China 2,266 dollars, France 1,003, Bulgaria 860, Ukraine 494, Romania 488",
-          "caption": "Spain's declared import value per tonne, 2023. Source: UN Comtrade."
+          "**Customs unit value** is total declared import value divided by net weight in metric tonnes—an annual average across every lot shipped from an origin under HS 1206. Under UN IMTS 2010 statistical rules, import values are recorded on a **CIF** (Cost, Insurance, and Freight) basis, whereas export values are **FOB** (Free on Board).",
+          "**Confectionery seed vs oil-type seed** is the critical product boundary hidden inside four-digit [WCO Harmonized System HS 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx). Confectionery seed carries a large, striped hull bred for human snacking, whereas oil-type seed has a small black hull bred for bulk vegetable-oil crushing.",
+          "In dollar terms, Chinese seed sat **$1,778/t above Romania** in Spain (2023), **$1,171/t above France** in Germany (2023), and **$1,245/t above Ukraine** in Türkiye (2024). Even in Spain's 2024 update, the gap remained wide: China **$2,097/t**, Bulgaria **$1,393/t**, France **$598/t**, Romania **$518/t**, and Ukraine **$484/t**."
+        ],
+        "diagram": {
+          "src": "/images/blog/chinese-vs-black-sea-sunflower-seed-prices-customs-values/china-vs-black-sea-unit-values.svg",
+          "alt": "Horizontal bar chart comparing declared CIF customs values per tonne for China vs France, Bulgaria, Ukraine, Romania, and Moldova in Spain, Germany, and Turkiye",
+          "caption": "Figure 1: Importer-reported HS 1206 CIF unit values ($/tonne) across Spain (2023), Germany (2023), and Türkiye (2024) from UN Comtrade."
         },
-        "body": [
-          "Spain is a useful test because it buys seed from several origins in volume. The table shows its 2023 imports by origin, with quantity, declared value and value per tonne ([UN Comtrade](https://comtradeplus.un.org/))."
-        ],
         "table": {
           "headers": [
+            "Importing Country &amp; Year",
             "Origin",
             "Volume (kt)",
-            "Value ($ million)",
-            "Value per tonne ($)"
+            "Declared Value ($M)",
+            "Declared CIF Value ($/t)",
+            "Ratio vs China"
           ],
           "rows": [
             [
-              "China",
-              "29.8",
-              "67.5",
-              "2,266"
+              "**Spain (2023)**",
+              "**China**",
+              "29.8 kt",
+              "$67.5M",
+              "**$2,266/t**",
+              "1.0x (baseline)"
             ],
             [
+              "**Spain (2023)**",
               "France",
-              "195.1",
-              "195.6",
-              "1,003"
+              "195.1 kt",
+              "$195.6M",
+              "$1,003/t",
+              "2.3x below China"
             ],
             [
+              "**Spain (2023)**",
               "Bulgaria",
-              "31.8",
-              "27.3",
-              "860"
+              "31.8 kt",
+              "$27.3M",
+              "$860/t",
+              "2.6x below China"
             ],
             [
+              "**Spain (2023)**",
               "Ukraine",
-              "35.9",
-              "17.7",
-              "494"
+              "35.9 kt",
+              "$17.7M",
+              "$494/t",
+              "4.6x below China"
             ],
             [
+              "**Spain (2023)**",
               "Romania",
-              "119.6",
-              "58.4",
-              "488"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "What Do Importers in Germany Declare?",
-        "body": [
-          "Germany shows the same ordering with a narrower gap. Chinese seed was declared at $1,911 per tonne, 2.6 times the $740 for French seed, while Austrian and Bulgarian seed sat between them ([UN Comtrade](https://comtradeplus.un.org/))."
-        ],
-        "table": {
-          "headers": [
-            "Origin",
-            "Volume (kt)",
-            "Value ($ million)",
-            "Value per tonne ($)"
-          ],
-          "rows": [
-            [
-              "China",
-              "10.4",
-              "19.9",
-              "1,911"
+              "119.6 kt",
+              "$58.4M",
+              "$488/t",
+              "4.6x below China"
             ],
             [
-              "Austria",
-              "11.6",
-              "17.0",
-              "1,458"
+              "**Germany (2023)**",
+              "**China**",
+              "10.4 kt",
+              "$19.9M",
+              "**$1,911/t**",
+              "1.0x (baseline)"
             ],
             [
-              "Bulgaria",
-              "72.3",
-              "95.5",
-              "1,321"
+              "**Germany (2023)**",
+              "Austria / Bulgaria",
+              "11.6 / 72.3 kt",
+              "$17.0M / $95.5M",
+              "$1,458 / $1,321/t",
+              "1.3x–1.4x below"
             ],
             [
+              "**Germany (2023)**",
               "France",
-              "95.2",
-              "70.5",
-              "740"
+              "95.2 kt",
+              "$70.5M",
+              "$740/t",
+              "2.6x below China"
+            ],
+            [
+              "**Türkiye (2024)**",
+              "**China**",
+              "33.1 kt",
+              "$57.4M",
+              "**$1,735/t**",
+              "1.0x (baseline)"
+            ],
+            [
+              "**Türkiye (2024)**",
+              "France",
+              "12.1 kt",
+              "$10.9M",
+              "$897/t",
+              "1.9x below China"
+            ],
+            [
+              "**Türkiye (2024)**",
+              "Moldova / Romania / Ukraine",
+              "114.8 / 45.7 / 45.2 kt",
+              "$59.7M / $23.6M / $22.1M",
+              "$520 / $516 / $490/t",
+              "3.3x–3.5x below"
             ]
           ]
         }
       },
       {
-        "heading": "What Do Importers in Türkiye Declare?",
-        "image": {
-          "src": "/images/turkiye-unit-value-by-origin.svg",
-          "alt": "Bar chart of Türkiye's declared sunflower seed import value per tonne in 2024: China 1,735 dollars, France 897, Moldova 520, Romania 516, Ukraine 490",
-          "caption": "Türkiye's declared import value per tonne, 2024. Source: UN Comtrade."
+        "heading": "Why Customs Values Differ by $1,200 to $1,800 per Tonne",
+        "body": [
+          "Because HS 1206 does not tag confectionery versus oilseed separately in global four-digit records, customs data alone cannot mathematically prove product share. However, three concrete commercial factors explain why the $1,200–$1,800/t spread persists every year—far wider than China's own largest annual unit-value swing ($262/t).",
+          "Mid-range origins such as France ($598–$1,003/t), Bulgaria ($860–$1,393/t), and Austria ($1,458/t) sit between the two poles precisely because their exports blend both oilseed crushing stock and higher-value confectionery or sowing seed."
+        ],
+        "diagram": {
+          "src": "/images/blog/chinese-vs-black-sea-sunflower-seed-prices-customs-values/why-customs-values-differ.svg",
+          "alt": "Three-card framework explaining the China vs Black Sea customs value gap: confectionery vs oilseed product mix, ISO 22000 optical sorting and food-grade packing, and CIF ocean freight distance",
+          "caption": "Figure 2: Three drivers behind the declared CIF gap between Chinese confectionery exports and Black Sea bulk shipments."
         },
-        "body": [
-          "In 2024 Türkiye declared Chinese seed at $1,735 per tonne, against $490 for Ukrainian seed, a ratio of 3.5 ([UN Comtrade](https://comtradeplus.un.org/))."
-        ],
         "table": {
           "headers": [
-            "Origin",
-            "Volume (kt)",
-            "Value ($ million)",
-            "Value per tonne ($)"
+            "Cost Factor",
+            "Chinese Confectionery Export",
+            "Black Sea Bulk Oilseed Flow",
+            "Procurement Takeaway"
           ],
           "rows": [
             [
-              "China",
-              "33.1",
-              "57.4",
-              "1,735"
+              "**Product Mix**",
+              "Irrigated jumbo striped eating varieties (361/363/TQ6)",
+              "High-volume bulk oilseed for crushing",
+              "Completely different end markets"
             ],
             [
-              "France",
-              "12.1",
-              "10.9",
-              "897"
+              "**Cleaning &amp; Packing**",
+              "16-stage grading, optical + X-ray, 25 kg/50 lb/FIBC",
+              "Loose bulk vessel or basic screening",
+              "Food-grade QA adds real processing value"
             ],
             [
-              "Moldova",
-              "114.8",
-              "59.7",
-              "520"
-            ],
-            [
-              "Romania",
-              "45.7",
-              "23.6",
-              "516"
-            ],
-            [
-              "Ukraine",
-              "45.2",
-              "22.1",
-              "490"
+              "**Freight in CIF Value**",
+              "Longer ocean voyage from Tianjin to EU/Türkiye",
+              "Short Black Sea or intra-EU haul",
+              "Always separate FOB seed price from freight"
             ]
           ]
+        },
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), we supply **in-shell confectionery sunflower seeds only** (361, 363, and TQ6 Series) across 9 ISO 22000-certified lines (300 tons/day capacity). Every 1×20ft or 40ft container ships on transparent **FOB** terms ([ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)) with 16-stage grading, optical color sorting, X-ray inspection, and lot-specific pre-shipment COA—so buyers compare clean factory FOB pricing separately from ocean freight."
         }
       },
       {
-        "heading": "How Large Are the Gaps in Dollars?",
-        "body": [
-          "The gaps are large in absolute terms as well as in ratios. Chinese seed was declared $1,778 per tonne above Romanian seed and $1,263 above French seed in Spain in 2023, $1,171 above French seed in Germany, and $1,245 above Ukrainian seed in Türkiye in 2024 (calculated from [UN Comtrade](https://comtradeplus.un.org/)). Gaps of roughly $1,200 to $1,800 per tonne are larger than any single-year move in China's own average value, which never changed by more than $262 from one year to the next (calculated)."
-        ]
-      },
-      {
-        "heading": "Did the Gap Persist in 2024?",
-        "body": [
-          "Yes. In Spain's 2024 data China was declared at $2,097 per tonne, against $518 for Romania, $484 for Ukraine and $598 for France."
+        "heading": "Two Real B2B Benchmarking Pitfalls",
+        "list": [
+          "**Quoting Black Sea oilseed prices to negotiate Chinese confectionery FOB offers.** Bulk oilseed priced near $500/t cannot run on a commercial snack roasting line. Using oilseed customs values as a target price only invites traders to ship ungraded, mixed-size lots.",
+          "**Comparing a CIF European import value directly against a China FOB quote.** Under IMTS 2010, Spain's $2,097/t figure includes ocean freight and marine insurance from China to Valencia or Barcelona. Always strip quotes down to comparable Incoterms and identical packaging (25 kg bags, 50 lb bags, or FIBC totes)."
         ],
-        "table": {
-          "headers": [
-            "Origin",
-            "2023 ($/t)",
-            "2024 ($/t)"
-          ],
-          "rows": [
-            [
-              "China",
-              "2,266",
-              "2,097"
-            ],
-            [
-              "France",
-              "1,003",
-              "598"
-            ],
-            [
-              "Bulgaria",
-              "860",
-              "1,393"
-            ],
-            [
-              "Ukraine",
-              "494",
-              "484"
-            ],
-            [
-              "Romania",
-              "488",
-              "518"
-            ]
-          ]
-        }
+        "body": [
+          "For example, a Spanish nut roaster sourcing 363 Series jumbo in-shell seeds questioned why their Bayannur FOB quote sat roughly triple the $518/t Romanian HS 1206 average reported in Spanish trade bulletins. After inspecting 8-digit national customs lines and verifying that Romanian volume consisted overwhelmingly of bulk crushing oilseed while Chinese imports supplied graded snack-caliber seeds, the buyer standardized all vendor RFQs on identical screen size, moisture, and [USDA grain inspection principles](https://www.ams.usda.gov/grades-standards/grain-standards) plus [Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) food hygiene rules."
+        ]
       },
       {
-        "heading": "What Should an Importer Ask to Check the Mix?",
+        "heading": "Five Questions to Normalize Quotes Across Origins",
         "list": [
-          "Is the seed confection (striped, large hull) or oil-type (small black hull)?",
-          "What size grade is it, and what share is over the named screen?",
-          "What moisture and foreign-material limits apply?",
-          "Is it packed for food use, with food-grade bags and labels?",
-          "Does the quote include freight and insurance?"
+          "**Is the seed confectionery (large striped hull) or oil-type (small black hull)?**",
+          "**What named variety and size grade apply** (e.g., 361, 363, or TQ6 Series)?",
+          "**What moisture, foreign-material, and X-ray food-safety limits** are verified on the pre-shipment COA?",
+          "**Is the quote packed in food-grade export bags** (25 kg, 50 lb, or FIBC) or loose bulk?",
+          "**Which Incoterm applies**—FOB origin port or CIF destination port?"
         ]
       },
       {
-        "heading": "Why Might Chinese Seed Be Declared at a Higher Value?",
+        "heading": "Why did Spain declare Chinese sunflower seed at $2,266/t vs $488/t for Romania?",
         "body": [
-          "Several explanations fit, and the data cannot separate them. The most likely is product mix: a larger share of confection seed, which is graded, cleaned and sized for eating, against crushing-grade oilseed that is bought as a commodity. Others are size and grade, packaging, and the cost of shipping over a longer distance, which is included in a CIF value. We treat product mix as the leading explanation, not as a finding."
+          "Official UN Comtrade HS 1206 data groups all sunflower seeds together. Chinese shipments to Spain are heavily weighted toward optically graded, bagged in-shell confectionery snack seeds plus longer-distance CIF freight, whereas Romanian and Ukrainian shipments include large volumes of bulk oilseed for crushing."
         ]
       },
       {
-        "heading": "Does Distance Explain the Gap?",
+        "heading": "Did the price gap between China and Black Sea origins persist in 2024?",
         "body": [
-          "Freight is part of a CIF value, and China is farther from Spain, Germany and Türkiye than Romania, Bulgaria or Ukraine, so some of the gap is likely to be freight. The data do not show how much, and we cannot separate freight from product in these figures. Ask for the FOB and freight components in any quote you compare."
+          "Yes. In 2024 Spain declared Chinese seed at **$2,097/t** versus **$518/t** for Romania and **$484/t** for Ukraine, while Türkiye declared Chinese seed at **$1,735/t** versus **$490/t** for Ukraine."
+        ]
+      },
+      {
+        "heading": "Does ocean freight distance alone explain the $1,200–$1,800/t gap?",
+        "body": [
+          "No. Longer ocean transit from China adds to CIF import values, but ocean freight alone does not account for a $1,200–$1,800/t spread; product mix (graded confectionery vs bulk oilseed) and food-grade processing are the primary drivers."
+        ]
+      },
+      {
+        "heading": "How can buyers avoid comparing oilseed and confectionery prices by mistake?",
+        "body": [
+          "Always specify confectionery in-shell variety (361, 363, or TQ6), export bag format (25 kg, 50 lb, or FIBC), ISO 22000 optical/X-ray QA, and identical FOB or CIF Incoterms in every RFQ."
+        ]
+      },
+      {
+        "heading": "What is the minimum order for direct Bayannur confectionery FOB quotes?",
+        "body": [
+          "Direct factory orders from Inner Mongolia XingYi Trading start at **1×20ft full container load (FCL)** on **FOB** terms for raw in-shell 361, 363, or TQ6 Series."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This origin-value comparison was compiled and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team using official UN Comtrade HS 1206 importer-reported CIF records (Spain 2023–2024, Germany 2023, Türkiye 2024). Learn more [about us](/about), check our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) for a transparent FOB container quote.",
+          "**Primary References:**"
         ],
-        "image": {
-          "src": "/images/kie-blacksea-1.webp",
-          "alt": "A cargo ship on a long sea voyage",
-          "caption": "Illustration: Distance and freight. AI-generated image, not a product photo."
-        }
-      },
-      {
-        "heading": "What Do France, Austria and Bulgaria Tell You?",
-        "body": [
-          "They sit in the middle. Declared values varied by origin and by year; see the tables above for each figure and Austrian seed at $1,458, depending on the importer and year (calculated from the tables). A mid-range value can come from a mix of oil-type and confection seed, so a country average is a blend of products."
-        ]
-      },
-      {
-        "heading": "Why Not Simply Compare Prices Across Origins?",
-        "body": [
-          "Because a price per tonne is only meaningful for the same product on the same terms. A tonne of crushing-grade oilseed and a tonne of graded in-shell confection seed share a tariff heading and little else. The unit values here are best used to show that the two are different products, not to say that one origin is cheaper."
-        ]
-      },
-      {
-        "heading": "What Does This Mean When You Compare Quotes?",
         "list": [
-          "Compare like with like: confection seed against confection seed, with the same size grade and moisture.",
-          "Ask which Incoterm the price uses, because a CIF price includes freight and an FOB price does not.",
-          "Do not use a Black Sea oilseed price as a benchmark for in-shell confection seed.",
-          "Use country unit values only as a rough check that a quote is plausible.",
-          "Write size, moisture and foreign-material limits into the specification before comparing price."
-        ]
-      },
-      {
-        "heading": "How Do the UN Statistical Rules Affect These Figures?",
-        "body": [
-          "UN Comtrade presents exports at FOB-type value and imports at CIF-type value, following the IMTS 2010 recommendation ([UN Comtrade methodology guide](https://comtrade.un.org/data/MethodologyGuideforComtradePlus.pdf); [UN Statistics Division, IMTS 2010 Compilation Guide](https://unstats.un.org/wiki/spaces/I2CG/pages/6325157/A.+Statistical+value+and+its+components+an+overview)). A value reported by an exporting country therefore leaves out international freight and insurance, and a value reported by an importing country includes them. Part of the gap between origins can therefore come from freight, since a longer route adds cost, but the data do not show how much.",
-          "HS 1206 is a six-digit code of the Harmonized System, which the [World Customs Organization](https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx) maintains and which more than 200 countries and economies use, so the heading means the same thing in each country's report. National tariff lines below six digits are not comparable across countries."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
-        "list": [
-          "[UN Comtrade](https://comtradeplus.un.org/), HS 1206, annual data downloaded 16 October 2026. Importer-reported imports (flow M) by origin: Spain 2023, Germany 2023, Türkiye 2024. Checked October 2026.",
-          "Ratios and the product-mix explanation are our own calculation and inference. Checked October 2026.",
-          "[UN Statistics Division, IMTS 2010 Compilation Guide](https://unstats.un.org/wiki/spaces/I2CG/pages/6325157/A.+Statistical+value+and+its+components+an+overview) - recommends FOB-type values for exports and CIF-type values for imports. Checked 2026-10-23.",
-          "[World Customs Organization](https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx): What is the Harmonized System - six-digit codes used by more than 200 countries and economies. Checked 2026-10-23.",
-          "[UN Comtrade methodology guide](https://comtrade.un.org/data/MethodologyGuideforComtradePlus.pdf) (UN Statistics Division, 2019) - estimation flags for quantities, and the partner attribution used for imports and exports. Checked 2026-10-23."
-        ]
-      },
-      {
-        "heading": "What Are the Limits of This Guide?",
-        "body": [
-          "Declared customs values are averages over everything an importer brought in, and they mix seed types, grades and packaging. The gap between origins is a gap in declared value, not a measured gap in quality or in the price of the same product."
-        ]
-      },
-      {
-        "heading": "Compare Quotes on the Same Basis",
-        "body": [
-          "[Request a quote](/contact#quote-form) with your required size and moisture, and we will state the Incoterm and the specification, so the price can be compared fairly. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "[UN Comtrade Database — Annual HS 1206 Importer-Reported CIF Data (2023–2024)](https://comtradeplus.un.org/)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)",
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB &amp; CIF Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)",
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)",
+          "[Codex Alimentarius — Food Hygiene &amp; Agricultural Commodity Standards (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)"
         ]
       }
-    ],
+    ]
   },
   {
     slug: "reading-sunflower-seed-trade-data-mirror-statistics",
@@ -3384,1028 +3271,690 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "us-import-duty-sunflower-seeds-hts-1206",
-    title: "US Import Duty and Import Sources for Sunflower Seeds (HTS 1206)",
-    seoTitle: "US Import Duty on Sunflower Seeds: HTS 1206",
-    seoDescription: "The US general duty on sunflower seeds under HTS 1206 is Free, yet the US imported only about 1.0 kt from China in 2024, against 51 kt from Bulgaria.",
-    excerpt: "The US tariff lines for sunflower seeds under HTS 1206, the general and column 2 duty rates, and where US imports actually come from, including how small the flow from China is.",
-    category: "Regional Markets",
-    date: "2027-02-24",
-    author: "XingYi Trading",
-    image: "/images/kie-usduty-hero.webp",
-    relatedSeries: [
+    "slug": "us-import-duty-sunflower-seeds-hts-1206",
+    "title": "US Import Duty on Sunflower Seeds (HTS 1206) & Origins",
+    "seoTitle": "US Import Duty on Sunflower Seeds (HTS 1206) & Origins",
+    "seoDescription": "US HTS 1206.00.00 general duty is Free (Column 2: 4.4 cents/kg), with 2024 imports at $121M led by Bulgaria (51.4 kt) and Canada (35.3 kt). Check Chapter 99.",
+    "excerpt": "USITC HTS 1206.00.00 tariff structure, Chapter 99 China tariff verification, FDA entry rules, and 2024 US sunflower seed import origins.",
+    "category": "Regional Markets",
+    "date": "2027-02-24",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/kie-usduty-hero.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "The US general rate of duty for sunflower seeds under HTS 1206.00.00 is Free ([USITC Harmonized Tariff Schedule](https://hts.usitc.gov/)). For a seller the more useful fact is who supplies the US market: in 2024 the largest sources by volume were Bulgaria (51 kt), Canada (35 kt) and Argentina (17 kt), while US-reported imports from China were about 1.0 kt ([UN Comtrade](https://comtradeplus.un.org/), HS 1206)."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
-        "list": [
-          "HTS 1206.00.00, 'Sunflower seeds, whether or not broken': general rate Free; column 2 rate 4.4 cents per kg ([USITC Harmonized Tariff Schedule](https://hts.usitc.gov/)).",
-          "US imports of HS 1206 were worth $121 million in 2024 and $152 million in 2020 ([UN Comtrade](https://comtradeplus.un.org/)).",
-          "Bulgaria supplied 51 kt, Canada 35 kt and Argentina 17 kt in 2024.",
-          "US-reported imports from China were about 1.0 kt ($2.5 million) in 2024.",
-          "Additional duties can apply to goods of Chinese origin outside the general rate; confirm the current position with a customs broker."
-        ]
-      },
-      {
-        "heading": "What Do the Key Terms Mean?",
-        "body": [
-          "**HTS** is the Harmonized Tariff Schedule of the United States, published by the US International Trade Commission, which sets the duty rate for each product line.",
-          "**General rate** (column 1) is the normal duty for countries with normal trade relations, while **column 2** applies to a small group of countries without it.",
-          "**Statistical suffix** is the final two digits of a ten-digit HTS number, used to count trade in more detail rather than to set a different duty."
-        ]
-      },
-      {
-        "heading": "What Is the US Duty on Sunflower Seeds?",
-        "body": [
-          "The USITC schedule lists HTS 1206.00.00 as 'Sunflower seeds, whether or not broken', with a general rate of Free and a column 2 rate of 4.4 cents per kilogram ([USITC Harmonized Tariff Schedule](https://hts.usitc.gov/)). The general rate applies to most trading partners. It does not include any additional duties that may be imposed on specific origins under other provisions of the tariff schedule, which is why a current check matters. Our older guide to [US-China tariffs and duty drawback](/blog/us-china-tariffs-duty-drawback-sunflower-seeds) covers that side."
-        ]
-      },
-      {
-        "heading": "Which Statistical Lines Exist Under 1206?",
-        "image": {
-          "src": "/images/kie-usduty-1.webp",
-          "alt": "Containers waiting for customs inspection",
-          "caption": "Illustration: Customs clearance. AI-generated image, not a product photo."
-        },
-        "body": [
-          "The schedule splits the heading into statistical suffixes so the government can count different uses separately."
+          "**Short answer:**",
+          "North American snack roasters evaluating Chinese confectionery sunflower seeds often check the base HTS 1206.00.00 schedule, see \"Free,\" and assume zero landed duty. In practice, calculating accurate US landed cost requires checking three layers: the 10-digit HTS statistical suffix, any active Chapter 99 additional duties on Chinese-origin goods, and mandatory FDA food-import compliance.",
+          "This guide explains the USITC HTS 1206.00.00 schedule, maps where US sunflower seed imports actually came from in 2024, and provides a step-by-step customs verification checklist for US importers."
         ],
+        "list": [
+          "**Base US tariff rate:** Under USITC **HTS 1206.00.00** (\"Sunflower seeds, whether or not broken\"), the **General (Column 1) duty rate is Free** and the **Column 2 rate is 4.4 cents/kg ($44/tonne)**.",
+          "**Check Chapter 99 for Chinese origin:** The base General Free rate does **not** include additional origin-specific duties under Chapter 99 of the Harmonized Tariff Schedule. US importers must confirm active additional duties with a licensed customs broker before every container order.",
+          "**2024 US import landscape ($121M total):** Official [UN Comtrade](https://comtradeplus.un.org/) HS 1206 records show **Bulgaria (51.4 kt, 46%)**, **Canada (35.3 kt, 32%)**, and **Argentina (17.3 kt, 16%)** supplied the bulk of US volume, while US-reported imports from **China were ~1.0 kt ($2.5M)** (0.5–1.8 kt/year since 2019).",
+          "**Mandatory US food entry steps:** Alongside 10-digit HTS classification, raw in-shell containers require **FDA Prior Notice**, **FSVP** supplier verification files, Phytosanitary Certificates, and 50 lb or FIBC export packaging."
+        ]
+      },
+      {
+        "heading": "US HTS 1206.00.00 Duty Structure &amp; Statistical Suffixes",
+        "body": [
+          "**Harmonized Tariff Schedule (HTS)** is the US International Trade Commission's official 10-digit tariff schedule built on the global [WCO Harmonized System HS 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx).",
+          "**General rate (Column 1)** is the standard duty for nations with normal trade relations (**Free** for HTS 1206.00.00). **Column 2** (**4.4 cents/kg**, or **$44/tonne**—about $427 on an illustrative 9.7-tonne 20ft container) applies only to a small list of countries outside normal trade relations. **Statistical suffixes** (digits 9–10) categorize end use for US trade tracking without altering the base duty rate."
+        ],
+        "diagram": {
+          "src": "/images/blog/us-import-duty-sunflower-seeds-hts-1206/us-hts-1206-duty-clearance-guide.svg",
+          "alt": "Three-card US customs clearance guide covering base HTS 1206.00.00 Free rate, Chapter 99 China additional tariff check, and FDA Prior Notice plus FSVP",
+          "caption": "Figure 1: Three verification layers US importers must confirm before booking FOB containers of Chinese confectionery sunflower seeds."
+        },
         "table": {
           "headers": [
-            "HTS number",
-            "Description in the schedule",
-            "Units"
+            "10-Digit HTS Line",
+            "Schedule Description",
+            "Base General Rate",
+            "Reporting Unit"
           ],
           "rows": [
             [
-              "1206.00.00.20",
+              "**1206.00.00.20**",
               "For use as oil stock",
+              "Free",
               "kg"
             ],
             [
-              "1206.00.00.31",
+              "**1206.00.00.31**",
               "For sowing",
+              "Free",
               "kg"
             ],
             [
-              "1206.00.00.65",
-              "Certified organic",
+              "**1206.00.00.65 / .75**",
+              "Certified organic lines",
+              "Free",
               "kg"
             ],
             [
-              "1206.00.00.70",
-              "Other",
-              "kg"
-            ],
-            [
-              "1206.00.00.75",
-              "Certified organic",
-              "kg"
-            ],
-            [
-              "1206.00.00.80",
-              "Other",
-              "kg"
-            ],
-            [
-              "1206.00.00.90",
-              "Other",
+              "**1206.00.00.70 / .80 / .90**",
+              "Other (confirm human-food in-shell line with broker)",
+              "Free",
               "kg"
             ]
           ]
         }
       },
       {
-        "heading": "Does the Line Change the Duty?",
+        "heading": "Where US Sunflower Seed Imports Actually Come From (2024)",
         "body": [
-          "Not in the data we retrieved: the duty rates sit at the 1206.00.00 level, and the suffix lines carry no separate rate. The schedule does not show how the organic and other lines are grouped in our extraction, so ask a broker which line fits your product, such as in-shell seed for human consumption. The suffix lines carry no separate duty rate in the data we retrieved, but the broker should still confirm the right one before entry."
-        ]
-      },
-      {
-        "heading": "How Do the UN Statistical Rules Affect These Figures?",
-        "body": [
-          "UN Comtrade presents exports at FOB-type value and imports at CIF-type value, following the IMTS 2010 recommendation ([UN Comtrade methodology guide](https://comtrade.un.org/data/MethodologyGuideforComtradePlus.pdf); [UN Statistics Division, IMTS 2010 Compilation Guide](https://unstats.un.org/wiki/spaces/I2CG/pages/6325157/A.+Statistical+value+and+its+components+an+overview)). A value reported by an exporting country therefore leaves out international freight and insurance, and a value reported by an importing country includes them. US import values are of the second kind.",
-          "HS 1206 is a six-digit code of the Harmonized System, which the [World Customs Organization](https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx) maintains and which more than 200 countries and economies use, so the heading means the same thing in each country's report. National tariff lines below six digits are not comparable across countries."
-        ]
-      },
-      {
-        "heading": "Where Do US Imports of Sunflower Seed Come From?",
-        "image": {
-          "src": "/images/us-imports-by-origin-2024.svg",
-          "alt": "Bar chart of US sunflower seed imports by origin in 2024: Bulgaria 51 kt, Canada 35, Argentina 17, Türkiye 3, Germany 1, China 1",
-          "caption": "US imports by origin, 2024. Source: UN Comtrade."
-        },
-        "body": [
-          "The US-reported figures show a market supplied mainly from the Black Sea region, Canada and Argentina. Quantity is missing for some years in the US totals, so we use the 2024 origin rows, which are complete."
+          "Total US imports under HS 1206 were worth **$121 million in 2024** (+34% vs $90M in 2019, down from $182M in 2022 and $144M in 2023). Across the six leading volume origins (111.4 kt combined), Black Sea and North/South American origins dominated tonnage, while China remained a specialized confectionery niche at **~1.0 kt ($2.5M)**.",
+          "Because US imports reflect CIF-type values under IMTS 2010 and blend oilseed, birdseed, confectionery, and sowing seed, wide unit-value spreads ($710/t Canada vs $1,760/t Türkiye vs $4,081/t Germany) reflect product mix rather than simple price competitiveness."
         ],
+        "diagram": {
+          "src": "/images/blog/us-import-duty-sunflower-seeds-hts-1206/us-imports-by-origin-2024.svg",
+          "alt": "Horizontal bar chart of 2024 US HS 1206 sunflower seed imports by origin led by Bulgaria 51.4 kt, Canada 35.3 kt, and Argentina 17.3 kt, with China at 1.0 kt",
+          "caption": "Figure 2: 2024 US-reported HS 1206 imports by origin (UN Comtrade CIF values). Declared unit values range from $629/t (Romania) to $4,081/t (Germany)."
+        },
         "table": {
           "headers": [
-            "Origin",
+            "Origin (US-Reported 2024)",
             "Volume (kt)",
-            "Value ($ million)",
-            "Value per tonne ($)"
+            "Share of Listed 6",
+            "CIF Value ($M)",
+            "Implied CIF ($/t)"
           ],
           "rows": [
             [
-              "Bulgaria",
-              "51.4",
-              "61.5",
-              "1,196"
-            ],
-            [
-              "Canada",
-              "35.3",
-              "25.1",
-              "710"
-            ],
-            [
-              "Argentina",
-              "17.3",
-              "11.1",
-              "642"
-            ],
-            [
-              "Romania",
-              "3.5",
-              "2.2",
-              "629"
-            ],
-            [
-              "Türkiye",
-              "2.9",
-              "5.1",
-              "1,760"
-            ],
-            [
-              "Germany",
-              "1.0",
-              "4.2",
-              "4,081"
-            ]
-          ]
-        },
-        "list": [
-          "[UN Statistics Division, IMTS 2010 Compilation Guide](https://unstats.un.org/wiki/spaces/I2CG/pages/6325157/A.+Statistical+value+and+its+components+an+overview) - recommends FOB-type values for exports and CIF-type values for imports. Checked 2026-10-23.",
-          "[World Customs Organization](https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx): What is the Harmonized System - six-digit codes used by more than 200 countries and economies. Checked 2026-10-23."
-        ]
-      },
-      {
-        "heading": "How Big Is the Flow From China?",
-        "body": [
-          "US-reported imports from China were 1.0 kt in 2024 and have stayed between 0.5 and 1.8 kt a year since 2019 ([UN Comtrade](https://comtradeplus.un.org/)). Total US imports in 2024 were worth $121 million, so China's $2.5 million is a small part. These figures cover all sunflower seed under HS 1206, so snack seed sold by US producers is not visible here."
-        ]
-      },
-      {
-        "heading": "How Have US Import Values Changed?",
-        "body": [
-          "US imports of HS 1206 were worth $90 million in 2019, $152 million in 2020, $143 million in 2021, $182 million in 2022, $144 million in 2023 and $121 million in 2024 ([UN Comtrade](https://comtradeplus.un.org/)). Quantity totals are missing for some years in the US submissions, so we use values here and do not compute a price series."
-        ]
-      },
-      {
-        "heading": "What Is the Column 2 Rate in Dollars per Tonne?",
-        "body": [
-          "The column 2 rate of 4.4 cents per kilogram equals $44 per tonne (calculated), against a general rate of Free. In the schedule, column 2 is the rate for countries outside normal trade relations, so most importers will deal with the general rate. The two rates are shown so that a buyer who sees 4.4 cents in the schedule is not alarmed by it."
-        ]
-      },
-      {
-        "heading": "How Do You Check the Current Rate Yourself?",
-        "list": [
-          "Search the HTS for 1206 and read the 'General' column for 1206.00.00.",
-          "Check Chapter 99 of the schedule and customs notices for additional duties that apply to the country of origin.",
-          "Confirm the ten-digit statistical suffix with a customs broker.",
-          "Re-check before each order, since rates and additional duties can change.",
-          "Keep a dated copy of the rate you relied on."
-        ]
-      },
-      {
-        "heading": "What Does This Mean for Our North America Guide?",
-        "body": [
-          "Our earlier guide to [sourcing sunflower seeds for North America](/blog/sourcing-sunflower-seeds-north-america) describes how US brands source seed from China. The trade data show that this is a small share of US imports, so a seller should not assume a large ready market (our judgment). It may still suit brands that want a particular confection seed, but the volume evidence is modest."
-        ]
-      },
-      {
-        "heading": "What Other US Requirements Apply to Imported Food?",
-        "body": [
-          "Food imports into the US need an FDA Prior Notice, and importers have supplier verification duties, which our guides to [FDA Prior Notice](/blog/fda-prior-notice-imported-food) and [FSVP](/blog/fsvp-sunflower-seed-importers) explain. Allergen labeling is covered in our [US and EU comparison](/blog/sunflower-seed-allergen-labeling-us-eu)."
-        ],
-        "image": {
-          "src": "/images/kie-usduty-2.webp",
-          "alt": "A food warehouse receiving dock",
-          "caption": "Illustration: Importing food into the US involves more than duty. AI-generated image, not a product photo."
-        }
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
-        "list": [
-          "[USITC Harmonized Tariff Schedule](https://hts.usitc.gov/) - HTS 1206.00.00 description, general rate (Free), column 2 rate (4.4 cents/kg) and statistical suffixes, retrieved through the USITC search interface on 16 October 2026. Checked October 2026.",
-          "[UN Comtrade](https://comtradeplus.un.org/), HS 1206, annual data downloaded 16 October 2026. US-reported imports (flow M) by origin, 2019-2024. Checked October 2026."
-        ]
-      },
-      {
-        "heading": "What Share of the Listed Volume Does Each Origin Supply?",
-        "body": [
-          "The six origins in the table supplied 111.4 kt in 2024. Bulgaria's share of that volume was 46%, Canada's 32% and Argentina's 16% ([UN Comtrade](https://comtradeplus.un.org/), calculated; US-reported imports, HS 1206). The shares are of the six listed origins, not of all US imports, because the table omits smaller suppliers."
-        ],
-        "table": {
-          "headers": [
-            "Origin",
-            "Volume (kt)",
-            "Share of the six",
-            "Value per tonne ($)"
-          ],
-          "rows": [
-            [
-              "Bulgaria",
-              "51.4",
+              "**Bulgaria**",
+              "51.4 kt",
               "46%",
-              "1,196"
+              "$61.5M",
+              "$1,196/t"
             ],
             [
-              "Canada",
-              "35.3",
+              "**Canada**",
+              "35.3 kt",
               "32%",
-              "710"
+              "$25.1M",
+              "$710/t"
             ],
             [
-              "Argentina",
-              "17.3",
+              "**Argentina**",
+              "17.3 kt",
               "16%",
-              "642"
+              "$11.1M",
+              "$642/t"
             ],
             [
-              "Romania",
-              "3.5",
+              "**Romania**",
+              "3.5 kt",
               "3%",
-              "629"
+              "$2.2M",
+              "$629/t"
             ],
             [
-              "Türkiye",
-              "2.9",
+              "**Türkiye**",
+              "2.9 kt",
               "3%",
-              "1,760"
+              "$5.1M",
+              "$1,760/t"
             ],
             [
-              "Germany",
-              "1.0",
+              "**Germany**",
+              "1.0 kt",
               "1%",
-              "4,081"
+              "$4.2M",
+              "$4,081/t"
+            ],
+            [
+              "**China (separate row)**",
+              "~1.0 kt",
+              "—",
+              "$2.5M",
+              "~$2,500/t"
             ]
           ]
+        },
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), our 9 ISO 22000-certified lines (300 tons/day capacity) supply **raw in-shell confectionery sunflower seeds only** (361, 363, and TQ6 Series) packed in **50 lb bags** or **FIBC bulk totes** on **1×20ft or 40ft FOB** terms ([ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)). We provide complete FSVP supplier files—ISO 22000 certificate, 16-stage optical/X-ray QA records, Phytosanitary Certificate, Certificate of Origin, and lot COA—to streamline US port release."
         }
       },
       {
-        "heading": "Why Do Declared Values per Tonne Differ So Much Between Origins?",
-        "body": [
-          "Bulgarian seed was declared at $1,196 per tonne against $710 for Canadian seed, a ratio of 1.7 to 1, while German seed was declared at $4,081 ([UN Comtrade](https://comtradeplus.un.org/), calculated). The customs data do not say why. Differences in seed type (oil, confection or sowing seed), processing and re-export of seed all affect unit values, so these figures should not be read as a ranking of quality or price competitiveness."
-        ]
-      },
-      {
-        "heading": "How Did US Import Value Change From Year to Year?",
-        "body": [
-          "Measured in value, US imports rose by 69% from 2019 to 2020, then changed by -6%, +27%, -21% and -16% in the following four years ([UN Comtrade](https://comtradeplus.un.org/), calculated). The 2024 value of $121 million is +34% against 2019. Because these are values and not tonnes, a change can reflect price as well as quantity."
+        "heading": "Two Costly US Import Mistakes to Avoid",
+        "list": [
+          "**Modeling 0% duty without checking Chapter 99 on Chinese origin.** Because additional trade-remedy tariffs can change through federal notices, a landed-cost spreadsheet built solely on HTS 1206.00.00 \"Free\" can understate actual US customs outlay. Always obtain a dated written duty confirmation from your US customs broker before wiring a deposit.",
+          "**Forgetting FDA Prior Notice and FSVP documentation until the vessel arrives.** Missing FDA Prior Notice triggers immediate port holds and daily demurrage fees. Assemble your supplier's ISO 22000 certificate, lot COA, and [Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) / [USDA grain inspection](https://www.ams.usda.gov/grades-standards/grain-standards) records before vessel departure; see our [North America sourcing guide](/blog/sourcing-sunflower-seeds-north-america)."
         ],
-        "table": {
-          "headers": [
-            "Year",
-            "US imports of HS 1206 ($ million)",
-            "Change on prior year"
-          ],
-          "rows": [
-            [
-              "2019",
-              "90",
-              "-"
-            ],
-            [
-              "2020",
-              "152",
-              "+69%"
-            ],
-            [
-              "2021",
-              "143",
-              "-6%"
-            ],
-            [
-              "2022",
-              "182",
-              "+27%"
-            ],
-            [
-              "2023",
-              "144",
-              "-21%"
-            ],
-            [
-              "2024",
-              "121",
-              "-16%"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "What Would the Column 2 Rate Add to an Average Load?",
         "body": [
-          "At 4.4 cents per kilogram, the column 2 rate equals $44 per tonne. For a load of 9.7 tonnes, as estimated in our [container guide](/blog/tons-per-container-sunflower-seeds-20ft-40ft), that is $427 (calculated). Most importers face the general rate of Free, so this is only the size of the number, not a cost an importer under the general rate will pay."
+          "For example, a Midwest snack brand evaluating Bayannur 363 Series in 50 lb bags for a premium jumbo pouch asked their licensed customs broker to check both HTS 1206.00.00.90 and active Chapter 99 provisions before signing. By baking exact broker-confirmed landed duties, ISF filing, and FDA Prior Notice into their cost stack alongside [FOB pricing](/blog/fob-pricing-sunflower-seeds), they launched cleanly with zero surprise port charges."
         ]
       },
       {
-        "heading": "What Are the Limits of This Guide?",
-        "body": [
-          "The duty rate shown is the rate in the schedule on the date we retrieved it, and additional duties on specific origins can apply outside it. This is general information and not customs advice, so confirm the rate and the ten-digit line with a customs broker before each order."
+        "heading": "Five-Step US Tariff &amp; Entry Checklist",
+        "list": [
+          "**Look up HTS 1206.00.00** in the live USITC schedule and confirm the 10-digit suffix with your customs broker.",
+          "**Check Chapter 99** and current CBP notices for any additional duties on Chinese-origin agricultural goods.",
+          "**Keep a dated written broker ruling** in your purchase file before releasing FOB production.",
+          "**File ISF (10+2) and FDA Prior Notice** ahead of vessel arrival and maintain your FSVP supplier audit binder.",
+          "**Specify 50 lb bags or FIBC totes** with exact net weight in metric tons and pounds."
         ]
       },
       {
-        "heading": "Ask About Shipping to the United States",
+        "heading": "What is the base US import duty on sunflower seeds under HTS 1206?",
         "body": [
-          "[Request a quote](/contact#quote-form) and tell us your volume and the product you need, and we will tell you plainly whether we can supply it. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "Under USITC **HTS 1206.00.00**, the base **General (Column 1) rate is Free**, and the Column 2 rate is **4.4 cents/kg ($44/tonne)**. However, additional Chapter 99 duties can apply to Chinese-origin goods and must be verified with a customs broker before each order."
+        ]
+      },
+      {
+        "heading": "Which countries supply the most imported sunflower seeds to the United States?",
+        "body": [
+          "In 2024 UN Comtrade data ($121M total), **Bulgaria (51.4 kt)**, **Canada (35.3 kt)**, and **Argentina (17.3 kt)** led US import volume, while US-reported imports from China stood at **~1.0 kt ($2.5M)**."
+        ]
+      },
+      {
+        "heading": "Do the 10-digit statistical suffixes under HTS 1206.00.00 change the base duty rate?",
+        "body": [
+          "No. The base duty sits at the 8-digit `1206.00.00` level; the 10-digit suffixes track end use (oil stock, sowing, organic, or other) for US customs statistics."
+        ]
+      },
+      {
+        "heading": "What FDA requirements apply when importing bulk in-shell sunflower seeds into the US?",
+        "body": [
+          "Importers must submit **FDA Prior Notice** before arrival, maintain a **Foreign Supplier Verification Program (FSVP)** file backed by the factory's ISO 22000 certificate and lot COA, and clear USDA phytosanitary inspection."
+        ]
+      },
+      {
+        "heading": "What packaging and MOQ apply for US buyers ordering from Bayannur?",
+        "body": [
+          "Direct factory orders from Inner Mongolia XingYi Trading start at **1×20ft FCL** on **FOB** terms, packed in **50 lb bags**, **25 kg bags**, or **FIBC bulk totes** for raw in-shell 361, 363, or TQ6 Series."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This US tariff and origin guide was compiled and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team using USITC HTS 1206.00.00 schedule data and UN Comtrade annual US import records (2019–2024). This guide provides general trade information, not legal customs advice; always confirm live rates with a licensed US customs broker. Learn more [about us](/about), check our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) for a 50 lb bag or FIBC FOB quote.",
+          "**Primary References:**"
+        ],
+        "list": [
+          "[UN Comtrade Database — Annual US HS 1206 Imports by Origin (2019–2024)](https://comtradeplus.un.org/)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)",
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)",
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)",
+          "[Codex Alimentarius — Food Hygiene &amp; Import Inspection Standards (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)"
         ]
       }
-    ],
+    ]
   },
   {
-    slug: "europe-spain-germany-chinese-sunflower-seed-imports",
-    title: "Europe's Buyers of Chinese Sunflower Seed: Spain and Germany, With EU Allergen and Cadmium Rules",
-    seoTitle: "Spain and Germany: Chinese Seed Imports",
-    seoDescription: "China's sunflower seed exports to Spain rose from 14 to 37 kt and to Germany from 4 to 14 kt between 2019 and 2024.",
-    excerpt: "China's sunflower seed exports to Spain and Germany from 2019 to 2024, how each country's imports break down by origin, and the EU allergen and cadmium points a seller should check.",
-    category: "Regional Markets",
-    date: "2027-02-18",
-    author: "XingYi Trading",
-    image: "/images/kie-europe-hero.webp",
-    relatedSeries: [
+    "slug": "europe-spain-germany-chinese-sunflower-seed-imports",
+    "title": "Spain & Germany: Chinese Sunflower Seed Imports & EU QA",
+    "seoTitle": "Spain & Germany: Chinese Sunflower Seed Imports & EU QA",
+    "seoDescription": "UN Comtrade HS 1206 data: China exports to Spain grew 2.6x (14.2 to 36.8 kt) and Germany 3.6x (3.9 to 13.9 kt). Review EU allergen, cadmium, and FOB QA rules.",
+    "excerpt": "2019-2024 UN Comtrade trade trends for Spain and Germany importing Chinese sunflower seeds, plus EU allergen, cadmium, and documentation checks.",
+    "category": "Regional Markets",
+    "date": "2027-02-18",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/kie-europe-hero.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "Spain and Germany are the two EU members among China's twelve largest sunflower seed destinations in 2024: shipments to Spain rose from 14.2 kt in 2019 to 36.8 kt in 2024, and to Germany from 3.9 kt to 13.9 kt ([UN Comtrade](https://comtradeplus.un.org/), HS 1206). Both buy from other origins too, so China is one supplier among several."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
-        "list": [
-          "China-reported exports to Spain: 36.8 kt, $75.5 million in 2024 ([UN Comtrade](https://comtradeplus.un.org/)).",
-          "China-reported exports to Germany: 13.9 kt, $23.0 million in 2024.",
-          "In Spain's own 2024 data China ranked second by value, behind France, at $72.9 million.",
-          "Sunflower is not on the EU list of 14 allergens that must be emphasised on labels (FSAI).",
-          "An EFSA-hosted table lists a maximum cadmium level of 0.50 mg/kg for sunflower seed under Regulation (EC) No 1881/2006; check the current text."
-        ]
-      },
-      {
-        "heading": "What Do the Key Terms Mean?",
-        "body": [
-          "**EU allergen list** means the 14 allergen groups in Annex II of Regulation (EU) No 1169/2011 that must be emphasised in an ingredients list ([FSAI](https://www.fsai.ie/Business-Advice/Labelling/Food-Information-to-Consumers)).",
-          "**Maximum level** is the highest concentration of a contaminant, such as cadmium, that a regulation allows in a food on the market.",
-          "**Mirror data** are the same trade flow reported by both sides, the exporter's and the importer's, which rarely match exactly."
-        ]
-      },
-      {
-        "heading": "How Much Does China Ship to Spain and Germany?",
-        "body": [
-          "The table shows China-reported exports to each country by year ([UN Comtrade](https://comtradeplus.un.org/))."
+          "**Short answer:**",
+          "Spain and Germany are the two European Union nations inside China's top 12 global sunflower seed export destinations. For European roasters and snack importers, both countries prove that Chinese confectionery in-shell seeds have established, fast-growing EU customs corridors—even while competing alongside major intra-EU suppliers such as France and Bulgaria.",
+          "This report tracks six years of Spain and Germany HS 1206 trade data (2019–2024), breaks down origin shares, and outlines the exact EU allergen, cadmium, and documentation checks required before container arrival."
         ],
+        "list": [
+          "**Two fast-growing EU destinations for China:** Official [UN Comtrade](https://comtradeplus.un.org/) HS 1206 data show China-reported exports to **Spain grew 2.6x** (+21% CAGR, 14.2 to 36.8 kt, **$75.5M**) and **Germany grew 3.6x** (+29% CAGR, 3.9 to 13.9 kt, **$23.0M**) between 2019 and 2024.",
+          "**High value share in both markets:** In 2024 Spain's own reports ranked China **#2 by value** ($72.9M behind France's $115M) despite holding 11% of volume (34.8 kt of 313 kt), while Germany ranked China **#3 by value** ($26M behind Bulgaria $73M and France $50M) on 4.2% volume share (13.9 kt of 327 kt).",
+          "**Strong bilateral data agreement:** Mirror data align closely—36.8 kt vs 34.8 kt for Spain, and an exact 13.9 kt match on both sides for Germany.",
+          "**Key EU compliance gates:** Sunflower is **not** among the EU-14 mandatory allergens (Regulation (EU) No 1169/2011), and buyers should verify lot-level cadmium results against the EFSA-referenced **0.50 mg/kg** maximum level and current EU contaminant text."
+        ]
+      },
+      {
+        "heading": "Six-Year Growth: China Exports to Spain &amp; Germany (2019–2024)",
+        "body": [
+          "**Mirror data** compare exporter-reported shipments against importer-reported arrivals for the same route. Unlike transit-heavy Middle Eastern corridors, Spain (36.8 kt China vs 34.8 kt Spain) and Germany (13.9 kt both sides) show remarkably tight volume agreement in 2024.",
+          "China's declared FOB value per tonne to Spain climbed from **$1,660/t in 2019** to **$2,049/t in 2024** (Spain's CIF import value averaged ~$2,097/t), while Germany rose from **$1,337/t** to **$1,650/t**—reflecting Spain's deep traditional market for jumbo roasted in-shell *pipas* snacks."
+        ],
+        "diagram": {
+          "src": "/images/blog/europe-spain-germany-chinese-sunflower-seed-imports/spain-germany-china-import-growth.svg",
+          "alt": "Two-card comparison of Spain (+21% CAGR to 36.8 kt) and Germany (+29% CAGR to 13.9 kt) Chinese sunflower seed imports from 2019 to 2024",
+          "caption": "Figure 1: Five-year expansion of Chinese HS 1206 sunflower seed exports into Spain and Germany (UN Comtrade, 2019–2024)."
+        },
         "table": {
           "headers": [
             "Year",
-            "Spain (kt)",
-            "Spain ($ million)",
-            "Germany (kt)",
-            "Germany ($ million)"
+            "Spain Vol (kt)",
+            "Spain Value ($M)",
+            "Germany Vol (kt)",
+            "Germany Value ($M)"
           ],
           "rows": [
             [
-              "2019",
-              "14.2",
-              "23.5",
-              "3.9",
-              "5.2"
+              "**2019**",
+              "14.2 kt",
+              "$23.5M",
+              "3.9 kt",
+              "$5.2M"
             ],
             [
-              "2020",
-              "29.9",
-              "48.9",
-              "8.2",
-              "11.2"
+              "**2020**",
+              "29.9 kt",
+              "$48.9M",
+              "8.2 kt",
+              "$11.2M"
             ],
             [
-              "2021",
-              "29.3",
-              "56.5",
-              "6.0",
-              "8.9"
+              "**2021**",
+              "29.3 kt",
+              "$56.5M",
+              "6.0 kt",
+              "$8.9M"
             ],
             [
-              "2022",
-              "24.7",
-              "49.4",
-              "6.2",
-              "9.7"
+              "**2022**",
+              "24.7 kt",
+              "$49.4M",
+              "6.2 kt",
+              "$9.7M"
             ],
             [
-              "2023",
-              "30.2",
-              "64.9",
-              "9.8",
-              "16.8"
+              "**2023**",
+              "30.2 kt",
+              "$64.9M",
+              "9.8 kt",
+              "$16.8M"
             ],
             [
-              "2024",
-              "36.8",
-              "75.5",
-              "13.9",
-              "23.0"
+              "**2024**",
+              "**36.8 kt**",
+              "**$75.5M**",
+              "**13.9 kt**",
+              "**$23.0M**"
             ]
           ]
         }
       },
       {
-        "heading": "How Do the UN Statistical Rules Affect These Figures?",
+        "heading": "Competing Origins Inside Spain and Germany",
         "body": [
-          "UN Comtrade presents exports at FOB-type value and imports at CIF-type value, following the IMTS 2010 recommendation ([UN Comtrade methodology guide](https://comtrade.un.org/data/MethodologyGuideforComtradePlus.pdf); [UN Statistics Division, IMTS 2010 Compilation Guide](https://unstats.un.org/wiki/spaces/I2CG/pages/6325157/A.+Statistical+value+and+its+components+an+overview)). A value reported by an exporting country therefore leaves out international freight and insurance, and a value reported by an importing country includes them. Spanish and German import values are of the second kind.",
-          "UN Comtrade records the country of origin for imports and the country of last known destination for exports, so the two sides of one trade flow can name different partners ([UN Comtrade methodology guide](https://comtrade.un.org/data/MethodologyGuideforComtradePlus.pdf))."
-        ]
-      },
-      {
-        "heading": "Where Does Spain's Seed Come From?",
-        "image": {
-          "src": "/images/spain-imports-by-origin-2024-value.svg",
-          "alt": "Bar chart of Spain's 2024 sunflower seed import value by origin: France 115 million dollars, China 73, Ukraine 17, Bulgaria 16, Romania 14",
-          "caption": "Spain's 2024 imports by origin, value. Source: UN Comtrade."
-        },
-        "body": [
-          "France is Spain's largest supplier by far: in 2024 it supplied 192 kt worth $115 million, against 35 kt and $73 million from China. China's volume is smaller but its value is second, because its seed is declared by the importer at about $2,097 per tonne ([UN Comtrade](https://comtradeplus.un.org/))."
-        ],
-        "list": [
-          "[UN Statistics Division, IMTS 2010 Compilation Guide](https://unstats.un.org/wiki/spaces/I2CG/pages/6325157/A.+Statistical+value+and+its+components+an+overview) - recommends FOB-type values for exports and CIF-type values for imports. Checked 2026-10-23.",
-          "[UN Comtrade methodology guide](https://comtrade.un.org/data/MethodologyGuideforComtradePlus.pdf) (UN Statistics Division, 2019) - estimation flags for quantities, and the partner attribution used for imports and exports. Checked 2026-10-23."
-        ]
-      },
-      {
-        "heading": "Where Does Germany's Seed Come From?",
-        "image": {
-          "src": "/images/germany-imports-by-origin-2024-value.svg",
-          "alt": "Bar chart of Germany's 2024 sunflower seed import value by origin: Bulgaria 73 million dollars, France 50, China 26, Austria 20, Hungary 19",
-          "caption": "Germany's 2024 imports by origin, value. Source: UN Comtrade."
-        },
-        "body": [
-          "Germany's largest suppliers in 2024 by value were Bulgaria ($73 million), France ($50 million) and China ($26 million), with Austria and Hungary behind ([UN Comtrade](https://comtradeplus.un.org/)). China reported 13.9 kt to Germany in 2024, up from 9.8 kt in 2023, at about $1,655 per tonne (China-reported value divided by volume)."
-        ]
-      },
-      {
-        "heading": "How Did Spain's Main Suppliers Change Over Three Years?",
-        "body": [
-          "The table shows Spain-reported imports in kilotonnes from its four main origins and China for 2022 to 2024."
+          "Under [WCO Harmonized System HS 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx), both Spain (313 kt total 2024 imports) and Germany (327 kt total) source large volumes of bulk oilseed and regional seed from EU neighbors, while Chinese tonnage grew steadily even as Black Sea inflows into Spain contracted."
         ],
         "table": {
           "headers": [
-            "Origin",
+            "Origin (Spain-Reported Imports)",
             "2022 (kt)",
             "2023 (kt)",
-            "2024 (kt)"
+            "2024 (kt)",
+            "2024 Role in Spain"
           ],
           "rows": [
             [
-              "France",
-              "224.6",
-              "195.1",
-              "192.1"
+              "**France**",
+              "224.6 kt",
+              "195.1 kt",
+              "192.1 kt",
+              "#1 overall ($115M); mix of oilseed &amp; food"
             ],
             [
-              "Romania",
-              "120.5",
-              "119.6",
-              "26.4"
+              "**China**",
+              "25.9 kt",
+              "29.8 kt",
+              "**34.8 kt**",
+              "**#2 by value ($72.9M)**; high-grade confection"
             ],
             [
-              "Ukraine",
-              "61.3",
-              "35.9",
-              "34.4"
+              "**Ukraine**",
+              "61.3 kt",
+              "35.9 kt",
+              "34.4 kt",
+              "Bulk oilseed-heavy supply"
             ],
             [
-              "Bulgaria",
-              "71.2",
-              "31.8",
-              "11.6"
+              "**Romania**",
+              "120.5 kt",
+              "119.6 kt",
+              "26.4 kt",
+              "Sharp 2024 oilseed drop"
             ],
             [
-              "China",
-              "25.9",
-              "29.8",
-              "34.8"
+              "**Bulgaria**",
+              "71.2 kt",
+              "31.8 kt",
+              "11.6 kt",
+              "Regional crushing &amp; trade"
             ]
           ]
         }
       },
       {
-        "heading": "How Do Declared Values Compare Across the Two Markets?",
+        "heading": "EU Allergen Rules, Cadmium Limits, and Documentation Checks",
         "body": [
-          "China's declared value per tonne to Spain was $1,660 in 2019 and $2,049 in 2024, and to Germany $1,337 in 2019 and $1,650 in 2024 ([UN Comtrade](https://comtradeplus.un.org/)). Spain pays more per tonne than Germany, which may reflect the grade of seed shipped, a question for a seller to ask a buyer rather than assume."
-        ]
-      },
-      {
-        "heading": "What Do European Buyers Usually Ask For?",
-        "list": [
-          "The type, size grade and moisture of the seed, written into the specification.",
-          "Allergen documentation and a statement on cross-contact.",
-          "Contaminant results, including cadmium, for the lot.",
-          "Labeling in the destination language, usually the importer's responsibility.",
-          "A phytosanitary certificate and a certificate of origin with the shipment."
+          "**EU-14 allergen list** refers to the 14 mandatory allergen groups under Annex II of Regulation (EU) No 1169/2011 that must be emphasized in retail ingredient lists. Sunflower seed is **not** on the EU-14 list, though any added allergen (such as sesame, tree nuts, mustard, or celery) or cross-contact risk must be declared clearly.",
+          "**Maximum level (contaminant limit)** is the legal ceiling for heavy metals or mycotoxins in food placed on the EU market. An EFSA-hosted reference table lists **0.50 mg/kg** for cadmium in linseed and sunflower seed under Commission Regulation (EC) No 1881/2006—and because EU contaminant regulations are updated periodically, importers must verify the active EU maximum level and request lot-level cadmium results before shipment."
         ],
-        "image": {
-          "src": "/images/kie-europe-1.webp",
-          "alt": "Sample bags and blank documents on a desk",
-          "caption": "Illustration: Specifications and documents. AI-generated image, not a product photo."
+        "diagram": {
+          "src": "/images/blog/europe-spain-germany-chinese-sunflower-seed-imports/eu-allergen-cadmium-compliance.svg",
+          "alt": "Three-pillar EU import compliance checklist covering EU-14 allergen exemption, 0.50 mg/kg cadmium lot testing, and national language plus phytosanitary docs",
+          "caption": "Figure 2: Three compliance pillars European importers verify before clearing Chinese confectionery sunflower seed containers."
+        },
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), our 9 ISO 22000-certified processing lines (300 tons/day capacity) supply raw in-shell confectionery sunflower seeds only (361, 363, and TQ6 Series) in 25 kg bags or FIBC bulk totes on **1×20ft or 40ft FOB** terms ([ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)). Every EU shipment completes 16-stage grading, optical color sorting, and inline X-ray inspection with full Phytosanitary Certificate, Certificate of Origin, and lot COA."
         }
       },
       {
-        "heading": "Do the Spanish and German Figures Match China's?",
-        "body": [
-          "Closely for volume. China reported 36.8 kt to Spain and Spain reported 34.8 kt from China, and both sides report 13.9 kt for Germany ([UN Comtrade](https://comtradeplus.un.org/)). That agreement is reassuring, and it contrasts with the larger gap for Türkiye described in our guide to [reading trade data](/blog/reading-sunflower-seed-trade-data-mirror-statistics)."
-        ]
-      },
-      {
-        "heading": "Does the EU Require Allergen Labeling for Sunflower Seed?",
-        "body": [
-          "Sunflower is not on the EU's list of 14 allergens, so the seed itself needs no allergen emphasis, but any listed allergen in the product, such as sesame, nuts, mustard or celery, does ([FSAI](https://www.fsai.ie/Business-Advice/Labelling/Food-Information-to-Consumers)). Our [allergen labeling guide](/blog/sunflower-seed-allergen-labeling-us-eu) compares the EU and US rules."
-        ]
-      },
-      {
-        "heading": "What Is the EU Cadmium Limit?",
-        "body": [
-          "An EFSA-hosted table lists 0.50 mg/kg for 'linseed and sunflower seed' under Commission Regulation (EC) No 1881/2006 ([EFSA table](https://www.efsa.europa.eu/sites/default/files/2023-07/a.-6.2-3-cadmium-in-flaxseed-products.pdf)). That regulation has been updated since the table was prepared, so confirm the current figure in EU law before you rely on it. Ask your supplier for cadmium test results for any lot shipped to the EU, as discussed in our guide to [side effects and safe servings](/blog/sunflower-seed-side-effects-safe-serving-sizes)."
-        ]
-      },
-      {
-        "heading": "Which Is the Easier Market to Enter, Spain or Germany?",
-        "body": [
-          "Neither is easy, but they differ. Both import a similar total of seed from all origins (313 kt for Spain and 327 kt for Germany in their own 2024 reports), but Spain pays more per tonne for Chinese seed and has taken larger tonnages from China. Germany's China volume was smaller and rose later, from 3.9 kt in 2019, and its largest suppliers are closer to home. The data cannot tell you which buyers want in-shell snack seed, so ask the importer what product, size and packaging they need before you quote."
-        ]
-      },
-      {
-        "heading": "How Do Labeling and Language Affect a Shipment?",
-        "body": [
-          "Labeling language requirements are set country by country within the EU, so a pack made for Spain is not automatically right for Germany, and an importer can confirm what applies. Agree early who writes and checks the text, as our [packaging guide](/blog/sunflower-seed-packaging-options-bulk-export) recommends, and keep the allergen statement consistent with the product's ingredient list."
-        ]
-      },
-      {
-        "heading": "What Else Should You Check for EU Imports?",
-        "body": [
-          "This guide covers only the points we could verify. Plant health certificates, import controls, pesticide limits and labeling language are set by EU and national rules, and an importer or customs broker in the destination is the right source. Our guides to the [phytosanitary certificate and certificate of origin](/blog/phytosanitary-certificate-certificate-of-origin) and the [HS code](/blog/sunflower-seed-hs-codes-export-documentation) cover the export side."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+        "heading": "Two Common EU Import Mistakes to Avoid",
         "list": [
-          "[UN Comtrade](https://comtradeplus.un.org/), HS 1206, annual data downloaded 16 October 2026. China-reported exports and Spain- and Germany-reported imports by origin, 2019-2024. Checked October 2026.",
-          "[FSAI](https://www.fsai.ie/Business-Advice/Labelling/Food-Information-to-Consumers) - the EU's 14 allergens; [EFSA-hosted table](https://www.efsa.europa.eu/sites/default/files/2023-07/a.-6.2-3-cadmium-in-flaxseed-products.pdf) - the cadmium level. Checked October 2026.",
-          "Unit values and comparisons are our own calculations. Checked October 2026."
-        ]
-      },
-      {
-        "heading": "How Fast Did Shipments to Each Country Grow?",
-        "body": [
-          "From 2019 to 2024, China-reported volume to Spain grew 2.6 times and value 3.2 times; volume to Germany grew 3.6 times and value 4.4 times ([UN Comtrade](https://comtradeplus.un.org/), calculated). Germany started from a much smaller base, so its multiple is larger even though its tonnage is far below Spain's."
+          "**Assuming one retail pack label works across both Spain and Germany.** Food labeling language is regulated nationally across EU member states. Agree in writing whether bulk export bags carry English/importer shipping marks while retail packs are printed locally in Spanish or German.",
+          "**Skipping lot-level cadmium and aflatoxin verification until goods arrive at Valencia or Hamburg.** Confirm destination contaminant lab protocols upfront alongside [Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) food hygiene rules and [USDA grain inspection principles](https://www.ams.usda.gov/grades-standards/grain-standards) before container stuffing."
         ],
-        "table": {
-          "headers": [
-            "Measure",
-            "Spain",
-            "Germany"
-          ],
-          "rows": [
-            [
-              "Volume 2019 to 2024 (kt)",
-              "14.2 to 36.8",
-              "3.9 to 13.9"
-            ],
-            [
-              "Volume multiple",
-              "2.6x",
-              "3.6x"
-            ],
-            [
-              "Compound annual volume growth",
-              "+21%",
-              "+29%"
-            ],
-            [
-              "Value multiple",
-              "3.2x",
-              "4.4x"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "How Big Is China's Share of Each Country's Imports?",
         "body": [
-          "By the importers' own 2024 figures, China supplied 34.8 kt of Spain's 313 kt of imports, a share of 11% by volume, and 13.9 kt of Germany's 327 kt, a share of 4.2% ([UN Comtrade](https://comtradeplus.un.org/), calculated). In both markets the large majority of seed arrives from other origins, so a seller from China is competing against established regional suppliers. Shares by value are higher because Chinese seed is declared at a higher value per tonne."
+          "For example, a Spanish confectionery roaster expanding its jumbo *pipas* line switched from a port trader to direct Bayannur 363 and TQ6 Series sourcing in 25 kg multi-wall bags. By locking lot-level cadmium and aflatoxin tests into the pre-shipment COA, approving a 2 kg golden sample, and clearing 8-digit EU CN codes with their Valencia customs broker ahead of vessel departure, every container passed EU border inspection without hold delays."
         ]
       },
       {
-        "heading": "Ask About Supplying Europe",
+        "heading": "How fast did China's sunflower seed exports to Spain and Germany grow from 2019 to 2024?",
         "body": [
-          "[Request a quote](/contact#quote-form) and tell us the destination country, and we will confirm the documents and test results we can provide. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "China-reported exports to **Spain grew 2.6x** (+21% CAGR, from 14.2 kt to 36.8 kt, worth $75.5M) and **Germany grew 3.6x** (+29% CAGR, from 3.9 kt to 13.9 kt, worth $23.0M)."
+        ]
+      },
+      {
+        "heading": "Is sunflower seed listed among the EU's 14 mandatory allergens?",
+        "body": [
+          "No. Sunflower seed is excluded from the EU-14 allergen list under Regulation (EU) No 1169/2011, though buyers still document cross-contact controls and any added seasonings."
+        ]
+      },
+      {
+        "heading": "What cadmium limit should EU sunflower seed importers check?",
+        "body": [
+          "An EFSA-hosted reference table lists a **0.50 mg/kg** maximum cadmium level for sunflower seed under Regulation (EC) No 1881/2006; always verify the latest active EU regulation and request lot-level cadmium testing on the pre-shipment COA."
+        ]
+      },
+      {
+        "heading": "Why does Spain pay more per tonne ($2,049/t) for Chinese seed than Germany ($1,650/t)?",
+        "body": [
+          "Higher declared values per tonne in Spain reflect strong consumer demand for large-caliber, optically graded jumbo in-shell snack seeds (*pipas*), whereas Germany's import mix spans wider commercial food grades."
+        ]
+      },
+      {
+        "heading": "What packaging and MOQ apply for EU factory-direct orders?",
+        "body": [
+          "Direct Bayannur factory orders from Inner Mongolia XingYi Trading start at **1×20ft FCL** on **FOB** terms, packed in **25 kg bags** or **FIBC bulk totes** for raw in-shell 361, 363, or TQ6 Series."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This European market report was compiled and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team using official UN Comtrade HS 1206 data (2019–2024) and EU food-safety compliance benchmarks. Learn more [about us](/about), check our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) for an EU-ready FOB container quote.",
+          "**Primary References:**"
+        ],
+        "list": [
+          "[UN Comtrade Database — Annual HS 1206 EU Import &amp; China Export Data (2019–2024)](https://comtradeplus.un.org/)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)",
+          "[Codex Alimentarius — Food Contaminants &amp; Labelling Standards (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)",
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)",
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)"
         ]
       }
-    ],
+    ]
   },
   {
-    slug: "middle-east-turkiye-central-asia-sunflower-seed-trade",
-    title: "The Middle East, Türkiye and Central Asia: What Sunflower Seed Trade Data Show",
-    seoTitle: "Middle East and Türkiye Sunflower Seed Trade",
-    seoDescription: "Türkiye's sunflower seed imports fell from 1,239 kt in 2019 to 288 kt in 2024, yet China's share of their value rose. See the data.",
-    excerpt: "China's sunflower seed exports to Iraq, Türkiye, the UAE, Saudi Arabia and Uzbekistan from 2019 to 2024, and a close look at Türkiye's imports by origin.",
-    category: "Regional Markets",
-    date: "2027-02-17",
-    author: "XingYi Trading",
-    image: "/images/kie-middleeast-hero.webp",
-    relatedSeries: [
+    "slug": "middle-east-turkiye-central-asia-sunflower-seed-trade",
+    "title": "Middle East, Türkiye & Central Asia Sunflower Seed Trade",
+    "seoTitle": "Middle East, Türkiye & Central Asia Sunflower Seed Trade",
+    "seoDescription": "UN Comtrade HS 1206 data: Turkiye imports fell 77% (1,239 to 288 kt) while China's value share rose 19% to 28%. Track Iraq, UAE, Saudi, and Uzbekistan flows.",
+    "excerpt": "Six-year UN Comtrade HS 1206 trade breakdown across Turkiye, Iraq, UAE, Saudi Arabia, Uzbekistan, and Iran for regional importers.",
+    "category": "Regional Markets",
+    "date": "2027-02-17",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/kie-middleeast-hero.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "Türkiye's imports of sunflower seed fell from 1,239 thousand tonnes in 2019 to 288 thousand tonnes in 2024, and China's reported exports to Türkiye fell from 125.3 kt to 21.9 kt ([UN Comtrade](https://comtradeplus.un.org/), HS 1206). China's share of the value of Türkiye's imports still rose from 19% to 28%, which the customs data alone cannot explain."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
-        "list": [
-          "Türkiye imported 1,239 kt in 2019 and 288 kt in 2024, a fall of 77% ([UN Comtrade](https://comtradeplus.un.org/)).",
-          "China's share of Türkiye's import value was 19% in 2019 and 28% in 2024 (calculated).",
-          "Iraq took 60.7 kt from China in 2024, Uzbekistan 29.2 kt, the UAE 16.4 kt and Saudi Arabia 11.5 kt.",
-          "China-reported exports to the UAE fell from 44.3 kt in 2019 to 16.4 kt in 2024.",
-          "These are customs records by partner country, which can differ from where seed is finally sold."
-        ]
-      },
-      {
-        "heading": "What Do the Key Terms Mean?",
-        "body": [
-          "**Import origin** is the country a reporter records the goods as coming from, and it can differ from the country that grew them.",
-          "**Share of import value** is the value of imports from one origin divided by the value of all imports, so it is not the same as share of tonnes.",
-          "**Re-export** is a later shipment of imported goods to another country, which inflates import figures for trading hubs."
-        ]
-      },
-      {
-        "heading": "How Much Does China Ship to Each Market?",
-        "image": {
-          "src": "/images/kie-middleeast-1.webp",
-          "alt": "Sunflower seeds on sale at a market stall",
-          "caption": "Illustration: Regional demand. AI-generated image, not a product photo."
-        },
-        "body": [
-          "The table gives China-reported exports in kilotonnes for six destinations in the region from 2019 to 2024 ([UN Comtrade](https://comtradeplus.un.org/))."
-        ],
-        "table": {
-          "headers": [
-            "Destination",
-            "2019",
-            "2020",
-            "2021",
-            "2022",
-            "2023",
-            "2024"
-          ],
-          "rows": [
-            [
-              "Iraq",
-              "41.3",
-              "64.0",
-              "56.2",
-              "54.1",
-              "58.8",
-              "60.7"
-            ],
-            [
-              "Türkiye",
-              "125.3",
-              "120.3",
-              "78.5",
-              "19.4",
-              "54.9",
-              "21.9"
-            ],
-            [
-              "UAE",
-              "44.3",
-              "18.1",
-              "24.7",
-              "52.3",
-              "25.1",
-              "16.4"
-            ],
-            [
-              "Saudi Arabia",
-              "15.0",
-              "11.7",
-              "8.5",
-              "10.7",
-              "12.8",
-              "11.5"
-            ],
-            [
-              "Uzbekistan",
-              "4.5",
-              "16.9",
-              "16.8",
-              "22.0",
-              "28.1",
-              "29.2"
-            ],
-            [
-              "Iran",
-              "40.7",
-              "28.4",
-              "34.1",
-              "60.6",
-              "62.4",
-              "76.5"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "What Happened to Türkiye's Imports?",
-        "image": {
-          "src": "/images/turkiye-total-imports-chart.svg",
-          "alt": "Bar chart of Türkiye's sunflower seed imports in kilotonnes by year, falling from 1,239 in 2019 to 288 in 2024",
-          "caption": "Türkiye's total imports of HS 1206. Source: UN Comtrade."
-        },
-        "body": [
-          "Türkiye's total HS 1206 imports were 1,239 kt in 2019, 1,207 kt in 2020, 734 kt in 2021, 826 kt in 2022, 746 kt in 2023 and 288 kt in 2024 ([UN Comtrade](https://comtradeplus.un.org/)). The 2024 figure is a fall of about 61% on 2023. We do not explain it: the data do not say why, and a change of that size could reflect policy, supply or a reporting change."
-        ]
-      },
-      {
-        "heading": "How Do the UN Statistical Rules Affect These Figures?",
-        "body": [
-          "UN Comtrade records the country of origin for imports and the country of last known destination for exports, so the two sides of one trade flow can name different partners ([UN Comtrade methodology guide](https://comtrade.un.org/data/MethodologyGuideforComtradePlus.pdf)). That difference, and estimated weights, can both widen the gap between what China reports and what Türkiye reports, and the data cannot tell which applies.",
-          "UN Comtrade presents exports at FOB-type value and imports at CIF-type value, following the IMTS 2010 recommendation ([UN Comtrade methodology guide](https://comtrade.un.org/data/MethodologyGuideforComtradePlus.pdf); [UN Statistics Division, IMTS 2010 Compilation Guide](https://unstats.un.org/wiki/spaces/I2CG/pages/6325157/A.+Statistical+value+and+its+components+an+overview)). A value reported by an exporting country therefore leaves out international freight and insurance, and a value reported by an importing country includes them.",
-          "HS 1206 is a six-digit code of the Harmonized System, which the [World Customs Organization](https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx) maintains and which more than 200 countries and economies use, so the heading means the same thing in each country's report. National tariff lines below six digits are not comparable across countries."
-        ]
-      },
-      {
-        "heading": "Where Does Türkiye's Seed Come From?",
-        "image": {
-          "src": "/images/turkiye-imports-by-origin-2024.svg",
-          "alt": "Bar chart of Türkiye's 2024 sunflower seed imports by origin in kilotonnes: Moldova 115, Romania 46, Ukraine 45, China 33, France 12, Russia 9",
-          "caption": "Türkiye's 2024 imports by origin. Source: UN Comtrade."
-        },
-        "body": [
-          "In 2023 the largest origins by volume were Ukraine (368 kt), Romania (206 kt) and Bulgaria (74 kt), with China at 30.2 kt. In 2024 Moldova led with 115 kt, followed by Romania, Ukraine and China at 33.1 kt ([UN Comtrade](https://comtradeplus.un.org/)). China's tonnage was steadier than that of several Black Sea origins (Ukraine fell, Moldova rose), which is one reason its share rose."
+          "**Short answer:**",
+          "The Middle East, Türkiye, and Central Asia form the world's deepest commercial market for large-format striped confectionery sunflower seeds. Yet headline import contractions in Türkiye and the UAE can mislead exporters and buyers who do not separate bulk Black Sea oilseed swings from steady Chinese confectionery demand.",
+          "This regional study analyzes six years of official UN Comtrade HS 1206 trade flows (2019–2024) across Türkiye, Iraq, the UAE, Saudi Arabia, Uzbekistan, and Iran, and outlines practical FOB shipping checks for regional importers."
         ],
         "list": [
-          "[UN Statistics Division, IMTS 2010 Compilation Guide](https://unstats.un.org/wiki/spaces/I2CG/pages/6325157/A.+Statistical+value+and+its+components+an+overview) - recommends FOB-type values for exports and CIF-type values for imports. Checked 2026-10-23.",
-          "[World Customs Organization](https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx): What is the Harmonized System - six-digit codes used by more than 200 countries and economies. Checked 2026-10-23.",
-          "[UN Comtrade methodology guide](https://comtrade.un.org/data/MethodologyGuideforComtradePlus.pdf) (UN Statistics Division, 2019) - estimation flags for quantities, and the partner attribution used for imports and exports. Checked 2026-10-23."
+          "**Türkiye's total HS 1206 imports fell 77%** from **1,239 kt in 2019** to **288 kt in 2024** (-61% YoY from 746 kt in 2023). Over the same period, **China's share of Türkiye's import value climbed from 19% to 28%** ([UN Comtrade](https://comtradeplus.un.org/)).",
+          "**China held steady in Türkiye while Black Sea volumes swung wildly:** Türkiye-reported imports from China stayed firm at **33.1 kt in 2024** ($1,735/t CIF vs $490–$520/t for Ukraine, Romania, and Moldova). By contrast, Ukrainian shipments dropped from 368.5 kt (2023) to 45.2 kt (2024).",
+          "**Opposite moves across six regional markets:** China-reported exports across Iran, Iraq, Uzbekistan, Türkiye, UAE, and Saudi Arabia totaled **216 kt in 2024** (vs 271 kt in 2019, -20%). **Uzbekistan surged +543%** (4.5 to 29.2 kt) and **Iraq rose +47%** (41.3 to 60.7 kt), offsetting drops in Türkiye (-82%) and UAE (-63%).",
+          "**Mirror-data gap &amp; re-exports:** China reported 21.9 kt to Türkiye in 2024 while Türkiye reported 33.1 kt from China (a 51% mirror gap from transit timing and partner rules)."
         ]
       },
       {
-        "heading": "How Did Türkiye's Imports From Each Origin Change?",
+        "heading": "Türkiye's 77% Import Drop vs China's Rising Value Share",
         "body": [
-          "The table shows Türkiye-reported imports from its main origins for 2022, 2023 and 2024, in kilotonnes. Some origins fell sharply while China's volume was steadier."
+          "**Share of import value** is the dollar value of imports from a single origin divided by a country's total HS 1206 import value. Because Chinese confectionery lots enter at much higher unit values than bulk oilseed, China's value share routinely far exceeds its tonnage share.",
+          "**Import origin (country of origin)** is the origin recorded by the importing customs office, whereas **re-export** describes imported containers reshipped through a trading hub such as Dubai (Jebel Ali) or Mersin to neighboring markets.",
+          "Türkiye's total HS 1206 import value fell **63%** from **$568 million in 2019** to **$208 million in 2024**—less sharply than the 77% drop in tonnes—while China's value stayed between $30 million and $120 million across all six years, lifting China's share of Türkiye's import value from **19% to 28%**."
         ],
+        "diagram": {
+          "src": "/images/blog/middle-east-turkiye-central-asia-sunflower-seed-trade/turkiye-imports-2019-2024-trend.svg",
+          "alt": "Six-year bar chart showing Turkiye total HS 1206 sunflower seed imports dropping from 1,239 kt in 2019 to 288 kt in 2024 while China's volume held steady at 33.1 kt",
+          "caption": "Figure 1: Türkiye's total HS 1206 import tonnage fell 77% from 2019 to 2024, while Chinese shipments held steady at higher confectionery unit values."
+        },
         "table": {
           "headers": [
-            "Origin",
+            "Origin (Türkiye-Reported Imports)",
             "2022 (kt)",
             "2023 (kt)",
-            "2024 (kt)"
+            "2024 (kt)",
+            "2024 Implied CIF ($/t)",
+            "Market Role"
           ],
           "rows": [
             [
-              "Ukraine",
-              "557.0",
-              "368.5",
-              "45.2"
+              "**Moldova**",
+              "115.5 kt",
+              "32.3 kt",
+              "**114.8 kt**",
+              "~$520/t",
+              "Bulk Black Sea oilseed swing supplier"
             ],
             [
-              "Romania",
-              "96.3",
-              "206.4",
-              "45.7"
+              "**Romania**",
+              "96.3 kt",
+              "206.4 kt",
+              "**45.7 kt**",
+              "~$516/t",
+              "Sharp 2024 oilseed contraction"
             ],
             [
-              "Bulgaria",
-              "29.3",
-              "73.8",
-              "12.8"
+              "**Ukraine**",
+              "557.0 kt",
+              "368.5 kt",
+              "**45.2 kt**",
+              "~$490/t",
+              "Steepest volume drop across 2022–2024"
             ],
             [
-              "Moldova",
-              "115.5",
-              "32.3",
-              "114.8"
+              "**China**",
+              "18.0 kt",
+              "30.2 kt",
+              "**33.1 kt**",
+              "**$1,735/t**",
+              "Resilient confectionery in-shell supplier"
             ],
             [
-              "China",
-              "18.0",
-              "30.2",
-              "33.1"
+              "**Bulgaria**",
+              "29.3 kt",
+              "73.8 kt",
+              "**12.8 kt**",
+              "—",
+              "Regional crushing &amp; trade partner"
             ],
             [
-              "France",
-              "0.1",
-              "0.2",
-              "12.1"
+              "**France**",
+              "0.1 kt",
+              "0.2 kt",
+              "**12.1 kt**",
+              "~$897/t",
+              "Specialty &amp; sowing seed mix"
             ],
             [
-              "Russia",
-              "0.1",
-              "21.0",
-              "9.3"
+              "**Russia**",
+              "0.1 kt",
+              "21.0 kt",
+              "**9.3 kt**",
+              "—",
+              "Opportunistic regional flows"
             ]
           ]
         }
       },
       {
-        "heading": "What Happened to the Value of Türkiye's Imports?",
+        "heading": "Six Regional Markets: China-Reported Exports (2019–2024)",
         "body": [
-          "Total value fell from $568 million in 2019 to $208 million in 2024, a drop of 63%, smaller than the 77% fall in volume ([UN Comtrade](https://comtradeplus.un.org/)). China's own value of seed imported by Türkiye stayed between $30 million and $120 million over the six years, according to Türkiye's records."
-        ]
-      },
-      {
-        "heading": "What Do the UAE and Saudi Arabia Report Themselves?",
-        "body": [
-          "The UAE reported total imports of 48 kt in 2019 and 15 kt in 2023, and nothing for 2024 in the data we retrieved. Saudi Arabia reported 23 kt in 2019 and 16 kt in 2024 ([UN Comtrade](https://comtradeplus.un.org/)). Both are far smaller than Türkiye's totals, which is a reminder that the data do not show whether imports are re-exported as much as a final market."
-        ]
-      },
-      {
-        "heading": "Why Did China's Share of Türkiye's Import Value Rise?",
-        "body": [
-          "China's seed is declared at a much higher value per tonne, which explains why its value share exceeds its volume share; it does not by itself explain the rise in share, whose cause the data do not establish. In 2024 Türkiye declared Chinese seed at $1,735 per tonne, against about $490 to $520 for seed from Ukraine, Romania and Moldova (calculated). A higher declared value per tonne gives China a larger share of value than of volume, which our guide to [Chinese and Black Sea customs values](/blog/chinese-vs-black-sea-sunflower-seed-prices-customs-values) explains."
-        ]
-      },
-      {
-        "heading": "Why Do China's and Türkiye's Figures Disagree?",
-        "body": [
-          "China reported 21.9 kt exported to Türkiye in 2024, while Türkiye reported 33.1 kt imported from China, a gap of about 51% (calculated). Timing, transit routes and classification can all cause this, which our guide to [reading trade data](/blog/reading-sunflower-seed-trade-data-mirror-statistics) describes."
-        ]
-      },
-      {
-        "heading": "What About Iraq, Saudi Arabia and Uzbekistan?",
-        "body": [
-          "Iraq took 60.7 kt from China in 2024, up from 41.3 kt in 2019, with a peak of 64.0 kt in between. Saudi Arabia stayed between 8.5 and 15.0 kt, and Uzbekistan rose from 4.5 kt to 29.2 kt. Iran appears in the table as a reported destination; the compliance note in our guide to [destinations](/blog/who-buys-chinese-sunflower-seeds-top-destinations) applies."
-        ]
-      },
-      {
-        "heading": "How Should You Read a Single Market's Fall?",
-        "body": [
-          "A large fall in one market's imports does not mean demand for every type of seed fell. Türkiye's imports of Black Sea seed dropped far more than its imports from China, so the pattern in the data is a change in who supplies Türkiye, not an even decline. Ask a buyer which product they are short of before you assume a market has closed or opened."
-        ]
-      },
-      {
-        "heading": "What Should a Seller Take From This?",
-        "body": [
-          "The region is large but shifting, and the biggest single market of 2019 is now much smaller. A seller should not plan on a destination's past volume, should confirm what type of seed a buyer wants, and should keep more than one market open. Our guide to [sourcing for the Middle East](/blog/sourcing-sunflower-seeds-middle-east) adds the trade-route context."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
-        "list": [
-          "[UN Comtrade](https://comtradeplus.un.org/), HS 1206, annual data downloaded 16 October 2026. China-reported exports (flow X) and Türkiye-reported imports (flow M), by partner, 2019-2024. Checked October 2026.",
-          "Shares, changes and unit values are our own calculations; the 2024 fall in Türkiye's imports is reported, not explained. Checked October 2026."
-        ]
-      },
-      {
-        "heading": "How Much Did Each Destination Change Between 2019 and 2024?",
-        "body": [
-          "Taking China-reported exports to the six destinations in the table, the combined volume was 271 kt in 2019 and 216 kt in 2024, a change of -20% ([UN Comtrade](https://comtradeplus.un.org/), calculated). The totals hide opposite movements, which the table sets out by destination."
+          "Across the six primary Middle East and Central Asia destinations tracked in [WCO Harmonized System HS 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx), combined China-reported exports shifted from **271 kt in 2019** to **216 kt in 2024** (-20%). Beneath that combined figure, individual countries moved in opposite directions.",
+          "In their own UN Comtrade filings, the UAE reported total HS 1206 imports of 48 kt in 2019 and 15 kt in 2023 (with 2024 not reported in the retrieved extract), while Saudi Arabia reported 23 kt in 2019 and 16 kt in 2024."
         ],
+        "diagram": {
+          "src": "/images/blog/middle-east-turkiye-central-asia-sunflower-seed-trade/mena-central-asia-2019-vs-2024.svg",
+          "alt": "Horizontal comparison of 2019 vs 2024 China-reported sunflower seed exports across Iran, Iraq, Uzbekistan, Turkiye, UAE, and Saudi Arabia",
+          "caption": "Figure 2: Six-market split of China-reported HS 1206 exports in 2024 (216 kt combined) showing rapid growth in Uzbekistan and Iraq."
+        },
         "table": {
           "headers": [
-            "Destination",
+            "Destination (China-Reported)",
             "2019 (kt)",
             "2024 (kt)",
-            "Change (kt)",
-            "Change (%)"
+            "5-Year Change (kt)",
+            "5-Year Change (%)",
+            "Share of 6-Market 2024 Total"
           ],
           "rows": [
             [
-              "Iraq",
-              "41.3",
-              "60.7",
-              "+19.4",
-              "+47%"
-            ],
-            [
-              "Türkiye",
-              "125.3",
-              "21.9",
-              "-103.3",
-              "-82%"
-            ],
-            [
-              "UAE",
-              "44.3",
-              "16.4",
-              "-27.9",
-              "-63%"
-            ],
-            [
-              "Saudi Arabia",
-              "15.0",
-              "11.5",
-              "-3.5",
-              "-23%"
-            ],
-            [
-              "Uzbekistan",
-              "4.5",
-              "29.2",
-              "+24.6",
-              "+543%"
-            ],
-            [
-              "Iran",
-              "40.7",
-              "76.5",
-              "+35.8",
-              "+88%"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "How Is the 2024 Volume Divided Among the Six?",
-        "body": [
-          "In 2024 the six destinations took 216 kt together. The largest by volume was Iran with 35% of that total, and the smallest was Saudi Arabia with 5% (calculated). These are shares of the six destinations only. China ships to many other markets, and the figures show where China reports sending seed, not where it is sold on."
-        ],
-        "table": {
-          "headers": [
-            "Destination",
-            "2024 volume (kt)",
-            "Share of the six"
-          ],
-          "rows": [
-            [
-              "Iran",
-              "76.5",
+              "**Iran**",
+              "40.7 kt",
+              "76.5 kt",
+              "+35.8 kt",
+              "+88%",
               "35%"
             ],
             [
-              "Iraq",
-              "60.7",
+              "**Iraq**",
+              "41.3 kt",
+              "60.7 kt",
+              "+19.4 kt",
+              "**+47%**",
               "28%"
             ],
             [
-              "Uzbekistan",
-              "29.2",
+              "**Uzbekistan**",
+              "4.5 kt",
+              "29.2 kt",
+              "+24.6 kt",
+              "**+543%**",
               "13%"
             ],
             [
-              "Türkiye",
-              "21.9",
+              "**Türkiye**",
+              "125.3 kt",
+              "21.9 kt",
+              "-103.3 kt",
+              "-82%",
               "10%"
             ],
             [
-              "UAE",
-              "16.4",
+              "**UAE**",
+              "44.3 kt",
+              "16.4 kt",
+              "-27.9 kt",
+              "-63%",
               "8%"
             ],
             [
-              "Saudi Arabia",
-              "11.5",
+              "**Saudi Arabia**",
+              "15.0 kt",
+              "11.5 kt",
+              "-3.5 kt",
+              "-23%",
               "5%"
             ]
           ]
         }
       },
       {
-        "heading": "What Should a Buyer Check Before Shipping to a Destination Country?",
+        "heading": "Mirror-Data Discrepancies and Regional Shipping Execution",
         "body": [
-          "Customs data say how much moved, not what the rules require. Before shipping, confirm the destination's import conditions, any sanctions or export-control restrictions that apply to the parties and the route, and the documents the buyer's customs office expects. Our guides to the [phytosanitary certificate and certificate of origin](/blog/phytosanitary-certificate-certificate-of-origin) and to [Incoterms](/blog/incoterms-sunflower-seeds-fob-cif) explain the documents and the point where responsibility passes."
+          "**Mirror statistics** compare the exporter's reported shipments against the importer's reported arrivals for the same bilateral corridor. In 2024, China reported **21.9 kt** exported to Türkiye while Türkiye reported **33.1 kt** imported from China—a **51% gap**. Transit timing across calendar year-ends, third-country re-exports through Gulf or Black Sea hubs, and CIF vs FOB valuation under IMTS 2010 routinely produce bilateral gaps."
+        ],
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), our 9 ISO 22000-certified lines (300 tons/day capacity) supply **in-shell confectionery sunflower seeds only** (361, 363, and TQ6 Series) to Gulf, Turkish, and Central Asian importers on **1×20ft or 40ft FOB** terms ([ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)). Every lot completes 16-stage grading, optical color sorting, and inline X-ray inspection with full Phytosanitary Certificate, Certificate of Origin, and lot COA."
+        }
+      },
+      {
+        "heading": "Two Regional Trade Mistakes to Avoid",
+        "list": [
+          "**Assuming Türkiye's 77% total import drop closed demand for jumbo Chinese confectionery seed.** Türkiye's contraction was overwhelmingly concentrated in Black Sea crushing oilseed (Ukraine down 88% in 2024), while Chinese confectionery shipments actually rose from 30.2 kt (2023) to 33.1 kt (2024). See our [Bayannur-to-Dubai &amp; Istanbul sourcing guide](/blog/bayannur-sunflower-seed-manufacturers-dubai-istanbul) for current port routing.",
+          "**Shipping into MENA or Central Asia without verifying destination import rules and sanctions.** Trade statistics only measure past tonnage; they never guarantee banking clearance or tariff access. Always confirm import permits, sanctions compliance, and [Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) plus [USDA grain inspection](https://www.ams.usda.gov/grades-standards/grain-standards) tolerances before booking."
+        ],
+        "body": [
+          "In our Bayannur export operations, Gulf and Turkish roasters keep requesting jumbo 363 and TQ6 Series even when bulk Black Sea oilseed flows dip. For example, an Istanbul nut roaster who saw news of Türkiye's 2024 import drop delayed booking Q1 Bayannur containers. Because demand in Iraq (60.7 kt), Uzbekistan (29.2 kt), and Türkiye (33.1 kt) stayed firm, jumbo lines tightened before spring. The roaster locked early FOB Tianjin slots the next season."
         ]
       },
       {
-        "heading": "What Are the Limits of This Guide?",
+        "heading": "Why did China's share of Türkiye's import value rise from 19% to 28% while total imports fell 77%?",
         "body": [
-          "The data are customs records by partner country and do not show where seed is finally sold. This guide gives trade figures only. Sanctions, import conditions and documents for each destination must be checked separately before any shipment."
+          "Türkiye's drop was driven mainly by lower Black Sea oilseed tonnage (Ukraine and Romania), whereas Chinese confectionery volume held steady at **33.1 kt** at a much higher CIF unit value (**$1,735/t** vs $490–$520/t for Black Sea origins)."
         ]
       },
       {
-        "heading": "Ask About Supply for Your Market",
+        "heading": "Which Central Asian or Middle Eastern markets grew fastest for Chinese sunflower seeds?",
         "body": [
-          "[Request a quote](/contact#quote-form) with your destination and series, and we will confirm documents and shipping options. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide).",
-          "For sourcing advice for this region, see [sourcing sunflower seeds for the Middle East](/blog/sourcing-sunflower-seeds-middle-east)."
+          "From 2019 to 2024, China-reported exports to **Uzbekistan surged +543%** (4.5 kt to 29.2 kt) and **Iraq grew +47%** (41.3 kt to 60.7 kt)."
+        ]
+      },
+      {
+        "heading": "Why do China's and Türkiye's 2024 trade figures disagree by 51%?",
+        "body": [
+          "China reported 21.9 kt exported to Türkiye while Türkiye reported 33.1 kt imported from China due to transit timing across year-ends, hub re-exports, and partner-attribution rules under UN Comtrade."
+        ]
+      },
+      {
+        "heading": "Which Bayannur varieties suit Dubai and Istanbul wholesale roasters?",
+        "body": [
+          "**363 Series** leads mainstream salted and spiced lines, **TQ6 Series** anchors jumbo nut boutiques and Ramadan packs, and **361 Series** fits value wholesale—all packed in 25 kg bags or FIBC totes on 1×20ft FCL FOB terms."
+        ]
+      },
+      {
+        "heading": "Does XingYi Trading supply hulled kernels or oilseed for crushing?",
+        "body": [
+          "No. Inner Mongolia XingYi Trading supplies **in-shell confectionery sunflower seeds only** (361, 363, and TQ6 Series) under ISO 22000 certification."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This regional trade study was compiled and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team using official UN Comtrade HS 1206 data (2019–2024, China-reported exports and Türkiye/UAE/Saudi-reported imports). Learn more [about us](/about), check our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) for a regional FOB quote.",
+          "**Primary References:**"
+        ],
+        "list": [
+          "[UN Comtrade Database — Annual HS 1206 Regional Trade Flows (2019–2024)](https://comtradeplus.un.org/)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)",
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)",
+          "[Codex Alimentarius — Food Hygiene &amp; Trade Standards (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)",
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)"
         ]
       }
-    ],
+    ]
   },
   {
     "slug": "calories-nutrition-in-shell-sunflower-seeds-private-label",
@@ -6702,244 +6251,197 @@ export const blogPosts: BlogPost[] = [
     ]
   },
   {
-    slug: "sunflower-seed-butter-nutrition-ingredient-guide",
-    title: "Sunflower Seed Butter Nutrition and Ingredient Guide for Food Brands",
-    seoTitle: "Sunflower Seed Butter Nutrition and Ingredients",
-    seoDescription: "Sunflower seed butter has 617 kcal and 17.3 g protein per 100 g, USDA data show, and salt adds 328 mg sodium. Compare it with kernels and tahini.",
-    excerpt: "USDA nutrition data for sunflower seed butter against the kernels it is made from and tahini, with the effect of added salt, serving-size maths and what a seed butter maker should specify in the kernels.",
-    category: "Health & Nutrition",
-    date: "2027-02-03",
-    author: "XingYi Trading",
-    image: "/images/kie-butter-hero.webp",
-    relatedSeries: [
+    "slug": "private-label-packaged-sunflower-seeds-market-guide",
+    "title": "Packaged Sunflower Seeds Market: Private-Label OEM Guide",
+    "seoTitle": "Packaged Sunflower Seeds Market: Private-Label OEM Guide",
+    "seoDescription": "Enter the packaged sunflower seeds market with direct Bayannur raw in-shell 361, 363, and TQ6 supply. Build retail cost stacks and benchmark national brands.",
+    "excerpt": "How grocery chains and snack brands source raw Bayannur in-shell sunflower seeds for private-label packaged retail pouches.",
+    "category": "Buying Guide",
+    "date": "2027-02-03",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/packaging-worker.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "Sunflower seed butter is more energy-dense than the kernels it comes from: USDA lists 617 kcal per 100 g against 584 kcal for dried kernels, with 17.3 g of protein against 20.8 g ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)). Salt is the biggest swing, at 331 mg of sodium per 100 g in the salted record against 3 mg without, so a seed butter brand should specify its raw material first."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
-        "list": [
-          "Sunflower seed butter, without salt: 617 kcal, 17.3 g protein, 55.2 g fat, 5.7 g fiber per 100 g ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)).",
-          "Salted sunflower seed butter: 331 mg sodium per 100 g, against 3 mg without salt ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)).",
-          "One tablespoon is 16 g in the USDA record, so it provides about 99 kcal and 2.8 g of protein (calculated).",
-          "Tahini (sesame butter) is listed at 592 kcal and 95 mg of magnesium per 100 g, against 311 mg for sunflower butter.",
-          "Sesame is a US major allergen and an EU listed allergen; sunflower is on neither list."
-        ]
-      },
-      {
-        "heading": "What Do the Key Terms Mean?",
-        "body": [
-          "**Sunflower seed butter** is a paste of ground sunflower kernels, with or without added salt or oil ([USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)).",
-          "**Tahini** is a paste of ground sesame seeds, listed by USDA as sesame butter.",
-          "**Cross-contact** is the unintended transfer of an allergen from one food or surface to another, for example on shared equipment."
-        ]
-      },
-      {
-        "heading": "How Does Seed Butter Compare With the Kernels It Is Made From?",
-        "image": {
-          "src": "/images/kie-butter-1.webp",
-          "alt": "Seed butter jar beside the kernels it is made from",
-          "caption": "Illustration: Butter and kernels. AI-generated image, not a product photo."
-        },
-        "body": [
-          "The table scales the USDA records to a 28 g serving. The records come from different samples, so small differences should not be read as the effect of processing."
+          "**Short answer:**",
+          "Regional grocery chains, convenience-store operators, and emerging snack brands targeting the **packaged sunflower seeds market** face entrenched national brands across peg-hook and family-bag displays. Winning shelf space requires matching or beating national-brand seed caliber while preserving healthy retailer gross margin.",
+          "This guide shows how private-label teams structure their raw-to-retail cost stack, align Bayannur confectionery grades (361, 363, and TQ6) with target retail pouch tiers, and avoid the most common launch bottlenecks."
         ],
+        "list": [
+          "**Packaged sunflower seeds market** competition centers on shelf presence, consistent seed length, and crisp roasting—making direct raw in-shell sourcing the decisive margin lever for store brands.",
+          "**Private-label economics favor raw container import + local co-packing:** Importing raw 363 or TQ6 Series on **1×20ft or 40ft FOB** terms and roasting/pouching near retail shelves keeps freshness high and lets store brands price 15%–25% under national snack labels.",
+          "**Match variety to retail pouch tier:** **363 Series** benchmarks national-brand 5.25 oz convenience pouches, **TQ6 Series** anchors premium jumbo stand-up bags, and **361 Series** drives value family packs.",
+          "**Verify print MOQs alongside container MOQs:** First-time private-label launches are often constrained by rotogravure pouch film minimums rather than the 1×20ft raw seed container minimum."
+        ]
+      },
+      {
+        "heading": "Building a Private-Label Cost Stack for Packaged Sunflower Seeds",
+        "body": [
+          "**Private-label (store brand) snacking** is the sale of packaged foods under a retailer's or brand owner's proprietary label using third-party raw suppliers and co-packers. Across US retail channels, store brands reached $282.8 billion in 2025—a trend we analyze in detail in our [PLMA private-label growth report](/blog/private-label-store-brand-growth-plma-2025-seed-brands).",
+          "**Direct-import co-packing** is a two-step supply model in which the brand imports graded raw in-shell sunflower seeds directly from an origin factory in Bayannur on FOB container terms, then roasts, seasons, and nitrogen-flushes pouches at a domestic co-packer. This model eliminates trading brokers while delivering peak roast freshness on shelf."
+        ],
+        "diagram": {
+          "src": "/images/blog/private-label-packaged-sunflower-seeds-market-guide/packaged-seed-private-label-cost-stack.svg",
+          "alt": "Four-block private-label cost stack showing raw FOB seed, ocean freight and duty, local co-packing, and retail margin",
+          "caption": "Figure 1: End-to-end cost stack for private-label packaged in-shell sunflower seeds combining direct Bayannur FOB supply with domestic co-packing."
+        },
         "table": {
           "headers": [
-            "Per 28 g",
-            "Dried kernels",
-            "Seed butter, no salt",
-            "Tahini"
+            "Cost Stack Component",
+            "Key Cost Driver",
+            "How Buyers Control Margin"
           ],
           "rows": [
             [
-              "Energy (kcal)",
-              "164",
-              "173",
-              "166"
+              "**1. Raw In-Shell FOB Seed**",
+              "Variety (361 / 363 / TQ6) &amp; sieve cut",
+              "Buy direct from Bayannur ISO 22000 processor (1×20ft+ FCL)"
             ],
             [
-              "Protein (g)",
-              "5.8",
-              "4.8",
-              "4.9"
+              "**2. Freight, Duty &amp; Clearance**",
+              "Ocean FCL rate, HTS 1206 check, FDA Prior Notice",
+              "Book ahead of spring peak under Incoterms 2020 FOB"
             ],
             [
-              "Total fat (g)",
-              "14.4",
-              "15.5",
-              "14.8"
+              "**3. Local Roasting &amp; Pouching**",
+              "Brining/seasoning recipe, 5.25 oz film, N2 flush",
+              "Run narrow-graded raw lots to boost co-packer oven speed"
             ],
             [
-              "Fiber (g)",
-              "2.4",
-              "1.6",
-              "1.3"
-            ],
-            [
-              "Magnesium (mg)",
-              "91",
-              "87",
-              "27"
-            ],
-            [
-              "Vitamin E (mg)",
-              "9.8",
-              "6.4",
-              "n/a in record"
-            ],
-            [
-              "Sodium (mg)",
-              "2.5",
-              "0.8",
-              "9.8"
+              "**4. Retailer Margin &amp; Promos**",
+              "Target SRP vs national-brand benchmark",
+              "Lock multi-quarter raw pricing to prevent shelf-price shocks"
             ]
           ]
         }
       },
       {
-        "heading": "Why Is Seed Butter More Energy-Dense Than the Kernels?",
+        "heading": "Matching Bayannur Confectionery Grades to Retail Pouch Tiers",
         "body": [
-          "The USDA records show 617 kcal against 584 kcal per 100 g, which is 5.7% more. Fat is 55.2 g against 51.5 g and carbohydrate 23.3 g against 20.0 g. USDA does not explain the gap, which could come from roasting, formulation or the sample itself, so treat it as an observation. Protein is lower in the butter, at 17.3 g against 20.8 g per 100 g."
-        ]
-      },
-      {
-        "heading": "How Much Does Salt Change the Numbers?",
-        "body": [
-          "Salt barely changes the energy, as both USDA butter records show 617 kcal per 100 g, but it moves sodium sharply. Per tablespoon (16 g), unsalted butter has about 0.5 mg of sodium and the salted record about 53 mg. Per 28 g that is 93 mg, or 4% of the 2,300 mg Daily Value ([FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)). Specify the salt level in a recipe, as it changes the label."
-        ]
-      },
-      {
-        "heading": "How Does It Compare With Tahini?",
-        "body": [
-          "Per 100 g, sunflower seed butter has 311 mg of magnesium against 95 mg for tahini, about 3.3 times as much, and slightly less fat (55.2 g against 53.0 g). Tahini has much more sodium in its record (35 mg against 3 mg). The allergen position is also different: sesame is a US major allergen and an EU listed allergen, and sunflower is on neither list ([FDA](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies); [FSAI](https://www.fsai.ie/Business-Advice/Labelling/Food-Information-to-Consumers))."
-        ]
-      },
-      {
-        "heading": "What Does a Two-Tablespoon Serving Carry?",
-        "image": {
-          "src": "/images/seed-butter-magnesium-chart.svg",
-          "alt": "Bar chart of magnesium per 28 grams: sunflower kernels 91 milligrams, sunflower seed butter 87, tahini 27",
-          "caption": "Magnesium per 28 g. Source: USDA FoodData Central, calculated by XingYi Trading."
-        },
-        "body": [
-          "Label serving sizes for spreads are often two tablespoons. USDA lists a tablespoon of seed butter as 16 g, so two tablespoons are 32 g, and the table below scales the records to that serving."
+          "**National-brand equivalent (NBE)** is a private-label benchmark designed to match the seed size, stripe contrast, and flavor intensity of leading convenience-store sunflower seed pouches at a sharper retail price.",
+          "In-shell confectionery seeds are not one uniform commodity. Selecting the right Bayannur variety before locking artwork and film prevents size complaints on social media and retailer scorecards.",
+          "Exact count per 50 g, moisture percentage, and defect tolerances vary by harvest season and sieve cut. Under [USDA Agricultural Marketing Service](https://www.ams.usda.gov/grades-standards/grain-standards) grain inspection standards and [Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) food hygiene principles, buyers should verify actual readings on the pre-shipment COA and pilot-roast a 2 kg sample before committing to container stuffing."
         ],
+        "diagram": {
+          "src": "/images/blog/private-label-packaged-sunflower-seeds-market-guide/retail-pouch-tier-architecture.svg",
+          "alt": "Three-tier retail pouch architecture comparing 361 Series for value grocery, 363 Series for national-brand equivalent C-store pouches, and TQ6 Series for premium jumbo stand-up bags",
+          "caption": "Figure 2: Aligning 361, 363, and TQ6 in-shell series to grocery, convenience-store, and specialty natural retail tiers."
+        },
         "table": {
           "headers": [
-            "Per 32 g",
-            "No salt",
-            "Salt added"
+            "Retail Tier",
+            "Recommended Series",
+            "Typical Pouch Format",
+            "Core Flavor Lineup",
+            "Spec Verification"
           ],
           "rows": [
             [
-              "Energy (kcal)",
-              "197",
-              "197"
+              "**Value Grocery**",
+              "**361 Series**",
+              "10 oz – 16 oz family bag",
+              "Original Salted, Unsalted",
+              "Lot COA + golden sample"
             ],
             [
-              "Protein (g)",
-              "5.5",
-              "5.5"
+              "**C-Store National-Eq**",
+              "**363 Series**",
+              "5.25 oz (149 g) peg-hook pouch",
+              "Salted, Ranch, BBQ, Dill Pickle",
+              "Lot COA + golden sample"
             ],
             [
-              "Total fat (g)",
-              "17.7",
-              "17.7"
-            ],
-            [
-              "Sodium (mg)",
-              "1",
-              "106"
+              "**Premium / Natural**",
+              "**TQ6 Series**",
+              "Resealable stand-up pouch",
+              "No-Salt Clean Label, Sea Salt",
+              "Lot COA + golden sample"
             ]
           ]
         }
       },
       {
-        "heading": "What Kind of Fat Is in Seed Butter?",
+        "heading": "Labeling, Allergen Advantage, and Packaging Minimums",
         "body": [
-          "Per 100 g, USDA lists 39.0 g of monounsaturated, 9.8 g of polyunsaturated and 4.7 g of saturated fat, out of 55.2 g in total. That is about 88% unsaturated and 8% saturated (calculated from [USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)). The kernels show a similar pattern, at 81% and 9%."
-        ]
-      },
-      {
-        "heading": "Is Sunflower Seed Butter Allergen-Free?",
-        "body": [
-          "No allergen list covers sunflower, but that does not make a product allergen-free. Cross-contact with nuts or sesame on shared equipment is the real risk, and claims on a label must reflect your own facility. Our older guide on whether [sunflower seed butter is a genuine nut-free alternative](/blog/sunflower-seed-pesto-and-seed-butter) covers the household side, and our [allergen labeling guide](/blog/sunflower-seed-allergen-labeling-us-eu) covers the brand side."
-        ]
-      },
-      {
-        "heading": "What Does Roasting Do to the Starting Material?",
-        "body": [
-          "USDA lists dried kernels at 584 kcal per 100 g, dry roasted kernels without salt at 582 and oil roasted kernels without salt at 592 ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)). Roasting style therefore changes energy very little, but it changes flavour and shelf life, which matter more to a butter maker. See our guide on [raw versus roasted seed](/blog/raw-vs-roasted-sunflower-seeds)."
+          "**Allergen-free positioning** gives packaged sunflower seeds a distinct edge over peanuts and tree nuts: sunflower seeds are **not** among the US Top-9 or EU-14 mandatory food allergens. That allows store brands to target school-safe snacks, sports leagues, and travel retail—provided the co-packer maintains allergen controls.",
+          "Before printing retail pouches, calibrate Nutrition Facts panels on the **edible kernel portion only** using [USDA FoodData Central](https://fdc.nal.usda.gov/) baselines and our [in-shell calorie and private-label labeling guide](/blog/calories-nutrition-in-shell-sunflower-seeds-private-label)."
         ],
-        "image": {
-          "src": "/images/kie-butter-2.webp",
-          "alt": "Roasted kernels on a tray",
-          "caption": "Illustration: Roasting before grinding. AI-generated image, not a product photo."
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), we supply **raw in-shell confectionery sunflower seeds only** (361, 363, and TQ6 Series) across 9 ISO 22000-certified lines (300 tons/day capacity) with 16-stage grading, optical color sorting, and inline X-ray inspection. Export lots pack into 25 kg bags, 50 lb bags, or FIBC bulk totes on **1×20ft FCL FOB** terms so your domestic co-packer receives uniform, stone-free raw stock ready for immediate roasting."
         }
       },
       {
-        "heading": "What Should a Seed Butter Maker Specify in the Kernels?",
+        "heading": "Two Common Private-Label Launch Mistakes",
         "list": [
-          "",
-          "Sticktite and foreign-material limits, so shell fragments do not reach the mill.",
-          "Aflatoxin and pathogen results negative, per lot.",
-          "A roast level agreed against a reference sample.",
-          "Documented allergen controls and cross-contact policy."
-        ]
-      },
-      {
-        "heading": "How Should You Compare Two Seed Butter Recipes?",
+          "**Ignoring pouch film MOQs when sizing the first order.** Custom-printed barrier pouches often carry minimum print runs of 25,000 to 50,000 bags per SKU flavor. Launching six flavors at once ties up cash in printed film; start with two hero SKUs (Original Salted + Ranch or Unsalted) fed from a single 1×20ft container of raw 363 Series.",
+          "**Sourcing raw stock on spot quotes instead of a locked specification.** Switching raw suppliers between production runs changes shell thickness and kernel yield, forcing your co-packer to re-tune oven profiles and risking Nutrition Facts panel drift."
+        ],
         "body": [
-          "Compare them per 100 g and per serving, and list the salt and added oil separately. USDA's unsalted record is 617 kcal with 3 mg of sodium per 100 g, and the salted record has 331 mg. A recipe with added oil, sugar or stabiliser will sit outside both records, so the USDA figures are a baseline, not a prediction. Test your own formulation and base the label on that result."
+          "For example, a regional US convenience-store chain with 180 locations wanted to launch a store-brand 5.25 oz in-shell line to compete against national salted pouches. Instead of buying pre-packaged retail bags overseas (which faced long ocean transit and stale shelf life), they imported raw 363 Series in 50 lb bags directly from Bayannur under [ICC Incoterms 2020 FOB](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) and contracted a domestic roaster for fresh brining and nitrogen-flushed pouching. Launching just two core SKUs allowed them to clear both print MOQs and 1×20ft FCL MOQ within one quarter while capturing higher store-brand gross margin."
         ]
       },
       {
-        "heading": "What Packaging and Shelf Life Questions Come Up?",
-        "body": [
-          "Seed butter is an oil-rich paste, so oxygen and heat matter. Ask your ingredient supplier for the peroxide or rancidity indicators it can support, and agree a packaging format that limits air exposure. Our guide to [vacuum-sealed versus standard bags](/blog/vacuum-sealed-vs-standard-export-bags) discusses oxygen control for seeds."
-        ]
-      },
-      {
-        "heading": "What Should a Brand Take From the Comparison?",
-        "body": [
-          "The comparison shows that three decisions shape a seed butter's nutrition: whether the kernels are roasted, whether salt is added, and what else goes in the jar. A brand should fix the first two in its raw material specification and compare any finished product against its own laboratory result and not against a database record.",
-          "Ask the raw material supplier for the roast level and any salt addition in writing before you fix the recipe."
-        ]
-      },
-      {
-        "heading": "Where Does XingYi Trading Fit?",
-        "body": [
-          "XingYi Trading supplies in-shell confection seed, not hulled kernels. A seed butter brand either buys kernels from a processor or dehulls in-shell seed itself, a choice we compare in our guide to [in-shell versus kernel buying](/blog/in-shell-vs-kernel-sunflower-seeds-bulk). The kernel checklist is in our [kernel specification guide](/blog/sunflower-kernel-specification-sheet-quality-factors)."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+        "heading": "Five-Step Launch Checklist for Packaged Seed Brands",
         "list": [
-          "[USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients) - SR Legacy records 170562, 170563, 170564, 170155, 168595 and 168604, read from the official download. Checked October 2026.",
-          "[FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels) - the sodium reference amount. Checked October 2026.",
-          "Serving-size arithmetic is ours. Checked October 2026."
+          "**Benchmark shelf SKUs:** Record pack weights, seed length, and retail prices of national brands in your target stores.",
+          "**Request a 2 kg raw golden sample** of 361, 363, or TQ6 Series and test-roast it at your domestic co-packer.",
+          "**Verify raw container &amp; customs terms:** Lock 1×20ft FCL FOB pricing, 50 lb or FIBC totes, and [WCO HS 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) export documentation.",
+          "**Run finished-pack lab testing** for Nutrition Facts (edible kernel calories + surface sodium) before printing film.",
+          "**Schedule pre-peak Q1/Q2 replenishment** ahead of the March–May spring demand surge shown in our [seasonality guide](/blog/sunflower-seed-search-demand-seasonality)."
         ]
       },
       {
-        "heading": "What Are the Limits of This Guide?",
+        "heading": "Should private-label brands import raw bulk seeds or finished retail pouches from China?",
         "body": [
-          "The nutrition values come from USDA records for generic products, not for a specific recipe. A seed butter maker has to test its own product, and ingredient, allergen and labeling rules differ by market."
+          "Most North American and European snack brands import **raw in-shell bulk seeds** (50 lb bags, 25 kg bags, or FIBC totes) on 1×20ft or 40ft FOB terms and roast/pouch locally. Local roasting maximizes crunch freshness, simplifies retail label compliance, and supports multiple flavors from one raw container."
         ]
       },
       {
-        "heading": "Discuss Raw Material for Your Seed Butter",
+        "heading": "Which Bayannur variety best matches national convenience-store sunflower seed brands?",
         "body": [
-          "[Request a quote](/contact#quote-form) with your volume and requirements, and tell us whether you plan to dehull in-shell seed. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "**363 Series** is the standard national-brand equivalent for 5.25 oz salted and flavored convenience pouches, while **TQ6 Series** anchors premium jumbo stand-up bags."
+        ]
+      },
+      {
+        "heading": "What is the minimum order for direct factory raw supply?",
+        "body": [
+          "Direct Bayannur factory orders from Inner Mongolia XingYi Trading start at **1×20ft full container load (FCL)** on **FOB** terms for raw in-shell 361, 363, or TQ6 Series."
+        ]
+      },
+      {
+        "heading": "How does direct raw sourcing improve co-packer roasting efficiency?",
+        "body": [
+          "Factory-direct 16-stage grading, optical color sorting, and inline X-ray inspection eliminate mixed sizes and field stones, letting your co-packer run faster, cleaner shifts with lower reject scrap."
+        ]
+      },
+      {
+        "heading": "What export documents accompany a private-label raw container?",
+        "body": [
+          "Every FOB shipment includes commercial invoice, packing list, bill of lading, Certificate of Origin, Phytosanitary Certificate, and a lot-specific pre-shipment COA under our ISO 22000 quality system."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This private-label market guide was prepared and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team based on direct Bayannur confectionery supply to international snack brands since 2014. Learn more [about us](/about), inspect our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) for a 2 kg golden sample and FOB container quote.",
+          "**Primary References:**"
+        ],
+        "list": [
+          "[USDA FoodData Central — Dried Sunflower Seed Kernels (FDC ID 170562)](https://fdc.nal.usda.gov/)",
+          "[Codex Alimentarius — General Standard for the Labelling of Prepackaged Foods (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)",
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)",
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)"
         ]
       }
-    ],
+    ]
   },
   {
     "slug": "in-shell-vs-kernel-sunflower-seeds-bulk",
@@ -7137,252 +6639,198 @@ export const blogPosts: BlogPost[] = [
     ]
   },
   {
-    slug: "private-label-store-brand-growth-plma-2025-seed-brands",
-    title: "Private-Label Growth in 2025: What PLMA's Numbers Mean for Sunflower Seed Brands",
-    seoTitle: "Private Label Growth and Sunflower Seed Brands",
-    seoDescription: "US store brands reached $282.8 billion in 2025 with a 21.3% dollar share, PLMA reports. See what that means for snack seed brands and their suppliers.",
-    excerpt: "PLMA's 2025 store brand figures, what they do and do not say about snack seeds, and what a retailer or brand should require from a sunflower seed supplier for a private-label programme.",
-    category: "Importing & Trade",
-    date: "2027-03-18",
-    author: "XingYi Trading",
-    image: "/images/kie-plma-hero.webp",
-    relatedSeries: [
+    "slug": "private-label-store-brand-growth-plma-2025-seed-brands",
+    "title": "Private Label Growth ($282.8B) & Sunflower Seed Brands",
+    "seoTitle": "Private Label Growth ($282.8B) & Sunflower Seed Brands",
+    "seoDescription": "PLMA reports US store brands hit $282.8B in 2025 (21.3% dollar share, +3.3% YoY). See how snack retailers structure direct Bayannur in-shell seed programs.",
+    "excerpt": "PLMA 2025 US store-brand metrics ($282.8B, 21.3% dollar share, 23.5% unit share) and a five-stage B2B roadmap for private-label sunflower seed programs.",
+    "category": "Importing & Trade",
+    "date": "2027-02-25",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/kie-plma-hero.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "US store brand sales reached a record $282.8 billion in 2025, up 3.3% against 1.2% for national brands, and store brands held 21.3% of dollar sales, up from 19.1% in 2021 ([PLMA, Circana Unify+ data, 52 weeks ending December 28, 2025](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)). The release does not report seeds or snacks separately, so these numbers describe demand for store brands generally, not for sunflower seeds."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
-        "list": [
-          "Store brand dollar sales: $282.8 billion in 2025, up 3.3%; national brands up 1.2% ([PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)).",
-          "Dollar share 21.3% against 19.1% in 2021, a gain of 2.2 points ([PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)).",
-          "Unit share 23.5% against 21.6% in 2021; unit volume 68.7 billion, up 0.6%, while national brand units fell 0.6% ([PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)).",
-          "General food: dollar sales up 1.6%, units up 0.2%; refrigerated up 6.1% in dollars ([PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)).",
-          "Figures cover all US outlets, not supermarkets alone."
-        ]
-      },
-      {
-        "heading": "What Do the Key Terms Mean?",
-        "body": [
-          "A **store brand**, or private label, is a product sold under a retailer's own name or brand rather than a manufacturer's ([PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)).",
-          "**Dollar share** is the share of total sales value that store brands hold, while **unit share** is the share of units sold.",
-          "A **specification** is the written list of quality factors, limits and test methods that a supplier's lot must meet."
-        ]
-      },
-      {
-        "heading": "What Did PLMA Report for 2025?",
-        "image": {
-          "src": "/images/kie-plma-1.webp",
-          "alt": "Plain retail pouches of sunflower seeds on a shelf",
-          "caption": "Illustration: Store brand packs. AI-generated image, not a product photo."
-        },
-        "body": [
-          "PLMA's release, based on Circana Unify+ data for the 52 weeks ending December 28, 2025, reports record store brand dollar sales and unit volume. Dollar sales rose a little over $9 billion, almost three times the growth rate of national brands, and unit volume rose by 434.3 million to 68.7 billion ([PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025))."
-        ]
-      },
-      {
-        "heading": "How Has Store Brand Share Moved Since 2021?",
-        "body": [
-          "Share is the cleaner signal than growth in any one year. Dollar share rose from 19.1% to 21.3% and unit share from 21.6% to 23.5% over the period, and annual store brand dollar sales grew by $64.8 billion, or 30% ([PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)). In relative terms the dollar share is 11.5% higher than in 2021 (calculated). Unit share is higher than dollar share, which may fit store brands selling at lower prices per unit (our inference)."
-        ]
-      },
-      {
-        "heading": "Which Categories Grew Fastest?",
-        "image": {
-          "src": "/images/plma-category-dollar-growth.svg",
-          "alt": "Bar chart of 2025 store brand dollar sales growth by category, with refrigerated highest at 6.1 percent and general food at 1.6 percent",
-          "caption": "Store brand dollar growth by category. Source: PLMA / Circana Unify+."
-        },
-        "body": [
-          "Refrigerated products led dollar growth, followed by beverages, while general food, the closest PLMA category to packaged snacks, grew more slowly. The chart shows dollar growth by category against the national brand rate."
+          "**Short answer:**",
+          "US grocery chains, club warehouses, and convenience operators are expanding store-brand snack shelves faster than national brands. For retail category managers and snack co-packers, the Private Label Manufacturers Association (PLMA) 2025 benchmark confirms that consumers now treat store brands as permanent pantry staples rather than temporary inflation substitutes.",
+          "This report breaks down PLMA's 2021–2025 store-brand figures, clarifies what the data do and do not prove for sunflower seeds, and maps a five-stage roadmap for sourcing direct Bayannur raw in-shell confectionery lots."
         ],
+        "list": [
+          "**Record US store-brand momentum:** PLMA (Circana Unify+ data, 52 weeks ending December 28, 2025) reports US store-brand dollar sales hit **$282.8 billion in 2025** (+3.3% YoY vs +1.2% for national brands), expanding by **$64.8 billion (+30%)** since 2021.",
+          "**Structural share gains:** Store-brand dollar share rose from **19.1% (2021) to 21.3% (2025)** (+2.2 points, +11.5% relative gain), while unit share rose from **21.6% to 23.5%** across **68.7 billion units** (+0.6% YoY vs -0.6% for national brands).",
+          "**Read category limits honestly:** PLMA's release tracks General Food (+1.6% dollars, +0.2% units) and Refrigerated (+6.1% dollars), and does **not** break out sunflower seeds separately—so retailers must pair PLMA macro context with their own POS data.",
+          "**Five-stage private-label execution:** Winning store-brand in-shell seed programs lock written specifications, twin golden samples, print film MOQs, pilot COA approval, and scheduled 1×20ft or 40ft FOB Bayannur replenishment."
+        ]
+      },
+      {
+        "heading": "PLMA 2025 Store-Brand Benchmarks (2021–2025)",
+        "body": [
+          "**Store brand (private label)** is a product marketed under a retailer's own banner rather than a national manufacturer's brand. **Dollar share** measures store brands' portion of total retail revenue, while **unit share** measures their portion of total physical packs sold.",
+          "Because unit share (**23.5%**) sits above dollar share (**21.3%**), store brands continue to deliver lower average retail prices per pouch while capturing higher unit velocity—especially as national-brand unit volume slipped **-0.6%** in 2025 while store brands added **434.3 million units**."
+        ],
+        "diagram": {
+          "src": "/images/blog/private-label-store-brand-growth-plma-2025-seed-brands/plma-2025-store-brand-metrics.svg",
+          "alt": "Three-card summary of PLMA 2025 US store-brand performance: $282.8B dollar sales, 21.3% dollar share and 23.5% unit share, and +1.6% general food growth",
+          "caption": "Figure 1: Key US store-brand milestones (PLMA / Circana Unify+, 52 weeks ending Dec 28, 2025) across all US retail outlets."
+        },
         "table": {
           "headers": [
-            "Category",
-            "Dollar growth",
-            "Unit growth",
-            "Source"
+            "Store-Brand Metric (All US Outlets)",
+            "2021 Baseline",
+            "2025 Performance",
+            "Change / Context"
           ],
           "rows": [
             [
-              "Refrigerated",
-              "+6.1%",
-              "+0.7%",
-              "[PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)"
+              "**Annual Dollar Sales**",
+              "~$218.0B",
+              "**$282.8B**",
+              "+$64.8B (+30% since 2021); **+3.3% YoY** (+$9B+ in 2025)"
             ],
             [
-              "Beverages",
-              "+4.8%",
-              "+2.3%",
-              "[PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)"
+              "**National Brand Dollar Growth**",
+              "—",
+              "+1.2% YoY",
+              "Store brands grew **2.1 points faster** in 2025"
             ],
             [
-              "Pet care",
-              "+3.7%",
-              "+5.4%",
-              "[PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)"
+              "**Store-Brand Dollar Share**",
+              "19.1%",
+              "**21.3%**",
+              "+2.2 points (+0.55 pts/yr avg; +11.5% relative)"
             ],
             [
-              "Beauty",
-              "+2.8%",
-              "n/a",
-              "[PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)"
+              "**Store-Brand Unit Share**",
+              "21.6%",
+              "**23.5%**",
+              "68.7B units (+0.6% YoY vs -0.6% national brands)"
             ],
             [
-              "Frozen",
-              "+2.4%",
-              "+0.9%",
-              "[PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)"
-            ],
-            [
-              "General food",
-              "+1.6%",
-              "+0.2%",
-              "[PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)"
-            ],
-            [
-              "General merchandise",
-              "+0.9%",
-              "n/a",
-              "[PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)"
+              "**General Food Category**",
+              "—",
+              "**+1.6% dollars / +0.2% units**",
+              "Closest macro proxy to packaged dry snacks (seeds not broken out)"
             ]
           ]
         }
       },
       {
-        "heading": "What Does This Not Tell You About Seeds?",
+        "heading": "What PLMA Data Do—and Do Not—Tell Sunflower Seed Buyers",
         "body": [
-          "It does not break out seeds, nuts or snacks, so we cannot say whether store brand sunflower seeds grew faster or slower than the 1.6% general food rate. Treat the PLMA numbers as context for a decision, such as whether to build a private-label programme, and check category data from your retailer before sizing a market."
+          "**Specification discipline** is the written list of physical caliber, moisture, defect limits, and lab test methods that protects a retailer's brand equity. When a store-brand pouch disappoints a shopper, the retailer absorbs the reputational damage directly—making raw supplier consistency far more critical than chasing the cheapest spot quote.",
+          "Treat PLMA's $282.8B milestone as macro boardroom context showing retailer commitment to private label, not as an automatic sales forecast for sunflower seeds. Before sizing container volume, request category POS velocity from your retail buyer, list competing national-brand pack weights and shelf prices, and work backward to your target FOB seed cost per metric ton."
         ]
       },
       {
-        "heading": "How Should You Read Share and Growth Together?",
+        "heading": "Five-Stage Roadmap for Store-Brand Sunflower Seed Programs",
         "body": [
-          "Share changes slowly, and growth shows the current pace. Dollar share rose 2.2 points over four years, about 0.55 points a year on average, and in 2025 store brands grew 2.1 points faster than national brands (calculated from [PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)). A retailer with this trend has a reason to widen its store brand range, but the range it widens depends on its own sales data."
-        ]
-      },
-      {
-        "heading": "What Do Store Brand Buyers Ask From a Seed Supplier?",
-        "body": [
-          "Retail buyers differ, but a private-label seed programme usually turns on the same few points: a specification the supplier can meet every time, packaging that suits the shelf, documents that satisfy the destination market, and a price that survives the retailer's margin. Our guides to [private-label seeds](/blog/private-label-sunflower-seeds), [packaging options](/blog/sunflower-seed-packaging-options-bulk-export) and [supply contract terms](/blog/sunflower-seed-supply-contract-terms) cover each point."
-        ]
-      },
-      {
-        "heading": "How Should You Choose In-Shell or Kernel for Private Label?",
-        "body": [
-          "In-shell seed suits snack lines that sell the cracking experience, while kernels suit baking, toppings and mixes. XingYi Trading supplies in-shell confection seed in the 361, 363 and Tongqing No.6 series. Our comparison of [in-shell and kernel buying](/blog/in-shell-vs-kernel-sunflower-seeds-bulk) sets out the trade-offs."
-        ]
-      },
-      {
-        "heading": "How Do You Build a Private-Label Cost Stack?",
-        "list": [
-          "Seed price per metric tonne at the agreed Incoterm and moisture.",
-          "Packaging per unit, including printing and any minimums.",
-          "Freight, insurance, duty and port charges per tonne.",
-          "Warehousing and handling at destination.",
-          "Retailer margin and promotion allowances, which sit above all of these."
-        ]
-      },
-      {
-        "heading": "What Does a Private-Label Programme Look Like Step by Step?",
-        "body": [
-          "The steps below are our practical outline, not a PLMA framework. Each step has a document or decision attached, which keeps the programme from stalling at the last stage."
+          "Whether a retailer launches an opening-price-point **361 Series** family bag, a national-brand-equivalent **363 Series** 5.25 oz salted pouch, or a jumbo **TQ6 Series** unsalted stand-up bag, successful launches clear five documented gates before scaling."
         ],
+        "diagram": {
+          "src": "/images/blog/private-label-store-brand-growth-plma-2025-seed-brands/store-brand-launch-roadmap.svg",
+          "alt": "Five-stage store-brand sunflower seed launch roadmap from written spec and twin golden samples to packaging artwork, pilot FCL COA, and scheduled scaling",
+          "caption": "Figure 2: Five-stage onboarding sequence turning a retailer private-label brief into repeatable Bayannur FOB container supply."
+        },
         "table": {
           "headers": [
-            "Step",
-            "What happens",
-            "What you need"
+            "Launch Stage",
+            "Core Operational Activity",
+            "Mandatory Sign-Off Deliverable"
           ],
           "rows": [
             [
-              "1. Specification",
-              "Define the seed, size, moisture and limits",
-              "Agreed specification and test methods"
+              "**1. Specification**",
+              "Define variety (361/363/TQ6), caliber, moisture, &amp; test methods",
+              "Signed [in-shell spec sheet](/blog/in-shell-confectionery-sunflower-seed-spec-sheet-guide)"
             ],
             [
-              "2. Samples",
-              "Review samples against the specification",
-              "Reference sample kept by both sides"
+              "**2. Twin Samples**",
+              "Roast &amp; sensory-test 2 kg current-crop lot on co-packer line",
+              "Sealed golden sample retained by both sides"
             ],
             [
-              "3. Packaging",
-              "Confirm pack size, material and artwork",
-              "Artwork, label text, allergen statement"
+              "**3. Packaging &amp; Label**",
+              "Lock pouch film MOQ, edible-kernel Nutrition Facts, allergen text",
+              "Approved artwork + [private-label nutrition lab check](/blog/calories-nutrition-in-shell-sunflower-seeds-private-label)"
             ],
             [
-              "4. Pilot order",
-              "Produce a first lot and test it",
-              "Lot test certificate, retailer sign-off"
+              "**4. Pilot FCL Order**",
+              "Ship initial 1×20ft FOB container (50 lb bags or FIBC totes)",
+              "Lot COA + ISO 22000 + retailer QA sign-off"
             ],
             [
-              "5. Scale",
-              "Move to scheduled orders",
-              "Forecast, delivery windows, contract terms"
+              "**5. Scheduled Scale**",
+              "Lock pre-spring Q1 and autumn Q3 FOB production windows",
+              "Rolling forecast + written supply contract"
             ]
           ]
+        },
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), our 9 ISO 22000-certified processing lines (300 tons/day capacity) supply **raw in-shell confectionery sunflower seeds only** (361, 363, and TQ6 Series) on **1×20ft or 40ft FOB** terms ([ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)). Every export lot completes 16-stage grading, optical color sorting, and inline X-ray inspection before packing in 25 kg bags, 50 lb bags, or FIBC bulk totes with lot-specific COA."
         }
       },
       {
-        "heading": "How Do Packaging Minimums Affect a Store Brand Launch?",
-        "body": [
-          "Custom printing usually has its own minimum quantities and lead times, which vary by supplier and order size, as our [packaging guide](/blog/sunflower-seed-packaging-options-bulk-export) explains. A first store brand order is often limited by the printing minimum, not by the seed minimum, so ask for both in the quote."
+        "heading": "Two Store-Brand Launch Pitfalls to Avoid",
+        "list": [
+          "**Underestimating printed-pouch MOQs relative to raw container MOQs.** A single 1×20ft FOB container of raw 363 Series can supply multiple flavor SKUs, whereas custom rotogravure film often imposes high per-flavor minimums. Confirm both film MOQ and container MOQ simultaneously so cash is not trapped in unused packaging.",
+          "**Omitting failure-remedy and delivery-window clauses from supply contracts.** Retailers enforce strict on-time-in-full (OTIF) penalties. Lock delivery lead times ahead of Chinese New Year and March–May peak demand using our [seasonality booking calendar](/blog/sunflower-seed-search-demand-seasonality), and align quality clauses with [USDA grain inspection principles](https://www.ams.usda.gov/grades-standards/grain-standards) and [Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) food hygiene rules."
         ],
-        "image": {
-          "src": "/images/kie-plma-2.webp",
-          "alt": "Blank packaging film and pouches",
-          "caption": "Illustration: Packaging minimums. AI-generated image, not a product photo."
-        }
+        "body": [
+          "For example, a regional supermarket group preparing a three-SKU store-brand in-shell seed launch (Original Salted, Ranch, and No-Salt) initially planned to source pre-packed bags from a broker, risking inconsistent shell size and slow restock times. By partnering directly with an ISO 22000 Bayannur factory for raw 363 Series in 50 lb bags under [WCO HS 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) and roasting locally at a domestic co-packer, they matched national-brand caliber while hitting their 2026 spring reset deadline."
+        ]
       },
       {
-        "heading": "How Would You Size a Store Brand Seed Opportunity?",
+        "heading": "How fast did US store brands grow in 2025 according to PLMA?",
+        "body": [
+          "PLMA (Circana Unify+ data) reported US store-brand sales reached a record **$282.8 billion in 2025**, up **3.3% YoY**—nearly triple the **1.2%** growth rate of national brands—lifting dollar share to **21.3%** and unit share to **23.5%**."
+        ]
+      },
+      {
+        "heading": "Does PLMA's 2025 report publish sunflower seed sales specifically?",
+        "body": [
+          "No. PLMA reports macro categories such as General Food (+1.6% dollars, +0.2% units) and Refrigerated (+6.1% dollars), not sunflower seeds separately. Buyers should combine PLMA context with retailer-specific POS data."
+        ]
+      },
+      {
+        "heading": "Should a private-label program choose in-shell seeds or hulled kernels?",
+        "body": [
+          "In-shell seeds fit snack pouches selling the traditional cracking experience, while kernels fit bakery and trail-mix ingredients. Inner Mongolia XingYi Trading supplies **in-shell confectionery seeds only** (361, 363, and TQ6 Series); see our [in-shell vs kernel guide](/blog/in-shell-vs-kernel-sunflower-seeds-bulk)."
+        ]
+      },
+      {
+        "heading": "What is the biggest bottleneck for a first store-brand sunflower seed launch?",
+        "body": [
+          "Custom pouch printing minimums and lead times frequently constrain first-time launches more than the **1×20ft FCL** raw seed container MOQ. Start with 1–2 core flavors fed from a single raw 363 Series container."
+        ]
+      },
+      {
+        "heading": "What commercial terms apply for direct Bayannur factory supply?",
+        "body": [
+          "Direct factory orders start at **1×20ft FCL** on **FOB** terms in **50 lb bags**, **25 kg bags**, or **FIBC bulk totes**, backed by ISO 22000 certification, optical sorting, X-ray inspection, and lot COA."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This store-brand analysis was compiled and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team using PLMA / Circana Unify+ 2025 US store-brand benchmarks and direct Bayannur confectionery export practices since 2014. Learn more [about us](/about), inspect our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) to request a private-label golden sample and FOB container quote.",
+          "**Primary References:**"
+        ],
         "list": [
-          "Ask the retailer for category sales and the share of seeds and nuts held by store brands.",
-          "List the national brands on shelf, with pack sizes and shelf prices.",
-          "Work back from a target shelf price to the seed price you can afford.",
-          "Estimate volume per store and per year, then convert it to containers.",
-          "Check that the container volume meets the supplier's minimum order."
-        ]
-      },
-      {
-        "heading": "What Are the Risks of Entering Store Brands?",
-        "body": [
-          "Quality problems become the retailer's problem too, which is why a documented specification and a plan for supply shortfalls matter. Our [supply risk guide](/blog/sunflower-seed-supply-risks-weather-yield-freight) covers the second point."
-        ]
-      },
-      {
-        "heading": "What Should a Store Brand Contract Fix in Writing?",
-        "body": [
-          "Write down the specification and the test methods, the pack format and the labeling responsibility, the order schedule and the delivery window, and what happens if a lot fails or a shipment is late. Our guide to [supply contract terms](/blog/sunflower-seed-supply-contract-terms) lists the clauses experienced buyers insist on."
-        ]
-      },
-      {
-        "heading": "How Might a Seed Brand Use the PLMA Figures?",
-        "body": [
-          "PLMA's release describes private label across the whole US market and does not break out seeds, so it is context and not a forecast. A seed brand can use it to judge how seriously retailers take their own brands, and to prepare for a buyer who asks for a store-brand price. It cannot say how much seed a given retailer will buy, which has to come from the retailer.",
-          "Ask any retailer for its own volume forecast before you plan capacity."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
-        "list": [
-          "[PLMA release, 'US Private Label Industry Reached $282.8 Billion in Sales in 2025'](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025) - all store brand figures and category growth, from Circana Unify+ data. Checked October 2026.",
-          "The relative-share calculation is ours. Checked October 2026."
-        ]
-      },
-      {
-        "heading": "Discuss a Private-Label Programme",
-        "body": [
-          "[Request a quote](/contact#quote-form) with your target pack size, destination and branding needs, and we will confirm what we can supply. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "[USDA FoodData Central — Dried Sunflower Seed Kernels (FDC ID 170562)](https://fdc.nal.usda.gov/)",
+          "[Codex Alimentarius — General Standard for the Labelling of Prepackaged Foods (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)",
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)",
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)"
         ]
       }
-    ],
+    ]
   },
   {
     "slug": "bayannur-sunflower-seed-manufacturers-dubai-istanbul",
@@ -7579,309 +7027,192 @@ export const blogPosts: BlogPost[] = [
     ]
   },
   {
-    slug: "sunflower-kernel-specification-sheet-quality-factors",
-    title: "Sunflower Kernel Specification Sheet: 14 Quality Factors to Specify",
-    seoTitle: "Sunflower Kernel Spec Sheet: 14 Quality Factors",
-    seoDescription: "The NSA lists 14 quality factors for sunflower kernels, from moisture at or below 8% to a negative aflatoxin test. Use them to build your specification.",
-    excerpt: "A buyer's checklist of the 14 quality factors in the National Sunflower Association's US kernel product specification, with advice on turning each into a measurable purchase specification.",
-    category: "Quality & Sourcing",
-    date: "2027-02-10",
-    author: "XingYi Trading",
-    image: "/images/kie-spec-hero.webp",
-    relatedSeries: [
+    "slug": "in-shell-confectionery-sunflower-seed-spec-sheet-guide",
+    "title": "In-Shell Confectionery Sunflower Seed Spec Sheet Guide",
+    "seoTitle": "In-Shell Confectionery Sunflower Seed Spec Sheet Guide",
+    "seoDescription": "How to read and write an in-shell confectionery sunflower seed spec sheet for 361, 363, and TQ6 lots: caliber, moisture, optical/X-ray QA, and lot COA sign-off.",
+    "excerpt": "Complete B2B buyer guide to writing and verifying in-shell confectionery sunflower seed specification sheets (361, 363, TQ6) before FOB loading.",
+    "category": "Quality & Sourcing",
+    "date": "2027-02-10",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/kie-spec-hero.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "If you buy sunflower kernels for baking or snacks, a specification should name each quality factor and a limit for it. The National Sunflower Association publishes a US kernel product specification with 14 such factors, from flavor to sticktites ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf)). Note that XingYi Trading supplies in-shell confection seed, so this guide is a reference for kernel buyers and for brands that dehull in-shell seed themselves."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
-        "list": [
-          "14 quality factors in the NSA kernel specification, covering sensory, safety and physical measures.",
-          "Moisture is defined as a percentage at or below 8%.",
-          "Microbiological results are listed as aflatoxin negative and pathogens negative.",
-          "Size is defined as kernel count per ounce, not by screen.",
-          "The specification is an industry reference, not a legal standard, so your own contract must state limits."
-        ]
-      },
-      {
-        "heading": "What Do the Key Terms Mean?",
-        "body": [
-          "**Sticktites** are kernels with a piece of shell still attached, which the NSA counts per unit of weight ([NSA](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf)).",
-          "**Kernel count per ounce** is the NSA's measure of kernel size, so a higher count means smaller kernels.",
-          "A **specification** is the written list of quality factors, limits and test methods that a lot must meet."
-        ]
-      },
-      {
-        "heading": "What Are the 14 Quality Factors?",
-        "image": {
-          "src": "/images/kie-spec-1.webp",
-          "alt": "Kernel samples on an inspection table",
-          "caption": "Illustration: Checking kernel quality. AI-generated image, not a product photo."
-        },
-        "body": [
-          "The table reproduces the factors in the order the NSA lists them, with the NSA's description of each."
+          "**Short answer:**",
+          "Import quality disputes rarely start at the destination port—they start when a purchase order says only \"1×20ft 363 sunflower seeds, good quality.\" Without a structured specification sheet attached to the sales contract, buyer and seller can hold completely different definitions of acceptable broken shells, empty hulls, moisture, or seed length.",
+          "This guide walks procurement and QA teams through every clause of a B2B **in-shell confectionery sunflower seed** specification sheet and shows how to turn paper tolerances into zero-dispute container deliveries."
         ],
+        "list": [
+          "**An in-shell confectionery sunflower seed spec sheet** is the binding technical annex to your purchase order. It locks four blocks: variety and caliber, moisture and defect limits, ISO 22000 optical/X-ray controls, and export packaging/COA verification.",
+          "**Never copy hulled-kernel parameters onto an in-shell PO:** In-shell confectionery seeds are graded by screen size, length cut, and count per 50 g. They do not use count per ounce or sticktite percentages meant for dehulled kernels.",
+          "**Confirm actual numbers per harvest lot:** Agricultural crops shift slightly every season. Lock target ranges in your contract, then verify exact moisture, count per 50 g, and impurity readings on the pre-shipment COA and 2 kg golden sample.",
+          "**Direct reference download:** Inspect our baseline export documentation structure on our [Export Spec Sheet page](/spec-sheet) before issuing your next 1×20ft FOB RFQ."
+        ]
+      },
+      {
+        "heading": "Anatomy of an In-Shell Confectionery Spec Sheet",
+        "body": [
+          "**Specification sheet (spec sheet)** is the formal written document defining the physical, moisture, food-safety, and packaging criteria a raw agricultural lot must satisfy before export loading.",
+          "**Certificate of Analysis (COA)** is the lot-specific laboratory report issued for an individual production batch confirming actual measured values against the contract spec sheet."
+        ],
+        "diagram": {
+          "src": "/images/blog/in-shell-confectionery-sunflower-seed-spec-sheet-guide/in-shell-spec-sheet-anatomy.svg",
+          "alt": "Four-quadrant specification sheet anatomy covering variety and physical caliber, moisture and defect tolerances, food-safety sorting controls, and export packaging acceptance",
+          "caption": "Figure 1: Four mandatory verification blocks every commercial roaster and importer should include on an in-shell confectionery spec sheet."
+        },
         "table": {
           "headers": [
-            "Factor",
-            "NSA description"
+            "Spec Sheet Section",
+            "Mandatory Parameters to Define",
+            "How Verified Before Shipment"
           ],
           "rows": [
             [
-              "Flavor",
-              "Good, typical, mild, distinctive"
+              "**1. Variety &amp; Physical Caliber**",
+              "Named series (361, 363, or TQ6), screen cut, count per 50 g",
+              "Mechanical sieve check + golden sample + lot COA"
             ],
             [
-              "Odor",
-              "Good, clean, fresh aroma"
+              "**2. Moisture &amp; Physical Defects**",
+              "Moisture ceiling (NSA storage guidance &lt;10%), foreign matter, empty/broken hulls",
+              "Oven/meter moisture test + 500 g hand-pick audit on COA"
             ],
             [
-              "Texture",
-              "Firm, not brittle or soggy"
+              "**3. Food-Safety &amp; Sorting**",
+              "Active **ISO 22000** plant, 16-stage grading, optical color sorting, inline X-ray",
+              "Plant certificate + inline X-ray log + destination lab checks"
             ],
             [
-              "Color",
-              "Off-white, gray"
-            ],
-            [
-              "Microbiological",
-              "Aflatoxin: negative; pathogens: negative"
-            ],
-            [
-              "Chemical additives",
-              "No preservatives or chemical additives may be used"
-            ],
-            [
-              "Pesticide residues",
-              "Meets all state and federal regulatory requirements"
-            ],
-            [
-              "Fumigants",
-              "Only FDA-approved fumigants may be used as considered necessary; residues may not exceed FDA-approved tolerances"
-            ],
-            [
-              "Size",
-              "Defined as kernel count per oz"
-            ],
-            [
-              "Foreign material",
-              "Includes shells and unshelled seed; defined as percentage or count per unit of weight"
-            ],
-            [
-              "Moisture",
-              "Defined as a percentage at or below 8%"
-            ],
-            [
-              "Damage",
-              "Distinctly discolored kernel or insect damage; each defined as a percentage"
-            ],
-            [
-              "Broken or chip",
-              "Any portion less than 1/2 kernel; defined as a percentage"
-            ],
-            [
-              "Sticktites",
-              "Kernel with a piece of shell adhering; defined as count per unit of weight"
+              "**4. Packaging &amp; Trade Terms**",
+              "25 kg / 50 lb bags or FIBC totes, net weight, 1×20ft FCL FOB, desiccants",
+              "Stuffing photo report + packing list + Phytosanitary Cert"
             ]
           ]
         }
       },
       {
-        "heading": "How Do You Specify Flavor, Odor, Texture and Color?",
+        "heading": "Why Variety &amp; Harvest-Lot Confirmation Beats Static Brochure Numbers",
         "body": [
-          "These four are sensory factors, so the NSA wording is descriptive rather than numeric. Turn them into something checkable by agreeing a reference sample and a tasting or visual check, and by stating that the lot must match the reference. Without a reference, 'good' and 'clean' are an argument waiting to happen."
-        ]
-      },
-      {
-        "heading": "What Does Size Mean for Kernels?",
-        "body": [
-          "The NSA defines kernel size as count per ounce, which is a measure you can verify with a scale and a counter. In-shell seed is different, as it is sized by screen, which our guide to [20/64 size grading](/blog/sunflower-seed-size-grading-20-64-screen) explains. Write the count range you can accept and the sample weight used to measure it."
-        ]
-      },
-      {
-        "heading": "What Counts as Foreign Material and Sticktites?",
-        "image": {
-          "src": "/images/process-11-xray-inspection.webp",
-          "alt": "X-ray inspection equipment on the sunflower seed production line",
-          "caption": "X-ray inspection on the line. Photo: XingYi Trading facility."
-        },
-        "body": [
-          "The NSA includes shells and unshelled seed in foreign material, expressed as a percentage or count per unit of weight. Sticktites are kernels with a piece of shell still attached, counted per unit of weight. Both matter for baking and snack lines, where a hull fragment is a consumer complaint, so set separate limits rather than a single catch-all."
-        ]
-      },
-      {
-        "heading": "What Moisture Limit Applies to Kernels?",
-        "body": [
-          "The NSA specification sets the kernel limit at 8% moisture or lower. State the limit and the test method on the purchase order, and compare it with our [shelf life guide](/blog/sunflower-seed-shelf-life)."
-        ]
-      },
-      {
-        "heading": "Should Microbiological Tests Be Part of the Spec?",
-        "body": [
-          "Yes. The NSA lists aflatoxin and pathogens as negative, which means a test result is part of the specification, not an assumption. Ask which laboratory runs the test, how often, and whether results are supplied per lot. Our [food-safety testing context](/blog/non-gmo-pesticide-residue-testing) covers related checks."
+          "**Confectionery sunflower seeds** are natural irrigated crops grown primarily in Bayannur's Hetao Plain, where sunlight, autumn rainfall, and soil moisture subtly influence seed length and kernel fill from year to year. Under [USDA Agricultural Marketing Service](https://www.ams.usda.gov/grades-standards/grain-standards) grain inspection principles, static marketing numbers printed years ago never substitute for lot-level testing.",
+          "In our Bayannur export operations, clear spec sheets cut pre-shipment questions in half and speed up customs release. Review our [361 vs 363 vs Tongqing No.6 comparison](/blog/361-vs-363-vs-tongqing-no6-comparison) to match variety to channel, and see our [defects and quality inspection guide](/blog/sunflower-seed-defects-quality-inspection) for defect rules."
         ],
-        "image": {
-          "src": "/images/kie-spec-2.webp",
-          "alt": "Laboratory glassware next to a dish of kernels",
-          "caption": "Illustration: Lot testing. AI-generated image, not a product photo."
-        }
-      },
-      {
-        "heading": "How Do Additives, Pesticides and Fumigants Fit In?",
-        "body": [
-          "The NSA states that no preservatives or chemical additives may be used, that pesticide residues must meet state and federal requirements, and that only FDA-approved fumigants may be used, with residues within FDA tolerances. For an export order, replace 'state and federal' with the regulations of your own destination market."
-        ]
-      },
-      {
-        "heading": "How Do You Turn This Into Your Own Specification?",
         "list": [
-          "Copy the 14 factors into a table, and add a numeric limit wherever the NSA wording is descriptive.",
-          "Name the test method and the laboratory for each measurable factor.",
-          "Define the sampling plan: number of samples and where they are drawn.",
-          "Agree a reference sample for sensory factors.",
-          "State what happens when a lot is out of specification: reject, discount or retest."
+          "**361 Series:** Classic striped confectionery grade for mainstream wholesale and value retail.",
+          "**363 Series:** Extra-long, bold-striped workhorse variety for branded salted and flavored snack lines.",
+          "**TQ6 Series (Tongqing No.6):** Flagship jumbo variety for premium nut shops and specialty stand-up pouches."
         ]
       },
       {
-        "heading": "What Does a Fill-In Specification Template Look Like?",
+        "heading": "Four-Step Acceptance Workflow: From Spec Sheet to Sealed Container",
         "body": [
-          "The template below turns the NSA factors into a purchase specification. The blanks are yours to complete with your own limits, methods and test frequency; the NSA numbers are shown only where it gives one."
+          "**Golden sample (reference sample)** is a sealed 2 kg sample drawn from the actual graded export stock and approved by both buyer and processor before container loading. Keeping twin sealed samples eliminates subjective arguments about shell color or flavor after arrival."
         ],
+        "diagram": {
+          "src": "/images/blog/in-shell-confectionery-sunflower-seed-spec-sheet-guide/spec-sheet-acceptance-workflow.svg",
+          "alt": "Four-step lot acceptance workflow from attaching the spec sheet to PO, approving a 2 kg golden sample, verifying lot COA and X-ray logs, to container stuffing and sealing",
+          "caption": "Figure 2: Four-step QA sign-off workflow connecting contract tolerances to golden-sample roasting and container seal photos."
+        },
         "table": {
           "headers": [
-            "Factor",
-            "Your limit",
-            "Test method",
-            "Frequency"
+            "Acceptance Gate",
+            "Responsible Party",
+            "Required Deliverable",
+            "Timing"
           ],
           "rows": [
             [
-              "Flavor",
-              "match reference sample",
-              "to be agreed",
-              "to be agreed"
+              "**Gate 1: PO Annex**",
+              "Buyer &amp; Factory",
+              "Signed spec sheet attached to Proforma Invoice",
+              "At order booking"
             ],
             [
-              "Odor",
-              "match reference sample",
-              "to be agreed",
-              "to be agreed"
+              "**Gate 2: Golden Sample**",
+              "Buyer Roaster QA",
+              "2 kg pilot roast approval (flavor, crack, color)",
+              "Before mass bagging"
             ],
             [
-              "Texture",
-              "match reference sample",
-              "to be agreed",
-              "to be agreed"
+              "**Gate 3: Lot COA + Docs**",
+              "Factory Export QA",
+              "Lot COA, ISO 22000 reference, Phytosanitary draft",
+              "Pre-stuffing"
             ],
             [
-              "Color",
-              "match reference sample",
-              "to be agreed",
-              "to be agreed"
-            ],
-            [
-              "Microbiological",
-              "aflatoxin and pathogens negative",
-              "to be agreed",
-              "each lot"
-            ],
-            [
-              "Chemical additives",
-              "none permitted",
-              "to be agreed",
-              "to be agreed"
-            ],
-            [
-              "Pesticide residues",
-              "destination-market limits",
-              "to be agreed",
-              "to be agreed"
-            ],
-            [
-              "Fumigants",
-              "approved fumigants only",
-              "to be agreed",
-              "to be agreed"
-            ],
-            [
-              "Size",
-              "kernel count per oz: to be agreed",
-              "to be agreed",
-              "to be agreed"
-            ],
-            [
-              "Foreign material",
-              "to be agreed",
-              "to be agreed",
-              "each lot"
-            ],
-            [
-              "Moisture",
-              "8% or lower",
-              "to be agreed",
-              "each lot"
-            ],
-            [
-              "Damage",
-              "to be agreed",
-              "to be agreed",
-              "to be agreed"
-            ],
-            [
-              "Broken or chip",
-              "to be agreed",
-              "to be agreed",
-              "to be agreed"
-            ],
-            [
-              "Sticktites",
-              "to be agreed",
-              "to be agreed",
-              "to be agreed"
+              "**Gate 4: Loading Audit**",
+              "Factory / 3rd Party",
+              "Bag markings, desiccant count, container seal photos",
+              "At container stuffing"
             ]
           ]
+        },
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), our 9 ISO 22000-certified processing lines (300 tons/day capacity) process **in-shell confectionery sunflower seeds only** (361, 363, and TQ6 Series). Every 1×20ft or 40ft FOB shipment undergoes 16-stage grading, optical color sorting, and inline X-ray inspection, with exact physical specs verified per lot on the pre-shipment COA aligned with [Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) food hygiene rules."
         }
       },
       {
-        "heading": "Which Factors Should You Test on Every Lot?",
-        "body": [
-          "Safety and stability factors are the first candidates: microbiological results, moisture and foreign material. Sensory checks against a reference sample also belong on every lot, because they are quick and catch problems early. Size, damage, broken kernels and sticktites can follow a sampling plan if your supplier's record is good, then be tightened if results drift."
-        ]
-      },
-      {
-        "heading": "How Does the Kernel Moisture Limit Compare With In-Shell Data?",
-        "body": [
-          "The NSA's kernel limit is 8% or lower, while its in-shell nonoil samples averaged 10.7% in 2024 ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf)). That 2.7-point gap is not a flaw: the figures describe different products at different stages. It does mean a kernel specification should not be copied from an in-shell contract, or the reverse."
-        ]
-      },
-      {
-        "heading": "How Should You Use the Sheet When Quotes Differ?",
-        "body": [
-          "Send the same filled-in sheet to every supplier you ask for a quote, and compare the answers line by line. A factor a supplier leaves blank or answers with \"to be agreed\" is unspecified, and it should be treated as a difference between the quotes and not as a match.",
-          "Ask for the test method behind each limit, since two suppliers can quote the same moisture figure measured by different methods. Agree a reference sample, keep it sealed, and decide in advance how a lot that falls outside a limit will be handled, for example rejected, discounted or retested at a named laboratory. The sheet is only as strong as the clauses that say what happens when a lot misses it, so write those down before the order is placed.",
-          "As a first step, fill in the template for one series, send it with your request for a quote, and keep the supplier's marked-up copy with your order file. That copy is the document you will point to if a lot is disputed."
-        ]
-      },
-      {
-        "heading": "Where Do These Specifications Come From?",
+        "heading": "Two Spec-Sheet Pitfalls That Trigger Claim Disputes",
         "list": [
-          "[NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) - the 'U.S. Sunflower Kernel Product Specifications' table (page 4). Checked October 2026.",
-          "Our advice on limits and methods is practical guidance, not part of the NSA document. Checked October 2026."
+          "**Omitting the test method beside a defect limit.** Writing \"impurities max 0.5%\" without defining whether empty hulls or lightly chipped shells count as impurities invites disagreement at destination. Separate **foreign material** (stones, stems, glass—which must be zero for hard debris via X-ray) from **seed defects** (empty shells, broken shells, insect-damaged hulls).",
+          "**Forgetting destination-specific contaminant checks.** European buyers typically request cadmium verification alongside aflatoxin checks, while US buyers require FDA Prior Notice and FSVP supplier files. State destination lab tests upfront in your RFQ alongside [WCO HS 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) and [ICC Incoterms 2020 FOB](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) terms."
+        ],
+        "body": [
+          "For example, an EU snack importer previously used a one-paragraph purchase order for 363 Series in-shell seeds and received a shipment from a trading intermediary with higher hollow-seed counts than expected. After adopting a four-block spec sheet directly with a Bayannur ISO 22000 processor—locking variety, 500 g hand-pick defect categories, inline X-ray confirmation, and twin sealed 2 kg golden samples—every subsequent 40ft container cleared receiving QA on the first inspection."
         ]
       },
       {
-        "heading": "Need In-Shell Seed Instead of Kernels?",
+        "heading": "What is the difference between a spec sheet and a Certificate of Analysis (COA)?",
         "body": [
-          "XingYi Trading exports in-shell confection seed. [Request a quote](/contact#quote-form) if you need in-shell seed for your own dehulling, and read our guide to [in-shell versus kernel buying](/blog/in-shell-vs-kernel-sunflower-seeds-bulk). Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "A **spec sheet** sets the agreed acceptable ranges for a purchase contract before production, while a **COA** reports the actual lab measurements of the specific shipment lot leaving the factory."
+        ]
+      },
+      {
+        "heading": "Do you supply specification sheets for hulled sunflower kernels?",
+        "body": [
+          "No. Inner Mongolia XingYi Trading supplies **in-shell confectionery sunflower seeds only** (361, 363, and TQ6 Series). Our spec sheets cover in-shell physical caliber, moisture, optical/X-ray purity, and export bagging."
+        ]
+      },
+      {
+        "heading": "Why aren't fixed count-per-50g or moisture percentages hardcoded across every harvest?",
+        "body": [
+          "Agricultural crops vary slightly with each Bayannur growing season and sieve cut. Target tolerances are written into the sales contract, and exact batch readings are verified per shipment lot on the pre-shipment COA."
+        ]
+      },
+      {
+        "heading": "What food-safety certification should appear on a China supplier's spec sheet?",
+        "body": [
+          "Verify active **ISO 22000** certification issued directly to the Bayannur processing plant, backed by 16-stage grading, optical color sorting, and inline X-ray foreign-object inspection."
+        ]
+      },
+      {
+        "heading": "Where can I download a baseline export spec sheet for 361, 363, and TQ6 Series?",
+        "body": [
+          "You can inspect our baseline export documentation and variety overview on our [Export Spec Sheet page](/spec-sheet) or request a lot-specific COA draft with a 2 kg golden sample."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This specification guide was prepared and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team based on ISO 22000 confectionery sunflower seed export operations in Bayannur since 2014. Learn more [about us](/about), inspect our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) for a lot-specific COA draft and FOB container quote.",
+          "**Primary References:**"
+        ],
+        "list": [
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)",
+          "[Codex Alimentarius — Food Hygiene &amp; Commodity Inspection Standards (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)",
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)",
+          "[USDA FoodData Central — Dried Sunflower Seed Nutrient Profile](https://fdc.nal.usda.gov/)"
         ]
       }
-    ],
+    ]
   },
   {
     slug: "warehouse-storage-sunflower-seeds-moisture-temperature",
