@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" role="img" aria-labelledby="floorPalTitle floorPalDesc">
+  <title id="floorPalTitle">Floor-Loaded vs. Palletized Loading Inside a 20ft Container</title>
+  <desc id="floorPalDesc">Side-by-side comparison of floor-loaded 50 lb or 25 kg bags versus ISPM 15 palletized stacks inside a 1x20ft ocean container.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #475569; }
+      .box-a { fill: #fffbeb; stroke: #f59e0b; stroke-width: 2; }
+      .box-b { fill: #f1f5f9; stroke: #94a3b8; stroke-width: 1.5; }
+      .h3 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 18px; font-weight: 700; fill: #0f172a; }
+      .item { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #1e293b; }
+      .pill { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1; }
+    </style>
+  </defs>
+  <rect width="920" height="390" rx="16" class="bg" />
+  <rect x="16" y="16" width="888" height="358" rx="14" class="panel" />
+  <text x="44" y="58" class="title">1×20ft Loading Strategy: Floor-Loaded vs. ISPM 15 Pallets</text>
+  <text x="44" y="86" class="subtitle">Balance maximum container tonnage against forklift unloading speed at your destination warehouse</text>
+
+  <rect x="44" y="114" width="406" height="218" rx="12" class="box-a" />
+  <text x="64" y="148" class="h3">Floor-Loaded Bags (Max Payload)</text>
+  <rect x="64" y="166" width="366" height="38" rx="8" class="pill" />
+  <text x="78" y="191" class="item">Fits maximum 50 lb or 25 kg bags per 20ft</text>
+  <rect x="64" y="212" width="366" height="38" rx="8" class="pill" />
+  <text x="78" y="237" class="item">Zero wood pallet cost or ISPM 15 timber risk</text>
+  <rect x="64" y="258" width="366" height="38" rx="8" class="pill" />
+  <text x="78" y="283" class="item">Requires manual labor / conveyor unloading</text>
+
+  <rect x="470" y="114" width="406" height="218" rx="12" class="box-b" />
+  <text x="490" y="148" class="h3">Palletized / FIBC (Fast Discharge)</text>
+  <rect x="490" y="166" width="366" height="38" rx="8" class="pill" />
+  <text x="504" y="191" class="item">Rapid forklift unloading (~10 pallets / 20ft)</text>
+  <rect x="490" y="212" width="366" height="38" rx="8" class="pill" />
+  <text x="504" y="237" class="item">Wood pallets MUST carry official ISPM 15 stamp</text>
+  <rect x="490" y="258" width="366" height="38" rx="8" class="pill" />
+  <text x="504" y="283" class="item">Slightly fewer tonnes per 20ft due to pallet space</text>
+
+  <text x="44" y="362" class="subtitle">Always pair bag format with cargo desiccants &amp; dry container inspection for 35-day ocean voyages.</text>
+</svg>

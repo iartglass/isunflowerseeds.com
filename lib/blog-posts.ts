@@ -51,6 +51,466 @@ export const blogCategories = [
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "sunflower-seeds-in-shell-wholesale-buying-guide",
+    "title": "Sunflower Seeds in Shell: Wholesale & Bulk Importer Buying Guide",
+    "seoTitle": "Sunflower Seeds in Shell: Wholesale B2B Buying Guide",
+    "seoDescription": "Buy wholesale sunflower seeds in shell for eating: confectionery vs birdseed, 361/363/TQ6 series, 16-stage X-ray QC, 25 kg/50 lb/FIBC & 1x20ft FOB.",
+    "excerpt": "Wholesale importer guide to bulk sunflower seeds in shell for eating: 361, 363, and TQ6 grades, 16-stage ISO 22000 grading, packaging, and 1x20ft FOB terms.",
+    "category": "Quality & Sourcing",
+    "date": "2026-12-14",
+    "updatedDate": "2026-12-14",
+    "author": "XingYi Trading",
+    "image": "/images/product-seeds-closeup.webp",
+    "relatedSeries": [
+      "361-series",
+      "363-series",
+      "tq6-series"
+    ],
+    "sections": [
+      {
+        "body": [
+          "**Short answer:** Commercial food buyers sourcing **sunflower seeds in shell** for eating must specify **striped confectionery grades**—never black oil-type birdseed or planting seed. At [XingYi Trading](/about) in Bayannur, Inner Mongolia (9 lines, 300 tons/day, **ISO 22000**), we supply wholesale in-shell confectionery seeds across three series—**361**, **363**, and **Tongqing No.6 (TQ6)**—packed in **25 kg**, **50 lb**, or **FIBC** bags with a **1×20ft container MOQ** quoted **FOB** in metric tonnes.",
+          "Searching for wholesale sunflower seeds in shell online pulls up birdfeed suppliers, gardening catalogs, and food-grade exporters side by side. Separating food-grade confectionery supply from non-food categories is the first step to a clean commercial order."
+        ],
+        "table": {
+          "headers": [
+            "Seed Category",
+            "Shell Appearance & Hull",
+            "Intended Use",
+            "Supplied by XingYi Trading?"
+          ],
+          "rows": [
+            [
+              "Confectionery in-shell (food-grade)",
+              "Black-and-white striped, easy-crack hull",
+              "Human snacking, commercial roasting, private-label",
+              "Yes — 361, 363, and TQ6 series only"
+            ],
+            [
+              "Black oil-type sunflower seed",
+              "Small, thin solid-black hull",
+              "Industrial oil crushing & wild birdseed",
+              "No"
+            ],
+            [
+              "Agricultural planting seed",
+              "Classified under sowing HS `1206 00 10`",
+              "Farm sowing (may carry seed treatments)",
+              "No"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What Are Confectionery Sunflower Seeds in Shell?",
+        "body": [
+          "**Confectionery sunflower seeds in shell** are non-oil-type, black-and-white striped sunflower seeds bred specifically for human eating, roasting, and snack packaging. Their looser, thicker striped hulls crack cleanly between the teeth and protect the oil-rich inner kernel from oxygen and moisture during long-distance ocean transit.",
+          "Confirming product scope early saves weeks of back-and-forth during supplier qualification. **Bulk sunflower seeds for eating** are graded food-grade confectionery lots verified under international food hygiene standards rather than feed-grade agricultural crops. XingYi Trading supplies **in-shell confectionery sunflower seeds only** (361, 363, and TQ6) strictly to B2B food businesses, roasters, and importers—we do not supply black oil birdseed or planting seed. Baseline nutritional composition of sunflower seeds is documented by [USDA FoodData Central](https://fdc.nal.usda.gov/)."
+        ],
+        "diagram": {
+          "src": "/images/blog/sunflower-seeds-in-shell-wholesale-buying-guide/confectionery-vs-oil-vs-planting.svg",
+          "alt": "Comparison of confectionery in-shell sunflower seeds versus black oil birdseed and agricultural planting seed",
+          "caption": "Figure 1: Distinguishing food-grade striped in-shell confectionery sunflower seeds from oilseed and planting seed."
+        }
+      },
+      {
+        "heading": "How Do 361, 363, and Tongqing No.6 (TQ6) Compare for Wholesale Buyers?",
+        "body": [
+          "Each wholesale confectionery series matches a distinct retail or roasting tier, while sharing the same Bayannur **16-stage grading** and **ISO 22000** food safety controls:",
+          "For a full side-by-side breakdown of sample evaluation and roasting tests across all three grades, read our [361 vs. 363 vs. TQ6 comparison](/blog/361-vs-363-vs-tongqing-no6-comparison).",
+          "In practice, regional snack distributors often order mixed commercial programs across the harvest year rather than relying on one single SKU. For example, a North American or Middle Eastern importer may run [361 Series](/products/361-series) for high-volume bulk bins and food-service accounts while reserving [363 Series](/products/363-series) or [TQ6](/products/tq6-series) for branded retail stand-up pouches where hull contrast and kernel fullness command a higher shelf price. Evaluating all three raw samples side by side on your own roaster clarifies both yield and margin before booking a container."
+        ],
+        "table": {
+          "headers": [
+            "Wholesale Series",
+            "Commercial Positioning",
+            "Best Buyer Fit",
+            "Packaging & MOQ"
+          ],
+          "rows": [
+            [
+              "[361 Series](/products/361-series)",
+              "General-purpose in-shell confectionery",
+              "Volume snacking, food-service, value private-label",
+              "25 kg / 50 lb / FIBC · 1×20ft FOB"
+            ],
+            [
+              "[363 Series](/products/363-series)",
+              "Premium raw in-shell confectionery",
+              "Branded retail snacks & health-focused food lines",
+              "25 kg / 50 lb / FIBC · 1×20ft FOB"
+            ],
+            [
+              "[Tongqing No.6 (TQ6)](/products/tq6-series)",
+              "Named large-kernel cultivar",
+              "Specialty nut shops & large-kernel snack SKUs",
+              "25 kg / 50 lb / FIBC · 1×20ft FOB"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "How Does 16-Stage Bayannur Grading Protect Wholesale Lot Quality?",
+        "body": [
+          "Raw sunflower crops harvested across Inner Mongolia's Hetao plains contain natural field stems, dust, hollow shells, and discolored hulls. Commercial roasters rely on automated multi-stage cleaning before export packing so every bag roasts evenly and meets destination food-safety expectations aligned with [USDA AMS Grain Standards](https://www.ams.usda.gov/grades-standards/grain-standards) and [FAO/WHO Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)."
+        ],
+        "list": [
+          "**Precision screening & gravity destoning:** Separates field stones, sticks, and undersized hulls by size and specific gravity.",
+          "**Optical color sorting:** Ejects stained, weathered, or off-stripe shells to keep retail visual appeal uniform.",
+          "**In-line X-ray inspection:** Non-destructively screens 100% of export flow for dense foreign bodies before bagging.",
+          "**Pre-shipment COA & moisture check:** Anchors lot packing date and moisture level for safe transit per our [sunflower seed shelf life guide](/blog/sunflower-seed-shelf-life)."
+        ],
+        "diagram": {
+          "src": "/images/blog/sunflower-seeds-in-shell-wholesale-buying-guide/wholesale-in-shell-sourcing-flow.svg",
+          "alt": "Four-step wholesale in-shell sunflower seed import workflow from Bayannur sample testing to 1x20ft FOB dispatch",
+          "caption": "Figure 2: Four-stage wholesale sourcing workflow from Bayannur sample approval to 1×20ft FOB container loading."
+        },
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At [XingYi Trading](/about) (operating at Linhe First Farm, Bayannur since 2014), off-spec seeds rejected by a top grading line are routed to a lower grade line rather than blended back into the lot. Buyers are welcome to inspect our facility in person or appoint independent pre-shipment inspectors before container sealing."
+        }
+      },
+      {
+        "heading": "What Two Real Wholesale In-Shell Sourcing Pitfalls Should Buyers Avoid?",
+        "image": {
+          "src": "/images/process-12-automated-packaging.webp",
+          "alt": "Automated bagging line packing bulk sunflower seed sacks for container export",
+          "caption": "Automated bagging line packing bulk sunflower seed sacks for container export"
+        },
+        "body": [
+          "For example, two common commercial errors catch first-time wholesale importers off guard:"
+        ],
+        "list": [
+          "**Booking by \"price per bag\" instead of metric tonnes:** A **50 lb bag (22.68 kg)** holds roughly 9% less seed than a **25 kg bag**. Always normalize competing [FOB quotes](/blog/fob-pricing-sunflower-seeds) under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) to USD per metric tonne (1,000 kg) and confirm exact bags per **1×20ft container** (~9.7 MT / ~388 × 25 kg bags by volume estimate; see our [MOQ guide](/blog/sunflower-seed-moq-explained)).",
+          "**Leaving HS 1206 subheadings and certificates until loading:** Confirm your destination's 8- or 10-digit [WCO HS 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) subheading, Commercial Invoice, Packing List, Phytosanitary Certificate, and Certificate of Origin before booking freight. Review our [HS code 1206 & export documentation guide](/blog/sunflower-seed-hs-codes-export-documentation)."
+        ]
+      },
+      {
+        "heading": "What is the minimum wholesale order for sunflower seeds in shell?",
+        "body": [
+          "Our minimum order is **one 20ft container (FCL)** quoted **FOB** in metric tonnes across 361, 363, and TQ6. Commercial buyers can request physical samples first (buyers cover international courier shipping) to test on their own roasters before committing a container."
+        ]
+      },
+      {
+        "heading": "What bulk packaging sizes are available for wholesale orders?",
+        "body": [
+          "We pack in **25 kg woven or craft bags**, **50 lb bags** (North American standard), and **FIBC jumbo bags**, with custom private-label bags available on request. See our [50 lb bag, 25 kg & FIBC packaging guide](/blog/sunflower-seeds-50-lb-bag-and-fibc-export-packaging)."
+        ]
+      },
+      {
+        "heading": "How do I request wholesale samples or an FOB container quote?",
+        "body": [
+          "Review our [export spec sheet](/spec-sheet) and [bulk buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide), then [request a quote](/contact#quote-form) or message our team on WhatsApp with your target series, packaging format, and destination port."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This wholesale buying guide was **reviewed by** the XingYi Trading Export Operations Team in Bayannur, Inner Mongolia. To learn more [about us](/about) or confirm current-season FOB pricing and sample dispatch, [contact us](/contact#quote-form).",
+          "Container tonnage estimates (~9.7 MT / ~388 × 25 kg bags) are volume-based calculations; exact bag count, lot tolerances, and export certificates are confirmed in writing on your FOB quotation."
+        ],
+        "list": [
+          "[USDA AMS — Grain & Oilseed Standards](https://www.ams.usda.gov/grades-standards/grain-standards) — Commercial grain and oilseed grading principles.",
+          "[FAO/WHO Codex Alimentarius Standards](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) — International food safety and hygiene frameworks.",
+          "[World Customs Organization (WCO) — HS Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) — Global Heading 1206 classification for sunflower seeds.",
+          "[ICC — Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) — FOB delivery and export cost allocation rules."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "unsalted-raw-in-shell-sunflower-seeds-363-spec-guide",
+    "title": "Unsalted & Raw In-Shell Sunflower Seeds for Commercial Roasters: 363 Series Spec Guide",
+    "seoTitle": "Unsalted Raw In-Shell Sunflower Seeds: 363 Spec Guide",
+    "seoDescription": "Why commercial roasters source unsalted raw in-shell sunflower seeds (363 Series): transit stability, sodium control, 16-stage QC & 1x20ft FOB terms.",
+    "excerpt": "B2B roaster guide to unsalted raw in-shell sunflower seeds (363 Series): roasting uniformity, moisture control, sample workflow, and 1x20ft FOB export.",
+    "category": "Quality & Sourcing",
+    "date": "2026-12-14",
+    "updatedDate": "2026-12-14",
+    "author": "XingYi Trading",
+    "image": "/images/product-363-detail.webp",
+    "relatedSeries": [
+      "363-series",
+      "361-series",
+      "tq6-series"
+    ],
+    "sections": [
+      {
+        "body": [
+          "**Short answer:** Commercial snack roasters and private-label brands import **unsalted raw in-shell sunflower seeds** rather than pre-roasted stock to maximize ocean shelf life, control exact brine sodium, and deliver peak fresh-roasted crunch at retail. At [XingYi Trading](/about) in Bayannur, Inner Mongolia (**ISO 22000**, 9 lines, 300 tons/day), our **[363 Series](/products/363-series)** is our premium raw in-shell confectionery grade—cleaned through **16-stage grading**, **optical color sorting**, and **X-ray inspection**, and supplied in **25 kg**, **50 lb**, or **FIBC** bags with a **1×20ft container MOQ** on **FOB** terms.",
+          "Pre-roasted sunflower seeds begin losing volatile aroma the day they leave the oven. For snack manufacturers serving health-positioned or branded retail shelves, importing clean raw in-shell 363 stock and roasting domestically protects both flavor and margin."
+        ],
+        "table": {
+          "headers": [
+            "Roaster Priority",
+            "Why Raw Unsalted 363 In-Shell Wins",
+            "Verification Checkpoint"
+          ],
+          "rows": [
+            [
+              "Ocean transit durability",
+              "Intact raw hull shields kernel oil from oxidation at sea",
+              "Confirm COA moisture & packing date before loading"
+            ],
+            [
+              "Custom sodium & flavor R&D",
+              "Unsalted baseline (<3 mg Na/100 g, USDA) supports low-salt SKUs",
+              "Test brine uptake on pre-order raw samples"
+            ],
+            [
+              "Uniform drum / hot-air roasting",
+              "16-stage sizing & optical sorting prevent uneven scorching",
+              "Compare 363 vs. 361 & TQ6 in trial roast"
+            ],
+            [
+              "Retail shelf-life margin",
+              "Freshly roasted locally right before pouch sealing",
+              "Align with retail DC remaining shelf-life gates"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Why Do Commercial Roasters Choose Unsalted Raw In-Shell 363 Seeds?",
+        "body": [
+          "**Unsalted raw in-shell sunflower seeds** are unroasted, unbrined confectionery striped seeds kept inside their natural protective shell until commercial roasting at destination. Within [XingYi Trading](/about)'s in-shell catalog, **[363 Series](/products/363-series)** sits as our **premium raw confectionery grade**, tailored specifically for branded snack lines and health-focused retail products.",
+          "Nutrition data from [USDA FoodData Central](https://fdc.nal.usda.gov/) shows why health-focused snack brands care about unsalted raw inputs: unsalted dry-roasted kernels carry just **3 mg sodium per 100 g**, whereas salted commercial snacks jump to **655 mg per 100 g**. Starting from clean, raw 363 stock gives your R&D team complete control over low-sodium, sea-salt, or spiced retail formulas. See our [sunflower seed nutrition guide](/blog/are-sunflower-seeds-good-for-you) and [raw vs. roasted comparison](/blog/raw-vs-roasted-sunflower-seeds)."
+        ],
+        "diagram": {
+          "src": "/images/blog/unsalted-raw-in-shell-sunflower-seeds-363-spec-guide/why-roasters-buy-raw-363.svg",
+          "alt": "Four operational reasons commercial roasters import raw unsalted 363 in-shell sunflower seeds",
+          "caption": "Figure 1: Four operational and commercial advantages of importing raw unsalted 363 in-shell seeds for domestic roasting."
+        }
+      },
+      {
+        "heading": "What Specification Checkpoints Should Roasters Lock on 363 Series Orders?",
+        "body": [
+          "Because exact harvest tolerances vary slightly by crop year, commercial buyers should never rely on a cultivar name alone. Aligned with [USDA AMS Grain Standards](https://www.ams.usda.gov/grades-standards/grain-standards) and [FAO/WHO Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) food safety frameworks, lock these four items on your written **Certificate of Analysis (COA)** before vessel loading:"
+        ],
+        "list": [
+          "**Lot moisture cap & packing date:** Anchor freshness to the Bayannur packing date; review 9% vs. 10% safe storage bands in our [sunflower seed shelf life guide](/blog/sunflower-seed-shelf-life).",
+          "**16-stage cleaning & X-ray screening:** Confirm mechanical destoning, gravity separation, optical color sorting, and in-line X-ray foreign-body detection under **ISO 22000**.",
+          "**Exact export bag format & container count:** Specify **25 kg woven bags**, **50 lb bags** (North America), or **FIBC jumbo bags**, plus total bags per **1×20ft container** (~9.7 MT volume estimate).",
+          "**Destination export documents:** Confirm Commercial Invoice, Packing List, Phytosanitary Certificate, and Certificate of Origin per our [HS code 1206 guide](/blog/sunflower-seed-hs-codes-export-documentation)."
+        ]
+      },
+      {
+        "heading": "How Does the Sample-to-20ft Container Booking Timeline Work?",
+        "body": [
+          "For example, a private-label snack roaster qualifying raw 363 stock for a Q2 retail launch can follow this four-stage workflow under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) **FOB** terms:"
+        ],
+        "diagram": {
+          "src": "/images/blog/unsalted-raw-in-shell-sunflower-seeds-363-spec-guide/sample-to-20ft-booking-timeline.svg",
+          "alt": "Four-stage timeline from 363 raw sample roast approval to 1x20ft FOB container dispatch",
+          "caption": "Figure 2: Typical qualification timeline from raw 363 sample evaluation to 1×20ft container loading."
+        },
+        "table": {
+          "headers": [
+            "Booking Stage",
+            "Key Buyer Action",
+            "Output Locked"
+          ],
+          "rows": [
+            [
+              "1. Sample Trial",
+              "Request raw 363 (plus 361 & TQ6) samples; run trial roast",
+              "Confirmed roast curve & visual approval"
+            ],
+            [
+              "2. FOB Quotation",
+              "Confirm USD/MT, bag format, total bags/20ft & certificates",
+              "Signed Proforma Invoice"
+            ],
+            [
+              "3. 16-Stage QC",
+              "Bayannur grading, ISO 22000 COA & optional third-party SGS",
+              "Pre-shipment quality release"
+            ],
+            [
+              "4. FOB Loading",
+              "Container loading handover to buyer's forwarder at Tianjin port",
+              "Commercial Invoice, Packing List & B/L"
+            ]
+          ]
+        },
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "XingYi Trading supplies **in-shell confectionery sunflower seeds only** across [361](/products/361-series), [363](/products/363-series), and [TQ6](/products/tq6-series). We do not supply hulled kernels or pumpkin seeds, and we make no organic, non-GMO, or pesticide-free claims. Compare all three grades on our [series comparison page](/compare) or [361 vs. 363 vs. TQ6 guide](/blog/361-vs-363-vs-tongqing-no6-comparison)."
+        }
+      },
+      {
+        "heading": "Two Real Roaster Pitfalls When Sourcing Raw Unsalted Seeds",
+        "list": [
+          "**Skipping a production-line trial roast on raw samples:** Benchtop visual checks cannot predict how a lot cracks or absorbs brine in your industrial roaster. Always roast physical samples first (buyers cover courier shipping).",
+          "**Overlooking container desiccants on warm ocean lanes:** Raw seeds packed near 10% moisture without dry container inspection and desiccants risk roof condensation during 35-day voyages. Lock moisture protection alongside your [FOB pricing](/blog/fob-pricing-sunflower-seeds) and [MOQ terms](/blog/sunflower-seed-moq-explained)."
+        ]
+      },
+      {
+        "heading": "Is 363 Series supplied raw and unsalted?",
+        "body": [
+          "Yes. Our **363 Series** is exported as **raw, unsalted in-shell confectionery sunflower seeds**, ready for commercial roasting, brining, or private-label packing at your facility."
+        ]
+      },
+      {
+        "heading": "What is the minimum order quantity for raw 363 sunflower seeds?",
+        "body": [
+          "Our minimum order is **one 20ft container (FCL)** quoted **FOB** in metric tonnes. Commercial roasters can request physical samples first (buyers cover courier shipping) before booking a container."
+        ]
+      },
+      {
+        "heading": "Where can I download the export spec sheet or request 363 samples?",
+        "body": [
+          "Review our [export spec sheet](/spec-sheet) and [363 Series product page](/products/363-series), then [request a quote and sample evaluation](/contact#quote-form) with your bag format (25 kg, 50 lb, or FIBC) and destination port."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This specification guide was **reviewed by** the XingYi Trading Export Quality Team in Bayannur, Inner Mongolia. To learn more [about us](/about) or confirm current-season 363 lot availability and COA terms, [contact us](/contact#quote-form).",
+          "Exact physical tolerances (count per 50 g, moisture %, purity %) are confirmed per harvest lot on your written FOB quotation and pre-shipment COA."
+        ],
+        "list": [
+          "[USDA FoodData Central](https://fdc.nal.usda.gov/) — Unsalted vs. salted sunflower seed sodium baseline data.",
+          "[USDA AMS — Grain & Oilseed Standards](https://www.ams.usda.gov/grades-standards/grain-standards) — Commercial inspection and grading principles.",
+          "[FAO/WHO Codex Alimentarius Standards](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) — International food safety and hygiene frameworks.",
+          "[ICC — Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) — FOB handover and risk transfer rules."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sunflower-seeds-50-lb-bag-and-fibc-export-packaging",
+    "title": "Sunflower Seeds 50 lb Bag, 25 kg & FIBC Export Packaging Guide",
+    "seoTitle": "Sunflower Seeds 50 lb Bag, 25 kg & FIBC Export Guide",
+    "seoDescription": "Order bulk in-shell sunflower seeds in 50 lb bags, 25 kg woven bags, or FIBC jumbo bags: 20ft container counts, ISPM 15 pallets, moisture & FOB quotes.",
+    "excerpt": "Export packaging guide for bulk in-shell sunflower seeds: 50 lb bags (North America), 25 kg woven bags, FIBC jumbo bags, and 1x20ft FOB container math.",
+    "category": "Logistics & Packaging",
+    "date": "2026-12-14",
+    "updatedDate": "2026-12-14",
+    "author": "XingYi Trading",
+    "image": "/images/process-12-automated-packaging.webp",
+    "relatedSeries": [
+      "361-series",
+      "363-series",
+      "tq6-series"
+    ],
+    "sections": [
+      {
+        "body": [
+          "**Short answer:** North American importers ordering **sunflower seeds in 50 lb bags** (22.68 kg) can load roughly **428 bags** into a **1×20ft container** by internal volume (~9.7 MT loose in-shell estimate), compared with roughly **388 bags of 25 kg** for global/Middle East buyers, or bulk **FIBC jumbo bags** for automated industrial roasters. At [XingYi Trading](/about) in Bayannur, Inner Mongolia (**ISO 22000**, 9 lines, 300 tons/day), we pack our in-shell confectionery **361**, **363**, and **TQ6** series in **50 lb**, **25 kg**, and **FIBC** formats with a **1×20ft container MOQ** quoted **FOB** in metric tonnes.",
+          "Choosing between 50 lb bags, 25 kg sacks, and FIBC jumbo bags directly shapes your landed ocean freight per kilogram, unloading labor cost, and moisture protection during trans-Pacific or Middle East sea transit."
+        ],
+        "table": {
+          "headers": [
+            "Packaging Format",
+            "Net Weight",
+            "Est. 20ft Volume Count",
+            "Primary Market & Handling Fit"
+          ],
+          "rows": [
+            [
+              "50 lb export bag",
+              "22.68 kg (50.0 lb)",
+              "~428 bags (~9.7 MT est.)",
+              "US & Canadian wholesalers, roasters, imperial billing"
+            ],
+            [
+              "25 kg woven / craft bag",
+              "25.0 kg (55.1 lb)",
+              "~388 bags (~9.7 MT est.)",
+              "Middle East, Europe, Asia & global wholesale (40 bags = 1 MT)"
+            ],
+            [
+              "FIBC jumbo bag",
+              "Bulk tote unit",
+              "Custom per tote height",
+              "High-volume roasteries with forklifts & overhead hoppers"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Why Do North American Importers Specify 50 lb Bags While Global Buyers Use 25 kg?",
+        "body": [
+          "**50 lb export bags** are 22.68 kg woven or craft agricultural sacks sized to match US and Canadian warehouse ergonomics, pallet patterns, and imperial-pound wholesale price lists. **25 kg woven bags** align cleanly with metric customs invoices (exactly **40 bags per metric tonne**). **FIBC (Flexible Intermediate Bulk Container)** is a heavy-duty woven bulk tote with top-fill and bottom-discharge spouts designed for automated plant intake.",
+          "Because a 50 lb bag holds **9.3% less seed** than a 25 kg bag, always compare competing [FOB quotes](/blog/fob-pricing-sunflower-seeds) in **USD per metric tonne (1,000 kg)** rather than per bag. See our [bulk packaging options overview](/blog/sunflower-seed-packaging-options-bulk-export) and [North America sourcing guide](/blog/sourcing-sunflower-seeds-north-america).",
+          "Warehouse receiving setup should drive your bag decision as much as regional billing units. For example, a US snack co-packer receiving containers at a dock with standard 48×40 inch racks and manual batch hoppers typically prefers **50 lb woven bags** so operators can pour exact imperial batch weights without converting kilograms. By contrast, a high-throughput industrial roaster with overhead cranes and automated intake silos cuts unloading time from half a day to under two hours by specifying **FIBC jumbo bags** with bottom-discharge spouts."
+        ],
+        "diagram": {
+          "src": "/images/blog/sunflower-seeds-50-lb-bag-and-fibc-export-packaging/50lb-vs-25kg-vs-fibc-specs.svg",
+          "alt": "Comparison of 50 lb bags, 25 kg woven bags, and FIBC jumbo bags for 1x20ft bulk sunflower seed exports",
+          "caption": "Figure 1: Comparing net weight, estimated 20ft container bag count, and warehouse fit across 50 lb, 25 kg, and FIBC formats."
+        }
+      },
+      {
+        "heading": "How Do Floor-Loaded Bags Compare With Palletized Loading in a 20ft Container?",
+        "image": {
+          "src": "/images/ai-fibc-jumbo-bags-warehouse.jpg",
+          "alt": "Stacked FIBC jumbo bags of sunflower seeds on pallets at a warehouse loading dock",
+          "caption": "Stacked FIBC jumbo bags of sunflower seeds on pallets at a warehouse loading dock"
+        },
+        "body": [
+          "Under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) **FOB** terms, buyers choose whether to floor-load 50 lb / 25 kg bags for maximum tonnage or palletize cargo for rapid forklift unloading:"
+        ],
+        "diagram": {
+          "src": "/images/blog/sunflower-seeds-50-lb-bag-and-fibc-export-packaging/floor-load-vs-pallet-20ft.svg",
+          "alt": "Comparison of floor-loaded bags versus ISPM 15 palletized stacks inside a 20ft container",
+          "caption": "Figure 2: Weighing maximum container payload (floor-loaded) against rapid forklift discharge (ISPM 15 pallets or FIBC)."
+        },
+        "list": [
+          "**Moisture barrier & container desiccants:** Standard woven bags breathe well on cool routes, while humid ocean crossings benefit from optional inner PE liners and hanging cargo desiccants. Pair with our [sunflower seed shelf life guide](/blog/sunflower-seed-shelf-life).",
+          "**ISPM 15 timber compliance:** Bags themselves need no wood treatment, but any solid wood pallet inside a container must be debarked, heat-treated, and IPPC-stamped under **ISPM 15** to avoid port rejection.",
+          "**Export documentation alignment:** Ensure your Commercial Invoice, Packing List, **Phytosanitary Certificate**, and Certificate of Origin match the exact bag count and net/gross weight under [WCO HS Heading 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx). Review our [HS code 1206 & export documentation guide](/blog/sunflower-seed-hs-codes-export-documentation)."
+        ],
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At [XingYi Trading](/about), we supply **in-shell confectionery sunflower seeds only** ([361](/products/361-series), [363](/products/363-series), and [TQ6](/products/tq6-series) series) processed on **16-stage grading lines** with optical color sorting and X-ray inspection under **ISO 22000**. Every written **1×20ft FOB** quote states exact bag weight (**50 lb**, **25 kg**, or **FIBC**) and total bags per container. We do not supply hulled kernels or pumpkin seeds."
+        }
+      },
+      {
+        "heading": "What Two Bulk Bagging Pitfalls Cost Importers Extra Freight?",
+        "body": [
+          "For example, two common missteps reduce container efficiency on first orders:"
+        ],
+        "list": [
+          "**Ordering FIBC jumbo bags without confirming forklift hopper height:** FIBC totes cut unloading labor dramatically, but small warehouses without high-reach forklifts or discharge frames struggle to empty jumbo totes cleanly.",
+          "**Leaving bag count off the Proforma Invoice:** Confirm both metric tonnage and exact bag count per 20ft container upfront alongside our [FCL vs. LCL container loading guide](/blog/container-loading-fcl-lcl-sunflower-seeds) and [MOQ guide](/blog/sunflower-seed-moq-explained), aligned with [USDA AMS handling standards](https://www.ams.usda.gov/grades-standards/grain-standards) and [FAO/WHO Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) food hygiene principles."
+        ]
+      },
+      {
+        "heading": "How many 50 lb bags of in-shell sunflower seeds fit in a 20ft container?",
+        "body": [
+          "By internal volume (~9.7 MT loose in-shell estimate), a 20ft dry container holds roughly **428 bags of 50 lb** (22.68 kg each). Exact loaded bag count depends on series hull size (361, 363, or TQ6) and floor-loaded versus palletized stowage confirmed in your written FOB quote."
+        ]
+      },
+      {
+        "heading": "Can I order custom private-label 50 lb or 25 kg bags?",
+        "body": [
+          "Yes. Private-label and custom-printed bags are available on request, with minimum printed bag quantities and artwork lead times confirmed in your quotation."
+        ]
+      },
+      {
+        "heading": "How do I get an FOB quote and export spec sheet for 50 lb or FIBC bags?",
+        "body": [
+          "Review our [export spec sheet](/spec-sheet) and [wholesale in-shell buying guide](/blog/sunflower-seeds-in-shell-wholesale-buying-guide), then [request a quote](/contact#quote-form) or chat on WhatsApp with your series, bag format, and destination port."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This export packaging guide was **reviewed by** the XingYi Trading Export Logistics Team in Bayannur, Inner Mongolia. To learn more [about us](/about) or confirm exact bag counts per 20ft or 40ft container, [contact us](/contact#quote-form).",
+          "Bag counts (~428 × 50 lb or ~388 × 25 kg per 20ft) are volume-based estimates; final payload is confirmed in writing on your FOB quotation."
+        ],
+        "list": [
+          "[ICC — Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) — FOB export packing and loading responsibilities.",
+          "[World Customs Organization (WCO) — HS Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) — Heading 1206 classification for sunflower seed shipments.",
+          "[FAO/WHO Codex Alimentarius Standards](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) — Hygienic food-contact packaging and storage frameworks.",
+          "[USDA AMS — Grain & Oilseed Standards](https://www.ams.usda.gov/grades-standards/grain-standards) — Commercial commodity handling and inspection principles."
+        ]
+      }
+    ]
+  },
+  {
     slug: "striped-in-shell-sunflower-seeds-bulk-buying-guide",
     title: "Striped In-Shell Sunflower Seeds Bulk Buying Guide: Grades, Packaging & FOB Terms",
     seoTitle: "Striped In-Shell Sunflower Seeds: Bulk Guide",

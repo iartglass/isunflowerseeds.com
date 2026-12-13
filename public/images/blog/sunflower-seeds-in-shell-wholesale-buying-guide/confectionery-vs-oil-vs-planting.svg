@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" role="img" aria-labelledby="inshellTypeTitle inshellTypeDesc">
+  <title id="inshellTypeTitle">Confectionery In-Shell vs. Black Oil Birdseed vs. Planting Sunflower Seeds</title>
+  <desc id="inshellTypeDesc">Three-column comparison distinguishing food-grade striped in-shell confectionery sunflower seeds from black oil-type birdseed and agricultural planting seed.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #475569; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .card-hi { fill: #fffbeb; stroke: #f59e0b; stroke-width: 2; }
+      .h3 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 18px; font-weight: 700; fill: #0f172a; }
+      .lbl { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #0f172a; }
+      .body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #334155; }
+    </style>
+  </defs>
+  <rect width="920" height="420" rx="16" class="bg" />
+  <rect x="16" y="16" width="888" height="388" rx="14" class="panel" />
+  <text x="44" y="58" class="title">Not All Sunflower Seeds in Shell Are Food-Grade</text>
+  <text x="44" y="86" class="subtitle">Always specify confectionery striped in-shell seed — never confuse with black oilseed or planting seed</text>
+
+  <rect x="44" y="114" width="264" height="240" rx="12" class="card-hi" />
+  <text x="62" y="148" class="h3">Confectionery (Food)</text>
+  <text x="62" y="182" class="lbl">Shell &amp; Kernel:</text>
+  <text x="62" y="208" class="body">Black &amp; white striped,</text>
+  <text x="62" y="232" class="body">easy-crack hull, full kernel.</text>
+  <text x="62" y="266" class="lbl">Export Grade:</text>
+  <text x="62" y="292" class="body">361 / 363 / TQ6 · ISO 22000</text>
+  <text x="62" y="324" class="subtitle">Supplied by XingYi Trading</text>
+
+  <rect x="328" y="114" width="264" height="240" rx="12" class="card" />
+  <text x="346" y="148" class="h3">Black Oil-Type Seed</text>
+  <text x="346" y="182" class="lbl">Shell &amp; Kernel:</text>
+  <text x="346" y="208" class="body">Small solid-black thin</text>
+  <text x="346" y="232" class="body">hull, high oil percentage.</text>
+  <text x="346" y="266" class="lbl">Primary Use:</text>
+  <text x="346" y="292" class="body">Oil crushing &amp; wild birdseed</text>
+  <text x="346" y="324" class="subtitle">Not human snack grade</text>
+
+  <rect x="612" y="114" width="264" height="240" rx="12" class="card" />
+  <text x="630" y="148" class="h3">Planting / Sowing Seed</text>
+  <text x="630" y="182" class="lbl">Customs &amp; Handling:</text>
+  <text x="630" y="208" class="body">HS 1206 00 10; may carry</text>
+  <text x="630" y="232" class="body">agricultural seed treatments.</text>
+  <text x="630" y="266" class="lbl">Primary Use:</text>
+  <text x="630" y="292" class="body">Farm sowing only</text>
+  <text x="630" y="324" class="subtitle">Never for human food use</text>
+
+  <text x="44" y="384" class="subtitle">XingYi Trading supplies food-grade striped in-shell confectionery sunflower seeds ONLY (361 / 363 / TQ6).</text>
+</svg>

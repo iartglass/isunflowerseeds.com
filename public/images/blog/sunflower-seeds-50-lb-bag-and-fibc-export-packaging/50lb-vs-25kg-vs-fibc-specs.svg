@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" role="img" aria-labelledby="lb50Title lb50Desc">
+  <title id="lb50Title">Sunflower Seeds 50 lb Bag vs. 25 kg Woven Bag vs. FIBC Jumbo Bag Comparison</title>
+  <desc id="lb50Desc">Regional export packaging comparison across 50 lb bags (North America), 25 kg bags (Global/Middle East), and FIBC jumbo bags (industrial roasters) for 1x20ft FOB container orders.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #475569; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .card-hi { fill: #fffbeb; stroke: #f59e0b; stroke-width: 2; }
+      .h3 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 18px; font-weight: 700; fill: #0f172a; }
+      .big { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #334155; }
+    </style>
+  </defs>
+  <rect width="920" height="420" rx="16" class="bg" />
+  <rect x="16" y="16" width="888" height="388" rx="14" class="panel" />
+  <text x="44" y="58" class="title">50 lb Bag vs. 25 kg Bag vs. FIBC Jumbo Bag (Export Guide)</text>
+  <text x="44" y="86" class="subtitle">Match your export bag format to your warehouse receiving equipment and regional billing units</text>
+
+  <rect x="44" y="114" width="264" height="236" rx="12" class="card-hi" />
+  <text x="62" y="148" class="h3">50 lb Bag (22.68 kg)</text>
+  <text x="62" y="186" class="big">~428 bags / 20ft</text>
+  <text x="62" y="218" class="body">Target: US &amp; Canada</text>
+  <text x="62" y="244" class="body">Matches imperial SKU</text>
+  <text x="62" y="270" class="body">Optional inner PE liner</text>
+  <text x="62" y="302" class="subtitle">North American standard</text>
+
+  <rect x="328" y="114" width="264" height="236" rx="12" class="card" />
+  <text x="346" y="148" class="h3">25 kg Woven / Craft</text>
+  <text x="346" y="186" class="big">~388 bags / 20ft</text>
+  <text x="346" y="218" class="body">Target: Global / MENA</text>
+  <text x="346" y="244" class="body">40 bags = 1 metric tonne</text>
+  <text x="346" y="270" class="body">Manual or palletized</text>
+  <text x="346" y="302" class="subtitle">Global wholesale standard</text>
+
+  <rect x="612" y="114" width="264" height="236" rx="12" class="card" />
+  <text x="630" y="148" class="h3">FIBC Jumbo Bag</text>
+  <text x="630" y="186" class="big">Forklift Bulk Tote</text>
+  <text x="630" y="218" class="body">Target: Large roasteries</text>
+  <text x="630" y="244" class="body">Top-fill, bottom-discharge</text>
+  <text x="630" y="270" class="body">Lowest unloading labor</text>
+  <text x="630" y="302" class="subtitle">Requires forklift / hoist</text>
+
+  <text x="44" y="382" class="subtitle">Volume estimates based on ~9.7 MT loose in-shell seed per 20ft container; exact bag count confirmed on FOB quote.</text>
+</svg>
