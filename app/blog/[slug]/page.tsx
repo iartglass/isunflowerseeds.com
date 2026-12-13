@@ -1,7 +1,7 @@
 import Image from "next/image"
 import Link from "next/link"
 import { notFound } from "next/navigation"
-import { ArrowRight, ArrowLeft, Calendar, Clock, BookOpen, Mail, Phone, Tag, ChevronRight } from "lucide-react"
+import { ArrowRight, ArrowLeft, Calendar, Clock, BookOpen, Mail, Phone, Tag, ChevronRight, FileText, MessageCircle } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
 import { TableOfContents } from "@/components/blog/table-of-contents"
@@ -225,10 +225,10 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                 {/* Quick Summary callout */}
                 <div className="bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 rounded-r-2xl p-6 mb-10">
                   <div className="flex items-center gap-2 mb-3">
-                    <BookOpen className="h-4 w-4 text-amber-600" />
-                    <span className="text-xs font-bold uppercase tracking-wide text-amber-700">Quick Summary</span>
+                    <BookOpen className="h-4 w-4 text-amber-600 dark:text-amber-400" />
+                    <span className="text-base font-bold uppercase tracking-wide text-amber-800 dark:text-amber-300">Quick Summary</span>
                   </div>
-                  <p className="text-gray-700 leading-relaxed">{post.excerpt}</p>
+                  <p className="text-gray-800 dark:text-gray-200 text-base leading-relaxed">{post.excerpt}</p>
                 </div>
 
                 {/* Mobile-only Contents — on desktop this lives in the sticky sidebar below,
@@ -244,7 +244,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                       {section.heading && (
                         <h2
                           id={slugify(section.heading)}
-                          className="text-2xl sm:text-3xl font-bold mb-4 pb-3 text-gray-900 border-b-2 border-amber-100 scroll-mt-24"
+                          className="text-2xl sm:text-3xl font-bold mb-4 pb-3 text-gray-900 dark:text-white border-b-2 border-amber-100 dark:border-amber-900/50 scroll-mt-24"
                         >
                           {section.heading}
                         </h2>
@@ -255,21 +255,50 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                             <Image src={section.image.src} alt={section.image.alt} fill className="object-cover" />
                           </div>
                           {section.image.caption && (
-                            <figcaption className="text-sm text-gray-500 mt-2 text-center">
+                            <figcaption className="text-base text-gray-600 dark:text-gray-400 mt-2 text-center">
                               {section.image.caption}
                             </figcaption>
                           )}
                         </figure>
                       )}
+                      {section.diagram && (
+                        <figure className="my-6">
+                          <div className="rounded-2xl overflow-hidden border border-gray-200 dark:border-gray-700 bg-white p-2 sm:p-3">
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
+                            <img
+                              src={section.diagram.src}
+                              alt={section.diagram.alt}
+                              loading="lazy"
+                              style={{ objectFit: "contain" }}
+                              className="w-full h-auto block"
+                            />
+                          </div>
+                          {section.diagram.caption && (
+                            <figcaption className="text-base text-gray-600 dark:text-gray-400 mt-2 text-center">
+                              {section.diagram.caption}
+                            </figcaption>
+                          )}
+                        </figure>
+                      )}
                       {section.body?.map((paragraph, pIndex) => (
-                        <p key={pIndex} className="text-gray-700 text-lg leading-relaxed mb-4">
+                        <p key={pIndex} className="text-gray-700 dark:text-gray-300 text-lg leading-relaxed mb-4">
                           <RichText text={paragraph} />
                         </p>
                       ))}
+                      {section.callout && (
+                        <aside className="my-6 rounded-2xl border-l-4 border-amber-500 bg-amber-50/80 dark:bg-amber-900/20 px-6 py-4">
+                          <p className="text-base font-bold text-amber-900 dark:text-amber-300 mb-1">
+                            {section.callout.label}
+                          </p>
+                          <p className="text-base text-gray-800 dark:text-gray-200 leading-relaxed">
+                            <RichText text={section.callout.text} />
+                          </p>
+                        </aside>
+                      )}
                       {section.list && (
                         <ul className="space-y-3 my-4">
                           {section.list.map((item, lIndex) => (
-                            <li key={lIndex} className="flex items-start text-gray-700 text-lg">
+                            <li key={lIndex} className="flex items-start text-gray-700 dark:text-gray-300 text-lg">
                               <span className="text-amber-500 mr-3 mt-1.5 flex-shrink-0">&#8226;</span>
                               <span>
                                 <RichText text={item} />
@@ -284,7 +313,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                             <thead>
                               <tr className="bg-gray-50 dark:bg-gray-800">
                                 {section.table.headers.map((header, hIndex) => (
-                                  <th key={hIndex} className="px-4 py-3 font-bold text-gray-900 dark:text-white text-sm">
+                                  <th key={hIndex} className="px-4 py-3 font-bold text-gray-900 dark:text-white text-base">
                                     {header}
                                   </th>
                                 ))}
@@ -294,7 +323,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                               {section.table.rows.map((row, rIndex) => (
                                 <tr key={rIndex} className="border-t border-gray-200 dark:border-gray-700">
                                   {row.map((cell, cIndex) => (
-                                    <td key={cIndex} className="px-4 py-3 text-gray-700 dark:text-gray-300 text-sm">
+                                    <td key={cIndex} className="px-4 py-3 text-gray-700 dark:text-gray-300 text-base">
                                       <RichText text={cell} />
                                     </td>
                                   ))}
@@ -343,18 +372,32 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                 )}
 
                 <div
-                  className="mt-10 bg-gray-50 dark:bg-gray-800 rounded-2xl p-8 text-center"
+                  className="mt-10 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-2xl p-8 text-center"
                 >
-                  <h3 className="text-xl font-bold mb-3">Sourcing Sunflower Seeds for Your Business?</h3>
-                  <p className="text-gray-700 mb-6">
-                    Contact XingYi Trading for pricing and samples (the buyer pays shipping) on our 361, 363, and TQ6 series.
+                  <h3 className="text-xl font-bold mb-3 text-gray-900 dark:text-white">Sourcing In-Shell Sunflower Seeds for Your Business?</h3>
+                  <p className="text-gray-700 dark:text-gray-300 text-base mb-6">
+                    Contact XingYi Trading for FOB container pricing and samples (buyer pays courier shipping) on our 361, 363, and TQ6 in-shell series. MOQ: 1×20ft container · ISO 22000.
                   </p>
-                  <Button asChild className="bg-amber-500 hover:bg-amber-600 text-black font-semibold">
-                    <Link href="/contact#quote-form">
-                      Request a Quote
-                      <ArrowRight className="ml-2 h-4 w-4" />
-                    </Link>
-                  </Button>
+                  <div className="flex flex-wrap items-center justify-center gap-3">
+                    <Button asChild className="bg-amber-500 hover:bg-amber-600 text-black font-semibold text-base px-5 py-2.5 h-auto">
+                      <Link href="/contact#quote-form">
+                        Request a Quote
+                        <ArrowRight className="ml-2 h-4 w-4" />
+                      </Link>
+                    </Button>
+                    <Button asChild variant="outline" className="border-green-600 text-green-700 dark:text-green-400 dark:border-green-500 hover:bg-green-50 dark:hover:bg-green-950/40 font-semibold text-base px-5 py-2.5 h-auto">
+                      <a href="https://wa.me/8618653369950" target="_blank" rel="noopener noreferrer">
+                        <MessageCircle className="mr-2 h-4 w-4" />
+                        Chat on WhatsApp
+                      </a>
+                    </Button>
+                    <Button asChild variant="outline" className="font-semibold text-base px-5 py-2.5 h-auto">
+                      <Link href="/spec-sheet">
+                        <FileText className="mr-2 h-4 w-4" />
+                        Export Spec Sheet
+                      </Link>
+                    </Button>
+                  </div>
                 </div>
 
                 {/* Author Card */}
@@ -368,8 +411,8 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                     />
                   </span>
                   <div>
-                    <p className="font-bold text-gray-900">{post.author}</p>
-                    <p className="text-gray-500 text-sm">XingYi Trading — Bayannur, Inner Mongolia</p>
+                    <p className="font-bold text-gray-900 dark:text-white text-base">{post.author}</p>
+                    <p className="text-gray-600 dark:text-gray-400 text-base">XingYi Trading — Bayannur, Inner Mongolia (ISO 22000)</p>
                   </div>
                 </div>
               </div>

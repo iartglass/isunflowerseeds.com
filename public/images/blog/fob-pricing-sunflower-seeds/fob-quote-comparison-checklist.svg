@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" role="img" aria-labelledby="fobAuditTitle fobAuditDesc">
+  <title id="fobAuditTitle">Five Checkpoints to Compare Bulk Sunflower Seed FOB Quotes Like-for-Like</title>
+  <desc id="fobAuditDesc">Five-pillar buyer checklist for auditing competing FOB sunflower seed quotes: unit basis, grade and bag count, certificate fees, quote validity window, and currency adjustment policy.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #475569; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .num { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #111827; }
+      .h3 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #0f172a; }
+      .body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #334155; }
+    </style>
+  </defs>
+
+  <rect width="920" height="400" rx="16" class="bg" />
+  <rect x="16" y="16" width="888" height="368" rx="14" class="panel" />
+
+  <text x="44" y="58" class="title">5-Point Like-for-Like FOB Quote Audit Checklist</text>
+  <text x="44" y="86" class="subtitle">Prevent hidden landed-cost surprises when comparing multiple exporter quotations</text>
+
+  <rect x="44" y="114" width="160" height="216" rx="12" class="card" />
+  <rect x="58" y="130" width="52" height="28" rx="14" fill="#f59e0b" />
+  <text x="72" y="150" class="num">01</text>
+  <text x="58" y="186" class="h3">Unit Basis</text>
+  <text x="58" y="214" class="body">Confirm metric</text>
+  <text x="58" y="238" class="body">tonne (1,000 kg)</text>
+  <text x="58" y="262" class="body">vs. short ton</text>
+  <text x="58" y="286" class="body">(907 kg).</text>
+
+  <rect x="216" y="114" width="160" height="216" rx="12" class="card" />
+  <rect x="230" y="130" width="52" height="28" rx="14" fill="#f59e0b" />
+  <text x="244" y="150" class="num">02</text>
+  <text x="230" y="186" class="h3">Bags / 20ft</text>
+  <text x="230" y="214" class="body">Lock 25 kg /</text>
+  <text x="230" y="238" class="body">50 lb / FIBC &amp;</text>
+  <text x="230" y="262" class="body">total bags per</text>
+  <text x="230" y="286" class="body">container.</text>
+
+  <rect x="388" y="114" width="160" height="216" rx="12" class="card" />
+  <rect x="402" y="130" width="52" height="28" rx="14" fill="#f59e0b" />
+  <text x="416" y="150" class="num">03</text>
+  <text x="402" y="186" class="h3">Docs &amp; QC</text>
+  <text x="402" y="214" class="body">Verify Phyto,</text>
+  <text x="402" y="238" class="body">COO, COA &amp;</text>
+  <text x="402" y="262" class="body">ISO 22000</text>
+  <text x="402" y="286" class="body">inclusion.</text>
+
+  <rect x="560" y="114" width="160" height="216" rx="12" class="card" />
+  <rect x="574" y="130" width="52" height="28" rx="14" fill="#f59e0b" />
+  <text x="588" y="150" class="num">04</text>
+  <text x="574" y="186" class="h3">Validity</text>
+  <text x="574" y="214" class="body">Check how</text>
+  <text x="574" y="238" class="body">many days the</text>
+  <text x="574" y="262" class="body">FOB rate stays</text>
+  <text x="574" y="286" class="body">locked.</text>
+
+  <rect x="732" y="114" width="144" height="216" rx="12" class="card" />
+  <rect x="746" y="130" width="52" height="28" rx="14" fill="#f59e0b" />
+  <text x="760" y="150" class="num">05</text>
+  <text x="746" y="186" class="h3">FX &amp; Crop</text>
+  <text x="746" y="214" class="body">Ask FX &amp;</text>
+  <text x="746" y="238" class="body">harvest-season</text>
+  <text x="746" y="262" class="body">repricing</text>
+  <text x="746" y="286" class="body">rules.</text>
+
+  <text x="44" y="362" class="subtitle">Benchmark reference: China HS 1206 declared 2024 export average was $1,706/MT across all grades (UN Comtrade).</text>
+</svg>

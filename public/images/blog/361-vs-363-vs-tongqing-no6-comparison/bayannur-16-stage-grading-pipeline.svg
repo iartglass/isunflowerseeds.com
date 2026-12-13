@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" role="img" aria-labelledby="gradingFlowTitle gradingFlowDesc">
+  <title id="gradingFlowTitle">Bayannur 16-Stage Grading and Quality Control Line for 361, 363, and TQ6</title>
+  <desc id="gradingFlowDesc">Five-stage visual overview of XingYi Trading's 16-stage processing line in Bayannur: raw intake, screening and destoning, optical color sorting, X-ray inspection, and export packing with COA.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #475569; }
+      .box { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .step { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #111827; }
+      .h3 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #0f172a; }
+      .body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #334155; }
+      .arrow { stroke: #64748b; stroke-width: 2.5; fill: none; }
+    </style>
+  </defs>
+
+  <rect width="920" height="390" rx="16" class="bg" />
+  <rect x="16" y="16" width="888" height="358" rx="14" class="panel" />
+
+  <text x="44" y="60" class="title">Shared 16-Stage Bayannur Grading Line (9 Lines · 300 Tons/Day)</text>
+  <text x="44" y="88" class="subtitle">Every 361, 363, and TQ6 lot passes the same ISO 22000 quality gates before export packing</text>
+
+  <!-- Step 1 -->
+  <rect x="44" y="120" width="154" height="190" rx="12" class="box" />
+  <rect x="56" y="136" width="86" height="28" rx="14" fill="#f59e0b" />
+  <text x="68" y="156" class="step">Stage 1</text>
+  <text x="56" y="190" class="h3">Raw Intake</text>
+  <text x="56" y="218" class="body">Bayannur</text>
+  <text x="56" y="242" class="body">in-shell crop</text>
+  <text x="56" y="266" class="body">lot checking</text>
+
+  <line x1="198" y1="215" x2="212" y2="215" class="arrow" />
+  <polygon points="212,209 220,215 212,221" fill="#64748b" />
+
+  <!-- Step 2 -->
+  <rect x="220" y="120" width="154" height="190" rx="12" class="box" />
+  <rect x="232" y="136" width="86" height="28" rx="14" fill="#f59e0b" />
+  <text x="244" y="156" class="step">Stage 2</text>
+  <text x="232" y="190" class="h3">Destoning</text>
+  <text x="232" y="218" class="body">Screening,</text>
+  <text x="232" y="242" class="body">gravity table</text>
+  <text x="232" y="266" class="body">&amp; size grade</text>
+
+  <line x1="374" y1="215" x2="388" y2="215" class="arrow" />
+  <polygon points="388,209 396,215 388,221" fill="#64748b" />
+
+  <!-- Step 3 -->
+  <rect x="396" y="120" width="154" height="190" rx="12" class="box" />
+  <rect x="408" y="136" width="86" height="28" rx="14" fill="#f59e0b" />
+  <text x="420" y="156" class="step">Stage 3</text>
+  <text x="408" y="190" class="h3">Color Sort</text>
+  <text x="408" y="218" class="body">Optical eject</text>
+  <text x="408" y="242" class="body">of stained or</text>
+  <text x="408" y="266" class="body">off-stripe seed</text>
+
+  <line x1="550" y1="215" x2="564" y2="215" class="arrow" />
+  <polygon points="564,209 572,215 564,221" fill="#64748b" />
+
+  <!-- Step 4 -->
+  <rect x="572" y="120" width="154" height="190" rx="12" class="box" />
+  <rect x="584" y="136" width="86" height="28" rx="14" fill="#f59e0b" />
+  <text x="596" y="156" class="step">Stage 4</text>
+  <text x="584" y="190" class="h3">X-Ray QC</text>
+  <text x="584" y="218" class="body">Foreign-body</text>
+  <text x="584" y="242" class="body">&amp; dense-object</text>
+  <text x="584" y="266" class="body">screening</text>
+
+  <line x1="726" y1="215" x2="740" y2="215" class="arrow" />
+  <polygon points="740,209 748,215 740,221" fill="#64748b" />
+
+  <!-- Step 5 -->
+  <rect x="748" y="120" width="136" height="190" rx="12" class="box" />
+  <rect x="760" y="136" width="86" height="28" rx="14" fill="#f59e0b" />
+  <text x="772" y="156" class="step">Stage 5</text>
+  <text x="760" y="190" class="h3">Pack &amp; COA</text>
+  <text x="760" y="218" class="body">25 kg / 50 lb</text>
+  <text x="760" y="242" class="body">/ FIBC bags</text>
+  <text x="760" y="266" class="body">&amp; FOB load</text>
+
+  <text x="44" y="348" class="subtitle">Note: Off-spec seeds from top lines are reallocated to lower grade lines rather than wasted, keeping lot uniformity tight.</text>
+</svg>

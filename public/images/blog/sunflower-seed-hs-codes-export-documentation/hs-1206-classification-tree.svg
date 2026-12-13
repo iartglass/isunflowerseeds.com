@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" role="img" aria-labelledby="hsTreeTitle hsTreeDesc">
+  <title id="hsTreeTitle">HS 1206 Sunflower Seed Tariff Classification Structure Across Global, US, and EU Systems</title>
+  <desc id="hsTreeDesc">Classification diagram showing WCO 6-digit Heading 1206.00 branching into planting seed versus food-grade striped in-shell confectionery seeds under US HTS and EU CN/TARIC rules.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #475569; }
+      .root { fill: #1e293b; }
+      .root-txt { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 18px; font-weight: 700; fill: #ffffff; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .card-hi { fill: #fffbeb; stroke: #f59e0b; stroke-width: 2; }
+      .code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 17px; font-weight: 700; fill: #0f172a; }
+      .body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #334155; }
+      .line { stroke: #64748b; stroke-width: 2; fill: none; }
+    </style>
+  </defs>
+
+  <rect width="920" height="420" rx="16" class="bg" />
+  <rect x="16" y="16" width="888" height="388" rx="14" class="panel" />
+
+  <text x="44" y="58" class="title">HS 1206 Classification Map for Sunflower Seed Imports</text>
+  <text x="44" y="86" class="subtitle">Global 6-digit root (WCO) expands into 8- to 10-digit national tariff lines at destination customs</text>
+
+  <!-- Root -->
+  <rect x="250" y="108" width="420" height="54" rx="12" class="root" />
+  <text x="278" y="141" class="root-txt">WCO Root: 1206.00 — Sunflower Seeds</text>
+
+  <line x1="460" y1="162" x2="460" y2="188" class="line" />
+  <line x1="176" y1="188" x2="744" y2="188" class="line" />
+  <line x1="176" y1="188" x2="176" y2="210" class="line" />
+  <line x1="460" y1="188" x2="460" y2="210" class="line" />
+  <line x1="744" y1="188" x2="744" y2="210" class="line" />
+
+  <!-- Branch 1: Sowing -->
+  <rect x="44" y="210" width="264" height="148" rx="12" class="card" />
+  <text x="62" y="242" class="code">1206 00 10 (CN)</text>
+  <text x="62" y="272" class="body">For sowing / planting</text>
+  <text x="62" y="298" class="body">Agricultural seed only.</text>
+  <text x="62" y="324" class="body">Not for confectionery food.</text>
+
+  <!-- Branch 2: Confectionery Striped In-Shell -->
+  <rect x="328" y="210" width="264" height="148" rx="12" class="card-hi" />
+  <text x="346" y="242" class="code">1206 00 91 (EU CN)</text>
+  <text x="346" y="272" class="body">Grey/white striped shell</text>
+  <text x="346" y="298" class="body">Matches in-shell 361,</text>
+  <text x="346" y="324" class="body">363 &amp; TQ6 food lots.</text>
+
+  <!-- Branch 3: US HTS -->
+  <rect x="612" y="210" width="264" height="148" rx="12" class="card" />
+  <text x="630" y="242" class="code">1206.00.00xx (US)</text>
+  <text x="630" y="272" class="body">US 10-digit HTS suffix</text>
+  <text x="630" y="298" class="body">Verify live duty &amp; FDA</text>
+  <text x="630" y="324" class="body">Prior Notice with broker.</text>
+
+  <text x="44" y="388" class="subtitle">Always confirm final 8- to 10-digit tariff codes with a licensed customs broker before filing import entries.</text>
+</svg>

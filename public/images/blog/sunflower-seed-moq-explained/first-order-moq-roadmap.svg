@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" role="img" aria-labelledby="moqRoadmapTitle moqRoadmapDesc">
+  <title id="moqRoadmapTitle">Four-Step Path From Sample Trial to Your First 1x20ft Sunflower Seed Container</title>
+  <desc id="moqRoadmapDesc">Step-by-step procurement workflow showing how new B2B importers de-risk a 1x20ft container MOQ through pre-order samples, packaging lock, written FOB quote, and ISO 22000 shipment.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #475569; }
+      .box { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .step { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #111827; }
+      .h3 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 17px; font-weight: 700; fill: #0f172a; }
+      .body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #334155; }
+      .arrow { stroke: #64748b; stroke-width: 2.5; fill: none; }
+    </style>
+  </defs>
+
+  <rect width="920" height="390" rx="16" class="bg" />
+  <rect x="16" y="16" width="888" height="358" rx="14" class="panel" />
+
+  <text x="44" y="58" class="title">How First-Time Importers De-Risk a 1×20ft Container MOQ</text>
+  <text x="44" y="86" class="subtitle">Validate grade quality and bag counts before committing container capital</text>
+
+  <rect x="44" y="116" width="190" height="206" rx="12" class="box" />
+  <rect x="60" y="132" width="90" height="28" rx="14" fill="#f59e0b" />
+  <text x="74" y="152" class="step">Step 1</text>
+  <text x="60" y="188" class="h3">Sample Trial</text>
+  <text x="60" y="216" class="body">Test 361 / 363 /</text>
+  <text x="60" y="240" class="body">TQ6 raw samples</text>
+  <text x="60" y="264" class="body">(buyer covers</text>
+  <text x="60" y="288" class="body">courier freight).</text>
+
+  <line x1="234" y1="219" x2="256" y2="219" class="arrow" />
+  <polygon points="256,213 266,219 256,225" fill="#64748b" />
+
+  <rect x="266" y="116" width="190" height="206" rx="12" class="box" />
+  <rect x="282" y="132" width="90" height="28" rx="14" fill="#f59e0b" />
+  <text x="296" y="152" class="step">Step 2</text>
+  <text x="282" y="188" class="h3">Lock Packaging</text>
+  <text x="282" y="216" class="body">Choose 25 kg,</text>
+  <text x="282" y="240" class="body">50 lb, or FIBC</text>
+  <text x="282" y="264" class="body">bags &amp; confirm</text>
+  <text x="282" y="288" class="body">custom print MOQ.</text>
+
+  <line x1="456" y1="219" x2="478" y2="219" class="arrow" />
+  <polygon points="478,213 488,219 478,225" fill="#64748b" />
+
+  <rect x="488" y="116" width="190" height="206" rx="12" class="box" />
+  <rect x="504" y="132" width="90" height="28" rx="14" fill="#f59e0b" />
+  <text x="518" y="152" class="step">Step 3</text>
+  <text x="504" y="188" class="h3">FOB Quote</text>
+  <text x="504" y="216" class="body">Confirm USD/MT,</text>
+  <text x="504" y="240" class="body">total bags/20ft,</text>
+  <text x="504" y="264" class="body">export docs &amp;</text>
+  <text x="504" y="288" class="body">T/T or L/C terms.</text>
+
+  <line x1="678" y1="219" x2="700" y2="219" class="arrow" />
+  <polygon points="700,213 710,219 700,225" fill="#64748b" />
+
+  <rect x="710" y="116" width="170" height="206" rx="12" class="box" />
+  <rect x="726" y="132" width="90" height="28" rx="14" fill="#f59e0b" />
+  <text x="740" y="152" class="step">Step 4</text>
+  <text x="726" y="188" class="h3">QC &amp; Ship</text>
+  <text x="726" y="216" class="body">16-stage ISO</text>
+  <text x="726" y="240" class="body">22000 grading,</text>
+  <text x="726" y="264" class="body">optional SGS &amp;</text>
+  <text x="726" y="288" class="body">FOB loading.</text>
+
+  <text x="44" y="356" class="subtitle">Standard commercial terms: In-shell 361 / 363 / TQ6 only · 1×20ft container MOQ · FOB China port.</text>
+</svg>

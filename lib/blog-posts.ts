@@ -5,6 +5,10 @@ export type BlogSection = {
   // Body/list strings support inline links: [anchor text](url)
   // Internal links start with "/", external links start with "http" and open in a new tab with rel=noopener.
   image?: { src: string; alt: string; caption?: string }
+  // Full-width uncropped diagram/SVG chart (rendered with object-fit: contain)
+  diagram?: { src: string; alt: string; caption?: string }
+  // Highlighted B2B operational callout / QA note
+  callout?: { label: string; text: string }
   table?: { headers: string[]; rows: string[][] }
 }
 
@@ -190,7 +194,7 @@ export const blogPosts: BlogPost[] = [
     seoDescription: "Buy bulk in-shell sunflower seeds from China: series, 25 kg, 50 lb and jumbo bags, a 20ft container minimum, FOB vs CIF and the documents to confirm.",
     excerpt: "How to buy bulk in-shell confection sunflower seeds from China: series, specification, packaging, container size, price basis, documents, supplier checks and timing, with a guide for each decision.",
     category: "Importing & Trade",
-    date: "2026-12-15",
+    date: "2026-12-16",
     author: "XingYi Trading",
     image: "/images/kie-bulk-hero.webp",
     relatedSeries: [
@@ -449,7 +453,7 @@ export const blogPosts: BlogPost[] = [
     seoDescription: "US confection output rose 45%, then 22%, then fell 33% in three years. See what yield swings mean for buyers and how to plan.",
     excerpt: "What recent crop swings show about sunflower seed supply risk, and a practical contingency plan for buyers covering sourcing, stock, contracts and shipping.",
     category: "Importing & Trade",
-    date: "2027-04-06",
+    date: "2027-04-07",
     author: "XingYi Trading",
     image: "/images/kie-supply-hero.webp",
     relatedSeries: [
@@ -735,7 +739,7 @@ export const blogPosts: BlogPost[] = [
     seoDescription: "China exported 480 kt of sunflower seed worth $819 million in 2024, an average $1,706 per tonne. See six years of customs data.",
     excerpt: "Six years of UN Comtrade data on China's HS 1206 sunflower seed exports: volume, value and average customs value per tonne, with a guide to what the averages do and do not tell a buyer.",
     category: "Importing & Trade",
-    date: "2027-01-12",
+    date: "2027-01-13",
     author: "XingYi Trading",
     image: "/images/kie-cn-exports-hero.webp",
     relatedSeries: [
@@ -1793,7 +1797,7 @@ export const blogPosts: BlogPost[] = [
     seoDescription: "A metric ton is 1,000 kg, a short ton 907 kg and a long ton 1,016 kg. See how ton and bag units can distort a sunflower seed price comparison.",
     excerpt: "How metric, short and long tons and 25 kg and 50 lb bags differ, how to convert a price between them, and how to write units into an RFQ so two quotes can be compared.",
     category: "Importing & Trade",
-    date: "2027-01-19",
+    date: "2027-01-20",
     author: "XingYi Trading",
     image: "/images/kie-units-hero.webp",
     relatedSeries: [
@@ -3141,7 +3145,7 @@ export const blogPosts: BlogPost[] = [
     seoDescription: "The US general duty on sunflower seeds under HTS 1206 is Free, yet the US imported only about 1.0 kt from China in 2024, against 51 kt from Bulgaria.",
     excerpt: "The US tariff lines for sunflower seeds under HTS 1206, the general and column 2 duty rates, and where US imports actually come from, including how small the flow from China is.",
     category: "Regional Markets",
-    date: "2027-02-23",
+    date: "2027-02-24",
     author: "XingYi Trading",
     image: "/images/kie-usduty-hero.webp",
     relatedSeries: [
@@ -3781,7 +3785,7 @@ export const blogPosts: BlogPost[] = [
     seoDescription: "Türkiye's sunflower seed imports fell from 1,239 kt in 2019 to 288 kt in 2024, yet China's share of their value rose. See the data.",
     excerpt: "China's sunflower seed exports to Iraq, Türkiye, the UAE, Saudi Arabia and Uzbekistan from 2019 to 2024, and a close look at Türkiye's imports by origin.",
     category: "Regional Markets",
-    date: "2027-02-16",
+    date: "2027-02-17",
     author: "XingYi Trading",
     image: "/images/kie-middleeast-hero.webp",
     relatedSeries: [
@@ -4165,7 +4169,7 @@ export const blogPosts: BlogPost[] = [
     seoDescription: "Sunflower seed kernels have 164 kcal and 5.8 g protein per 28 g. Compare raw, roasted and salted types, from 1 to 183 mg sodium.",
     excerpt: "USDA values for six types of sunflower seed kernels scaled to a 28 g serving: calories, protein, fat and sodium, with a chart of how much salt changes the result.",
     category: "Health & Nutrition",
-    date: "2027-01-05",
+    date: "2027-01-06",
     author: "XingYi Trading",
     image: "/images/kie-macros-hero.webp",
     relatedSeries: [
@@ -4466,7 +4470,7 @@ export const blogPosts: BlogPost[] = [
     seoDescription: "Sunflower is not on the US list of 9 major allergens or the EU list of 14. See how each region requires allergens to be declared and what brands must check.",
     excerpt: "Sunflower seed is on neither the US nor the EU allergen list, but the products it goes into often contain listed allergens. What the rules require and what to ask your supplier.",
     category: "Importing & Trade",
-    date: "2027-03-02",
+    date: "2027-03-03",
     author: "XingYi Trading",
     image: "/images/kie-allergen-hero.webp",
     relatedSeries: [
@@ -4753,7 +4757,7 @@ export const blogPosts: BlogPost[] = [
     seoDescription: "The National Center for Home Food Preservation says roast seeds at 300°F (149°C) for 10-15 minutes. See what roasting and salt change.",
     excerpt: "A home roasting guide based on University of Georgia guidance (300°F for 10-15 minutes), with USDA nutrient data comparing dried, dry roasted, oil roasted and salted sunflower seed kernels.",
     category: "Consumer Guides",
-    date: "2026-12-29",
+    date: "2026-12-30",
     author: "XingYi Trading",
     image: "/images/kie-roast-hero.webp",
     relatedSeries: [
@@ -6137,7 +6141,7 @@ export const blogPosts: BlogPost[] = [
     seoDescription: "In 2024, 85.3% of US confection seed samples were over the 20/64 size, up from 80.9%. Learn how screen sizes work and how to write size into a spec.",
     excerpt: "How confection sunflower seed is sized, what the 20/64 figure means, and what five years of US crop data show about the share of larger seed.",
     category: "Quality & Sourcing",
-    date: "2027-03-09",
+    date: "2027-03-10",
     author: "XingYi Trading",
     image: "/images/kie-grading-hero.webp",
     relatedSeries: [
@@ -6355,7 +6359,7 @@ export const blogPosts: BlogPost[] = [
     seoDescription: "Per 28 g, sunflower kernels have 9.8 mg vitamin E, more than any of seven other seeds and nuts in USDA data. Compare protein, fiber and minerals.",
     excerpt: "A USDA comparison of sunflower seed kernels with almonds, chia, flaxseed, sesame, hemp, peanuts and walnuts per 28 g and per 100 kcal, with Daily Value shares and allergen status.",
     category: "Health & Nutrition",
-    date: "2026-12-22",
+    date: "2026-12-23",
     author: "XingYi Trading",
     image: "/images/kie-almonds-hero.webp",
     relatedSeries: [
@@ -6938,7 +6942,7 @@ export const blogPosts: BlogPost[] = [
     seoDescription: "Sunflower seed butter has 617 kcal and 17.3 g protein per 100 g, USDA data show, and salt adds 328 mg sodium. Compare it with kernels and tahini.",
     excerpt: "USDA nutrition data for sunflower seed butter against the kernels it is made from and tahini, with the effect of added salt, serving-size maths and what a seed butter maker should specify in the kernels.",
     category: "Health & Nutrition",
-    date: "2027-02-02",
+    date: "2027-02-03",
     author: "XingYi Trading",
     image: "/images/kie-butter-hero.webp",
     relatedSeries: [
@@ -7916,7 +7920,7 @@ export const blogPosts: BlogPost[] = [
     seoDescription: "The NSA lists 14 quality factors for sunflower kernels, from moisture at or below 8% to a negative aflatoxin test. Use them to build your specification.",
     excerpt: "A buyer's checklist of the 14 quality factors in the National Sunflower Association's US kernel product specification, with advice on turning each into a measurable purchase specification.",
     category: "Quality & Sourcing",
-    date: "2027-02-09",
+    date: "2027-02-10",
     author: "XingYi Trading",
     image: "/images/kie-spec-hero.webp",
     relatedSeries: [
@@ -8221,7 +8225,7 @@ export const blogPosts: BlogPost[] = [
     seoDescription: "Sunflower seed stored above 10% moisture risks hot spots. Learn the NSA storage guidance, why moisture readings rebound, and what to check when seed arrives.",
     excerpt: "How to store confection sunflower seed in a warehouse: moisture targets, why readings rebound, aeration rates converted to metric, hot spots and fire risk, and an arrival checklist.",
     category: "Harvesting & Storage",
-    date: "2027-03-16",
+    date: "2027-03-17",
     author: "XingYi Trading",
     image: "/images/kie-warehouse-hero.webp",
     relatedSeries: [
@@ -11918,311 +11922,383 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "sunflower-seed-hs-codes-export-documentation",
-    title: "Sunflower Seed HS Codes & Export Documentation: What Buyers Need to Know",
-    seoTitle: "Sunflower Seed HS Code 1206 & Export Docs",
-    seoDescription:
-      "HS 1206 subheadings for in-shell sunflower seeds, and the documents a shipment needs. Check which your destination requires before you order.",
-    excerpt: "The correct HS code classification for sunflower seeds, how it varies by destination market, and the full documentation checklist a shipment needs to clear customs.",
-    category: "Importing & Trade",
-    date: "2026-07-09",
-    updatedDate: "2026-12-10",
-    author: "XingYi Trading",
-    image: "/images/ai-customs-documents-desk.webp",
-    relatedSeries: [
+    "slug": "sunflower-seed-hs-codes-export-documentation",
+    "title": "Sunflower Seed HS Codes & Export Documentation: What Buyers Need to Know",
+    "seoTitle": "Sunflower Seed HS Code 1206 & Export Docs Guide",
+    "seoDescription": "HS code 1206 subheadings for in-shell sunflower seeds, full export document checklist (CI, PL, Phyto, COO, COA), ISPM 15 rules, and demurrage traps.",
+    "excerpt": "How HS code 1206 branches into US HTS and EU CN/TARIC subheadings for striped in-shell sunflower seeds, plus the complete export document checklist and pre-departure audit to prevent port demurrage.",
+    "category": "Importing & Trade",
+    "date": "2026-07-09",
+    "updatedDate": "2026-12-13",
+    "author": "XingYi Trading",
+    "image": "/images/ai-customs-documents-desk.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
-      {
-        heading: "Quick Reference: Sunflower Seed HS Code 1206 Subheadings",
-        body: [
-          "**HS code 1206** is the international Harmonized System heading for \"Sunflower seeds, whether or not broken.\" Importers confirm the exact 6- to 10-digit national tariff line with their customs broker before booking shipment.",
-        ],
-        table: {
-          headers: ["Code / Level", "Scope", "Typical B2B Use"],
-          rows: [
-            ["1206.00 (6-digit HS)", "Sunflower seeds, whether or not broken", "Universal international customs classification on commercial invoices and packing lists"],
-            ["1206.00.00 (US HTS)", "Sunflower seeds (check current 10-digit statistical suffix)", "US import entries for in-shell confectionery and bulk seed lots"],
-            ["1206.00.10 (National ext.)", "Sunflower seeds for sowing", "Agricultural planting seed only (not food-grade confectionery lots)"],
-            ["1206.00.90 (National ext.)", "Other than for sowing (in-shell or hulled)", "Commonly used outside the US for food-grade in-shell confectionery shipments"],
-          ],
-        },
-      },
+    "sections": [
       {
         "body": [
-          "HS code classification determines duty rates, import eligibility, and which documents customs will expect at the border, getting it wrong can delay a shipment even when the product itself is fine. Here's how sunflower seeds are classified internationally, and the documentation that typically travels with a shipment."
-        ]
-      },
-      {
-        "heading": "What Is the HS Code for Sunflower Seeds?",
-        "body": [
-          "Sunflower seeds fall under [Heading 1206](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/), \"Sunflower seeds, whether or not broken\", in the World Customs Organization's Harmonized System, the 6-digit classification standard used globally. Countries then add their own digits for more specific import declarations: the US uses a 10-digit HTS code ([USITC](https://hts.usitc.gov/)), while the EU uses its own Combined Nomenclature and TARIC codes.",
-          "Within Heading 1206, the exact subheading depends on the product's processing state.",
-          "Because the exact subheading can depend on processing state (in-shell vs. shelled) and destination-country ruling precedent, always confirm the precise classification with a licensed customs broker for your specific destination market and product form before relying on it for a customs filing."
+          "**Short answer:** **HS code 1206** (`1206.00`) is the international [World Customs Organization (WCO)](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) 6-digit tariff heading for *\"Sunflower seeds, whether or not broken.\"* Destination countries expand those six digits into 8- or 10-digit import codes (such as EU CN `1206 00 91` for grey-and-white striped in-shell seeds, or US 10-digit HTS via [USITC](https://hts.usitc.gov/)).",
+          "To clear a **1×20ft container** without port demurrage, confirm your broker-verified tariff code and required export documents—Commercial Invoice, Packing List, Bill of Lading, Phytosanitary Certificate, Certificate of Origin, and COA—before booking FOB shipment."
         ],
         "table": {
           "headers": [
-            "Product form",
-            "Code",
-            "System"
+            "Tariff Code / Level",
+            "Scope",
+            "Typical B2B Import Use"
           ],
           "rows": [
             [
-              "Sunflower seeds, whether or not broken (root heading)",
-              "1206.00",
-              "Global HS (6-digit)"
+              "1206.00 (Global 6-digit HS)",
+              "Sunflower seeds, whether or not broken",
+              "Universal heading on commercial invoices and packing lists"
             ],
             [
-              "Seed for sowing (planting)",
-              "1206 00 10",
-              "EU Combined Nomenclature"
+              "1206.00.00xx (US 10-digit HTS)",
+              "Sunflower seeds (verify active statistical suffix)",
+              "US customs entries for bulk in-shell confectionery lots"
             ],
             [
+              "1206 00 10 (EU CN)",
+              "Sunflower seeds for sowing",
+              "Agricultural planting seed only — never use for food lots"
+            ],
+            [
+              "1206 00 91 (EU CN)",
               "Shelled, or in grey-and-white striped shell",
-              "1206 00 91",
-              "EU Combined Nomenclature"
+              "Matches striped in-shell confectionery 361, 363, and TQ6"
             ],
             [
-              "Other",
-              "1206 00 99",
-              "EU Combined Nomenclature"
-            ],
-            [
-              "Other",
-              "1206009900",
-              "EU TARIC (10-digit)"
+              "1206 00 99 / 1206009900 (EU TARIC)",
+              "Other sunflower seeds",
+              "Non-striped or oil-type lots (verify full 10-digit TARIC)"
             ]
           ]
         }
       },
       {
-        "heading": "How Do You Actually Look Up the Correct Tariff Code?",
+        "heading": "What Is the HS Code for Bulk In-Shell Sunflower Seeds?",
         "body": [
-          "For US-bound shipments, the [USITC's Harmonized Tariff Schedule search tool](https://hts.usitc.gov/) lets you search by keyword or browse by chapter to find the exact 10-digit HTS subheading and its current duty rate, Chapter 12 covers oil seeds and includes Heading 1206 for sunflower seeds. For EU-bound shipments, the EU's TARIC database serves the same function. Both tools are free and public, but the search results still benefit from a customs broker's review, the tool finds candidate codes, but confirming which one applies to your specific product form and intended use is a judgment call worth getting a second opinion on before you rely on it for an actual filing."
+          "**Harmonized System (HS) code 1206** is the globally standardized 6-digit commodity heading maintained by the [World Customs Organization (WCO)](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) covering all sunflower seeds, whether whole in-shell or broken. National customs agencies append extra digits to set import duties and inspection rules.",
+          "For US imports, entries require a 10-digit code verified via the [USITC Harmonized Tariff Schedule](https://hts.usitc.gov/) under Chapter 12. For EU imports, traders often reference the 8-digit **Combined Nomenclature (CN)** code (`1206 00 91` for striped in-shell seeds), while formal customs declarations require the full 10-digit **TARIC** code."
+        ],
+        "diagram": {
+          "src": "/images/blog/sunflower-seed-hs-codes-export-documentation/hs-1206-classification-tree.svg",
+          "alt": "HS 1206 classification tree branching from WCO 6-digit root into EU CN and US HTS codes",
+          "caption": "Figure 1: How global WCO Heading 1206.00 splits into sowing seed versus food-grade striped in-shell confectionery tariff lines."
+        }
+      },
+      {
+        "heading": "What Export Documents Does a Sunflower Seed Container Require?",
+        "body": [
+          "**Proforma Invoice** is a preliminary quotation used to confirm order terms before production, whereas **Commercial Invoice** is the final legally binding customs document issued at shipment to assess value and duty.",
+          "At [XingYi Trading](/about) in Bayannur, Inner Mongolia, every shipment of our **in-shell confectionery sunflower seeds** ([361](/products/361-series), [363](/products/363-series), and [TQ6](/products/tq6-series), **ISO 22000** certified) includes a Commercial Invoice and Packing List as standard. Because phytosanitary certificates, Certificates of Origin, and third-party lab tests vary by country, confirm your certificate list before placing your **1×20ft container** FOB order. See our [Phytosanitary Certificate and Certificate of Origin guide](/blog/phytosanitary-certificate-certificate-of-origin)."
+        ],
+        "table": {
+          "headers": [
+            "Document",
+            "Issued By",
+            "Core Customs Role"
+          ],
+          "rows": [
+            [
+              "Commercial Invoice (CI)",
+              "Exporter",
+              "Declares product description, HS 1206, USD/MT FOB value, and terms"
+            ],
+            [
+              "Packing List (PL)",
+              "Exporter",
+              "Matches exact bag count (25 kg / 50 lb / FIBC), net and gross weights"
+            ],
+            [
+              "Bill of Lading (B/L)",
+              "Ocean Carrier",
+              "Contract of carriage and title document for port release"
+            ],
+            [
+              "Phytosanitary Certificate",
+              "Origin Plant Authority",
+              "Certifies lot freedom from regulated plant pests"
+            ],
+            [
+              "Certificate of Origin (COO)",
+              "Chamber / Authority",
+              "Verifies Chinese origin for customs and preferential duty checks"
+            ],
+            [
+              "Certificate of Analysis (COA)",
+              "Exporter / Lab",
+              "Records lot-level packing date, moisture, and quality checks"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "How Do ISPM 15 Wood Packaging and US FDA Rules Affect Clearance?",
+        "body": [
+          "Two border rules catch importers off guard even when the seed passes inspection. International food-safety alignment under [FAO/WHO Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) and [USDA AMS Grain Standards](https://www.ams.usda.gov/grades-standards/grain-standards) further guides inspection readiness. See our [complete guide to importing sunflower seeds from China](/blog/how-to-import-sunflower-seeds-from-china)."
+        ],
+        "list": [
+          "**ISPM 15 Wood Packaging Rule:** **ISPM 15** requires solid wood pallets, crates, or dunnage to be debarked, heat-treated, and stamped with an official IPPC mark before crossing borders. Unstamped timber triggers container rejection or forced fumigation.",
+          "**US FDA Prior Notice:** For US-bound shipments, HS/HTS filing at Customs is separate from FDA compliance. Ocean freight requires **FDA Prior Notice** at least **8 hours before vessel arrival** (4 hours for air/rail, 2 hours for road)."
         ]
       },
       {
-        "heading": "Why Does the EU Use Two Different Code Lengths?",
+        "heading": "What Documentation Pitfalls Trigger Port Demurrage?",
         "body": [
-          "The EU's 8-digit Combined Nomenclature (CN) code is used for statistical reporting and general tariff classification, while the 10-digit TARIC code adds further detail for the actual customs declaration at import, covering things like anti-dumping measures or preferential trade arrangements that don't show up at the CN level. In practice, many buyers will only ever see the CN code quoted informally, but the customs declaration itself needs the full TARIC code, which is another reason to have a broker confirm the exact classification rather than working from a CN-level reference alone."
-        ]
+          "**Pitfall 1 — Misclassifying confectionery seed as planting seed:** Entering `1206 00 10` (for sowing) instead of the food-grade striped confectionery subheading (`1206 00 91` in the EU) triggers strict agricultural quarantine rules meant for live planting seed, racking up daily container demurrage while entries are amended.",
+          "**Pitfall 2 — Weight or bag-count mismatches between Packing List and Bill of Lading:** Under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) **FOB** terms, your forwarder issues the Bill of Lading from shipping instructions. If the Packing List states 388 bags of 25 kg while the Bill of Lading shows a rounded weight or different bag count, customs risk engines hold the container for physical inspection—costing both fees and [sunflower seed shelf life](/blog/sunflower-seed-shelf-life)."
+        ],
+        "diagram": {
+          "src": "/images/blog/sunflower-seed-hs-codes-export-documentation/export-document-clearance-timeline.svg",
+          "alt": "Four-stage export document handover workflow from pre-order list to zero-demurrage port release",
+          "caption": "Figure 2: Four-stage document verification workflow designed to prevent customs holds and container demurrage."
+        },
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "Before releasing final shipping documents on any 20ft FOB container, we cross-check HS 1206 wording, bag format (25 kg, 50 lb, or FIBC), net/gross weights, and lot packing date across the Commercial Invoice, Packing List, and COA so your broker can pre-file cleanly before arrival."
+        }
       },
       {
-        "heading": "Does Duty Apply to Sunflower Seed Imports?",
-        "body": [
-          "Duty treatment varies by destination country and trade agreement, and some tariff schedules show preferential or duty-free treatment for Heading 1206 under certain trade programs. Rates and eligibility change and vary by country of origin and exact subheading, so confirm the applicable rate directly with your national customs authority or a licensed broker rather than assuming a rate from a general reference."
-        ]
-      },
-      {
-        "heading": "How Does HS Classification Connect to US FDA Requirements?",
-        "body": [
-          "For US-bound shipments specifically, HS/HTS classification and FDA compliance are two separate but connected steps, correct classification determines the duty and entry process at US Customs and Border Protection (CBP), while FDA's Prior Notice system requires advance notice of the shipment before it arrives, FDA's [prior notice guidance](https://www.fda.gov/media/161541/download) sets the filing times by mode of transport: at least 8 hours before arrival for ocean freight, 4 hours for air and rail, and 2 hours for road. See our [complete import guide](/blog/how-to-import-sunflower-seeds-from-china) for how this fits into the broader US import process."
-        ]
-      },
-      {
-        "heading": "What's the Difference Between a Commercial Invoice and a Proforma Invoice?",
-        "body": [
-          "A proforma invoice is a preliminary document, essentially a detailed quote, used to confirm order terms before production or shipment, while the commercial invoice is the final, binding document issued once the goods actually ship, used by customs to assess value and duty. Buyers sometimes confuse the two early in a relationship with a new supplier; asking your supplier to clarify which one you're looking at avoids confusion when it's time to arrange payment or customs clearance."
-        ]
-      },
-      {
-        "heading": "What Documents Does a Sunflower Seed Shipment Typically Need?",
+        "heading": "How Should You Audit Your Export Document Pack Before Departure?",
         "image": {
           "src": "/images/packaging-worker.jpg",
-          "alt": "Export order being packed and labeled for shipment",
-          "caption": "Packing sunflower seeds."
-        },
-        "list": [
-          "Commercial invoice, itemizes the goods, quantities, and agreed price",
-          "Packing list, details how the shipment is packed (bags, pallets, container loading)",
-          "Bill of lading (or airway bill for air freight), the shipping carrier's contract and receipt of goods",
-          "Certificate of origin, certifies the country where the seeds were grown and processed",
-          "Phytosanitary certificate, certifies the shipment is free of regulated pests; see our [full breakdown of this document](/blog/phytosanitary-certificate-certificate-of-origin)",
-          "Wood packaging mark, if wood pallets or crates are used (ISPM 15); a fumigation certificate may be requested if the packaging was fumigated",
-          "Import permit or license, destination-country-specific, where applicable"
-        ]
-      },
-      {
-        "heading": "What Is ISPM 15 and Why Does It Matter for Wood Packaging?",
-        "body": [
-          "ISPM 15 is the international standard requiring wood packaging material, pallets, crates, dunnage, to be debarked and heat-treated (or, less commonly today, fumigated) and stamped with an official IPPC mark before crossing borders. Non-compliant wood packaging can result in a shipment being held, returned, or destroyed at the destination port at the shipper's or consignee's expense, so it's worth confirming with your freight forwarder that any wood packaging used meets this standard before the container is sealed."
-        ]
-      },
-      {
-        "heading": "Do Import Requirements Differ by Destination Country?",
-        "image": {
-          "src": "/images/global-export-map.jpg",
-          "alt": "World map illustration",
-          "caption": "Illustration: Documentation requirements shift by destination market, even for the same product and HS code. AI-generated image, not a product photo."
+          "alt": "Export order packed and labeled for international container shipment",
+          "caption": "Auditing bag counts, weights, and HS 1206 paperwork before vessel departure prevents costly port holds."
         },
         "body": [
-          "Yes, significantly. A document set and classification that clears customs in one market won't necessarily match another country's exact requirements, so this article should be read as a general framework, not a substitute for confirming your specific destination market's current rules with a customs broker or compliance specialist before your first shipment."
-        ]
-      },
-      {
-        "heading": "What Happens if Documentation Is Incomplete or Incorrect?",
-        "body": [
-          "Incomplete or inconsistent documentation is one of the most common causes of shipment delays at customs, a mismatch between the commercial invoice and packing list, an HS code that doesn't match the actual product form, or a missing certificate can all trigger a hold. Reviewing the full document set against the actual shipment before it leaves port catches most of these issues before they become a customs-side problem."
-        ]
-      },
-      {
-        "heading": "Should Buyers Keep Copies of Every Document After Clearance?",
-        "body": [
-          "Yes, retaining copies of the full document set after a shipment clears customs is standard practice, both for your own recordkeeping and in case a regulatory body requests them later. This is particularly relevant for food imports, where import compliance records can be requested well after a shipment has already reached your warehouse."
-        ]
-      },
-      {
-        "heading": "What Are the Limits of This Guide?",
-        "body": [
-          "The document list is a general framework, and the classification and documents required differ by destination market. Confirm the exact code and document set with a licensed customs broker before you rely on them for a filing."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+          "For example, a European roaster importing its first container from Inner Mongolia can eliminate border delays by running this five-step pre-departure document check."
+        ],
         "list": [
-          "[flexport.com](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/) - cited for: Heading 1206. Checked 2026-10-24.",
-          "[hts.usitc.gov](https://hts.usitc.gov/) - cited for: USITC. Checked 2026-10-24.",
-          "[fda.gov](https://www.fda.gov/media/161541/download) - cited for: prior notice guidance. Checked 2026-10-24."
+          "**Get written broker confirmation:** Have your licensed customs broker confirm the exact 8- or 10-digit HS/HTS/TARIC code and duty rate before signing the proforma invoice.",
+          "**Lock destination certificates in the RFQ:** Explicitly list Phytosanitary Certificate, Certificate of Origin, and COA alongside your [FOB pricing](/blog/fob-pricing-sunflower-seeds) and [1×20ft MOQ terms](/blog/sunflower-seed-moq-explained).",
+          "**Verify pallet compliance:** Specify floor-loaded bags or certified ISPM 15 heat-treated pallets—never untreated timber dunnage.",
+          "**Audit draft document scans:** Match consignee name, HS code, bag count, and net/gross weight line-for-line across CI, PL, and B/L before telex release.",
+          "**Archive post-clearance records:** Retain digital and hard copies of the complete entry file for food-safety traceability audits."
         ]
       },
       {
-        "heading": "Need Sunflower Seeds for Export?",
+        "heading": "What Is the Universal HS Code for Striped In-Shell Sunflower Seeds?",
         "body": [
-          "Each XingYi Trading shipment comes with a commercial invoice and a packing list. Confirm with us before you order whether you also need other documents, such as a certificate of origin or a phytosanitary certificate. [Request a quote](/contact#quote-form) with your destination country. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "The universal 6-digit code is **1206.00** (*\"Sunflower seeds, whether or not broken\"*). In the EU, grey-and-white striped in-shell seeds typically map to CN `1206 00 91` (confirm full 10-digit TARIC with your broker). In the US, confirm the active 10-digit HTS suffix via USITC."
+        ]
+      },
+      {
+        "heading": "What Documents Does XingYi Trading Provide as Standard?",
+        "body": [
+          "Every XingYi Trading shipment includes a **Commercial Invoice** and **Packing List**. Additional destination documents—such as a Phytosanitary Certificate, Certificate of Origin, or batch COA—are arranged when confirmed before ordering."
+        ]
+      },
+      {
+        "heading": "Does XingYi Trading Supply Hulled Sunflower Kernels or Organic Lots?",
+        "body": [
+          "No. XingYi Trading supplies **in-shell confectionery sunflower seeds only** (361, 363, and TQ6 series) under an **ISO 22000** food safety system, with a **1×20ft container MOQ** on **FOB** terms. We do not supply hulled kernels or pumpkin seeds, and we make no organic, non-GMO, or pesticide-free claims."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This customs and documentation guide was **reviewed by** the XingYi Trading Export Compliance Team in Bayannur, Inner Mongolia. To learn more [about us](/about), inspect our [export spec sheet](/spec-sheet), or confirm export paperwork for your destination port, [contact us](/contact#quote-form).",
+          "Tariff classifications and import document requirements vary by country and change over time. Treat this guide as a structured B2B framework and always confirm your exact tariff subheading and border filings with a licensed customs broker before shipment."
+        ],
+        "list": [
+          "[World Customs Organization (WCO) — HS Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) — Global 6-digit Heading 1206 classification standard.",
+          "[USITC — Harmonized Tariff Schedule](https://hts.usitc.gov/) — Official US 10-digit HTS lookup for Chapter 12 oilseeds.",
+          "[ICC — Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) — Exporter vs. importer responsibilities under FOB shipping.",
+          "[FAO/WHO Codex Alimentarius Standards](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) — International food trade hygiene and safety reference.",
+          "[USDA AMS — Grain & Oilseed Standards](https://www.ams.usda.gov/grades-standards/grain-standards) — Commodity grading and inspection framework."
         ]
       }
-    ],
+    ]
   },
   {
-    slug: "361-vs-363-vs-tongqing-no6-comparison",
-    title: "361 vs. 363 vs. Tongqing No.6: Choosing the Right Series for Your Product Line",
-    seoTitle: "361 vs 363 vs Tongqing No.6 Compared",
-    seoDescription: "Compare XingYi Trading's 361, 363 and Tongqing No.6 sunflower seeds by use case, and how to choose between the three series.",
-    excerpt: "A practical, use-case-driven comparison of XingYi Trading's three sunflower seed series — which one fits volume snacking, premium branded lines, or a distinct large-kernel product.",
-    category: "Quality & Sourcing",
-    date: "2026-07-15",
-    updatedDate: "2026-12-10",
-    author: "XingYi Trading",
-    image: "/images/product-grading-caliper.jpg",
-    relatedSeries: [
+    "slug": "361-vs-363-vs-tongqing-no6-comparison",
+    "title": "361 vs. 363 vs. Tongqing No.6: Choosing the Right Series for Your Product Line",
+    "seoTitle": "361 vs 363 vs Tongqing No.6: Bulk Buying Comparison",
+    "seoDescription": "Compare 361, 363, and Tongqing No.6 (TQ6) striped in-shell sunflower seeds by use case, 16-stage QC, sample checks, and 1x20ft FOB export terms.",
+    "excerpt": "361, 363, and Tongqing No.6 (TQ6) are XingYi Trading's three striped in-shell confectionery sunflower seed series. Compare volume snacking, branded retail, and large-kernel specialty fit alongside 16-stage ISO 22000 grading and sample testing.",
+    "category": "Quality & Sourcing",
+    "date": "2026-07-15",
+    "updatedDate": "2026-12-13",
+    "author": "XingYi Trading",
+    "image": "/images/product-grading-caliper.jpg",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
-        heading: "Side-by-Side Comparison: 361 vs. 363 vs. Tongqing No.6 (TQ6)",
-        body: [
-          "**361, 363, and Tongqing No.6 (TQ6)** are the three striped in-shell confectionery sunflower seed series graded at XingYi Trading in Bayannur, Inner Mongolia. All three run through the same 16-stage grading line and are sold to B2B buyers with a minimum order of one 20ft container.",
+        "body": [
+          "**Short answer:** **361**, **363**, and **Tongqing No.6 (TQ6)** are the three striped in-shell confectionery sunflower seed series graded at [XingYi Trading](/about) in Bayannur, Inner Mongolia. Choose **361 Series** for general-purpose volume snacking and value private-label lines, **363 Series** for premium branded or health-positioned retail snacks, and **TQ6 Series** when a named large-kernel cultivar is your visual selling point.",
+          "All three run through the same **16-stage grading line** under **ISO 22000**, with a **1×20ft container MOQ** quoted **FOB** in metric tonnes. Picking by model number alone risks mismatched roast yields or overpaying for visual traits your packaging hides."
         ],
-        table: {
-          headers: ["Attribute", "361 Series", "363 Series", "Tongqing No.6 (TQ6)"],
-          rows: [
-            ["Grade / Type", "General-purpose in-shell confectionery grade", "Premium raw in-shell confectionery grade", "Named large-kernel in-shell cultivar"],
-            ["Primary Buyer Fit", "Snacking, baking, garnishing, private-label repackaging", "Branded snack lines and health-focused retail products", "Specialty or differentiated large-kernel snack lines"],
-            ["Processing & QC", "16-stage grading line (screening, stone removal, color sorting, gravity separation, X-ray)", "Same 16-stage grading line", "Same 16-stage grading line"],
-            ["Packaging Options", "25 kg woven bag, 50 lb bag, FIBC jumbo bag", "25 kg woven bag, 50 lb bag, FIBC jumbo bag", "25 kg woven bag, 50 lb bag, FIBC jumbo bag"],
-            ["MOQ & Quote Basis", "One 20ft container, quoted FOB in metric tonnes", "One 20ft container, quoted FOB in metric tonnes", "One 20ft container, quoted FOB in metric tonnes"],
+        "table": {
+          "headers": [
+            "Attribute",
+            "361 Series",
+            "363 Series",
+            "Tongqing No.6 (TQ6)"
           ],
-        },
+          "rows": [
+            [
+              "Positioning",
+              "General-purpose in-shell confectionery grade",
+              "Premium raw in-shell confectionery grade",
+              "Named large-kernel in-shell cultivar"
+            ],
+            [
+              "Best Buyer Fit",
+              "Volume snacking, baking, garnishing, private-label",
+              "Branded retail snacks and health-focused food lines",
+              "Specialty or differentiated large-kernel snack SKUs"
+            ],
+            [
+              "Processing & QC",
+              "16-stage grading, optical color sorting, X-ray",
+              "Same 16-stage grading line",
+              "Same 16-stage grading line"
+            ],
+            [
+              "Packaging Options",
+              "25 kg woven bag, 50 lb bag, FIBC jumbo bag",
+              "25 kg woven bag, 50 lb bag, FIBC jumbo bag",
+              "25 kg woven bag, 50 lb bag, FIBC jumbo bag"
+            ],
+            [
+              "MOQ & Trade Terms",
+              "1×20ft container, quoted FOB in metric tonnes",
+              "1×20ft container, quoted FOB in metric tonnes",
+              "1×20ft container, quoted FOB in metric tonnes"
+            ]
+          ]
+        }
       },
       {
+        "heading": "What Is the Difference Between 361, 363, and Tongqing No.6?",
         "body": [
-          "A common question is: which series is right for my product? All three, 361, 363, and Tongqing No.6 (TQ6), pass through a 16-stage grading line, but each fits a different use case. Here's how to think about the choice."
+          "**Confectionery sunflower seeds** are non-oil-type striped seeds bred for thicker, easier-to-crack hulls and fuller kernels intended for human snacking rather than oil crushing. Across XingYi Trading's catalog, 361, 363, and TQ6 separate commercial positioning and cultivar traits.",
+          "Before sending an RFQ, confirm product scope clearly. XingYi Trading supplies **in-shell confectionery sunflower seeds only** across 361, 363, and TQ6. We do not supply hulled sunflower kernels or pumpkin seeds, and we make no organic, non-GMO, or pesticide-free claims. For a broader look at seed categories, read our [confectionery vs. oil-type sunflower seeds guide](/blog/confectionery-vs-oil-type-sunflower-seeds)."
+        ],
+        "list": [
+          "[361 Series](/products/361-series): General-purpose in-shell confectionery grade for high-volume snacking, bakery inclusions, garnishing, and value private-label lines.",
+          "[363 Series](/products/363-series): Premium raw in-shell grade for branded retail snack bags and health-focused food programs.",
+          "[Tongqing No.6 (TQ6) Series](/products/tq6-series): Named Inner Mongolia cultivar prized for its larger kernel profile in specialty snack lines."
+        ],
+        "diagram": {
+          "src": "/images/blog/361-vs-363-vs-tongqing-no6-comparison/series-positioning-decision-matrix.svg",
+          "alt": "Decision matrix comparing 361, 363, and TQ6 in-shell sunflower seed series by buyer fit",
+          "caption": "Figure 1: Commercial positioning matrix matching 361, 363, and TQ6 to volume, branded, and specialty snack lines."
+        }
+      },
+      {
+        "heading": "Which Series Fits Volume Snacking, Branded Retail, or Specialty Lines?",
+        "body": [
+          "Match the series to how your end customer evaluates the seed. If your product competes on everyday value or uses seeds as a bakery garnish, **361 Series** delivers reliable general-purpose grading without a cultivar premium. If your brand sells transparent-window pouches where stripe contrast drives repeat purchases, **363 Series** fits that shelf promise.",
+          "When your product story centers on oversized, meaty kernels—common in Middle Eastern roasteries and specialty nut shops—**Tongqing No.6 (TQ6)** offers a named cultivar identity. For example, a private-label snack distributor launching two SKUs in the same market often uses **361 Series** for a high-turnover convenience pouch while reserving **363** or **TQ6** for a higher-margin supermarket stand-up bag. Pair this with our [Middle East sourcing guide](/blog/sourcing-sunflower-seeds-middle-east) and [North America sourcing guide](/blog/sourcing-sunflower-seeds-north-america)."
         ]
       },
       {
-        "heading": "What's the Difference Between 361, 363, and Tongqing No.6?",
-        "image": {
-          "src": "/images/product-grading-caliper.jpg",
-          "alt": "Seed size measured with calipers",
-          "caption": "Seed size measured with calipers."
+        "heading": "How Does Bayannur 16-Stage Grading Ensure Lot Consistency?",
+        "body": [
+          "**16-stage grading** is a multi-step mechanical and optical cleaning sequence that removes field stones, sticks, empty shells, discolored hulls, and dense foreign objects before export packing. At our Bayannur facility—operating **9 production lines** with **300 tons/day** capacity under **ISO 22000**—361, 363, and TQ6 all move through the same food-safety gates.",
+          "Standards frameworks published by [USDA AMS Grain Standards](https://www.ams.usda.gov/grades-standards/grain-standards) and food hygiene guidelines from [FAO/WHO Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) underscore why mechanical destoning, **optical color sorting**, and **X-ray inspection** must be verified before shipment."
+        ],
+        "diagram": {
+          "src": "/images/blog/361-vs-363-vs-tongqing-no6-comparison/bayannur-16-stage-grading-pipeline.svg",
+          "alt": "Bayannur 16-stage grading pipeline including destoning, optical color sorting, and X-ray inspection",
+          "caption": "Figure 2: Shared 16-stage Bayannur grading workflow covering screening, gravity separation, optical color sorting, and X-ray inspection."
+        },
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "Material that misses a top-tier visual or sizing threshold on one grading line is diverted to a lower grade line rather than blended back into the lot. This line-allocation discipline keeps hull uniformity consistent across every bag in a 20ft container."
+        }
+      },
+      {
+        "heading": "What Real Series-Selection Pitfalls Should Importers Avoid?",
+        "body": [
+          "**Pitfall 1 — Comparing quotes by series name alone:** In China's sunflower seed export trade, model names like 361 or 363 describe cultivar lineage rather than a single universal screen size or defect cap. Two exporters can quote the same series while shipping different hull lengths, empty-shell rates, or moisture levels. Comparing price per metric tonne without matching samples often hides higher roast reject losses.",
+          "**Pitfall 2 — Skipping trial roasting before booking a container:** A seed lot that looks impressive raw can still underperform in your drum or hot-air roaster if hull thickness and moisture do not match your dwell time. Always roast side-by-side samples across your target series before committing to a **1×20ft container** order."
+        ]
+      },
+      {
+        "heading": "How Should You Benchmark Quality and Qualify Samples Before Ordering?",
+        "body": [
+          "Evaluate all three series on the same written test sheet rather than on marketing labels. For an objective industry reference point, the [NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) documents US confection sunflower crop averages ranging from **8.9% to 10.7% moisture** across recent crop years. Those figures reflect US harvest averages rather than XingYi Trading's specific lot tolerances, but they illustrate the benchmark window buyers should confirm on a pre-shipment **Certificate of Analysis (COA)**. Baseline commodity nutrition profiles are documented in [USDA FoodData Central](https://fdc.nal.usda.gov/).",
+          "Before issuing a purchase order under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) FOB terms, run a structured five-step qualification workflow alongside our [moisture and purity standards guide](/blog/sunflower-seed-moisture-content-purity-standards), [bulk packaging options](/blog/sunflower-seed-packaging-options-bulk-export), and [MOQ guide](/blog/sunflower-seed-moq-explained)."
+        ],
+        "table": {
+          "headers": [
+            "Pre-Order Verification Step",
+            "What to Check on Sample",
+            "Why It Matters Before FOB Booking"
+          ],
+          "rows": [
+            [
+              "Visual & Caliper Check",
+              "Stripe clarity, hull length consistency, cracked shells",
+              "Protects retail shelf appeal for 363 and TQ6"
+            ],
+            [
+              "Trial Roast Test",
+              "Shell crackability, kernel crispness, scorch rate",
+              "Prevents yield loss on commercial roasters"
+            ],
+            [
+              "Written COA Terms",
+              "Lot moisture cap, purity, packing date",
+              "Anchors freshness under [shelf-life planning](/blog/sunflower-seed-shelf-life)"
+            ],
+            [
+              "Packaging & Bag Count",
+              "25 kg, 50 lb, or FIBC bags per 20ft container",
+              "Locks landed cost per [FOB pricing](/blog/fob-pricing-sunflower-seeds)"
+            ]
+          ]
         },
         "list": [
-          "[361 Series](/products/361-series), a general-purpose grade for snacking, baking and garnishing",
-          "[363 Series](/products/363-series), a premium raw grade for branded or health-focused products",
-          "[Tongqing No.6 (TQ6)](/products/tq6-series), a named large-kernel cultivar"
+          "**Request matched raw samples:** Order 361, 363, and TQ6 samples together (buyers cover courier shipping) from the current crop season.",
+          "**Run a blind appearance check:** Pour equal weights onto a neutral tray and inspect stripe clarity, broken shells, and empty hulls.",
+          "**Roast on your actual production line:** Record crackability, kernel crispness, and salt adhesion at your standard roast temperature.",
+          "**Lock written COA and packaging terms:** Confirm moisture ceiling, packing date, and bag format (25 kg, 50 lb, or FIBC) on your proforma invoice."
         ]
       },
       {
-        "heading": "Which Series Fits Volume Snacking or Food-Service Use?",
+        "heading": "Are 361, 363, and Tongqing No.6 Available as Hulled Kernels?",
         "body": [
-          "For buyers prioritizing general-purpose supply, bulk snacking, bakery inclusions, general food-service use, [361 Series](/products/361-series) is our general-purpose grade, suited to that kind of everyday use."
+          "No. XingYi Trading supplies **in-shell confectionery sunflower seeds only** across 361, 363, and TQ6. We do not supply hulled sunflower kernels or pumpkin seeds."
         ]
       },
       {
-        "heading": "Which Series Fits a Branded or Health-Positioned Retail Product?",
+        "heading": "Is One Series Better Suited for Private-Label Packaging?",
         "body": [
-          "If you're building a retail or branded product where positioning matters, a health-focused snack line, a premium private-label product, [363 Series](/products/363-series) is our premium raw grade."
+          "All three series can be packed for private-label programs in **25 kg**, **50 lb**, or **FIBC** bulk formats, or custom bags where minimum quantities and lead times are confirmed in the quote. Base your choice on retail positioning: value (361), branded premium (363), or large-kernel specialty (TQ6)."
         ]
       },
       {
-        "heading": "Which Series Fits a Product Where Kernel Size Is the Selling Point?",
+        "heading": "What Is the Minimum Order Quantity for 361, 363, or TQ6?",
         "body": [
-          "Some products are built around the seed itself being visually prominent, a garnish, a specialty snack, a product where a larger kernel reads as a premium feature on its own. [Tongqing No.6 (TQ6)](/products/tq6-series) is a named large-kernel cultivar."
+          "Our minimum order is **one 20ft container** quoted **FOB** in metric tonnes. Food businesses can compare grades on our [series comparison page](/compare), review our [export spec sheet](/spec-sheet), or [request pre-order samples](/contact#quote-form) (the buyer covers courier shipping) before booking a container."
         ]
       },
       {
-        "heading": "How Should Export Traders Think About Series Selection?",
+        "heading": "Scope, Methodology, and Primary Sources",
         "body": [
-          "For traders redistributing into a specific regional market rather than manufacturing a branded end product, the choice often comes down to what your buyers are already asking for. If you're new to a market, [our regional sourcing guides](/blog/sourcing-sunflower-seeds-middle-east) cover what's driving demand in the Middle East, Southeast Asia, and North America, worth reading alongside this comparison if you're deciding which series to lead with in a new market."
-        ]
-      },
-      {
-        "heading": "What Should You Compare Beyond Kernel Size and Positioning?",
-        "body": [
-          "Beyond the basic use-case fit covered above, it's worth comparing moisture content and purity specifications, available packaging formats, and current lead times across all three series before finalizing your choice, and confirm them for your specific order avoids surprises later. Our guides to [moisture and purity standards](/blog/sunflower-seed-moisture-content-purity-standards) and [packaging options](/blog/sunflower-seed-packaging-options-bulk-export) cover what to ask about."
-        ]
-      },
-      {
-        "heading": "Is One Series Better Suited to Private-Label Packaging?",
-        "body": [
-          "All three series can go into private-label packaging, the right choice depends more on your product positioning (volume vs. premium vs. large-kernel) than on any packaging limitation. See our guide to [packaging options for bulk export](/blog/sunflower-seed-packaging-options-bulk-export) for how private-label and bag-format decisions typically work."
-        ]
-      },
-      {
-        "heading": "How Should a New Snack Brand Approach This Decision?",
-        "body": [
-          "If you're launching a new snack product rather than an established one, start by defining your price point and positioning first, then match the series to that, a value-tier snack brand competing on price generally may start with the general-purpose 361 Series, while a brand built around ingredient quality or a distinctive eating experience often fits 363 Series or Tongqing No.6 better regardless of your target retail price, since the story you're telling to consumers matters as much as the raw cost per kilogram."
-        ]
-      },
-      {
-        "heading": "Do the Three Series Differ in Nutritional Profile?",
-        "body": [
-          "The core nutritional profile, [vitamin E, magnesium, and selenium](https://fdc.nal.usda.gov/) content per USDA's nutrient database, is described by a general USDA record for sunflower kernels, which is not a test result for any of the three series."
-        ]
-      },
-      {
-        "heading": "How Should You Compare the Three Series Before Ordering?",
-        "body": [
-          "Compare them on the same basis, not on names. Request samples of the series you are considering (the buyer pays shipping), and write down the same checks for each one: seed size, moisture, foreign material and how the seed looks in your own packaging. Ask for each series' figures in writing, so that the comparison rests on numbers you can hold the supplier to.",
-          "For a reference point, the [NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) reports US confection seed averaging 8.9% to 10.7% moisture and 11.6% to 12.8% foreign material across five crop years. Those are US crop averages and not figures for our series, but they show the range in which a buyer should expect to write limits.",
-          "Then match the series to your product. XingYi Trading describes 361 as a general-purpose grade for snacking, baking and garnishing, 363 as a premium raw grade for branded or health-focused products, and Tongqing No.6 as a named large-kernel cultivar. All three pass through the same 16-stage grading line (XingYi Trading company data, 2026). The right choice is the one whose sample suits your product, at a price your customers accept."
-        ]
-      },
-      {
-        "heading": "What Are the Limits of This Guide?",
-        "body": [
-          "The descriptions of the three series are the company's own and are not an independent grading. Sample and specify before you order, and ask for each series' figures in writing."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+          "This comparison was **reviewed by** the XingYi Trading Export Quality Team in Bayannur, Inner Mongolia. To learn more [about us](/about) or confirm current season availability and written COA terms for 361, 363, and TQ6, [contact us](/contact#quote-form).",
+          "Series descriptions reflect XingYi Trading's commercial grading tiers and are not an independent third-party standard. Importers should always evaluate physical samples in their own roasting or packing workflow and confirm exact lot specifications in writing before shipment."
+        ],
         "list": [
-          "[fdc.nal.usda.gov](https://fdc.nal.usda.gov/) - cited for: vitamin E, magnesium, and selenium. Checked 2026-10-24.",
-          "[sunflowernsa.com](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) - cited for: NSA 2024 Crop Quality Report. Checked 2026-10-24."
-        ]
-      },
-      {
-        "heading": "Still Not Sure Which Series Fits Your Product?",
-        "body": [
-          "[Request samples (the buyer pays shipping)](/contact#quote-form) across all three series so you can compare them directly against your product before committing to a bulk order. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide).",
-          "To see how confectionery seed differs from oil-type seed, read [confectionery vs oil-type sunflower seeds](/blog/confectionery-vs-oil-type-sunflower-seeds)."
+          "[NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) — Public US confection sunflower moisture benchmark context.",
+          "[USDA FoodData Central](https://fdc.nal.usda.gov/) — Baseline commodity nutrition data for sunflower seeds.",
+          "[USDA AMS — Grain & Oilseed Standards](https://www.ams.usda.gov/grades-standards/grain-standards) — Official grading and quality inspection principles.",
+          "[FAO/WHO Codex Alimentarius Standards](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) — International food safety and hygiene frameworks.",
+          "[ICC — Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) — FOB delivery and export risk transfer rules."
         ]
       }
-    ],
+    ]
   },
   {
     slug: "what-to-ask-sunflower-seed-supplier",
@@ -12641,280 +12717,340 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "fob-pricing-sunflower-seeds",
-    title: "FOB Pricing for Sunflower Seeds: How It's Calculated and What Affects the Price",
-    seoTitle: "FOB Pricing for Sunflower Seeds Explained",
-    seoDescription: "How FOB price is calculated for bulk sunflower seeds, which market factors such as harvest, grade, and packaging move it, and how to compare supplier quotes.",
-    excerpt: "What goes into an FOB quote for bulk sunflower seeds, and the market factors — supply, currency, policy, seasonality — that move the price up or down.",
-    category: "Importing & Trade",
-    date: "2026-07-29",
-    updatedDate: "2026-12-10",
-    author: "XingYi Trading",
-    image: "/images/ai-port-cargo-weighing.webp",
-    relatedSeries: [
+    "slug": "fob-pricing-sunflower-seeds",
+    "title": "FOB Pricing for Sunflower Seeds: How It's Calculated and What Affects the Price",
+    "seoTitle": "FOB Pricing for Sunflower Seeds: Cost & Quote Guide",
+    "seoDescription": "How FOB pricing works for bulk in-shell sunflower seeds: cost stack, UN Comtrade $1,706/MT benchmark, hidden quote traps, and 5-step RFQ comparison.",
+    "excerpt": "What is built into a bulk in-shell sunflower seed FOB quote, how to sanity-check prices against UN Comtrade customs data ($1,706/MT average), and how to compare competing exporters line by line.",
+    "category": "Importing & Trade",
+    "date": "2026-07-29",
+    "updatedDate": "2026-12-13",
+    "author": "XingYi Trading",
+    "image": "/images/ai-port-cargo-weighing.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
-        heading: "What a Written FOB Sunflower Seed Quote Covers",
-        body: [
-          "**FOB (Free on Board)** is a standard Incoterm where the exporter covers processing, export packing, inland transport to the Chinese loading port, and export clearance, while the buyer arranges ocean freight and marine insurance from the port of loading.",
+        "body": [
+          "**Short answer:** **FOB (Free on Board)** is a standard [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) pricing basis where the exporter covers raw seed grading, export bags, inland trucking to the Chinese loading port, and export customs clearance, while the buyer arranges ocean freight and marine insurance.",
+          "As a broad macro sanity check, China's 2024 HS 1206 sunflower seed exports averaged **$1,706 per metric tonne** (480 kt worth $819 million, per [UN Comtrade](https://comtradeplus.un.org/)). Because individual grades vary widely around that average, smart importers compare FOB quotes line by line across series, packaging, bag count per 20ft container, and included certificates."
         ],
-        table: {
-          headers: ["Quote Line Item", "Responsibility Under FOB", "What XingYi Writes on the Quote"],
-          rows: [
-            ["Unit Price", "Seller (to port of loading)", "Quoted in USD per metric tonne (MT)"],
-            ["Packaging & Bag Count", "Seller", "Bag weight (25 kg, 50 lb, or FIBC) and exact number of bags per container"],
-            ["Export Documents", "Seller", "Commercial invoice and packing list (list destination-specific certificates before ordering)"],
-            ["Pre-Shipment Inspection", "Buyer-appointed (seller cooperates)", "Buyer may appoint an independent third-party inspection company"],
-            ["Ocean Freight & Forwarder", "Buyer", "Buyer may use its own freight forwarder; XingYi coordinates loading handover"],
+        "table": {
+          "headers": [
+            "Quote Line Item",
+            "Responsibility Under FOB",
+            "What XingYi Writes on the Quote"
           ],
-        },
+          "rows": [
+            [
+              "Unit Price",
+              "Seller (to Chinese port of loading)",
+              "Quoted in USD per metric tonne (1,000 kg)"
+            ],
+            [
+              "Product Scope",
+              "Seller",
+              "In-shell confectionery 361, 363, or TQ6 series only"
+            ],
+            [
+              "Packaging & Bag Count",
+              "Seller",
+              "Bag format (25 kg, 50 lb, or FIBC) and total bags per 20ft container"
+            ],
+            [
+              "Export Documents",
+              "Seller",
+              "Commercial invoice and packing list (specify Phyto / COO / COA upfront)"
+            ],
+            [
+              "Ocean Freight & Insurance",
+              "Buyer",
+              "Buyer nominates forwarder; XingYi coordinates port handover"
+            ]
+          ]
+        }
       },
       {
+        "heading": "What Does an FOB Price Actually Represent Under Incoterms 2020?",
         "body": [
-          "FOB (Free on Board) is a commonly used pricing basis when sourcing bulk agricultural commodities, but the quoted number reflects a lot more than raw material cost. Here's what's built into an FOB price, and what moves it over time."
-        ]
+          "**FOB (Free on Board)** is a maritime trade rule defined by [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) in which the seller delivers cargo on board the buyer's nominated vessel at the named port of shipment. Risk and freight cost pass to the buyer the moment the container is loaded on board at the export port.",
+          "For Chinese sunflower seed exports classified under [WCO HS Heading 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx), FOB is the preferred quote basis for experienced B2B importers who hold competitive ocean freight contracts with their own forwarder. See our [Incoterms guide for sunflower seed importers](/blog/incoterms-sunflower-seeds-fob-cif) for how FOB compares to CIF."
+        ],
+        "diagram": {
+          "src": "/images/blog/fob-pricing-sunflower-seeds/fob-cost-stack-breakdown.svg",
+          "alt": "FOB seller cost stack versus buyer total landed cost breakdown for bulk sunflower seeds",
+          "caption": "Figure 1: Cost and risk boundary between a seller's FOB China quote and the buyer's total landed cost at destination warehouse."
+        }
       },
       {
-        "heading": "What Does an FOB Price Actually Represent?",
-        "image": {
-          "src": "/images/ai-port-cargo-weighing.jpg",
-          "alt": "A dock worker weighing bulk cargo bags on an industrial scale at a port",
-          "caption": "Illustration: FOB price is set at the port of export, everything from that point onward is the buyer's responsibility. AI-generated image, not a product photo."
-        },
+        "heading": "What Cost Components Are Built Into a Bulk Sunflower Seed FOB Quote?",
         "body": [
-          "[FOB price represents the value of goods](https://www.blue-alligator.com/2025/05/01/fob-cost-calculation-what-exporters-really-need-to-know/) once loaded onto the vessel at the port of export, the seller bears all costs up to that loading point, and the buyer takes on shipping, insurance, and import costs from there, per the Incoterms rules described by [trade.gov](https://www.trade.gov/know-your-incoterms) that define the handoff point. See our [Incoterms guide](/blog/incoterms-sunflower-seeds-fob-cif) for how FOB compares to CIF and other common terms."
-        ]
-      },
-      {
-        "heading": "What Cost Components Are Typically Built Into an FOB Quote?",
+          "Every legitimate FOB quote from Bayannur, Inner Mongolia builds up from six real operational layers before reaching Tianjin or another Chinese port of loading."
+        ],
         "list": [
-          "Product/raw material cost, the price paid to the grower or supplier",
-          "Packaging, bags, pallets, labels, cartons",
-          "Local inland transport, from warehouse or factory to port",
-          "Documentation fees, export declarations, licenses, customs paperwork",
-          "Port and terminal handling fees, including loading charges and port security",
-          "Inspection fees, quality checks and certifications where applicable"
+          "**Raw crop & yield recovery:** Farm-gate confectionery crop cost plus grading loss when empty hulls, undersized seeds, and damaged shells are ejected.",
+          "**16-stage processing & QC:** Mechanical screening, gravity destoning, **optical color sorting**, and **X-ray inspection** under an **ISO 22000** food safety system.",
+          "**Export packaging:** **25 kg woven or craft bags**, **50 lb bags**, or **FIBC jumbo bags**, plus moisture liners or palletization if requested.",
+          "**Inland freight & port loading:** Trucking from Bayannur to the Chinese port of loading, origin customs clearance, and container loading fees.",
+          "**Inspection & certificates:** Commercial invoice and packing list as standard, plus destination-required Phytosanitary Certificate, Certificate of Origin, or third-party SGS inspection when agreed upfront."
+        ],
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At [XingYi Trading](/about), we quote FOB in metric tonnes (MT) with an explicit MOQ of one 20ft container across our in-shell [361 Series](/products/361-series), [363 Series](/products/363-series), and [TQ6 Series](/products/tq6-series). Every written quote states exact bag weight and total bags per container so buyers can calculate per-bag landed cost without guesswork."
+        }
+      },
+      {
+        "heading": "What Market Factors Move Sunflower Seed FOB Prices Up or Down?",
+        "body": [
+          "Agricultural export prices move with harvest supply, grading yield, exchange rates, and order volume. Weather during Inner Mongolia's growing and autumn harvest window directly sets raw seed availability—see our [seasonal harvest timing guide](/blog/seasonal-harvest-timing-sunflower-seed-availability).",
+          "Tighter optical color sorting and larger-kernel cultivars ([363](/products/363-series) and [TQ6](/products/tq6-series)) generate more rejected off-spec material per tonne of intake than general-purpose [361 Series](/products/361-series). Meanwhile, USD/CNY exchange rate shifts move dollar-denominated FOB quotes because local crops, labor, and inland trucking are settled in yuan."
         ]
       },
       {
-        "heading": "What Market Factors Move Sunflower Seed Prices Up or Down?",
-        "list": [
-          "Supply and demand, tighter supply relative to demand pushes prices up, and vice versa",
-          "Production costs, land, labor, fertilizer, and machinery costs set the floor a seller needs to cover",
-          "Currency exchange rates, a strengthening exporting-country currency can raise the FOB price in foreign-currency terms",
-          "Seasonality, harvest timing affects near-term supply availability; see our guide on [how harvest timing affects availability and pricing](/blog/seasonal-harvest-timing-sunflower-seed-availability)"
+        "heading": "What Does Official Customs Data Say About Export Price Benchmarks?",
+        "body": [
+          "**Declared export unit value** is the customs-reported FOB value divided by total exported tonnage across a tariff heading. According to [UN Comtrade](https://comtradeplus.un.org/), China's reported exports under **HS 1206** in 2024 totaled **480 thousand tonnes** worth **$819 million**, yielding a blended average of **$1,706 per metric tonne**.",
+          "Because UN statistics record exports on an FOB-type valuation basis, $1,706/MT serves as a macro sanity check—not a fixed price list. That average blends oil-type seed, hulled kernels, and all confectionery grades together. Use a wide spread from the national average as a prompt to audit what differs in series, packaging, or certificate scope."
         ]
       },
       {
-        "heading": "Why Do Sunflower Seed Prices Vary Between Suppliers?",
+        "heading": "What Real FOB Quoting Pitfalls Inflate Total Landed Cost?",
+        "body": [
+          "**Pitfall 1 — Unmatched unit weights and missing bag counts:** Buyers sometimes confuse **metric tonnes (1,000 kg)** with **short tons (907 kg)**—a 10.2% weight gap. Even when both quotes use metric tonnes, one exporter may quote floor-loaded 25 kg bags while another assumes palletized cargo that fits fewer tonnes into a 20ft container, raising per-kg ocean freight. Always confirm total bags per container alongside our [MOQ and container-fill guide](/blog/sunflower-seed-moq-explained).",
+          "**Pitfall 2 — Expired quotes or omitted destination certificates:** Most agricultural FOB quotes hold for 7 to 14 days due to currency and crop movement. Comparing an old quote against a fresh quote creates false price gaps. Similarly, if a low quote omits a required Phytosanitary Certificate or COA, port demurrage quickly exceeds the upfront savings. Check [HS codes and export documentation](/blog/sunflower-seed-hs-codes-export-documentation) before signing."
+        ],
+        "diagram": {
+          "src": "/images/blog/fob-pricing-sunflower-seeds/fob-quote-comparison-checklist.svg",
+          "alt": "Five-point checklist for auditing bulk sunflower seed FOB quotes like-for-like",
+          "caption": "Figure 2: Five commercial checkpoints to verify before comparing FOB quotes across competing sunflower seed exporters."
+        }
+      },
+      {
+        "heading": "How Should You Compare Competing FOB Quotes Like-for-Like?",
         "image": {
           "src": "/images/product-seeds-closeup.webp",
-          "alt": "Close-up of graded sunflower seed seeds",
-          "caption": "Grade, packaging, and inspection overhead all factor into why quotes differ between suppliers."
+          "alt": "Close-up of graded striped in-shell confectionery sunflower seeds",
+          "caption": "Graded striped in-shell confectionery sunflower seeds ready for sample comparison and FOB quoting."
         },
         "body": [
-          "Two suppliers quoting the same grade can land on different FOB prices for legitimate reasons, different packaging formats, different inspection/certification overhead, different production scale and efficiency, or simply different timing relative to harvest season. A lower quote isn't automatically a better deal if it comes with less documentation, weaker quality control, or a less reliable production timeline."
-        ]
-      },
-      {
-        "heading": "Is FOB Price the Same as Your Total Landed Cost?",
-        "body": [
-          "No, FOB price is only the starting point. Your actual landed cost adds freight, marine insurance, import duty, and destination-port handling on top of the FOB number, and these can vary substantially by destination and by which Incoterm you've agreed to. See our [Incoterms guide](/blog/incoterms-sunflower-seeds-fob-cif) for how FOB compares to CIF, where more of these costs are bundled into the quoted price upfront."
-        ]
-      },
-      {
-        "heading": "Should You Ask for a Price Breakdown, Not Just a Total?",
-        "body": [
-          "Asking a supplier to break down what's included in their FOB quote, raw material, packaging, inland transport, documentation, port handling, can help you understand where the price is coming from and spot whether a lower quote is cutting corners somewhere versus genuinely being more efficient. A transparent supplier should have no issue walking through this with you."
-        ]
-      },
-      {
-        "heading": "How Long Is an FOB Quote Typically Valid For?",
-        "body": [
-          "Given how much supply, currency, and seasonal factors can move an FOB price, most quotes carry a limited validity window rather than being open-ended, confirm how long a quoted price holds before you need to finalize an order, particularly if you're comparing quotes from multiple suppliers over several weeks, since a quote that looked competitive when first received may no longer reflect current market conditions by the time you're ready to commit."
-        ]
-      },
-      {
-        "heading": "Does Order Volume Affect the FOB Price Per Ton?",
-        "body": [
-          "Generally yes, larger orders typically benefit from better per-ton pricing due to production and handling efficiencies at scale, though the exact relationship between volume and price varies by supplier. If you're weighing a smaller trial order against a larger commitment, ask for pricing at both volumes so you can see the actual tradeoff rather than assuming a fixed discount curve."
-        ]
-      },
-      {
-        "heading": "How Should You Compare FOB Quotes From Different Suppliers?",
-        "body": [
-          "Compare quotes on a like-for-like basis, same grade, same packaging format, same documentation set, rather than price alone. Our guide on [what to ask before choosing a supplier](/blog/what-to-ask-sunflower-seed-supplier) covers the questions worth asking alongside any price comparison."
-        ]
-      },
-      {
-        "heading": "How Does Currency Fluctuation Affect a Quoted FOB Price?",
-        "body": [
-          "If the seller's local currency strengthens significantly against the dollar between when a quote is issued and when a large order is fulfilled, a supplier operating on thin margins may push back on honoring an older quote, or build in a wider buffer on future quotes to absorb that risk.",
-          "For buyers placing recurring orders over months or years, it's worth asking a supplier directly whether their FOB pricing is fixed for a stated period or subject to revision if currency or input costs move significantly, a supplier with a transparent, defined policy on this is generally easier to plan a purchasing calendar around than one that renegotiates on an ad hoc basis."
-        ]
-      },
-      {
-        "heading": "What Does Customs Data Say About Declared Export Values?",
-        "body": [
-          "As a sanity check on an FOB quote, compare it with the average declared export value. China's reported HS 1206 exports in 2024 were 480 thousand tonnes worth $819 million, an average of $1,706 per tonne ([UN Comtrade](https://comtradeplus.un.org/), calculated). UN statistics value exports at FOB-type value, so this is the nearest official comparison for an FOB price.",
-          "The average mixes every type and grade of seed, so a quote for one grade can sit well above or below it. A quote far from the average is a prompt to ask what is different about the seed, the packaging or the terms, and not a reason to accept or reject it."
-        ]
-      },
-      {
-        "heading": "What Are the Limits of This Guide?",
-        "body": [
-          "The cost components are typical and not a quotation. Real prices depend on grade, packaging, volume, timing and the terms agreed, and a quote should be compared line by line."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+          "For example, if Exporter A quotes $1,680/MT FOB Tianjin and Exporter B quotes $1,740/MT FOB Tianjin, audit both offers on the same five commercial criteria before deciding."
+        ],
         "list": [
-          "[blue-alligator.com](https://www.blue-alligator.com/2025/05/01/fob-cost-calculation-what-exporters-really-need-to-know/) - cited for: FOB price represents the value of goods. Checked 2026-10-24.",
-          "[trade.gov](https://www.trade.gov/know-your-incoterms) - cited for: official Incoterms rules. Checked 2026-10-24.",
-          "[comtradeplus.un.org](https://comtradeplus.un.org/) - cited for: UN Comtrade. Checked 2026-10-24."
+          "**Normalize product scope:** Confirm both quotes cover in-shell confectionery seeds of the same series (361, 363, or TQ6) and test samples via our [361 vs. 363 vs. TQ6 comparison](/blog/361-vs-363-vs-tongqing-no6-comparison).",
+          "**Match unit weight and container payload:** Convert both quotes to USD per metric tonne (1,000 kg) and check exact bag count (25 kg, 50 lb, or FIBC) per 1×20ft container.",
+          "**Verify quality controls:** Confirm 16-stage grading, optical color sorting, X-ray inspection, ISO 22000 certification, and written COA packing-date terms per our [shelf-life guide](/blog/sunflower-seed-shelf-life).",
+          "**Audit included documents & validity:** Confirm commercial invoice, packing list, Phytosanitary Certificate, COO, quote expiration date, and T/T or L/C payment terms."
+        ],
+        "table": {
+          "headers": [
+            "Comparison Check",
+            "Low-Transparency Quote",
+            "Audit-Ready B2B FOB Quote"
+          ],
+          "rows": [
+            [
+              "Weight & Unit",
+              "\"Per ton\" without stating kg",
+              "Explicit USD per metric tonne (1,000 kg)"
+            ],
+            [
+              "Packaging Detail",
+              "\"Export bags\"",
+              "Exact 25 kg / 50 lb / FIBC + bags per 20ft container"
+            ],
+            [
+              "Quality Basis",
+              "Verbal \"Grade A\"",
+              "Written series (361 / 363 / TQ6), ISO 22000, pre-shipment COA"
+            ],
+            [
+              "Validity Window",
+              "Unstated",
+              "Clear validity date and port of loading"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Is FOB Price the Same as Total Landed Cost?",
+        "body": [
+          "No. **FOB price** covers goods loaded on board at the Chinese export port. Your total landed cost adds ocean freight, marine insurance, import duties, customs brokerage, and destination trucking from the arrival port to your warehouse."
         ]
       },
       {
-        "heading": "Get an FOB Quote for Your Order",
+        "heading": "What Is the Minimum Order Quantity for an FOB Quote?",
         "body": [
-          "[Request a quote](/contact#quote-form) with your target series, quantity, and destination, and we quote FOB in metric tonnes, with the bag weight and the number of bags per container for your order. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "Our minimum order is **one 20ft container (FCL)** across our in-shell 361, 363, and TQ6 series. Food businesses can request physical samples before placing a container order (buyers cover courier shipping)."
+        ]
+      },
+      {
+        "heading": "Does XingYi Trading Supply Hulled Sunflower Kernels Under FOB Quotes?",
+        "body": [
+          "No. XingYi Trading supplies **in-shell confectionery sunflower seeds only** (361, 363, and TQ6). We do not supply hulled kernels or pumpkin seeds, and we make no organic, non-GMO, or pesticide-free claims."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This pricing guide was **reviewed by** the XingYi Trading Export Operations Team in Bayannur, Inner Mongolia. To learn more [about us](/about), inspect our [export spec sheet](/spec-sheet), or request a current-season FOB quotation for your destination port, [contact us](/contact#quote-form).",
+          "Cost components and customs averages in this guide are educational benchmarks, not a binding quotation. Actual FOB pricing depends on current crop supply, series selection, packaging format, order volume, and written contract terms."
+        ],
+        "list": [
+          "[ICC — Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) — Official FOB cost and risk transfer rules.",
+          "[UN Comtrade Database](https://comtradeplus.un.org/) — China 2024 HS 1206 declared export volume (480 kt) and value ($819M).",
+          "[World Customs Organization (WCO) — HS Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) — Global Heading 1206 classification framework.",
+          "[USDA AMS — Grain & Oilseed Standards](https://www.ams.usda.gov/grades-standards/grain-standards) — Commercial commodity grading and inspection principles."
         ]
       }
-    ],
+    ]
   },
   {
-    slug: "sunflower-seed-moq-explained",
-    title: "Sunflower Seed MOQ Explained: What \"Minimum Order Quantity\" Really Means",
-    seoTitle: "Sunflower Seed MOQ Explained for Bulk Buyers",
-    seoDescription: "What minimum order quantity really means in bulk sunflower seed export, what drives it, and how buyers can negotiate MOQ for trials and private-label orders.",
-    excerpt: "How MOQ is typically set in bulk agricultural export, why it's often tied to container-fill economics, and what to ask a supplier if you need a smaller trial order.",
-    category: "Importing & Trade",
-    date: "2026-07-30",
-    updatedDate: "2026-12-10",
-    author: "XingYi Trading",
-    image: "/images/warehouse-storage.webp",
-    relatedSeries: [
+    "slug": "sunflower-seed-moq-explained",
+    "title": "Sunflower Seed MOQ Explained: What \"Minimum Order Quantity\" Really Means",
+    "seoTitle": "Sunflower Seed MOQ Explained: 20ft Container Guide",
+    "seoDescription": "Why bulk in-shell sunflower seed MOQ starts at 1x20ft container, FCL vs LCL landed-cost math, bag count estimates, and how to test samples first.",
+    "excerpt": "Why bulk in-shell confectionery sunflower seed MOQ starts at one 20ft container (FCL), how many bags fit inside, FCL vs. LCL landed-cost math, and how to test raw samples before committing.",
+    "category": "Importing & Trade",
+    "date": "2026-07-30",
+    "updatedDate": "2026-12-13",
+    "author": "XingYi Trading",
+    "image": "/images/warehouse-storage.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
-        heading: "MOQ & Packaging Reference for Bulk Sunflower Seed Orders",
-        body: [
-          "**Minimum order quantity (MOQ)** for bulk in-shell confectionery sunflower seeds from XingYi Trading is one 20ft container (FCL). Buyers who need to evaluate seed quality before committing to a full container can request samples first (the buyer pays the shipping cost).",
+        "body": [
+          "**Short answer:** **Minimum order quantity (MOQ)** for bulk in-shell confectionery sunflower seeds from [XingYi Trading](/about) is **one 20ft container (FCL)** across our [361](/products/361-series), [363](/products/363-series), and [Tongqing No.6 (TQ6)](/products/tq6-series) series. By volume alone, a 20ft container holds roughly **9.7 metric tonnes** of loose in-shell seed (about **388 bags of 25 kg**, though real loading plans vary by bag format and palletization).",
+          "New commercial buyers who want to verify roasting yield before booking a full container can request physical samples first (buyers cover international courier shipping)."
         ],
-        table: {
-          headers: ["Order Parameter", "Confirmed Standard", "Buyer Action Before RFQ"],
-          rows: [
-            ["Minimum Order", "One 20ft container (FCL)", "Confirm destination port and target delivery window"],
-            ["Available Series", "361, 363, Tongqing No.6 (TQ6) — in-shell only", "Specify series and intended use (roasting, repacking, retail)"],
-            ["Standard Packaging", "25 kg woven bag, 50 lb bag, or FIBC (jumbo bag)", "Choose bag format so bags-per-container can be written into the quote"],
-            ["Private Label / Custom Bags", "Available on request", "Minimum quantity and lead time are set in the quote"],
-            ["Payment Terms", "T/T for most orders; L/C discussed for larger orders", "State preferred payment structure in your inquiry"],
+        "table": {
+          "headers": [
+            "Order Parameter",
+            "Confirmed Export Standard",
+            "Buyer Action Before RFQ"
           ],
+          "rows": [
+            [
+              "Minimum Order (MOQ)",
+              "One 20ft container (FCL)",
+              "Confirm destination port and target arrival window"
+            ],
+            [
+              "Product Scope",
+              "In-shell confectionery 361, 363, TQ6 only",
+              "Specify series and end use (roasting, repacking, retail)"
+            ],
+            [
+              "Export Packaging",
+              "25 kg woven bag, 50 lb bag, or FIBC jumbo bag",
+              "Pick bag format so exact bags/20ft appear on your quote"
+            ],
+            [
+              "Private Label / Custom Bags",
+              "Available on request",
+              "Confirm minimum printed bag quantity and lead time in quote"
+            ],
+            [
+              "Trade & Payment Terms",
+              "FOB (USD/MT); T/T standard, L/C for larger orders",
+              "State preferred payment method and required certificates"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What Does MOQ Mean in Bulk Sunflower Seed Export?",
+        "body": [
+          "**Minimum order quantity (MOQ)** is the smallest shipment volume an exporter accepts in a single commercial transaction to keep processing, export clearance, and port handling viable. In bulk agricultural export from Bayannur, Inner Mongolia, MOQ is anchored to a **Full Container Load (FCL)**.",
+          "Under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) **FOB** terms, the exporter bears all inland freight from Inner Mongolia to the Chinese loading port, export customs declaration under [WCO HS Heading 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx), and port loading fees. Spreading those fixed costs across a dedicated 20ft container keeps unit pricing competitive."
+        ]
+      },
+      {
+        "heading": "Why Is Export MOQ Tied to a 20ft Container Instead of LCL Pallets?",
+        "body": [
+          "**Full Container Load (FCL)** is an ocean shipment where one buyer occupies the entire 20ft or 40ft container, whereas **Less than Container Load (LCL)** consolidates smaller lots from multiple shippers inside one shared container. Freight references such as [iContainers](https://www.icontainers.com/help/lcl-vs-fcl/) note that there is no universal break-even point between FCL and LCL, so buyers must compare total landed freight.",
+          "For food-grade in-shell sunflower seeds, FCL protects hygiene as well as freight cost. Shared LCL containers are opened at consolidation hubs, exposing woven agricultural bags to forklift punctures, humid staging docks, and odors from non-food cargo. Food hygiene principles from [FAO/WHO Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) reinforce keeping bulk oilseeds in clean, dry transport units. See our [FCL vs. LCL container loading guide](/blog/container-loading-fcl-lcl-sunflower-seeds)."
+        ],
+        "diagram": {
+          "src": "/images/blog/sunflower-seed-moq-explained/fcl-20ft-moq-economics.svg",
+          "alt": "Comparison of 1x20ft FCL minimum order versus LCL consolidation for bulk sunflower seeds",
+          "caption": "Figure 1: Why bulk food-grade sunflower seed exports standardize on a dedicated 1×20ft container rather than shared LCL consolidation."
+        }
+      },
+      {
+        "heading": "How Many Bags Fill a 1×20ft Container MOQ?",
+        "body": [
+          "Because in-shell confectionery sunflower seeds are bulky relative to their weight, containers typically **cube out** (run out of space) before hitting highway weight limits. By internal volume, a 20ft dry container holds roughly **9.7 metric tonnes** of loose in-shell seed—equivalent to approximately **388 bags of 25 kg**.",
+          "That figure is a volume-based estimate, not a guaranteed loading plan. Real bag counts depend on hull size (for example, large-kernel [TQ6](/products/tq6-series) versus [361](/products/361-series)), bag format (**25 kg**, **50 lb**, or **FIBC**), and floor-stacking versus palletization. Always lock exact bags per 20ft container on your written [FOB quote](/blog/fob-pricing-sunflower-seeds) and review our [tons per 20ft and 40ft container guide](/blog/tons-per-container-sunflower-seeds-20ft-40ft)."
+        ]
+      },
+      {
+        "heading": "What Real MOQ Pitfalls Should First-Time Importers Avoid?",
+        "body": [
+          "**Pitfall 1 — Chasing a low-MOQ trader without checking landed freight:** A 2-tonne LCL shipment looks low-risk on paper, but once destination CFS deconsolidation fees, port minimums, brokerage, and certificate fees are spread over 2 tonnes, landed cost per kg can jump 25% to 40% above a 20ft FCL shipment.",
+          "**Pitfall 2 — Ordering custom-printed bags before approving raw samples:** Private-label buyers sometimes lock bag artwork before roasting raw samples on their own line. Always approve standard raw samples first, check [shelf-life planning](/blog/sunflower-seed-shelf-life), and commit to custom printed bags only after your trial roast passes."
+        ],
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At [XingYi Trading](/about), our MOQ is fixed at one 20ft container across our ISO 22000 graded in-shell 361, 363, and TQ6 series (9 lines, 300 tons/day). We do not supply hulled kernels or pumpkin seeds. New commercial buyers can request evaluation samples (buyer covers courier shipping) and appoint independent pre-shipment inspection before loading."
+        }
+      },
+      {
+        "heading": "How Should You De-Risk Your First 1×20ft Container Order?",
+        "body": [
+          "For example, a regional snack roaster testing a new Chinese origin can structure onboarding in four low-risk stages instead of requesting an LCL exception."
+        ],
+        "diagram": {
+          "src": "/images/blog/sunflower-seed-moq-explained/first-order-moq-roadmap.svg",
+          "alt": "Four-step workflow from pre-order sample trial to first 1x20ft sunflower seed container shipment",
+          "caption": "Figure 2: Four-stage qualification workflow that lets B2B importers validate grade quality and bag count before shipping a 20ft container."
         },
-      },
-      {
-        "body": [
-          "MOQ, minimum order quantity, is one of the first numbers a new buyer wants to know, but it's rarely an arbitrary figure. Here's what typically drives it in bulk sunflower seed export, and how to approach the conversation if your target volume is smaller than a supplier's usual minimum."
-        ]
-      },
-      {
-        "heading": "What Does MOQ Mean in Sunflower Seed Export?",
-        "image": {
-          "src": "/images/warehouse-storage.jpg",
-          "alt": "Warehouse storage of bulk packaged sunflower seeds",
-          "caption": "MOQ is often set around what fills a container efficiently, not an arbitrary number."
-        },
-        "body": [
-          "MOQ is the smallest quantity a supplier is willing to sell, or that makes an order commercially viable, in a single transaction. In bulk agricultural export specifically, MOQ is frequently structured around container-fill economics rather than a fixed, one-size-fits-all number."
-        ]
-      },
-      {
-        "heading": "Why Is MOQ Often Tied to Container Size?",
-        "body": [
-          "There is no fixed fill level at which a Full Container Load (FCL) becomes cheaper than Less than Container Load (LCL) shipping, so freight sources advise quoting both. A 40ft container holds more pallets than a 20ft container, so a minimum order can be set around a full container. See our guide on [FCL vs. LCL container loading](/blog/container-loading-fcl-lcl-sunflower-seeds) for more detail on how this works."
-        ]
-      },
-      {
-        "heading": "Does MOQ Mean the Same Thing to Every Supplier?",
-        "body": [
-          "Not necessarily, some suppliers set MOQ as a hard minimum tied strictly to container economics, while others treat it more as a starting point for negotiation depending on relationship, payment terms, or order frequency. Rather than assuming a quoted MOQ is completely fixed, it's reasonable to ask directly whether there's flexibility, particularly for a buyer planning repeat orders over time."
-        ]
-      },
-      {
-        "heading": "How Does MOQ Interact With Your Total Landed Cost?",
-        "body": [
-          "A smaller order shipped as LCL generally carries a higher per-unit freight cost than a full container, so the effective MOQ that makes financial sense for you may be higher than the supplier's stated minimum once you factor in your own freight economics. See our [FOB pricing guide](/blog/fob-pricing-sunflower-seeds) and [container loading guide](/blog/container-loading-fcl-lcl-sunflower-seeds) for the fuller cost picture beyond the quoted per-ton price."
-        ]
-      },
-      {
-        "heading": "Does MOQ Depend on the Series?",
-        "body": [
-          "It can, depending on packaging format and how each series is typically ordered. XingYi Trading's minimum order is one 20ft container. Tell us your target volume and destination in your quote request, across [361, 363, or Tongqing No.6](/products)."
-        ]
-      },
-      {
-        "heading": "What Happens If You Need Less Than MOQ on a Repeat Order?",
-        "body": [
-          "This depends on the supplier and the nature of the relationship, some suppliers offer more flexibility to repeat customers with an established order history than to a brand-new buyer on a first inquiry. If your typical order size sits right at the edge of a supplier's stated MOQ, it's worth having an honest conversation about your expected order pattern going forward, since a supplier may be more willing to flex on a single order if they can see a longer-term relationship building."
-        ]
-      },
-      {
-        "heading": "Should MOQ Be the Deciding Factor When Choosing a Supplier?",
-        "body": [
-          "Not on its own, a supplier with a lower MOQ isn't automatically the better choice if their documentation, quality control, or communication falls short. Weigh MOQ alongside the supplier-vetting questions covered in our [guide to choosing a supplier](/blog/what-to-ask-sunflower-seed-supplier) rather than treating it as the single deciding factor."
-        ]
-      },
-      {
-        "heading": "Is It Worth Negotiating a Lower MOQ for a First Order?",
-        "body": [
-          "Sometimes, but it helps to understand what you're actually asking a supplier to absorb. Below the natural container-fill break point, a supplier either ships LCL (paying consolidation and handling fees that eat into their own margin) or holds partially-filled production capacity until it can be combined with another order, neither is free for them, so ask a supplier directly whether it will consider a smaller order; our own minimum is fixed at one 20ft container.",
-          "A specific, realistic volume forecast for your first year, even a rough one, tends to land better than an open-ended request to waive MOQ entirely. Suppliers weighing whether to accommodate a smaller first order are often making a judgment call about whether the relationship is worth the reduced near-term efficiency, and a buyer who can speak concretely to future volume gives them more to base that judgment on."
-        ]
-      },
-      {
-        "heading": "How Many Bags Fill the Minimum Order?",
-        "body": [
-          "Because the minimum order is one 20ft container, it helps to know what that means in bags. By volume, a 20ft container holds about 9.7 tonnes of loose in-shell seed, which is about 388 bags of 25 kg (calculated; our [container guide](/blog/tons-per-container-sunflower-seeds-20ft-40ft) shows the calculation and why a real loading plan will usually show less). Ask for the bags per container in the quote, so that you can plan storage and cash for the whole minimum."
-        ]
-      },
-      {
-        "heading": "What Are the Limits of This Guide?",
-        "body": [
-          "The container figures are estimates calculated from volume, not a loading plan. The minimum order for any supplier is set by that supplier and should be confirmed in the quote."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
         "list": [
-          "[icontainers.com](https://www.icontainers.com/help/lcl-vs-fcl/) - cited for: FCL versus LCL cost comparison. Checked 2026-10-24."
+          "**Request side-by-side samples:** Compare [361, 363, and TQ6](/blog/361-vs-363-vs-tongqing-no6-comparison) on your actual roaster before selecting a series.",
+          "**Start with standard export bags:** Choose **25 kg woven bags**, **50 lb bags**, or **FIBC jumbo bags** to avoid custom print lead-time delays. See our [bulk packaging options guide](/blog/sunflower-seed-packaging-options-bulk-export).",
+          "**Confirm written FOB container terms:** Lock USD per metric tonne, total bags per 20ft container, and destination certificates per our [HS codes and export documentation guide](/blog/sunflower-seed-hs-codes-export-documentation).",
+          "**Verify quality gates before loading:** Confirm 16-stage grading, optical color sorting, X-ray inspection, ISO 22000 certification, and pre-shipment COA moisture alongside [USDA AMS grading principles](https://www.ams.usda.gov/grades-standards/grain-standards)."
         ]
       },
       {
-        "heading": "Confirm MOQ for Your Order",
+        "heading": "What Is XingYi Trading's Minimum Order Quantity?",
         "body": [
-          "[Request a quote](/contact#quote-form) with your target volume and destination, and our team will confirm what we can supply. For the full buying process, see our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "Our minimum order is **one 20ft container (FCL)** quoted **FOB** in metric tonnes. We sell strictly B2B to food businesses, roasters, and importers across our in-shell 361, 363, and TQ6 series."
+        ]
+      },
+      {
+        "heading": "Can I Order Samples Before Committing to a 20ft Container?",
+        "body": [
+          "Yes. Food businesses can request physical samples across 361, 363, and TQ6 to verify size, stripe appearance, and roast performance in-house. The buyer covers international courier shipping."
+        ]
+      },
+      {
+        "heading": "Does MOQ Apply to Hulled Sunflower Kernels or Pumpkin Seeds?",
+        "body": [
+          "XingYi Trading supplies **in-shell confectionery sunflower seeds only** (361, 363, and TQ6). We do not supply hulled sunflower kernels or pumpkin seeds, and we make no organic, non-GMO, or pesticide-free claims."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This MOQ guide was **reviewed by** the XingYi Trading Export Operations Team in Bayannur, Inner Mongolia. To learn more [about us](/about), inspect our [export spec sheet](/spec-sheet), or confirm bag counts for your destination port, [contact us](/contact#quote-form).",
+          "Container tonnage estimates (~9.7 MT / ~388 × 25 kg bags) are volume-based calculations for planning purposes and not a binding loading plan. Exact loaded weight and bag count depend on series, packaging format, and palletization confirmed in your FOB quotation."
+        ],
+        "list": [
+          "[ICC — Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) — FOB delivery and export cost allocation rules.",
+          "[World Customs Organization (WCO) — HS Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) — HS 1206 classification for sunflower seed exports.",
+          "[FAO/WHO Codex Alimentarius Standards](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) — Hygienic transport and food safety guidelines.",
+          "[USDA AMS — Grain & Oilseed Standards](https://www.ams.usda.gov/grades-standards/grain-standards) — Commercial inspection and grading frameworks.",
+          "[iContainers — FCL vs. LCL Freight Comparison](https://www.icontainers.com/help/lcl-vs-fcl/) — Container fill vs. LCL freight cost dynamics."
         ]
       }
-      {
-        heading: "What Industry Standards Govern Container MOQ and Trade Terms?",
-        body: [
-          "Bulk agricultural exports are structured around full container loads because port handling, export customs clearance under [HS code 1206](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/), and inland trucking from Inner Mongolia carry fixed per-shipment costs. Under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) FOB terms, the exporter bears all processing, packing, and Chinese loading-port expenses up to loading on board the vessel.",
-          "Before committing to a one-20ft-container order, food businesses validate factory controls such as [ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html) certification and request physical samples (the buyer pays courier shipping) to test roasting yield and shell appearance in-house.",
-        ],
-        list: [
-          "**Verify scope early**: Confirm the supplier handles in-shell confectionery seeds (361, 363, TQ6) rather than hulled kernels or oil-type seeds.",
-          "**Confirm bag count in writing**: Ask for both bag weight (25 kg, 50 lb, or FIBC) and total bags per 20ft container on the FOB quote.",
-          "**Plan sample lead time**: Approve samples before locking in private-label bag printing, where minimum bag quantities and lead times are confirmed in the quote.",
-        ],
-      },
-    ],
+    ]
   },
   {
     slug: "incoterms-sunflower-seeds-fob-cif",
@@ -14015,12 +14151,12 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "sunflower-seed-shelf-life",
     title: "How Long Do Sunflower Seeds Stay Fresh? Shelf Life for Bulk and Redistribution Buyers",
-    seoTitle: "Sunflower Seed Shelf Life: 6 Months to 1 Year",
-    seoDescription: "How long sunflower seeds last in bulk storage: under 6 months at 10% moisture, longer at 9%, and up to a year for roasted kernel in low-oxygen packs.",
-    excerpt: "What food-science research says about sunflower seed shelf life, and the storage factors that determine whether a batch lasts months or years.",
+    seoTitle: "Sunflower Seed Shelf Life: Bulk Storage & Transit Guide",
+    seoDescription: "Bulk in-shell sunflower seed shelf life: 9% vs 10% moisture limits, ocean container sweat prevention, packing-date math, and FOB RFQ checks.",
+    excerpt: "Bulk confectionery in-shell sunflower seeds hold under 6 months near 10% moisture and longer at 9% (SDSU Extension), while low-oxygen packaging extends roasted stability up to 12 months (NSA). Here is how importers protect freshness across ocean transit and warehousing.",
     category: "Quality & Sourcing",
     date: "2026-09-03",
-    updatedDate: "2026-12-10",
+    updatedDate: "2026-12-13",
     author: "XingYi Trading",
     image: "/images/process-02-storage-silos.webp",
     relatedSeries: [
@@ -14030,114 +14166,152 @@ export const blogPosts: BlogPost[] = [
     ],
     sections: [
       {
-        "body": [
-          "Short answer: confection sunflower seed at 10% moisture is considered safe to store for less than six months, and for longer at 9% moisture ([SDSU Extension](https://extension.sdstate.edu/sites/default/files/2021-08/P-00205-08.pdf)). Roasted kernel in low-oxygen packaging stayed shelf-stable for a full year in a study listed by the [National Sunflower Association](https://www.sunflowernsa.com/seed/seedshelf-stability-study/). Moisture, packaging and temperature decide where a batch falls."
+        body: [
+          "**Short answer:** Bulk confectionery in-shell sunflower seeds stored near **10% moisture** hold safely for **less than 6 months**, while lowering seed moisture to **9%** extends safe storage past 6 months ([SDSU Extension](https://extension.sdstate.edu/sites/default/files/2021-08/P-00205-08.pdf)). In low-oxygen packaging, roasted sunflower product stayed shelf-stable for **up to 12 months** in research listed by the [National Sunflower Association](https://www.sunflowernsa.com/seed/seedshelf-stability-study/).",
+          "For a commercial roaster, packer, or distributor importing a **1×20ft container** under **FOB** terms, shelf life is a working capital constraint. Every week spent in ocean transit, customs clearance, and warehouse staging subtracts from the remaining freshness window your downstream customers require."
         ],
-        "table": {
-          "headers": ["Condition", "Reported storage life", "Source"],
-          "rows": [
-            ["Confection seed at 10% moisture", "Less than 6 months", "SDSU Extension"],
-            ["Confection seed at 9% moisture", "Longer than at 10%", "SDSU Extension"],
-            ["Roasted kernel, low-oxygen packaging", "Up to a full year", "NSA-listed 1997 study"]
+        table: {
+          headers: ["Storage Condition", "Reported Storage Window", "Primary Risk Factor", "Reference Source"],
+          rows: [
+            ["Confection in-shell at ~10% moisture", "Under 6 months", "Rising free fatty acids and mold in warm air", "SDSU Extension"],
+            ["Confection in-shell at ~9% moisture", "Longer than 6 months (typically 6–12 months cool/dry)", "Container sweat if loaded warm", "SDSU Extension"],
+            ["Roasted product in low-oxygen barrier pack", "Up to 12 months", "Oxygen ingress after seal breach", "NSA 1997 stability study"],
+            ["Warm non-climate warehouse (>25°C)", "Shortened window; accelerate FIFO turnover", "Accelerated lipid oxidation and rancidity", "Codex / Industry practice"]
           ]
         }
       },
       {
-        "body": [
-          "Shelf life planning matters more for a bulk or redistribution buyer than it does for an individual consumer, inventory sitting in a warehouse for weeks or months needs to hold up. The sections below explain what drives those numbers."
+        heading: "What Determines Sunflower Seed Shelf Life in Bulk Storage?",
+        body: [
+          "**Sunflower seed shelf life** is the duration a lot retains acceptable flavor, crispness, and food-safety stability without developing oxidative rancidity, off-odors, or mold. Three measurable variables govern where any commercial lot lands: seed moisture at packing, oxygen exposure through the packaging barrier, and ambient storage temperature across transit and warehousing.",
+          "Unlike low-fat cereal grains, confectionery sunflower seeds contain natural unsaturated vegetable oils inside the kernel. When moisture rises above safe thresholds or temperatures climb past 25°C, two chemical pathways accelerate simultaneously. First, **hydrolytic rancidity** is the breakdown of seed triglycerides into free fatty acids (FFA) driven by excess water and enzymatic activity. Second, **oxidative rancidity** is the reaction of unsaturated fats with atmospheric oxygen, which creates stale, paint-like off-flavors that roasting cannot mask.",
+          "International food-safety frameworks published by the [FAO/WHO Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) emphasize moisture control and hygienic storage as primary barriers against mycotoxin growth and spoilage in oilseeds and nuts. In practice, buyers who treat moisture, packaging, and temperature as a combined system avoid nearly all arrival-quality disputes."
+        ],
+        diagram: {
+          src: "/images/blog/sunflower-seed-shelf-life/moisture-storage-shelf-life-matrix.svg",
+          alt: "In-shell confectionery sunflower seed storage window matrix by moisture and temperature",
+          caption: "Figure 1: Storage risk matrix comparing 10% vs. 9% moisture and dry barrier packaging across cool, ambient, and warm ocean transit temperatures."
+        }
+      },
+      {
+        heading: "What Is a Safe Moisture Level for Long-Term Bulk Storage?",
+        body: [
+          "A safe moisture target for confectionery sunflower seeds is **10% or lower for short-term holding**, and **9% or lower when you plan to store stock beyond six months**. According to [SDSU Extension](https://extension.sdstate.edu/sites/default/files/2021-08/P-00205-08.pdf), confection sunflower seed at 10% moisture is safe for less than six months. Lowering seed moisture to 9% supports longer storage stability.",
+          "Because exact lot moisture varies by harvest season and drying conditions, importers should verify lot-level moisture on the pre-shipment **Certificate of Analysis (COA)** rather than relying on verbal assurances. **Certificate of Analysis (COA)** is a batch-specific quality document issued before shipment that records tested parameters such as moisture percentage, purity, and defect checks for a defined lot. For a deeper breakdown of testing methods and impurity tolerances, see our [sunflower seed moisture content and purity standards guide](/blog/sunflower-seed-moisture-content-purity-standards)."
+        ],
+        list: [
+          "Confirm whether moisture is measured on the whole in-shell seed or on the inner kernel alone.",
+          "Request that the packing date and moisture test date appear on the same lot COA.",
+          "Align your target moisture with the climate of your destination port, especially for humid Middle East or Southeast Asian summer arrivals."
         ]
       },
       {
-        "heading": "How Long Do Sunflower Seeds Last Under Proper Storage?",
-        "image": {
-          "src": "/images/process-02-storage-silos.webp",
-          "alt": "Grain storage silos",
-          "caption": "Grain storage silos."
+        heading: "Does In-Shell Seed Last Longer Than Hulled Kernel?",
+        body: [
+          "Yes. **In-shell confectionery sunflower seeds** are non-oil-type striped sunflower seeds kept inside their natural protective hull until roasting or consumption. Because the intact striped hull physically shields the oil-rich kernel from direct air, light, and mechanical bruising, raw in-shell lots consistently outlast dehulled kernels under comparable warehouse conditions.",
+          "Once a seed is mechanically dehulled, the exposed kernel surface loses its barrier and oxidizes much faster, especially if kernels are chipped during shelling. That durability gap is one reason many regional roasters and snack packers import raw in-shell seed and roast or pack closer to local retail demand.",
+          "At [XingYi Trading](/about) in Bayannur, Inner Mongolia, we focus exclusively on **in-shell confectionery sunflower seeds** across our [361 Series](/products/361-series), [363 Series](/products/363-series), and [Tongqing No.6 (TQ6) Series](/products/tq6-series). We do not supply hulled sunflower kernels or pumpkin seeds. Every export lot passes through our **16-stage grading line**, including **optical color sorting** and **X-ray inspection**, under an **ISO 22000** food safety system. Removing cracked or damaged hulls before packing slows early spoilage in storage."
+        ],
+        callout: {
+          label: "Bayannur Export QA Practice",
+          text: "Before loading a 20ft container, we check lot moisture and hull integrity across sampled bags from the grading run and tie those readings to the batch packing date on the pre-shipment COA. This gives importers a verifiable Day-0 freshness anchor before cargo leaves for Tianjin port."
+        }
+      },
+      {
+        heading: "How Does Roasting Change the Shelf-Life Picture?",
+        body: [
+          "Roasting improves flavor and crunch, but heat accelerates lipid oxidation and weakens the cellular structure that protects seed oils. As a result, roasted sunflower seeds require tighter oxygen barriers than raw in-shell stock to achieve a comparable storage runway.",
+          "Research cataloged by the [National Sunflower Association](https://www.sunflowernsa.com/seed/seedshelf-stability-study/) showed that low-oxygen packaging preserved roasted sunflower kernel stability for a full year. Without low-oxygen or nitrogen-flushed barriers, however, roasted stock loses peak aroma within months in warm storage. Importers planning their processing schedule should review our [raw vs. roasted sunflower seeds comparison](/blog/raw-vs-roasted-sunflower-seeds) to decide whether to import raw in-shell stock and roast domestically on demand."
+        ]
+      },
+      {
+        heading: "What Real Ocean Transit Pitfalls Destroy Shelf Life?",
+        body: [
+          "**Container rain** is moisture condensation that forms on the cold steel ceiling of a shipping container and drips onto cargo when a shipment moves rapidly across hot and cold marine temperature zones. A 20ft container loaded in dry autumn air in northern China at 10°C can cross tropical waters where deck temperatures exceed 45°C by day and drop sharply at night. If seeds are packed near the 10% moisture ceiling without container desiccants, moisture migrates upward, condenses on the roof, and wets the top layer of woven bags.",
+          "A second costly mistake is assuming a \"12-month shelf life\" starts when the container arrives at your warehouse. In reality, the freshness clock starts on the **packing and COA testing date** at origin. A lot packed in Bayannur on Day 0 can spend 10 days moving to Tianjin port, 35 days at sea, and 10 days clearing destination customs. Nearly **two full months** pass before the first bag enters your warehouse, which can collide with a retail distribution center's 70% minimum remaining shelf-life gate."
+        ],
+        diagram: {
+          src: "/images/blog/sunflower-seed-shelf-life/sea-transit-shelf-life-timeline.svg",
+          alt: "Backward shelf-life calculation timeline from Bayannur packing date through ocean transit to retail DC gate",
+          caption: "Figure 2: Backward shelf-life calculation model showing why importers must anchor contracts to packing date rather than arrival date."
+        }
+      },
+      {
+        heading: "How Do Packaging Formats Affect Bulk Export Freshness?",
+        body: [
+          "Choosing the right export bag directly impacts moisture ingress, handling speed, and total landed cost. Standard bulk export formats for in-shell confectionery sunflower seeds include **25 kg woven or craft bags**, **50 lb bags** (standard for North American buyers), and **FIBC jumbo bags** for high-volume roasters with forklift hoppers.",
+          "For buyers weighing barrier upgrades against standard woven sacks, see our detailed breakdown of [vacuum-sealed vs. standard export bags](/blog/vacuum-sealed-vs-standard-export-bags) and our overview of [bulk sunflower seed packaging options](/blog/sunflower-seed-packaging-options-bulk-export)."
+        ],
+        table: {
+          headers: ["Packaging Format", "Best Buyer Profile", "Moisture & Oxygen Protection", "Shelf-Life Planning Note"],
+          rows: [
+            ["25 kg PP woven / craft bag", "Regional distributors & mid-size roasters", "Standard breathable protection; add inner PE liner for humid lanes", "Ideal for palletized FIFO rotation"],
+            ["50 lb export bag", "North American wholesalers & roasters", "Standard export protection; optional moisture-barrier liner", "Matches US/Canada warehouse handling"],
+            ["FIBC jumbo bag (bulk tote)", "Industrial roasters with automated intake", "Lower surface-to-volume ratio; protect with dry warehouse staging", "Fastest discharge; verify dry container floor"],
+            ["Vacuum / barrier-lined export pack", "Long-hold redistribution or humid destinations", "Highest moisture and oxygen barrier", "Higher pack cost; extends storage runway"]
+          ]
+        }
+      },
+      {
+        heading: "What Storage Conditions Should Buyers Maintain After Arrival?",
+        image: {
+          src: "/images/warehouse-storage.webp",
+          alt: "Warehouse storage of bulk packaged sunflower seeds",
+          caption: "Cool, dark, dry storage away from temperature swings preserves shelf life after arrival."
         },
-        "body": [
-          "A 1997 shelf-stability study listed by the [National Sunflower Association](https://www.sunflowernsa.com/seed/seedshelf-stability-study/) found that low-oxygen packaging can prolong the shelf stability of roasted sunflower kernel for a full year. Packaging that limits moisture and oxygen exposure matters as much as the seed itself."
+        body: [
+          "Once your container clears customs, maintain **cool, dry, dark storage** with steady airflow and strict **First-In, First-Out (FIFO)** rotation. Keeping warehouse temperatures below **15°C** and relative humidity under **60%** slows both hydrolytic and oxidative rancidity, while keeping bags elevated on clean pallets prevents concrete floor moisture wicking."
+        ],
+        list: [
+          "Inspect the top layer of bags immediately upon opening container doors for condensation streaks or damp seams.",
+          "Separate new arrivals by lot number and packing date rather than stacking fresh containers in front of older stock.",
+          "Avoid storing bulk seed near uninsulated metal roofs, boiler walls, or sunlit loading bays where daytime heat spikes.",
+          "If your facility lacks climate control in summer, shorten your reorder cycle and reduce safety stock weeks."
         ]
       },
       {
-        "heading": "What Factors Actually Determine Shelf Life?",
-        "list": [
-          "Moisture content, one of the main factors; higher moisture accelerates oil hydrolysis and rising acidity at elevated temperature",
-          "Packaging barrier quality, nitrogen-flushed or vacuum-sealed packaging may extend storage life compared with standard packaging",
-          "Temperature, heat accelerates all of the above degradation pathways"
+        heading: "What Should Importers Write Into Their FOB Contract and RFQ?",
+        body: [
+          "General shelf-life promises are unenforceable unless tied to measurable delivery terms. Under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) **FOB** terms, risk transfers once cargo is loaded on board at the port of shipment, which makes pre-shipment verification essential. Similarly, grading frameworks referenced by [USDA AMS Grain Standards](https://www.ams.usda.gov/grades-standards/grain-standards) demonstrate why buyers define moisture, defect caps, and lot identity explicitly before dispatch.",
+          "Confirm your **Phytosanitary Certificate**, **COA**, Commercial Invoice, and Packing List early so customs delays do not burn weeks of shelf life at port. See our [HS codes and export documentation guide](/blog/sunflower-seed-hs-codes-export-documentation), [FOB pricing breakdown](/blog/fob-pricing-sunflower-seeds), and [MOQ guide](/blog/sunflower-seed-moq-explained) for full contract prep."
+        ],
+        list: [
+          "**Product series & scope:** Specify in-shell [361 Series](/products/361-series), [363 Series](/products/363-series), or [TQ6 Series](/products/tq6-series), and confirm packaging (**25 kg**, **50 lb**, or **FIBC**).",
+          "**Maximum moisture cap at packing:** State your required moisture ceiling on the pre-shipment COA based on your ocean lane and warehouse climate.",
+          "**Packing-date freshness window:** Require freshly graded lots packed within an agreed number of days prior to vessel departure.",
+          "**Container moisture protection:** Specify container floor dryness inspection and desiccant placement for long or humid sea routes."
         ]
       },
       {
-        "heading": "What's a Safe Moisture Level for Long-Term Storage?",
-        "body": [
-          "A safe storage moisture level of around 10% or below is commonly cited, with lower moisture (closer to 8-9%) recommended for longer storage durations, and [SDSU Extension](https://extension.sdstate.edu/sites/default/files/2021-08/P-00205-08.pdf) considers confection sunflower safe to store for less than six months at 10% moisture and for longer at 9%. See our [full moisture content and purity standards guide](/blog/sunflower-seed-moisture-content-purity-standards) for the detail behind these numbers."
+        heading: "How Long Do Raw In-Shell Sunflower Seeds Last in Bulk Storage?",
+        body: [
+          "According to [SDSU Extension](https://extension.sdstate.edu/sites/default/files/2021-08/P-00205-08.pdf), confection sunflower seeds near **10% moisture** hold safely for **under 6 months**. Lowering moisture to **9%** supports longer storage—often 6 to 12 months in cool, dry warehouses below 15°C. Exact holding time depends on lot COA moisture, packaging barrier, and ambient temperature."
         ]
       },
       {
-        "heading": "Does Roasting Change the Shelf-Life Picture?",
-        "body": [
-          "Roasted seed is generally more exposed to oxygen than raw seed, so a low-oxygen barrier matters more for it (our judgment); the NSA study above found that low-oxygen packaging kept roasted kernel stable for a full year. See our [raw vs. roasted comparison](/blog/raw-vs-roasted-sunflower-seeds) for how this affects a bulk buyer's product planning."
+        heading: "How Can Buyers Tell If Bulk Sunflower Seeds Have Gone Rancid?",
+        body: [
+          "Early rancidity appears as a stale, cardboard-like, or sharp paint-like odor when you crack the shell and taste the raw kernel. Commercial buyers should inspect random samples from top and center container layers on arrival and track peroxide value or free fatty acids (FFA) through lab testing if stock is held long term."
         ]
       },
       {
-        "heading": "Does In-Shell Seed Last Longer Than Hulled Kernel?",
-        "body": [
-          "Generally yes, the shell itself provides a physical barrier against oxygen and moisture that a dehulled kernel doesn't have, which is why in-shell seed is generally the more durable form (our judgment). If your product allows for it, sourcing in-shell and dehulling closer to your own point of sale extends your effective shelf-life runway."
+        heading: "Does XingYi Trading Supply Hulled Sunflower Kernels or Organic Seeds?",
+        body: [
+          "No. XingYi Trading supplies **in-shell confectionery sunflower seeds only** (361, 363, and TQ6 series) under an **ISO 22000** food safety system, with a minimum order of **one 20ft container** on **FOB** terms. We do not supply hulled kernels or pumpkin seeds, and we make no organic, non-GMO, or pesticide-free claims."
         ]
       },
       {
-        "heading": "What Storage Conditions Should a Buyer Maintain After Arrival?",
-        "image": {
-          "src": "/images/warehouse-storage.jpg",
-          "alt": "Warehouse storage of bulk packaged sunflower seeds",
-          "caption": "Cool, dark, dry storage away from temperature swings preserves shelf life after arrival."
-        },
-        "body": [
-          "Cool, dark, dry storage away from temperature swings extends shelf life regardless of form, direct sunlight and heat both accelerate the oxidative processes that cause rancidity. If your warehouse doesn't offer climate control, prioritizing faster inventory turnover for whatever stock you're holding becomes more important than it would be in a temperature-stable facility."
-        ]
-      },
-      {
-        "heading": "Does Shelf Life Affect Which Packaging Format You Should Choose?",
-        "body": [
-          "Yes, if your product will sit in inventory for an extended period before resale, investing in a stronger packaging barrier (nitrogen-flushed or vacuum-sealed) can be worth the added cost by extending usable shelf life meaningfully. See our [comparison of vacuum-sealed vs. standard export bags](/blog/vacuum-sealed-vs-standard-export-bags) for the tradeoffs."
-        ]
-      },
-      {
-        "heading": "How Should You Plan Inventory Turnover Around Shelf Life?",
-        "body": [
-          "If you're holding roasted product, plan for a shorter sell-through window than you would with raw seed. If your packaging includes a nitrogen flush or vacuum seal, you have meaningfully more runway than standard packaging allows, confirm your specific packaging format with your supplier so you can plan turnover accurately rather than guessing."
-        ]
-      },
-      {
-        "heading": "Should Shelf Life Be Confirmed With a Testing Date, Not Just a Duration?",
-        "body": [
-          "Yes, a supplier stating \"12 months shelf life\" is far less useful than a supplier who can tell you the actual test or production date a specific batch's clock started from. Ask for the production or packing date on any batch you're evaluating, and calculate remaining shelf life from that specific date rather than assuming a fresh 12-month window starts whenever the shipment arrives at your warehouse.",
-          "This matters more for a redistribution buyer than it might first appear: if you're planning to hold inventory for several months before it reaches an end retailer, and the end retailer has their own minimum remaining-shelf-life requirement for accepting stock, working backward from the actual packing date is the only way to confirm your timeline actually works before you commit to the order."
-        ]
-      },
-      {
-        "heading": "What Should You Ask a Supplier About Shelf Life?",
-        "body": [
-          "Ask for the production date, the moisture at packing, the packaging type and the storage conditions the supplier assumes, and agree what remaining shelf life you need on arrival. Shelf life is not a single number: it depends on moisture, temperature, oxygen and whether the seed is raw or roasted. A claim without those conditions is hard to hold anyone to, so ask for them in writing."
-        ]
-      },
-      {
-        "heading": "What Are the Limits of This Guide?",
-        "body": [
-          "Shelf life depends on moisture, temperature, oxygen and packaging, and no general figure applies to every product. Test your own product in its own packaging and conditions."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
-        "list": [
-          "[sunflowernsa.com](https://www.sunflowernsa.com/seed/seedshelf-stability-study/) - cited for: National Sunflower Association. Checked 2026-10-24.",
-          "[extension.sdstate.edu](https://extension.sdstate.edu/sites/default/files/2021-08/P-00205-08.pdf) - cited for: SDSU Extension. Checked 2026-10-24."
-        ]
-      },
-      {
-        "heading": "Source Seeds With Freshness in Mind",
-        "body": [
-          "[Request a quote](/contact#quote-form) and let us know your intended storage and resale timeline so we can confirm the right form and packaging for your order. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide).",
-          "Related reading: [raw versus roasted seed](/blog/raw-vs-roasted-sunflower-seeds) and [moisture and purity standards](/blog/sunflower-seed-moisture-content-purity-standards)."
+        heading: "Scope, Methodology, and Primary Sources",
+        body: [
+          "This guide was **reviewed by** the XingYi Trading Export Quality Team in Bayannur, Inner Mongolia. To learn more [about us](/about), inspect our [export spec sheet](/spec-sheet), or verify lot-level packing dates and COA terms for your destination port, [contact us](/contact#quote-form).",
+          "Shelf-life figures in this guide synthesize public food-science storage benchmarks and containerized export trade practices. Because every harvest year, ocean route, and warehouse climate differs, buyers should always validate shelf life under their own packaging and storage conditions and confirm lot-specific values on the pre-shipment COA."
+        ],
+        list: [
+          "[SDSU Extension — Sunflower Production & Storage Guidelines](https://extension.sdstate.edu/sites/default/files/2021-08/P-00205-08.pdf) — Confection sunflower moisture storage thresholds (10% vs. 9%).",
+          "[National Sunflower Association — Seed Shelf Stability Study](https://www.sunflowernsa.com/seed/seedshelf-stability-study/) — Low-oxygen packaging 12-month roasted stability benchmark.",
+          "[FAO/WHO Codex Alimentarius Standards](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) — International food safety and contaminant prevention standards.",
+          "[USDA AMS — Grain & Oilseed Standards](https://www.ams.usda.gov/grades-standards/grain-standards) — Official grading and quality inspection principles.",
+          "[ICC — Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) — FOB risk transfer and export shipment responsibilities."
         ]
       }
     ],

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" role="img" aria-labelledby="fobStackTitle fobStackDesc">
+  <title id="fobStackTitle">FOB Quote Cost Stack vs. Buyer Total Landed Cost for Bulk Sunflower Seeds</title>
+  <desc id="fobStackDesc">Side-by-side breakdown separating exporter responsibilities included in an FOB China port quote from buyer responsibilities required to calculate total landed cost.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #475569; }
+      .col-seller { fill: #fffbeb; stroke: #f59e0b; stroke-width: 2; }
+      .col-buyer { fill: #f1f5f9; stroke: #94a3b8; stroke-width: 1.5; }
+      .h3 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 18px; font-weight: 700; fill: #0f172a; }
+      .item { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #1e293b; }
+      .pill { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect width="920" height="440" rx="16" class="bg" />
+  <rect x="16" y="16" width="888" height="408" rx="14" class="panel" />
+
+  <text x="44" y="58" class="title">FOB Price vs. Total Landed Cost (ICC Incoterms 2020)</text>
+  <text x="44" y="86" class="subtitle">Risk &amp; cost transfer when the container is loaded on board at the Chinese port of loading</text>
+
+  <!-- Seller FOB Box -->
+  <rect x="44" y="112" width="406" height="270" rx="12" class="col-seller" />
+  <text x="64" y="146" class="h3">Included in Seller FOB Quote (USD/MT)</text>
+
+  <rect x="64" y="164" width="366" height="36" rx="8" class="pill" />
+  <text x="78" y="188" class="item">1. Raw in-shell crop &amp; 16-stage grading / X-ray</text>
+
+  <rect x="64" y="208" width="366" height="36" rx="8" class="pill" />
+  <text x="78" y="232" class="item">2. Export bags (25 kg / 50 lb / FIBC) &amp; packing</text>
+
+  <rect x="64" y="252" width="366" height="36" rx="8" class="pill" />
+  <text x="78" y="276" class="item">3. Inland trucking (Bayannur → Tianjin port)</text>
+
+  <rect x="64" y="296" width="366" height="36" rx="8" class="pill" />
+  <text x="78" y="320" class="item">4. Export customs clearance &amp; loading on board</text>
+
+  <text x="64" y="362" class="subtitle">Standard docs: Commercial Invoice &amp; Packing List</text>
+
+  <!-- Buyer Landed Cost Box -->
+  <rect x="470" y="112" width="406" height="270" rx="12" class="col-buyer" />
+  <text x="490" y="146" class="h3">Added by Buyer for Total Landed Cost</text>
+
+  <rect x="490" y="164" width="366" height="36" rx="8" class="pill" />
+  <text x="504" y="188" class="item">1. Main ocean freight (20ft / 40ft container)</text>
+
+  <rect x="490" y="208" width="366" height="36" rx="8" class="pill" />
+  <text x="504" y="232" class="item">2. Marine cargo insurance during sea transit</text>
+
+  <rect x="490" y="252" width="366" height="36" rx="8" class="pill" />
+  <text x="504" y="276" class="item">3. Destination THC, customs brokerage &amp; duty</text>
+
+  <rect x="490" y="296" width="366" height="36" rx="8" class="pill" />
+  <text x="504" y="320" class="item">4. Inland drayage to buyer's warehouse</text>
+
+  <text x="490" y="362" class="subtitle">Optional: Buyer-appointed SGS / third-party QC</text>
+
+  <text x="44" y="406" class="subtitle">Tip: Always compare supplier quotes on identical series (361 / 363 / TQ6), bag weight, and port of loading.</text>
+</svg>

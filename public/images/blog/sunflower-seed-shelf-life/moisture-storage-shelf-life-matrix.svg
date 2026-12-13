@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" role="img" aria-labelledby="shelfLifeMatrixTitle shelfLifeMatrixDesc">
+  <title id="shelfLifeMatrixTitle">In-Shell Confectionery Sunflower Seed Storage Window by Moisture and Temperature</title>
+  <desc id="shelfLifeMatrixDesc">Visual matrix comparing safe storage duration of in-shell confectionery sunflower seeds across moisture levels (10% vs 9% vs under 8.5%) and temperature bands, grounded in SDSU Extension and NSA stability benchmarks.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #475569; }
+      .hdr { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #0f172a; }
+      .cell { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #1e293b; }
+      .cell-bold { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #0f172a; }
+      .zone-risk { fill: #fef2f2; stroke: #fca5a5; stroke-width: 1.5; }
+      .zone-mid { fill: #fffbeb; stroke: #fcd34d; stroke-width: 1.5; }
+      .zone-safe { fill: #f0fdf4; stroke: #86efac; stroke-width: 1.5; }
+      .risk-txt { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #991b1b; }
+      .mid-txt { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #92400e; }
+      .safe-txt { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #166534; }
+    </style>
+  </defs>
+
+  <rect width="920" height="500" rx="16" class="bg" />
+  <rect x="16" y="16" width="888" height="468" rx="14" class="panel" />
+
+  <text x="44" y="60" class="title">Bulk Confectionery Sunflower Seed: Moisture vs. Storage Risk</text>
+  <text x="44" y="88" class="subtitle">Industry stability bands for in-shell exports (confirm exact lot moisture on pre-shipment COA)</text>
+
+  <!-- Column Headers -->
+  <rect x="44" y="114" width="210" height="48" rx="8" fill="#e2e8f0" />
+  <text x="60" y="144" class="hdr">Moisture at Packing</text>
+
+  <rect x="266" y="114" width="200" height="48" rx="8" fill="#e2e8f0" />
+  <text x="282" y="144" class="hdr">Cool (Below 15°C)</text>
+
+  <rect x="478" y="114" width="200" height="48" rx="8" fill="#e2e8f0" />
+  <text x="494" y="144" class="hdr">Ambient (15–25°C)</text>
+
+  <rect x="690" y="114" width="186" height="48" rx="8" fill="#e2e8f0" />
+  <text x="706" y="144" class="hdr">Warm (&gt;25°C / Sea)</text>
+
+  <!-- Row 1: ~10% Moisture -->
+  <rect x="44" y="176" width="210" height="80" rx="10" fill="#ffffff" stroke="#cbd5e1" />
+  <text x="60" y="210" class="cell-bold">~10% Moisture</text>
+  <text x="60" y="236" class="subtitle">Short-term ceiling</text>
+
+  <rect x="266" y="176" width="200" height="80" rx="10" class="zone-mid" />
+  <text x="282" y="210" class="mid-txt">&lt; 6 Months</text>
+  <text x="282" y="236" class="cell">SDSU benchmark</text>
+
+  <rect x="478" y="176" width="200" height="80" rx="10" class="zone-risk" />
+  <text x="494" y="210" class="risk-txt">High Risk</text>
+  <text x="494" y="236" class="cell">Faster FFA rise</text>
+
+  <rect x="690" y="176" width="186" height="80" rx="10" class="zone-risk" />
+  <text x="706" y="210" class="risk-txt">Sweat &amp; Mold</text>
+  <text x="706" y="236" class="cell">Avoid sea transit</text>
+
+  <!-- Row 2: ~9% Moisture -->
+  <rect x="44" y="270" width="210" height="80" rx="10" fill="#ffffff" stroke="#cbd5e1" />
+  <text x="60" y="304" class="cell-bold">~9% Moisture</text>
+  <text x="60" y="330" class="subtitle">Standard export zone</text>
+
+  <rect x="266" y="270" width="200" height="80" rx="10" class="zone-safe" />
+  <text x="282" y="304" class="safe-txt">6–12 Months</text>
+  <text x="282" y="330" class="cell">Stable in-shell</text>
+
+  <rect x="478" y="270" width="200" height="80" rx="10" class="zone-mid" />
+  <text x="494" y="304" class="mid-txt">6–9 Months</text>
+  <text x="494" y="330" class="cell">Dry, dark storage</text>
+
+  <rect x="690" y="270" width="186" height="80" rx="10" class="zone-mid" />
+  <text x="706" y="304" class="mid-txt">Use Desiccants</text>
+  <text x="706" y="330" class="cell">Rotate fast</text>
+
+  <!-- Row 3: Low-Oxygen / Barrier + Dry -->
+  <rect x="44" y="364" width="210" height="80" rx="10" fill="#ffffff" stroke="#cbd5e1" />
+  <text x="60" y="398" class="cell-bold">Dry + Barrier Pack</text>
+  <text x="60" y="424" class="subtitle">Low-O₂ / dry liner</text>
+
+  <rect x="266" y="364" width="200" height="80" rx="10" class="zone-safe" />
+  <text x="282" y="398" class="safe-txt">Up to 12+ Mo</text>
+  <text x="282" y="424" class="cell">NSA-aligned</text>
+
+  <rect x="478" y="364" width="200" height="80" rx="10" class="zone-safe" />
+  <text x="494" y="398" class="safe-txt">9–12 Months</text>
+  <text x="494" y="424" class="cell">Low rancidity</text>
+
+  <rect x="690" y="364" width="186" height="80" rx="10" class="zone-mid" />
+  <text x="706" y="398" class="mid-txt">Monitor Temp</text>
+  <text x="706" y="424" class="cell">Check arrival COA</text>
+
+  <text x="44" y="472" class="subtitle">Sources: SDSU Extension (confection storage thresholds) &amp; National Sunflower Association stability research.</text>
+</svg>

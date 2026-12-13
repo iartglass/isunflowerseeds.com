@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" role="img" aria-labelledby="seriesMatrixTitle seriesMatrixDesc">
+  <title id="seriesMatrixTitle">361 vs. 363 vs. Tongqing No.6 (TQ6) Confectionery Sunflower Seed Selection Matrix</title>
+  <desc id="seriesMatrixDesc">Side-by-side decision chart comparing XingYi Trading's 361, 363, and TQ6 in-shell confectionery sunflower seed series across positioning, buyer use cases, shared 16-stage QC, and export terms.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .panel { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #475569; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .card-hi { fill: #fffbeb; stroke: #f59e0b; stroke-width: 2; }
+      .badge { fill: #f59e0b; }
+      .badge-dark { fill: #1e293b; }
+      .badge-txt { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #111827; }
+      .badge-txt-w { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #ffffff; }
+      .h3 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 19px; font-weight: 700; fill: #0f172a; }
+      .body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; fill: #334155; }
+      .lbl { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16px; font-weight: 700; fill: #0f172a; }
+    </style>
+  </defs>
+
+  <rect width="920" height="460" rx="16" class="bg" />
+  <rect x="16" y="16" width="888" height="428" rx="14" class="panel" />
+
+  <text x="44" y="60" class="title">How to Match 361, 363 &amp; TQ6 to Your Product Line</text>
+  <text x="44" y="88" class="subtitle">All three are striped in-shell confectionery seeds · ISO 22000 · MOQ 1×20ft container · FOB</text>
+
+  <!-- 361 Card -->
+  <rect x="44" y="116" width="264" height="270" rx="12" class="card" />
+  <rect x="60" y="134" width="128" height="30" rx="15" class="badge-dark" />
+  <text x="74" y="155" class="badge-txt-w">361 Series</text>
+  <text x="60" y="196" class="h3">General-Purpose</text>
+  <text x="60" y="226" class="lbl">Best Buyer Fit:</text>
+  <text x="60" y="252" class="body">Volume snacking,</text>
+  <text x="60" y="276" class="body">baking, garnishing &amp;</text>
+  <text x="60" y="300" class="body">private-label lines.</text>
+  <text x="60" y="340" class="lbl">Decision Driver:</text>
+  <text x="60" y="366" class="body">Consistent supply &amp; value</text>
+
+  <!-- 363 Card -->
+  <rect x="328" y="116" width="264" height="270" rx="12" class="card-hi" />
+  <rect x="344" y="134" width="128" height="30" rx="15" class="badge" />
+  <text x="358" y="155" class="badge-txt">363 Series</text>
+  <text x="344" y="196" class="h3">Premium Raw Grade</text>
+  <text x="344" y="226" class="lbl">Best Buyer Fit:</text>
+  <text x="344" y="252" class="body">Branded retail snack</text>
+  <text x="344" y="276" class="body">programs &amp; health-</text>
+  <text x="344" y="300" class="body">focused food lines.</text>
+  <text x="344" y="340" class="lbl">Decision Driver:</text>
+  <text x="344" y="366" class="body">Brand &amp; visual quality</text>
+
+  <!-- TQ6 Card -->
+  <rect x="612" y="116" width="264" height="270" rx="12" class="card" />
+  <rect x="628" y="134" width="146" height="30" rx="15" class="badge-dark" />
+  <text x="642" y="155" class="badge-txt-w">TQ6 Series</text>
+  <text x="628" y="196" class="h3">Named Cultivar</text>
+  <text x="628" y="226" class="lbl">Best Buyer Fit:</text>
+  <text x="628" y="252" class="body">Specialty snacks &amp;</text>
+  <text x="628" y="276" class="body">differentiated large-</text>
+  <text x="628" y="300" class="body">kernel retail SKUs.</text>
+  <text x="628" y="340" class="lbl">Decision Driver:</text>
+  <text x="628" y="366" class="body">Prominent kernel size</text>
+
+  <text x="44" y="422" class="subtitle">Shared Packaging: 25 kg woven bags, 50 lb bags, or FIBC jumbo bags · Confirm lot specs via pre-order samples &amp; COA.</text>
+</svg>
