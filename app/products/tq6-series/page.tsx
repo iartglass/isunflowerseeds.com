@@ -10,7 +10,7 @@ import { getPublishedBlogPosts } from "@/lib/blog-posts"
 import { SchemaWebPage, SchemaProduct, SchemaFAQ, SchemaBreadcrumb } from "@/components/schema"
 import { pageSocial } from "@/lib/seo"
 
-const pageTitle = "Tongqing No.6 (TQ6) In-Shell Sunflower Seeds"
+const pageTitle = "Tongqing No.6 (TQ6) Sunflower Seeds"
 const pageDescription =
   "Tongqing No.6 (TQ6) large-kernel in-shell sunflower seeds from Bayannur, Inner Mongolia. 16-stage grading, ISO 22000, MOQ one 20ft container, FOB quotes."
 

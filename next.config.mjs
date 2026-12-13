@@ -178,10 +178,10 @@ const nextConfig = {
       { source: "/sunflower-seed-research", destination: "/about", permanent: true },
       { source: "/sunflower-seeds-sustainability", destination: "/about", permanent: true },
       { source: "/sunflower-seeds-environmental-impact", destination: "/about", permanent: true },
-      { source: "/importing-china-sunflower-seeds", destination: "/contact", permanent: true },
-      { source: "/sunflower-seed-export-import", destination: "/contact", permanent: true },
-      { source: "/sunflower-seed-packaging", destination: "/contact", permanent: true },
-      { source: "/sunflower-seed-market-trends", destination: "/contact", permanent: true },
+      { source: "/importing-china-sunflower-seeds", destination: "/blog/how-to-import-sunflower-seeds-from-china", permanent: true },
+      { source: "/sunflower-seed-export-import", destination: "/blog/sunflower-seed-hs-codes-export-documentation", permanent: true },
+      { source: "/sunflower-seed-packaging", destination: "/blog/sunflower-seed-packaging-options-bulk-export", permanent: true },
+      { source: "/sunflower-seed-market-trends", destination: "/blog/which-countries-import-the-most-sunflower-seeds", permanent: true },
       { source: "/sunflower-seed-biotechnology", destination: "/", permanent: true },
 
       // 5. Blog pagination (see URL-REDIRECT-MAP.md §5)

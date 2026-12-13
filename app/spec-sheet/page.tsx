@@ -9,7 +9,7 @@ import { pageSocial } from "@/lib/seo"
 
 const pageTitle = "B2B Sunflower Seed Export Spec Sheet (PDF)"
 const pageDescription =
-  "Printable B2B supplier profile and export terms for Inner Mongolia XingYi Trading Co., Ltd: 361, 363 & TQ6 in-shell sunflower seeds, 16-stage QC, ISO 22000, MOQ and FOB terms."
+  "Printable B2B export spec sheet for XingYi Trading: 361, 363 & TQ6 in-shell sunflower seeds, 16-stage QC, ISO 22000, 1x20ft MOQ and FOB terms."
 
 export const metadata = {
   title: pageTitle,

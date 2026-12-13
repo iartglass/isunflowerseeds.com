@@ -764,7 +764,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Step 5–6: How Should You Compare FOB Quotes and Lock HS 1206 Documents?",
         "body": [
           "Always normalize quotes to **USD per metric tonne (1,000 kg)**—never compare a metric tonne against a US short ton (907 kg) without converting. As a macro benchmark, China's 2024 exports under [WCO HS Heading 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) totaled **480 thousand tonnes** worth **$819 million**, an average declared export value of **$1,706/MT** ([UN Comtrade](https://comtradeplus.un.org/)). That blended average mixes oil-type and confectionery grades, so use it as a sanity check rather than a price list.",
-          "For US-bound ocean freight, ensure your customs broker files **FDA Prior Notice** at least **8 hours before arrival** and verifies the active 10-digit HTS suffix."
+          "For US-bound ocean freight, ensure your customs broker files **FDA Prior Notice** at least **8 hours before arrival**, verifies the active 10-digit HTS suffix, and checks [US-China tariffs and duty drawback rules](/blog/us-china-tariffs-duty-drawback-sunflower-seeds). When preparing your initial inquiry, use our [guide to writing a bulk sunflower seed RFQ](/blog/how-to-write-rfq-bulk-sunflower-seeds) and [freight forwarder selection checklist](/blog/how-to-choose-freight-forwarder-sunflower-seeds)."
         ],
         "table": {
           "headers": [
@@ -12317,7 +12317,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What Is the HS Code for Bulk In-Shell Sunflower Seeds?",
         "body": [
           "**Harmonized System (HS) code 1206** is the globally standardized 6-digit commodity heading maintained by the [World Customs Organization (WCO)](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) covering all sunflower seeds, whether whole in-shell or broken. National customs agencies append extra digits to set import duties and inspection rules.",
-          "For US imports, entries require a 10-digit code verified via the [USITC Harmonized Tariff Schedule](https://hts.usitc.gov/) under Chapter 12. For EU imports, traders often reference the 8-digit **Combined Nomenclature (CN)** code (`1206 00 91` for striped in-shell seeds), while formal customs declarations require the full 10-digit **TARIC** code."
+          "For US imports, entries require a 10-digit code verified via the [USITC Harmonized Tariff Schedule](https://hts.usitc.gov/) under Chapter 12 (see also our [US-China tariffs and duty drawback guide](/blog/us-china-tariffs-duty-drawback-sunflower-seeds)). For EU imports, traders often reference the 8-digit **Combined Nomenclature (CN)** code (`1206 00 91` for striped in-shell seeds), while formal customs declarations require the full 10-digit **TARIC** code."
         ],
         "diagram": {
           "src": "/images/blog/sunflower-seed-hs-codes-export-documentation/hs-1206-classification-tree.svg",
@@ -12924,7 +12924,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Export Documentation Matrix: Standard vs. Destination-Specific Paperwork",
         body: [
-          "A **phytosanitary certificate** is an official plant-health document issued by the exporting country's National Plant Protection Organization under the [IPPC ISPM 12 standard]({URL_IPPC}) to confirm that a shipment meets the importing country's plant-quarantine rules. A **Certificate of Origin** verifies the country where agricultural goods were produced, governed internationally by [WTO Rules of Origin]({URL_WTO_ROO}).",
+          "A **phytosanitary certificate** is an official plant-health document issued by the exporting country's National Plant Protection Organization aligned with [FAO/WHO Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) and IPPC plant-quarantine rules. A **Certificate of Origin** verifies the country where agricultural goods were produced under [World Customs Organization (WCO)](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) trade documentation standards.",
           "At XingYi Trading, every export shipment classified under [HS code 1206](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/) includes a commercial invoice and packing list as standard. If your destination customs authority also requires a phytosanitary certificate or certificate of origin, specify those requirements in your quote request before placing an order.",
         ],
         table: {
@@ -13091,7 +13091,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "What Does an FOB Price Actually Represent Under Incoterms 2020?",
         "body": [
           "**FOB (Free on Board)** is a maritime trade rule defined by [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) in which the seller delivers cargo on board the buyer's nominated vessel at the named port of shipment. Risk and freight cost pass to the buyer the moment the container is loaded on board at the export port.",
-          "For Chinese sunflower seed exports classified under [WCO HS Heading 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx), FOB is the preferred quote basis for experienced B2B importers who hold competitive ocean freight contracts with their own forwarder. See our [Incoterms guide for sunflower seed importers](/blog/incoterms-sunflower-seeds-fob-cif) for how FOB compares to CIF."
+          "For Chinese sunflower seed exports classified under [WCO HS Heading 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx), FOB is the preferred quote basis for experienced B2B importers who hold competitive ocean freight contracts with their own forwarder. See our [Incoterms guide for sunflower seed importers](/blog/incoterms-sunflower-seeds-fob-cif), [how to choose a freight forwarder](/blog/how-to-choose-freight-forwarder-sunflower-seeds), and [how to write a bulk RFQ](/blog/how-to-write-rfq-bulk-sunflower-seeds)."
         ],
         "diagram": {
           "src": "/images/blog/fob-pricing-sunflower-seeds/fob-cost-stack-breakdown.svg",
@@ -15559,7 +15559,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "T/T vs. Letter of Credit (L/C): Comparison for Bulk Seed Importers",
         body: [
-          "**Telegraphic Transfer (T/T)** is a direct international bank wire between buyer and exporter, while a **Letter of Credit (L/C)** is a bank-backed payment undertaking governed by [ICC UCP 600 rules]({URL_ICC_UCP}) that releases payment once compliant shipping documents are presented.",
+          "**Telegraphic Transfer (T/T)** is a direct international bank wire between buyer and exporter, while a **Letter of Credit (L/C)** is a bank-backed payment undertaking governed by [ICC international trade rules (UCP 600)](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) that releases payment once compliant shipping documents are presented.",
           "At XingYi Trading, T/T is used for most bulk orders (MOQ one 20ft container, quoted FOB under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)), and an L/C can be discussed for larger orders. Buyers who want extra assurance on a first T/T order typically combine sample approval with pre-shipment inspection by their own third-party inspection company.",
         ],
         table: {
@@ -15838,7 +15838,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Pre-Shipment Inspection (PSI) Checklist for Bulk Sunflower Seeds",
         body: [
-          "**Pre-shipment inspection (PSI)** is an independent quality and quantity check performed at the supplier's warehouse before container sealing, typically following statistical sampling plans such as [ISO 2859-1]({URL_ISO2859}) to verify that packed export bags match the approved sample and written contract.",
+          "**Pre-shipment inspection (PSI)** is an independent quality and quantity check performed at the supplier's warehouse before container sealing, typically following statistical sampling plans such as ISO 2859-1 and [USDA AMS grain inspection principles](https://www.ams.usda.gov/grades-standards/grain-standards) to verify that packed export bags match the approved sample and written contract.",
           "XingYi Trading operates an [ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html) food safety management system and runs every lot through a 16-stage grading and X-ray line. In addition, we cooperate directly with the buyer's own third-party inspection company prior to shipment and coordinate handover with the buyer's chosen freight forwarder.",
         ],
         table: {
