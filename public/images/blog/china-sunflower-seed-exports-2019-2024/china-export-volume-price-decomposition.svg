@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+  <title id="title">Volume Effect vs Price Effect in China Sunflower Seed Export Value Changes (2020–2024)</title>
+  <desc id="desc">Year-by-year decomposition showing how 2021 value fell due to volume (-$103M) while 2022 (+$69M) and 2023 (+$121M) gains came mainly from higher unit prices.</desc>
+  <rect width="960" height="440" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">What Drove China's Export Value Swing? Volume vs Price Decomposition</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Annual Export Value Change ($M) Split Into Tonnage Effect and Unit-Price Effect (2020–2024)</text>
+
+  <rect x="24" y="116" width="912" height="300" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <!-- Table-like clean visual cards for 5 years -->
+  <!-- 2020 -->
+  <rect x="44" y="140" width="164" height="252" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+  <text x="126" y="172" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#0f172a">2020</text>
+  <text x="126" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#059669">+$27M</text>
+  <text x="60" y="248" font-family="system-ui, sans-serif" font-size="16" fill="#1e3a8a">Vol: +$36M</text>
+  <text x="60" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#b45309">Price: -$9M</text>
+  <text x="60" y="330" font-family="system-ui, sans-serif" font-size="16" fill="#475569">Peak 508 kt</text>
+  <text x="60" y="354" font-family="system-ui, sans-serif" font-size="16" fill="#475569">tonnage year</text>
+
+  <!-- 2021 -->
+  <rect x="220" y="140" width="164" height="252" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.2" />
+  <text x="302" y="172" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#0f172a">2021</text>
+  <text x="302" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#dc2626">-$62M</text>
+  <text x="236" y="248" font-family="system-ui, sans-serif" font-size="16" fill="#991b1b">Vol: -$103M</text>
+  <text x="236" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">Price: +$42M</text>
+  <text x="236" y="330" font-family="system-ui, sans-serif" font-size="16" fill="#7f1d1d">Volume dip</text>
+  <text x="236" y="354" font-family="system-ui, sans-serif" font-size="16" fill="#7f1d1d">(-16% YoY)</text>
+
+  <!-- 2022 -->
+  <rect x="396" y="140" width="164" height="252" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.2" />
+  <text x="478" y="172" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#0f172a">2022</text>
+  <text x="478" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#059669">+$93M</text>
+  <text x="412" y="248" font-family="system-ui, sans-serif" font-size="16" fill="#1e3a8a">Vol: +$25M</text>
+  <text x="412" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">Price: +$69M</text>
+  <text x="412" y="330" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">Price-led</text>
+  <text x="412" y="354" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">expansion</text>
+
+  <!-- 2023 -->
+  <rect x="572" y="140" width="164" height="252" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <text x="654" y="172" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#0f172a">2023</text>
+  <text x="654" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#047857">+$148M</text>
+  <text x="588" y="248" font-family="system-ui, sans-serif" font-size="16" fill="#1e3a8a">Vol: +$27M</text>
+  <text x="588" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">Price: +$121M</text>
+  <text x="588" y="330" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">Peak $1,789/t</text>
+  <text x="588" y="354" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">(+17.1% YoY)</text>
+
+  <!-- 2024 -->
+  <rect x="748" y="140" width="168" height="252" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2" />
+  <text x="832" y="172" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#0f172a">2024</text>
+  <text x="832" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#b45309">-$8M</text>
+  <text x="764" y="248" font-family="system-ui, sans-serif" font-size="16" fill="#1e3a8a">Vol: +$31M</text>
+  <text x="764" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#b45309">Price: -$40M</text>
+  <text x="764" y="330" font-family="system-ui, sans-serif" font-size="16" fill="#92400e">480.2 kt vol,</text>
+  <text x="764" y="354" font-family="system-ui, sans-serif" font-size="16" fill="#92400e">$1,706/t avg</text>
+</svg>

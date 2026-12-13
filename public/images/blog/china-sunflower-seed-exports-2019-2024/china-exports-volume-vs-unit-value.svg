@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" role="img" aria-labelledby="title desc">
+  <title id="title">China Sunflower Seed Exports 2019–2024: Volume vs Customs Unit Value (UN Comtrade HS 1206)</title>
+  <desc id="desc">Six-year chart comparing China's HS 1206 sunflower seed export volume (427 kt to 508 kt) and rising average FOB customs value ($1,293/t in 2019 to $1,706/t in 2024).</desc>
+  <rect width="960" height="480" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">China HS 1206 Sunflower Seed Exports (2019–2024, UN Comtrade)</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Volume Flat (480.3 → 480.2 kt) While Average Customs Value Rose +32% ($1,293 → $1,706/t)</text>
+
+  <rect x="24" y="116" width="912" height="340" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <!-- Legend -->
+  <rect x="48" y="136" width="18" height="18" rx="4" fill="#3b82f6" />
+  <text x="74" y="151" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e3a8a">Export Volume (kt)</text>
+  <rect x="260" y="136" width="18" height="18" rx="4" fill="#10b981" />
+  <text x="286" y="151" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#065f46">Avg Customs Value ($/tonne)</text>
+
+  <line x1="60" y1="396" x2="900" y2="396" stroke="#94a3b8" stroke-width="1.5" />
+
+  <!-- 6 Year Groups: x step 140, starts at 80. Vol max 550 -> 200px; Price max 2000 -> 200px -->
+  <!-- 2019: 480.3 kt (h=175), $1,293 (h=129) -->
+  <rect x="80" y="221" width="44" height="175" rx="4" fill="#3b82f6" />
+  <text x="102" y="213" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1e3a8a">480</text>
+  <rect x="130" y="267" width="44" height="129" rx="4" fill="#10b981" />
+  <text x="152" y="259" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#065f46">$1,293</text>
+  <text x="127" y="426" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">2019</text>
+
+  <!-- 2020: 508.0 kt (h=185), $1,275 (h=128) -->
+  <rect x="220" y="211" width="44" height="185" rx="4" fill="#3b82f6" />
+  <text x="242" y="203" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1e3a8a">508</text>
+  <rect x="270" y="268" width="44" height="128" rx="4" fill="#10b981" />
+  <text x="292" y="260" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#065f46">$1,275</text>
+  <text x="267" y="426" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">2020</text>
+
+  <!-- 2021: 427.0 kt (h=155), $1,373 (h=137) -->
+  <rect x="360" y="241" width="44" height="155" rx="4" fill="#60a5fa" />
+  <text x="382" y="233" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1e3a8a">427</text>
+  <rect x="410" y="259" width="44" height="137" rx="4" fill="#10b981" />
+  <text x="432" y="251" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#065f46">$1,373</text>
+  <text x="407" y="426" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">2021</text>
+
+  <!-- 2022: 444.8 kt (h=162), $1,527 (h=153) -->
+  <rect x="500" y="234" width="44" height="162" rx="4" fill="#3b82f6" />
+  <text x="522" y="226" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1e3a8a">445</text>
+  <rect x="550" y="243" width="44" height="153" rx="4" fill="#059669" />
+  <text x="572" y="235" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#065f46">$1,527</text>
+  <text x="547" y="426" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">2022</text>
+
+  <!-- 2023: 462.7 kt (h=168), $1,789 (h=179) -->
+  <rect x="640" y="228" width="44" height="168" rx="4" fill="#3b82f6" />
+  <text x="662" y="220" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1e3a8a">463</text>
+  <rect x="690" y="217" width="44" height="179" rx="4" fill="#047857" />
+  <text x="712" y="209" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#064e3b">$1,789</text>
+  <text x="687" y="426" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">2023</text>
+
+  <!-- 2024: 480.2 kt (h=175), $1,706 (h=171) -->
+  <rect x="780" y="221" width="44" height="175" rx="4" fill="#1d4ed8" />
+  <text x="802" y="213" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1e3a8a">480</text>
+  <rect x="830" y="225" width="44" height="171" rx="4" fill="#059669" />
+  <text x="852" y="217" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#065f46">$1,706</text>
+  <text x="827" y="426" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">2024</text>
+</svg>

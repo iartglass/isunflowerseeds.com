@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+  <title id="title">Bayannur Direct Supply Corridor to Dubai (Jebel Ali) and Istanbul (Ambarli/Mersin)</title>
+  <desc id="desc">Export logistics map from Bayannur ISO 22000 factory via Tianjin Xingang port to Dubai Jebel Ali and Istanbul/Mersin hubs for Middle East wholesale importers.</desc>
+  <rect width="960" height="440" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Bayannur Direct Export Corridor: Dubai &amp; Istanbul Wholesale Hubs</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Factory-Direct In-Shell 361 / 363 / TQ6 FCL Supply Under FOB Tianjin Terms</text>
+
+  <!-- Stage 1: Bayannur -->
+  <rect x="24" y="122" width="248" height="288" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="24" y="122" width="248" height="50" rx="12" fill="#065f46" />
+  <text x="42" y="153" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#ffffff">1. Bayannur Plant</text>
+  <text x="42" y="198" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#064e3b">XingYi (Since 2014)</text>
+  <text x="42" y="226" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• 9 lines, 300 T/day</text>
+  <text x="42" y="254" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• ISO 22000 certified</text>
+  <text x="42" y="282" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• 16-stage + optical</text>
+  <text x="42" y="310" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• Inline X-ray QA</text>
+  <text x="42" y="346" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#047857">25 kg / FIBC export pack</text>
+
+  <text x="282" y="266" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#059669">→</text>
+
+  <!-- Stage 2: Tianjin Port -->
+  <rect x="310" y="122" width="212" height="288" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="310" y="122" width="212" height="50" rx="12" fill="#eff6ff" />
+  <text x="328" y="153" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#1e3a8a">2. FOB Tianjin</text>
+  <text x="328" y="198" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Export Clearance</text>
+  <text x="328" y="226" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• 1x20ft / 40ft FCL</text>
+  <text x="328" y="254" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Phytosanitary cert</text>
+  <text x="328" y="282" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Certificate of Origin</text>
+  <text x="328" y="310" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Pre-shipment COA</text>
+  <text x="328" y="346" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#1d4ed8">Incoterms 2020 FOB</text>
+
+  <text x="532" y="206" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#2563eb">↗</text>
+  <text x="532" y="330" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#2563eb">↘</text>
+
+  <!-- Stage 3A: Dubai -->
+  <rect x="562" y="122" width="374" height="136" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5" />
+  <text x="582" y="154" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#92400e">3A. Dubai (Jebel Ali Hub)</text>
+  <text x="582" y="184" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• GCC &amp; Gulf re-export distribution</text>
+  <text x="582" y="210" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• High demand for jumbo 363 &amp; TQ6</text>
+  <text x="582" y="236" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Desiccant + moisture control for heat</text>
+
+  <!-- Stage 3B: Istanbul -->
+  <rect x="562" y="274" width="374" height="136" rx="12" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.5" />
+  <text x="582" y="306" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#5b21b6">3B. Istanbul / Mersin Hub</text>
+  <text x="582" y="336" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Commercial roasters &amp; MENA transit</text>
+  <text x="582" y="362" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Strong 361 / 363 / TQ6 roasting demand</text>
+  <text x="582" y="388" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Align Turkish tariff quota &amp; HS 1206</text>
+</svg>

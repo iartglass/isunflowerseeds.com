@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+  <title id="title">Middle East Importer Variety Selection Matrix: 361 vs 363 vs TQ6 Series</title>
+  <desc id="desc">Comparison of 361, 363, and TQ6 in-shell confectionery sunflower seed series for Dubai and Istanbul wholesale roasters and distributors.</desc>
+  <rect width="960" height="440" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Choosing the Right Bayannur Series for Dubai &amp; Istanbul Buyers</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Matching Seed Silhouette, Roasting Channel, and Container Packaging to MENA Wholesale Tiers</text>
+
+  <!-- 361 -->
+  <rect x="24" y="118" width="290" height="296" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="24" y="118" width="290" height="50" rx="12" fill="#eff6ff" />
+  <text x="42" y="149" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">361 Series (Value Tier)</text>
+  <text x="42" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Classic striped profile</text>
+  <text x="42" y="226" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• High-volume wholesale</text>
+  <text x="42" y="256" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Regional roasteries &amp;</text>
+  <text x="42" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  everyday retail packs</text>
+  <text x="42" y="320" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#1d4ed8">Pack: 25 kg / FIBC</text>
+  <text x="42" y="350" font-family="system-ui, sans-serif" font-size="16" fill="#475569">Lot COA confirmed</text>
+
+  <!-- 363 -->
+  <rect x="335" y="118" width="290" height="296" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="335" y="118" width="290" height="50" rx="12" fill="#065f46" />
+  <text x="353" y="149" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">363 Series (Core Export)</text>
+  <text x="353" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Long, slender silhouette</text>
+  <text x="353" y="226" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Bold black-white stripe</text>
+  <text x="353" y="256" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Top seller for branded</text>
+  <text x="353" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">  salted &amp; flavored lines</text>
+  <text x="353" y="320" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#047857">Pack: 25 kg / FIBC</text>
+  <text x="353" y="350" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">Lot COA confirmed</text>
+
+  <!-- TQ6 -->
+  <rect x="646" y="118" width="290" height="296" rx="12" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.5" />
+  <rect x="646" y="118" width="290" height="50" rx="12" fill="#f5f3ff" />
+  <text x="664" y="149" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#5b21b6">TQ6 Series (Jumbo Flagship)</text>
+  <text x="664" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Extra-jumbo length</text>
+  <text x="664" y="226" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Strong shelf prestige</text>
+  <text x="664" y="256" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Premium Gulf nut shops</text>
+  <text x="664" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  &amp; Ramadan gift packs</text>
+  <text x="664" y="320" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#6d28d9">Pack: 25 kg / FIBC</text>
+  <text x="664" y="350" font-family="system-ui, sans-serif" font-size="16" fill="#475569">Lot COA confirmed</text>
+</svg>

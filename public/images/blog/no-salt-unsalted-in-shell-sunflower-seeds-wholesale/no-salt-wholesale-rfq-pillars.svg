@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">Wholesale No-Salt In-Shell Sunflower Seed Sourcing Specification</title>
+  <desc id="desc">Four-pillar procurement spec for health-food brands sourcing raw unsalted in-shell sunflower seeds directly from Bayannur ISO 22000 processors.</desc>
+  <rect width="960" height="420" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Clean-Label No-Salt Wholesale Spec: 4 Pillars to Lock in Your RFQ</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Direct Bayannur Factory Supply (361 / 363 / TQ6 Series) · 1x20ft FCL FOB · ISO 22000</text>
+
+  <rect x="24" y="118" width="444" height="128" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <text x="44" y="152" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">1. Zero-Additive Raw Intake</text>
+  <text x="44" y="182" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Raw, unroasted, unsalted in-shell crop only.</text>
+  <text x="44" y="208" font-family="system-ui, sans-serif" font-size="16" fill="#334155">No oils, brines, or surface coatings added.</text>
+
+  <rect x="492" y="118" width="444" height="128" rx="12" fill="#ffffff" stroke="#10b981" stroke-width="1.5" />
+  <text x="512" y="152" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#065f46">2. Optical &amp; X-Ray Purity</text>
+  <text x="512" y="182" font-family="system-ui, sans-serif" font-size="16" fill="#334155">16-stage grading + color sorting + X-ray.</text>
+  <text x="512" y="208" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Removes dark shells, sticks, and field stones.</text>
+
+  <rect x="24" y="266" width="444" height="128" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5" />
+  <text x="44" y="300" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#92400e">3. Fresh-Crop Taste &amp; COA</text>
+  <text x="44" y="330" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Approve 2 kg golden sample via dry-roast test.</text>
+  <text x="44" y="356" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Verify moisture and defect limits on lot COA.</text>
+
+  <rect x="492" y="266" width="444" height="128" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+  <text x="512" y="300" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#064e3b">4. Export Pack &amp; FOB Terms</text>
+  <text x="512" y="330" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">25 kg / 50 lb bags or FIBC bulk totes.</text>
+  <text x="512" y="356" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">1x20ft FCL MOQ · FOB Tianjin · ISO 22000.</text>
+</svg>

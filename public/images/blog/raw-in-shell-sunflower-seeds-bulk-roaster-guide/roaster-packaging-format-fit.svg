@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">Bulk Raw In-Shell Packaging Selection for Commercial Roasters</title>
+  <desc id="desc">Comparison of 25 kg bags, 50 lb bags, and FIBC bulk totes for feeding manual vs automated commercial roasting hoppers.</desc>
+  <rect width="960" height="420" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Export Packaging Fit for Commercial Roasteries (1x20ft / 40ft FCL)</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Matching Bag Format to Hopper Automation, Labor Safety, and Destination Region</text>
+
+  <!-- 25 kg -->
+  <rect x="24" y="118" width="290" height="276" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="24" y="118" width="290" height="48" rx="12" fill="#eff6ff" />
+  <text x="42" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">25 kg Bags (55.12 lb)</text>
+  <text x="42" y="194" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• 40.0 bags per metric ton</text>
+  <text x="42" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Standard for EU &amp; MENA</text>
+  <text x="42" y="254" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Ideal for batch drum</text>
+  <text x="42" y="278" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  roasters &amp; wholesalers</text>
+  <text x="42" y="330" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#1d4ed8">Multi-wall kraft / PP</text>
+
+  <!-- 50 lb -->
+  <rect x="335" y="118" width="290" height="276" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="335" y="118" width="290" height="48" rx="12" fill="#065f46" />
+  <text x="353" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">50 lb Bags (22.68 kg)</text>
+  <text x="353" y="194" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• 44.1 bags per metric ton</text>
+  <text x="353" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Standard for US &amp; Canada</text>
+  <text x="353" y="254" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Meets ergonomic lift</text>
+  <text x="353" y="278" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">  rules in US food plants</text>
+  <text x="353" y="330" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#047857">Exact US batch math</text>
+
+  <!-- FIBC -->
+  <rect x="646" y="118" width="290" height="276" rx="12" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.5" />
+  <rect x="646" y="118" width="290" height="48" rx="12" fill="#f5f3ff" />
+  <text x="664" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#5b21b6">FIBC Bulk Totes</text>
+  <text x="664" y="194" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Bottom-discharge spout</text>
+  <text x="664" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Forklift overhead dump</text>
+  <text x="664" y="254" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Cuts bag-slitting labor</text>
+  <text x="664" y="278" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  on continuous ovens</text>
+  <text x="664" y="330" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#6d28d9">High-volume plants</text>
+</svg>

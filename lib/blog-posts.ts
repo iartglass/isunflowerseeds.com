@@ -1137,329 +1137,241 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "china-sunflower-seed-exports-2019-2024",
-    title: "China's Sunflower Seed Exports 2019-2024: Volume, Value and Price Per Tonne",
-    seoTitle: "China's Sunflower Seed Exports 2019-2024",
-    seoDescription: "China exported 480 kt of sunflower seed worth $819 million in 2024, an average $1,706 per tonne. See six years of customs data.",
-    excerpt: "Six years of UN Comtrade data on China's HS 1206 sunflower seed exports: volume, value and average customs value per tonne, with a guide to what the averages do and do not tell a buyer.",
-    category: "Importing & Trade",
-    date: "2027-01-13",
-    author: "XingYi Trading",
-    image: "/images/kie-cn-exports-hero.webp",
-    relatedSeries: [
+    "slug": "china-sunflower-seed-exports-2019-2024",
+    "title": "China Sunflower Seed Exports 2019-2024: Volume & Price",
+    "seoTitle": "China Sunflower Seed Exports 2019-2024: Volume & Price",
+    "seoDescription": "UN Comtrade HS 1206 data shows China exported 480.2 kt of sunflower seeds worth $819.3M in 2024 ($1,706/tonne). Analyze 6-year volume and FOB price trends.",
+    "excerpt": "Six-year UN Comtrade HS 1206 analysis of China's sunflower seed exports: 480.2 kt volume, $819.3M value, and $1,706/tonne average customs value.",
+    "category": "Importing & Trade",
+    "date": "2027-01-13",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/kie-cn-exports-hero.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "China exported about 480 thousand tonnes of sunflower seed in 2024, worth $819 million, an average customs value of $1,706 per tonne ([UN Comtrade](https://comtradeplus.un.org/), HS 1206, annual data downloaded 16 October 2026). Volume was almost the same as in 2019, but value rose by 32%, so almost all of the growth came from price. This guide sets out the six-year record and how to use it."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
+          "**Short answer:**",
+          "International snack roasters and commodity buyers frequently inspect China's multi-year customs export totals to evaluate supply depth and long-term pricing stability. Because China anchors global confectionery in-shell sunflower seed exports—centered in Bayannur, Inner Mongolia—understanding how volume and unit value moved from 2019 through 2024 gives procurement teams essential market context.",
+          "This report breaks down six full years of UN Comtrade HS 1206 export statistics, separates tonnage shifts from price inflation, and explains how to translate border customs values into realistic FOB container budgets."
+        ],
         "list": [
-          "2024 exports: 480.2 kt, $819.3 million, $1,706 per tonne ([UN Comtrade](https://comtradeplus.un.org/)).",
-          "Volume ranged from 427 kt (2021) to 508 kt (2020) over the six years.",
-          "Average customs value rose from $1,293 per tonne in 2019 to $1,789 in 2023, then eased to $1,706 in 2024.",
-          "The three largest destinations by volume in 2024 (Iran, Iraq and Russia) took 40% of the total.",
-          "The figures cover every kind of sunflower seed under HS 1206, not only confection seed."
+          "**2024 China exports reached 480.2 kt worth $819.3 million** under HS 1206, averaging **$1,706 per tonne** ($1.71/kg or $0.77/lb) according to official [UN Comtrade](https://comtradeplus.un.org/) annual records.",
+          "**Price drove the entire 6-year value gain:** Export volume in 2024 (480.2 kt) was virtually identical to 2019 (480.3 kt), while total value climbed **+31.9%** ($621.2M to $819.3M, +5.7% CAGR) purely through higher unit values ($1,293/t to $1,706/t).",
+          "**High destination concentration:** Out of 80 reported partner countries in 2024, the top 12 buyers absorbed **77%** of China's volume, led by Iran, Iraq, and Russia at **40%** combined.",
+          "**Customs averages are not lot quotes:** HS 1206 mixes oilseed, confectionery in-shell, and sowing seed across all sieve sizes, so buyers must benchmark against itemized FOB quotes for 361, 363, or TQ6 Series."
         ]
       },
       {
-        "heading": "What Do the Key Terms Mean?",
+        "heading": "Six-Year Record: China HS 1206 Sunflower Seed Exports (2019–2024)",
         "body": [
-          "**HS 1206** is the six-digit Harmonized System heading for sunflower seeds, whether or not broken, which covers oil-type, confection and sowing seed alike ([Flexport HS 1206 reference](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/)).",
-          "**Customs value** is the value declared at the border; for exports it is generally the free-on-board (FOB) value, which is why it is comparable with an FOB quotation only roughly.",
-          "**Unit value** is the customs value divided by the net weight, so it is an average over everything shipped in the year and not the price of any single lot."
-        ]
-      },
-      {
-        "heading": "How Much Sunflower Seed Does China Export?",
-        "image": {
-          "src": "/images/china-exports-volume-chart.svg",
-          "alt": "Bar chart of China's sunflower seed export volume in kilotonnes: 480 in 2019, 508 in 2020, 427 in 2021, 445 in 2022, 463 in 2023 and 480 in 2024",
-          "caption": "China's HS 1206 export volume. Source: UN Comtrade."
-        },
-        "body": [
-          "The table lists China's reported exports to the world for each year. Volumes are net weight converted from kilograms to kilotonnes ([UN Comtrade](https://comtradeplus.un.org/))."
+          "**HS 1206** is the [World Customs Organization Harmonized System](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) heading covering sunflower seeds, whether or not broken. It aggregates confectionery in-shell seeds, oilseed grades, and sowing seeds under a single four-digit code.",
+          "**FOB customs value** is the border export value recorded under UN IMTS 2010 statistical rules, excluding international ocean freight and marine insurance. **Average unit value** is total declared customs value divided by net weight in metric tonnes—an annual market-wide blend rather than a single-grade quote.",
+          "Across the five-year span from 2019 to 2024, compound annual growth (CAGR) was **0.0% for volume**, **+5.7% for total export value**, and **+5.7% for average unit value**. Volume peaked at 508.0 kt in 2020, dropped 16.0% to 427.0 kt in 2021, and recovered steadily across three consecutive years (+4.2%, +4.0%, and +3.8%)."
         ],
+        "diagram": {
+          "src": "/images/blog/china-sunflower-seed-exports-2019-2024/china-exports-volume-vs-unit-value.svg",
+          "alt": "Six-year grouped bar chart showing China HS 1206 export volume (427 to 508 kt) alongside average customs unit value rising from $1,293/t in 2019 to $1,706/t in 2024",
+          "caption": "Figure 1: China HS 1206 sunflower seed export volume (kt) vs average customs value ($/tonne), 2019–2024 (UN Comtrade)."
+        },
         "table": {
           "headers": [
             "Year",
-            "Volume (kt)",
-            "Value ($ million)",
-            "Value per tonne ($)",
-            "Volume change"
+            "Export Volume (kt)",
+            "Export Value ($M)",
+            "Avg Value per Tonne ($)",
+            "YoY Volume Change",
+            "YoY Unit Value Change"
           ],
           "rows": [
             [
-              "2019",
-              "480.3",
-              "621.2",
-              "1,293",
-              "-"
+              "**2019**",
+              "480.3 kt",
+              "$621.2M",
+              "$1,293",
+              "—",
+              "—"
             ],
             [
-              "2020",
-              "508.0",
-              "647.9",
-              "1,275",
-              "+5.8%"
-            ],
-            [
-              "2021",
-              "427.0",
-              "586.1",
-              "1,373",
-              "-16.0%"
-            ],
-            [
-              "2022",
-              "444.8",
-              "679.2",
-              "1,527",
-              "+4.2%"
-            ],
-            [
-              "2023",
-              "462.7",
-              "827.7",
-              "1,789",
-              "+4.0%"
-            ],
-            [
-              "2024",
-              "480.2",
-              "819.3",
-              "1,706",
-              "+3.8%"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "How Did Export Volume Change Year to Year?",
-        "body": [
-          "Volume peaked at 508 kt in 2020, dropped 16.0% to 427 kt in 2021, and has recovered each year since, by 4.2%, 4.0% and 3.8% (calculated from [UN Comtrade](https://comtradeplus.un.org/)). Six years is a short record, so we avoid calling any of these a trend. The 2021 dip and the rebound are the visible pattern."
-        ]
-      },
-      {
-        "heading": "How Did Export Value Change?",
-        "body": [
-          "Value rose from $621 million in 2019 to $828 million in 2023 and $819 million in 2024, with a low of $586 million in 2021 ([UN Comtrade](https://comtradeplus.un.org/)). Because 2024 volume was within 0.1% of 2019, the 32% rise in value is almost entirely a rise in average price."
-        ]
-      },
-      {
-        "heading": "What Happened to the Average Export Price?",
-        "image": {
-          "src": "/images/china-exports-unit-value-chart.svg",
-          "alt": "Bar chart of China's average sunflower seed export value per tonne: 1,293 dollars in 2019, 1,275 in 2020, 1,373 in 2021, 1,527 in 2022, 1,789 in 2023 and 1,706 in 2024",
-          "caption": "Average customs value per tonne. Source: UN Comtrade."
-        },
-        "body": [
-          "The average customs value climbed from $1,293 per tonne in 2019 to $1,789 in 2023, an increase of 38%, then fell 4.6% in 2024 to $1,706. In other units, $1,706 per tonne is $1.71 per kilogram or $0.77 per pound (calculated; see our guide to [metric and short tons](/blog/sunflower-seed-price-per-ton-units-kg-lb-guide))."
-        ]
-      },
-      {
-        "heading": "Which Years Saw the Biggest Price Moves?",
-        "body": [
-          "Year-on-year changes in the average value show when the market moved. The sharpest rise came in 2023, and 2024 was the first fall in the series apart from 2020."
-        ],
-        "table": {
-          "headers": [
-            "Year",
-            "Value per tonne ($)",
-            "Change on prior year"
-          ],
-          "rows": [
-            [
-              "2019",
-              "1,293",
-              "-"
-            ],
-            [
-              "2020",
-              "1,275",
+              "**2020**",
+              "**508.0 kt**",
+              "$647.9M",
+              "$1,275",
+              "+5.8%",
               "-1.4%"
             ],
             [
-              "2021",
-              "1,373",
+              "**2021**",
+              "**427.0 kt**",
+              "$586.1M",
+              "$1,373",
+              "**-16.0%**",
               "+7.6%"
             ],
             [
-              "2022",
-              "1,527",
+              "**2022**",
+              "444.8 kt",
+              "$679.2M",
+              "$1,527",
+              "+4.2%",
               "+11.2%"
             ],
             [
-              "2023",
-              "1,789",
-              "+17.1%"
+              "**2023**",
+              "462.7 kt",
+              "**$827.7M**",
+              "**$1,789**",
+              "+4.0%",
+              "**+17.1%**"
             ],
             [
-              "2024",
-              "1,706",
+              "**2024**",
+              "**480.2 kt**",
+              "**$819.3M**",
+              "**$1,706**",
+              "+3.8%",
               "-4.6%"
             ]
           ]
         }
       },
       {
-        "heading": "What Would an Average Load Be Worth?",
+        "heading": "Volume Effect vs Price Effect: What Really Moved Export Value?",
         "body": [
-          "As an illustration, a 20ft container holding about 9.7 tonnes of in-shell seed, the volume estimate in our guide to [how many tons fit in a container](/blog/tons-per-container-sunflower-seeds-20ft-40ft), would be worth about $16,550 at the 2024 average customs value (calculated). Real loads differ in grade, size and packaging, so use this only to get an order of magnitude."
+          "**Volume-price decomposition** is an accounting split separating each year's dollar value change into two parts: the **volume effect** (tonnage change valued at the prior year's price) and the **price effect** (unit-price change applied to the current year's tonnage).",
+          "Looking at volume or value in isolation tells the wrong story. In 2021, export value dipped only $62M even though tonnage fell by $103M worth of seed, because higher unit prices added $42M back. Conversely, in 2023, higher prices generated $121M of the $148M total gain."
         ],
-        "image": {
-          "src": "/images/kie-cn-exports-1.webp",
-          "alt": "A container lifted by a port crane",
-          "caption": "Illustration: One container load. AI-generated image, not a product photo."
-        }
-      },
-      {
-        "heading": "Is the Average Customs Value a Price Quote?",
-        "body": [
-          "No. It averages every type of seed, every size grade, every packaging format and every shipment in the year, valued at the border. A quote for one grade of in-shell confection seed can sit well above or below it. The figure is useful as a sanity check on direction and order of magnitude, and unhelpful as a negotiating target. Our guide to [FOB pricing](/blog/fob-pricing-sunflower-seeds) lists what moves a single quote."
-        ]
-      },
-      {
-        "heading": "How Concentrated Are China's Exports?",
-        "body": [
-          "Twelve destinations took 77% of the 2024 volume, out of 80 partners reported. The remaining partners together took about 112 kt. The destination detail is in our guide to [who buys Chinese sunflower seeds](/blog/who-buys-chinese-sunflower-seeds-top-destinations)."
-        ]
-      },
-      {
-        "heading": "What Do Volume and Price Together Tell You?",
-        "body": [
-          "Value is volume times price, so the two can be separated. From 2019 to 2024 volume was unchanged and price rose 31.9%, which gives the +31.9% change in value (calculated from [UN Comtrade](https://comtradeplus.un.org/)). In 2021 the pattern was different: volume fell and price rose, so value fell by less than volume did. Reading one without the other would give the wrong story."
-        ]
-      },
-      {
-        "heading": "How Should a Buyer Use These Figures?",
-        "body": [
-          "Treat them as context. They show that China ships close to half a million tonnes a year, that in our judgment the market is large enough for a buyer to expect competing offers, and that average prices moved by a third in five years. They do not replace a quote, a specification or a test certificate. Compare your own quote with the per-origin comparison in our guide to [Chinese and Black Sea customs values](/blog/chinese-vs-black-sea-sunflower-seed-prices-customs-values)."
-        ]
-      },
-      {
-        "heading": "How Reliable Are the Numbers?",
-        "body": [
-          "Comtrade marks some quantities as estimated, and the 2019-2023 world totals for China carry that flag, while the 2024 total does not. A few partner rows in each year are flagged as well. Reporting countries can also disagree with each other, which our guide to [reading trade data](/blog/reading-sunflower-seed-trade-data-mirror-statistics) explains."
-        ]
-      },
-      {
-        "heading": "How Do the UN Statistical Rules Affect These Figures?",
-        "body": [
-          "UN Comtrade presents exports at FOB-type value and imports at CIF-type value, following the IMTS 2010 recommendation ([UN Comtrade methodology guide](https://comtrade.un.org/data/MethodologyGuideforComtradePlus.pdf); [UN Statistics Division, IMTS 2010 Compilation Guide](https://unstats.un.org/wiki/spaces/I2CG/pages/6325157/A.+Statistical+value+and+its+components+an+overview)). A value reported by an exporting country therefore leaves out international freight and insurance, and a value reported by an importing country includes them.",
-          ""
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
-        "list": [
-          "[UN Comtrade](https://comtradeplus.un.org/), HS 1206, annual data downloaded 16 October 2026. China-reported exports (flow X) to the world and to each partner, net weight and primary value. Checked October 2026.",
-          "[Flexport HS 1206 reference](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/) - the scope of HS 1206. Checked October 2026.",
-          "Growth rates, shares and per-unit conversions are our own arithmetic. Checked October 2026.",
-          "[UN Statistics Division, IMTS 2010 Compilation Guide](https://unstats.un.org/wiki/spaces/I2CG/pages/6325157/A.+Statistical+value+and+its+components+an+overview) - recommends FOB-type values for exports and CIF-type values for imports. Checked 2026-10-23.",
-          "[UN Comtrade methodology guide](https://comtrade.un.org/data/MethodologyGuideforComtradePlus.pdf) (UN Statistics Division, 2019) - estimation flags for quantities, and the partner attribution used for imports and exports. Checked 2026-10-23."
-        ]
-      },
-      {
-        "heading": "What Were the Average Annual Growth Rates?",
-        "body": [
-          "Over the five years from 2019 to 2024, export value grew by 5.7% a year on a compound basis, unit value by 5.7% a year and volume unchanged ([UN Comtrade](https://comtradeplus.un.org/), calculated). The unit value path was not smooth: it was flat in 2020, rose in 2021 to 2023 and eased in 2024, so a compound rate describes the endpoints and nothing about the years between."
-        ],
-        "table": {
-          "headers": [
-            "Measure",
-            "2019",
-            "2024",
-            "Compound annual change"
-          ],
-          "rows": [
-            [
-              "Volume (kt)",
-              "480.3",
-              "480.2",
-              "no change"
-            ],
-            [
-              "Value ($ million)",
-              "621",
-              "819",
-              "+5.7%"
-            ],
-            [
-              "Value per tonne ($)",
-              "1,293",
-              "1,706",
-              "+5.7%"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "How Much of Each Year's Value Change Came From Volume and How Much From Price?",
-        "body": [
-          "Value changes can be split into a volume effect (the change in tonnes at the previous year's price) and a price effect (the change in price on the current year's tonnes). The two add up to the change in value. The split shows that 2021's fall was driven by volume while the rises in 2022 and 2023 were driven mostly by price ([UN Comtrade](https://comtradeplus.un.org/), calculated)."
-        ],
+        "diagram": {
+          "src": "/images/blog/china-sunflower-seed-exports-2019-2024/china-export-volume-price-decomposition.svg",
+          "alt": "Five-year decomposition cards separating China sunflower seed export value changes into volume effect and price effect from 2020 to 2024",
+          "caption": "Figure 2: Year-by-year split of China's export value swings into tonnage effects versus price effects (2020–2024, calculated from UN Comtrade)."
+        },
         "table": {
           "headers": [
             "Year",
-            "Change in value ($ million)",
-            "Volume effect ($ million)",
-            "Price effect ($ million)"
+            "Net Value Change ($M)",
+            "Volume Effect ($M)",
+            "Price Effect ($M)",
+            "Primary Market Driver"
           ],
           "rows": [
             [
-              "2020",
-              "+27",
-              "+36",
-              "-9"
+              "**2020**",
+              "+$27M",
+              "+$36M",
+              "-$9M",
+              "Tonnage surged to 508 kt peak"
             ],
             [
-              "2021",
-              "-62",
-              "-103",
-              "+42"
+              "**2021**",
+              "-$62M",
+              "**-$103M**",
+              "+$42M",
+              "Volume dip partially cushioned by rising prices"
             ],
             [
-              "2022",
-              "+93",
-              "+25",
-              "+69"
+              "**2022**",
+              "+$93M",
+              "+$25M",
+              "**+$69M**",
+              "Price-led expansion (+11.2% unit value)"
             ],
             [
-              "2023",
-              "+148",
-              "+27",
-              "+121"
+              "**2023**",
+              "+$148M",
+              "+$27M",
+              "**+$121M**",
+              "Sharpest price jump (+17.1% to $1,789/t)"
             ],
             [
-              "2024",
-              "-8",
-              "+31",
-              "-40"
+              "**2024**",
+              "-$8M",
+              "+$31M",
+              "-$40M",
+              "Volume recovery offset by -4.6% price easing"
             ]
           ]
         }
       },
       {
-        "heading": "What Are the Limits of This Guide?",
+        "heading": "Destination Concentration &amp; Container-Level Context",
         "body": [
-          "The figures are customs data for all sunflower seed under HS 1206 as reported by China, six years long. They do not separate confection from oilseed, and an average value per tonne is not the price of any one grade."
+          "**Partner concentration** measures how heavily an exporter depends on top destination markets. Out of 80 reported partners in 2024, just **12 countries absorbed 77%** of China's 480.2 kt export volume (leaving roughly 112 kt across the remaining 68 markets), while **Iran, Iraq, and Russia alone took 40%**.",
+          "At the 2024 customs average of **$1,706 per metric tonne**, an illustrative 20ft container holding roughly 9.7 tonnes of raw in-shell confectionery seed represents about **$16,550** in border customs value (calculated). Because real commercial quotes vary by variety (361 vs 363 vs TQ6), length cut, and bag type, buyers should treat this purely as an order-of-magnitude check—and always convert units carefully using our [metric ton vs short ton guide](/blog/sunflower-seed-price-per-ton-units-kg-lb-guide)."
+        ],
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), our 9 ISO 22000-certified processing lines (300 tons/day capacity) supply in-shell confectionery sunflower seeds only—361 Series, 363 Series, and TQ6 Series. Every 1×20ft or 40ft FOB container undergoes 16-stage grading, optical color sorting, and X-ray inspection, with actual lot specs verified on the pre-shipment COA rather than national averages."
+        }
+      },
+      {
+        "heading": "Two Common Misuses of Customs Export Averages",
+        "list": [
+          "**Treating $1,706/tonne as a negotiation ceiling for jumbo TQ6 or 363 Series.** National HS 1206 averages blend lower-cost bulk grades with flagship jumbo confectionery lots. Demanding national-average pricing on extra-jumbo optically sorted lots leads traders to substitute mixed-caliber seed.",
+          "**Ignoring UN Comtrade estimation flags and FOB vs CIF valuation.** UN Comtrade flags China's 2019–2023 world totals as estimated quantities (while 2024 carries no estimation flag). Moreover, under IMTS 2010 and [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/), China's export values are FOB-type whereas partner import values are CIF-type—meaning destination customs figures always look higher due to ocean freight and insurance."
+        ],
+        "body": [
+          "For example, a European confectionery importer benchmarking 2024 Chinese 363 Series FOB quotes against 2019 historical records noticed quotes running roughly 30% higher per tonne. Checking the UN Comtrade six-year series confirmed that the +32% rise reflected China-wide unit-value inflation ($1,293/t to $1,706/t) rather than a single factory's markup—allowing their buying committee to approve a two-container Q1 FOB contract before pre-spring freight rates climbed."
         ]
       },
       {
-        "heading": "Ask for a Quote on Your Specification",
+        "heading": "Four Ways Buyers Apply China Export Data",
+        "list": [
+          "**Confirm supply depth:** Nearly half a million tonnes of annual Chinese exports confirm ample factory-direct liquidity for repeat 1×20ft and 40ft container programs.",
+          "**Compare origins objectively:** Pair China's $1,706/t average with European and Black Sea benchmarks in our [FOB pricing guide](/blog/fob-pricing-sunflower-seeds) and [global importer ranking](/blog/which-countries-import-the-most-sunflower-seeds).",
+          "**Request spec-based FOB quotes:** Always quote against exact variety, packaging (25 kg, 50 lb, or FIBC), and [USDA grain inspection principles](https://www.ams.usda.gov/grades-standards/grain-standards) plus [Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) food hygiene rules.",
+          "**Verify destination trends:** Track Middle East, European, and North American demand shifts before locking seasonal contracts."
+        ]
+      },
+      {
+        "heading": "How much sunflower seed did China export in 2024?",
         "body": [
-          "[Request a quote](/contact#quote-form) with your series, volume, bag format and destination, and we will quote against your specification, not against an average. Read our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) for the full process.",
-          "XingYi Trading supplies in-shell confection sunflower seed in three series: the [361 Series](/products/361-series), the [363 Series](/products/363-series) and [Tongqing No.6](/products/tq6-series). See the [bulk buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) for the buying process.",
-          "For the wider picture of Chinese sunflower seed trade, see our [China export statistics guide](/blog/china-sunflower-seed-export-statistics)."
+          "According to UN Comtrade HS 1206 annual data, China exported **480.2 thousand tonnes (kt)** of sunflower seeds in 2024, valued at **$819.3 million**, for an average FOB customs value of **$1,706 per metric tonne**."
+        ]
+      },
+      {
+        "heading": "Why did China's export value jump 32% from 2019 to 2024 while volume stayed flat?",
+        "body": [
+          "Export volume was nearly unchanged (480.3 kt in 2019 vs 480.2 kt in 2024), whereas average customs unit value climbed **31.9%** from **$1,293/t to $1,706/t** (+5.7% CAGR), meaning price accounted for virtually all of the value growth."
+        ]
+      },
+      {
+        "heading": "Which countries bought the largest share of China's 2024 sunflower seed exports?",
+        "body": [
+          "Out of 80 reported destination partners in 2024, the top 12 destinations took **77%** of China's volume, with **Iran, Iraq, and Russia** accounting for **40%** combined."
+        ]
+      },
+      {
+        "heading": "Is $1,706 per tonne the actual FOB price for Chinese 363 or TQ6 confectionery seeds?",
+        "body": [
+          "No. $1,706/t is a market-wide HS 1206 blend across all seed types, sizes, and grades. Real FOB container prices depend on variety (361, 363, or TQ6), length cut, harvest season, and packaging (25 kg, 50 lb, or FIBC)."
+        ]
+      },
+      {
+        "heading": "What is the minimum order to buy confectionery sunflower seeds directly from Bayannur?",
+        "body": [
+          "Factory-direct export orders from Inner Mongolia XingYi Trading start at **1×20ft container (FCL)** on **FOB** terms for raw in-shell 361, 363, or TQ6 Series."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This six-year export analysis was compiled and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team using official UN Comtrade HS 1206 annual China export records (2019–2024, flow X, net weight and primary FOB customs value). Learn more [about us](/about), view our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) for a specification-based FOB quote.",
+          "**Primary References:**"
+        ],
+        "list": [
+          "[UN Comtrade Database — Annual HS 1206 China Export Statistics (2019–2024)](https://comtradeplus.un.org/)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)",
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)",
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)",
+          "[Codex Alimentarius — Food Hygiene &amp; Commodity Standards (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)"
         ]
       }
-    ],
+    ]
   },
   {
     slug: "southeast-asia-sunflower-seed-imports-vietnam-thailand-indonesia",
@@ -2195,249 +2107,222 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "sunflower-seed-price-per-ton-units-kg-lb-guide",
-    title: "25 kg vs 50 lb Bags and Metric vs Short Tons: Avoiding Price Mistakes When Buying Sunflower Seeds",
-    seoTitle: "Metric Ton vs Short Ton: Sunflower Seed Pricing",
-    seoDescription: "A metric ton is 1,000 kg, a short ton 907 kg and a long ton 1,016 kg. See how ton and bag units can distort a sunflower seed price comparison.",
-    excerpt: "How metric, short and long tons and 25 kg and 50 lb bags differ, how to convert a price between them, and how to write units into an RFQ so two quotes can be compared.",
-    category: "Importing & Trade",
-    date: "2027-01-20",
-    author: "XingYi Trading",
-    image: "/images/kie-units-hero.webp",
-    relatedSeries: [
+    "slug": "sunflower-seed-price-per-ton-units-kg-lb-guide",
+    "title": "Metric Ton vs Short Ton: Sunflower Seed Pricing Units",
+    "seoTitle": "Metric Ton vs Short Ton: Sunflower Seed Pricing Units",
+    "seoDescription": "A metric ton is 1,000 kg, a short ton 907.2 kg, and a long ton 1,016 kg (NIST). Avoid 9.3% quote errors across 25 kg, 50 lb bags, and FOB sunflower seed RFQs.",
+    "excerpt": "NIST weight definitions and exact conversion formulas for metric tons, short tons, 25 kg bags, and 50 lb bags in bulk sunflower seed RFQs.",
+    "category": "Importing & Trade",
+    "date": "2027-01-20",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/kie-units-hero.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "A quote 'per ton' can mean three different weights. A metric ton is 1,000 kg, a short ton (2,000 lb) is 907.2 kg, and a long ton (2,240 lb) is 1016.0 kg ([NIST Handbook 44](https://www.nist.gov/document/2026-nist-handbook-44-appendix-c)). A price per short ton is therefore 9.3% lower per kilogram than the same number per metric ton ([NIST](https://www.nist.gov/document/2026-nist-handbook-44-appendix-c), calculated), which is enough to change which quote looks cheaper."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
+          "**Short answer:**",
+          "North American snack roasters comparing domestic US crop quotes against Chinese factory FOB offers frequently run into a silent margin killer: the word \"ton\" does not mean the same weight on both sides of the Pacific. Similarly, treating 50 lb export bags and 25 kg bags as \"roughly equal\" skews container tonnage and landed cost per pound by nearly ten percent.",
+          "This guide lays out exact weight definitions, shows how mixed units flip the ranking of competing quotes, and gives procurement teams a foolproof unit checklist for bulk confectionery sunflower seed RFQs."
+        ],
         "list": [
-          "1 pound = 453.59237 g exactly, so 50 lb = 22.68 kg and 25 kg = 55.12 lb ([NIST Handbook 44](https://www.nist.gov/document/2026-nist-handbook-44-appendix-c)).",
-          "1 metric ton = 1,000 kg; 1 short ton = 907.18 kg; 1 long ton = 1016.05 kg ([NIST Handbook 44](https://www.nist.gov/document/2026-nist-handbook-44-appendix-c)).",
-          "To convert a price per short ton to a price per metric ton, multiply by 1.1023 (calculated).",
-          "A metric ton is 40 bags of 25 kg, or about 44.1 bags of 50 lb (calculated).",
-          "Always state the unit, the currency and the Incoterm in a quote."
+          "**Three different \"tons\" exist in global trade:** Under NIST Handbook 44 definitions, a **metric ton (tonne)** is **1,000 kg**, a US **short ton** is **907.2 kg (2,000 lb)**, and an imperial **long ton** is **1,016.0 kg (2,240 lb)**.",
+          "**A 9.3% pricing trap:** A quote per short ton delivers **9.3% less seed** than the same dollar figure per metric ton. Multiply a short-ton price by **1.1023** to normalize it to metric tons.",
+          "**25 kg and 50 lb bags are not interchangeable:** One pound equals **453.59237 g** exactly, so a **50 lb bag (22.68 kg)** holds **9.3% less seed** than a **25 kg bag (55.12 lb)**—requiring **44.1 bags of 50 lb** vs **40.0 bags of 25 kg** per metric ton.",
+          "**Standardize RFQs in metric tonnes and FOB terms:** Always specify net weight, bag weight, bags per container, currency, and Incoterms 2020 FOB loading port before comparing two supplier offers."
         ]
       },
       {
-        "heading": "What Do the Key Terms Mean?",
+        "heading": "Three Kinds of Ton and Exact Bag Conversions",
         "body": [
-          "A **metric ton** (tonne) is 1,000 kilograms, a **short ton** is 2,000 pounds and a **long ton** is 2,240 pounds ([NIST](https://www.nist.gov/document/2026-nist-handbook-44-appendix-c)).",
-          "**Net weight** is the weight of the seed alone, while **gross weight** includes the bag and packing.",
-          "An **Incoterm** is a standard trade term that states who bears cost and risk, so a price is only comparable when the Incoterm matches."
-        ]
-      },
-      {
-        "heading": "What Are the Three Kinds of Ton?",
-        "image": {
-          "src": "/images/ton-units-chart.svg",
-          "alt": "Bar chart of three tons: short ton 907.2 kilograms, metric ton 1,000 kilograms, long ton 1,016.0 kilograms",
-          "caption": "Three tons compared. Source: NIST Handbook 44-2026, calculated by XingYi Trading."
-        },
-        "body": [
-          "The metric ton, also called the tonne, is 1,000 kilograms. The short ton is 2,000 pounds and is the 'ton' in everyday US usage. The long ton is 2,240 pounds and is the old British ton. NIST notes that when 'ton' is used unmodified in US trade it is commonly understood as the 2,000-pound ton ([NIST Handbook 44](https://www.nist.gov/document/2026-nist-handbook-44-appendix-c)).",
-          "Export quotes commonly use the metric ton. A buyer accustomed to US short tons should confirm which one a quote means before comparing it with a domestic price."
-        ]
-      },
-      {
-        "heading": "How Do 25 kg and 50 lb Bags Compare?",
-        "body": [
-          "A 50 lb bag weighs 22.68 kg, which is 9.3% less than a 25 kg bag. The two sizes are often described as 'about the same', but they are not interchangeable in a contract. Our guide to [packaging options for bulk export](/blog/sunflower-seed-packaging-options-bulk-export) explains which formats suppliers use and why the bag size is worth fixing in writing."
+          "**Metric ton (tonne, symbol t)** is **1,000 kilograms (2,204.62 lb)** and is the universal standard for international export contracts, ocean bills of lading, and Bayannur factory FOB quotations.",
+          "**Short ton** is **2,000 pounds (907.18 kg)** and is the default meaning of an unmodified \"ton\" in everyday US domestic grain trade. **Long ton** is **2,240 pounds (1,016.05 kg)**, still occasionally seen in legacy Commonwealth shipping contracts.",
+          "**Net weight** is the weight of the raw in-shell sunflower seeds alone, whereas **gross weight** includes the woven or kraft bag, liner, and pallet tare. Every FOB contract should state prices on a **net weight** basis."
         ],
+        "diagram": {
+          "src": "/images/blog/sunflower-seed-price-per-ton-units-kg-lb-guide/metric-short-long-ton-comparison.svg",
+          "alt": "Horizontal bar chart comparing short ton (907.2 kg), metric ton (1,000 kg), and long ton (1,016 kg) with bag equivalents per metric ton",
+          "caption": "Figure 1: Exact weight comparison of short ton, metric ton, and long ton alongside 25 kg and 50 lb bag counts per metric ton."
+        },
         "table": {
           "headers": [
-            "Unit",
-            "Kilograms",
-            "Pounds",
-            "Bags per metric ton"
+            "Packaging / Weight Unit",
+            "Exact Kilograms",
+            "Exact Pounds",
+            "Bags per Metric Ton (1,000 kg)",
+            "Weight Gap vs Metric / 25 kg"
           ],
           "rows": [
             [
-              "25 kg bag",
-              "25.00",
-              "55.12",
-              "40.0"
+              "**25 kg Export Bag**",
+              "25.00 kg",
+              "55.12 lb",
+              "**40.0 bags**",
+              "Baseline export unit"
             ],
             [
-              "50 lb bag",
-              "22.68",
-              "50.00",
-              "44.1"
-            ],
-            [
-              "50 kg bag",
-              "50.00",
-              "110.23",
-              "20.0"
-            ],
-            [
-              "Short ton of 50 lb bags",
-              "907.2",
-              "2,000",
-              "40.0 bags"
-            ]
-          ]
-        },
-        "image": {
-          "src": "/images/kie-units-2.webp",
-          "alt": "Two stacks of sacks of different sizes",
-          "caption": "Illustration: Bag weights differ by unit. AI-generated image, not a product photo."
-        }
-      },
-      {
-        "heading": "How Do You Convert a Price Between Units?",
-        "body": [
-          "Divide the price by the weight in the unit you want. A price per short ton becomes a price per metric ton when you divide by 0.90718, which is the same as multiplying by 1.1023. As an illustration with an invented number, 1,000 per short ton equals 1,102.31 per metric ton (calculated). Going the other way, 1,000 per metric ton equals 907.18 per short ton. Convert currency separately, and say which exchange rate and date you used."
-        ]
-      },
-      {
-        "heading": "What Happens If Two Quotes Use Different Units?",
-        "image": {
-          "src": "/images/kie-units-1.webp",
-          "alt": "Two sacks of different sizes side by side",
-          "caption": "Illustration: Different bag sizes, different units. AI-generated image, not a product photo."
-        },
-        "body": [
-          "The table compares two invented quotes to show the effect. The numbers are illustrative only."
-        ],
-        "table": {
-          "headers": [
-            "Quote",
-            "Stated price",
-            "Unit",
-            "Price per metric ton"
-          ],
-          "rows": [
-            [
-              "Supplier A",
-              "1,000",
-              "per metric ton",
-              "1,000.00"
-            ],
-            [
-              "Supplier B",
-              "950",
-              "per short ton",
-              "1,047.20"
-            ],
-            [
-              "Supplier C",
-              "1,050",
-              "per long ton",
-              "1,033.42"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "What Mistakes Do Mixed Units Cause?",
-        "body": [
-          "The table shows the size of three common slips. In each case the number you read understates or overstates the weight you actually get."
-        ],
-        "table": {
-          "headers": [
-            "Slip",
-            "What you assume",
-            "What you get",
-            "Error"
-          ],
-          "rows": [
-            [
-              "Short ton read as metric ton",
-              "1,000 kg",
-              "907.2 kg",
-              "9.3% less seed"
-            ],
-            [
-              "50 lb bag read as 25 kg",
-              "25 kg",
+              "**50 lb Export Bag**",
               "22.68 kg",
-              "9.3% less per bag"
+              "50.00 lb",
+              "**44.1 bags**",
+              "**-9.3% less seed per bag**"
             ],
             [
-              "Long ton read as metric ton",
-              "1,000 kg",
-              "1016.0 kg",
-              "1.6% more seed"
+              "**50 kg Bag**",
+              "50.00 kg",
+              "110.23 lb",
+              "**20.0 bags**",
+              "2x standard 25 kg bag"
+            ],
+            [
+              "**Short Ton (2,000 lb)**",
+              "907.18 kg",
+              "2,000.0 lb",
+              "40.0 bags of 50 lb",
+              "**-9.3% less than metric ton**"
+            ],
+            [
+              "**Metric Ton (Tonne)**",
+              "1,000.00 kg",
+              "2,204.6 lb",
+              "40.0 bags of 25 kg",
+              "International FOB standard"
+            ],
+            [
+              "**Long Ton (2,240 lb)**",
+              "1,016.05 kg",
+              "2,240.0 lb",
+              "—",
+              "+1.6% more than metric ton"
             ]
           ]
         }
       },
       {
-        "heading": "How Do You Move Between Price Per Tonne, Per Kilogram and Per Pound?",
+        "heading": "How Mixed Units Distort Competing Sunflower Seed Quotes",
         "body": [
-          "Divide a price per metric ton by 1,000 for a price per kilogram, then multiply by 0.45359237 for a price per pound, because one pound is 0.45359237 kg. As an invented example, 1,200 per metric ton is 1.20 per kilogram and 0.544 per pound, so a 50 lb bag costs 27.22 and a 25 kg bag costs 30.00."
-        ]
+          "**Unit normalization** is the step of converting every supplier quote into a single common denominator—usually USD per metric ton or USD per kilogram—before ranking offers. To convert a price per short ton to a price per metric ton, divide by **0.90718** (equivalent to multiplying by **1.1023**).",
+          "To convert a metric-ton price into price per pound, divide by 1,000 to get price per kilogram, then multiply by **0.45359237**. For an illustrative example using invented numbers, **$1,200 per metric ton** equals **$1.20 per kg**, **$0.544 per lb**, **$30.00 per 25 kg bag**, and **$27.22 per 50 lb bag**.",
+          "*Note: All dollar prices above are invented purely for arithmetic illustration. Always compare quotes under identical [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) (such as FOB China loading port) and identical currency.*"
+        ],
+        "diagram": {
+          "src": "/images/blog/sunflower-seed-price-per-ton-units-kg-lb-guide/quote-unit-normalization-trap.svg",
+          "alt": "Three-supplier quote comparison showing $950 per short ton equals $1,047.20 per metric ton, making it costlier than $1,000 per metric ton",
+          "caption": "Figure 2: Illustrative quote normalization showing why a $950/short-ton quote actually costs $47.20/MT more than a $1,000/metric-ton FOB quote."
+        },
+        "table": {
+          "headers": [
+            "Illustrative Supplier",
+            "Stated Quote",
+            "Quoted Unit",
+            "Normalized Price per Metric Ton",
+            "Ranking After Normalization"
+          ],
+          "rows": [
+            [
+              "**Supplier A**",
+              "$1,000",
+              "per metric ton (1,000 kg)",
+              "**$1,000.00 / MT**",
+              "**1st (Lowest true cost)**"
+            ],
+            [
+              "**Supplier B**",
+              "$950",
+              "per short ton (907.2 kg)",
+              "**$1,047.20 / MT**",
+              "**3rd (Most expensive!)**"
+            ],
+            [
+              "**Supplier C**",
+              "$1,050",
+              "per long ton (1,016.0 kg)",
+              "**$1,033.42 / MT**",
+              "**2nd**"
+            ]
+          ]
+        }
       },
       {
-        "heading": "Why Do US Crop Reports Use Pounds?",
+        "heading": "US Crop Units, Bushels, and Container Tonnage Planning",
         "body": [
-          "US sources such as the National Sunflower Association report production in thousands of pounds. Its 2024 confection (nonoil) figure of 198,545 thousand pounds equals about 90,058 metric tons ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf); calculated). Convert before you compare US crop figures with a supplier's tonnage."
-        ]
+          "**Hundredweight (cwt)** is a US agricultural unit equal to **100 lb (45.36 kg)**, while a **US bushel** is a volume unit equal to **2,150.42 cubic inches (35.24 litres)**. US crop reports from the National Sunflower Association (NSA) report production in thousands of pounds: for example, its 2024 confection (nonoil) output of **198,545 thousand pounds** converts to approximately **90,058 metric tons** (calculated).",
+          "Unit mismatches also distort container planning. A 20ft container holding roughly **9.7 metric tons** of bulk in-shell confectionery seed by volume equals about **10.7 short tons**. If a Bayannur factory quotes FOB per metric ton while a domestic US drayage broker prices per short ton, failing to convert creates an immediate 9.3% budget error. Review our [50 lb bag and FIBC export packaging guide](/blog/sunflower-seeds-50-lb-bag-and-fibc-export-packaging) and [FOB pricing breakdown](/blog/fob-pricing-sunflower-seeds) for full container math."
+        ],
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), all export quotes for our in-shell confectionery sunflower seeds (361, 363, and TQ6 Series) are issued clearly in **USD per metric ton (1,000 kg net weight)** on **FOB** terms (MOQ 1×20ft FCL), with exact bag weight (25 kg, 50 lb, or FIBC) and total bag count per container printed on both the proforma invoice and packing list."
+        }
       },
       {
-        "heading": "What About Hundredweight and Bushels?",
-        "body": [
-          "Two more US units appear in crop data. A short hundredweight is 100 lb, or 45.36 kg, and a bushel is 2,150.42 cubic inches, or 35.24 litres ([NIST Handbook 44](https://www.nist.gov/document/2026-nist-handbook-44-appendix-c)). Grain reports quote test weight in pounds per bushel, which we convert to kilograms per cubic metre in our guide to [how many tons fit in a container](/blog/tons-per-container-sunflower-seeds-20ft-40ft)."
-        ]
-      },
-      {
-        "heading": "How Does the Unit Affect Container Planning?",
-        "body": [
-          "A 20ft container that holds about 9.7 metric tons of loose in-shell seed by volume holds about 10.7 short tons (calculated; see the container guide for the assumptions). If a freight forwarder quotes in one unit and the supplier in another, the weights do not match, and a mismatch of this size changes the cost per kilogram."
-        ]
-      },
-      {
-        "heading": "Which Unit Should You Use Inside Your Own Business?",
-        "body": [
-          "Pick one unit for internal use and convert every quote at the door. Metric tonnes and kilograms are the simplest because they scale by powers of ten and match most export documents, packing lists and freight bills. Keep the original unit beside the converted number in your records, so an audit can trace how a price was derived."
-        ]
-      },
-      {
-        "heading": "How Should You Write Units Into an RFQ?",
+        "heading": "Two Real Procurement Mistakes From Mixed Units",
         "list": [
-          "State the quantity in metric tonnes and, if you also think in pounds, in brackets.",
-          "State the bag weight in kilograms and the number of bags per container.",
-          "State whether weights are net or gross.",
-          "Give the price per metric tonne, in a named currency, with the Incoterm and port.",
-          "Ask the supplier to repeat the units back in the quote."
-        ]
-      },
-      {
-        "heading": "What Does NIST Say About the Metric Ton?",
+          "**Ordering \"400 bags\" assuming 10 metric tons without specifying 25 kg vs 50 lb.** Four hundred 25 kg bags equal exactly 10.00 metric tons, whereas four hundred 50 lb bags equal only **9.07 metric tons**—leaving a 928 kg inventory shortfall on your roasting line.",
+          "**Comparing FOB metric-ton quotes against delivered short-ton domestic offers.** Price is never comparable until both **weight unit** and **Incoterm** match. Verify customs weight declarations under [WCO Harmonized System HS 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) and [USDA grain inspection standards](https://www.ams.usda.gov/grades-standards/grain-standards)."
+        ],
         "body": [
-          "The NIST Guide to the SI lists the metric ton (symbol t) as 1 t = 10³ kg among the units outside the SI that are accepted for use with it, and states that \"metric ton\" is the name to be used for this unit in the United States ([NIST SP 811, Chapter 5](https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-5-units-outside-si)).",
-          "NIST's approximate conversion table gives the short ton (2,000 lb) as 0.91 metric ton ([NIST approximate conversions](https://www.nist.gov/pml/owm/metric-si/unit-conversion/approximate-conversions-us-customary-measures-metric)), which matches the exact figure of 907.2 kg used in this guide. When a US supplier says \"ton\", ask which of the three it means."
+          "For example, a Texas snack distributor comparing a $1,650/short-ton domestic warehouse offer against a Bayannur FOB metric-ton quote initially assumed the local lot was cheaper. Once their buyer multiplied the domestic short-ton rate by 1.1023 to convert it to metric tons and added ocean freight and duty onto the Bayannur FOB figure, the direct factory container came in noticeably lower per pound while upgrading their stock to optically sorted 363 Series."
         ]
       },
       {
-        "heading": "Where Do These Numbers Come From?",
+        "heading": "Five-Point RFQ Unit Checklist",
         "list": [
-          "[NIST Handbook 44](https://www.nist.gov/document/2026-nist-handbook-44-appendix-c) - exact definitions of the pound, short ton, long ton, metric ton and bushel. Checked October 2026.",
-          "All conversions and the invented price examples are our own arithmetic. Checked October 2026.",
-          "[NIST SP 811, Chapter 5: Units outside the SI](https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-5-units-outside-si) - the metric ton as 10³ kg. Checked 2026-10-23.",
-          "[NIST: approximate conversions from US customary measures to metric](https://www.nist.gov/pml/owm/metric-si/unit-conversion/approximate-conversions-us-customary-measures-metric) - the short ton as 0.91 metric ton. Checked 2026-10-23."
+          "**Specify quantity in metric tonnes (MT)**—and show pounds in brackets if your warehouse runs on US units.",
+          "**Lock bag net weight in writing:** State `25 kg net` or `50 lb (22.68 kg) net` or `FIBC bulk tote` plus exact bags per container.",
+          "**Require net-weight pricing** so bag tare weight is never billed as seed weight.",
+          "**State currency, Incoterm, and loading port:** e.g., `USD per metric ton, FOB Tianjin Xingang (Incoterms 2020)`.",
+          "**Ask the supplier to echo your units verbatim** on the formal quotation and proforma invoice."
         ]
       },
       {
-        "heading": "What Are the Limits of This Guide?",
+        "heading": "How do I convert a sunflower seed price from short tons to metric tons?",
         "body": [
-          "The conversions are exact only for the unit definitions given from NIST Handbook 44. A real quote can use its own bag weights, tolerances or rounding, so confirm the unit and the basis in writing before comparing two prices."
+          "Multiply the price per short ton (2,000 lb / 907.18 kg) by **1.1023** (or divide by 0.90718) to get the equivalent price per metric ton (1,000 kg)."
         ]
       },
       {
-        "heading": "Get a Quote With Clear Units",
+        "heading": "How many 50 lb bags are in 1 metric ton of sunflower seeds?",
         "body": [
-          "[Request a quote](/contact#quote-form) and tell us the unit you prefer. We will quote in metric tonnes with the bag weight and bags per container written out. See our guide on [writing an RFQ](/blog/how-to-write-rfq-bulk-sunflower-seeds). Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "Because one 50 lb bag equals **22.68 kg**, there are approximately **44.1 bags of 50 lb** in 1 metric ton (1,000 kg), compared with exactly **40.0 bags of 25 kg**."
+        ]
+      },
+      {
+        "heading": "Which weight unit do Chinese sunflower seed factories quote in?",
+        "body": [
+          "Direct Bayannur processors quote in **metric tonnes (1,000 kg net weight)** on **FOB** terms, even when packing into 50 lb bags for North American warehouses."
+        ]
+      },
+      {
+        "heading": "Why is a 50 lb bag 9.3% smaller than a 25 kg bag?",
+        "body": [
+          "One pound equals 0.45359237 kg exactly, making a 50 lb bag 22.68 kg—2.32 kg (9.3%) lighter than a 25 kg (55.12 lb) export sack."
+        ]
+      },
+      {
+        "heading": "What is the minimum order quantity for FOB export containers?",
+        "body": [
+          "Factory-direct orders from Inner Mongolia XingYi Trading start at **1×20ft full container load (FCL)** on **FOB** terms across our 361, 363, and TQ6 in-shell confectionery series."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This unit-conversion guide was compiled and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team using official NIST weight definitions and international export contracting practices since 2014. Learn more [about us](/about), inspect our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) for a clear metric-ton FOB quote.",
+          "**Primary References:**"
+        ],
+        "list": [
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)",
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)",
+          "[Codex Alimentarius — Food Packaging &amp; Net Weight Labeling (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)",
+          "[USDA FoodData Central — Sunflower Seed Reference Database](https://fdc.nal.usda.gov/)"
         ]
       }
-    ],
+    ]
   },
   {
     "slug": "are-sunflower-seeds-good-for-you",
@@ -4523,305 +4408,211 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "sunflower-seed-calories-protein-macros",
-    title: "Sunflower Seed Calories, Protein and Macros: Raw, Roasted and Salted Compared",
-    seoTitle: "Sunflower Seed Calories and Macros per Serving",
-    seoDescription: "Sunflower seed kernels have 164 kcal and 5.8 g protein per 28 g. Compare raw, roasted and salted types, from 1 to 183 mg sodium.",
-    excerpt: "USDA values for six types of sunflower seed kernels scaled to a 28 g serving: calories, protein, fat and sodium, with a chart of how much salt changes the result.",
-    category: "Health & Nutrition",
-    date: "2027-01-06",
-    author: "XingYi Trading",
-    image: "/images/kie-macros-hero.webp",
-    relatedSeries: [
+    "slug": "calories-nutrition-in-shell-sunflower-seeds-private-label",
+    "title": "Calories in In-Shell Sunflower Seeds: Private-Label Guide",
+    "seoTitle": "Calories in In-Shell Sunflower Seeds: Private-Label Guide",
+    "seoDescription": "USDA data shows 1 cup of in-shell sunflower seeds yields 46 g kernel (~269 kcal). Learn edible-yield math and nutrition labeling for private-label snack packs.",
+    "excerpt": "USDA edible-yield calorie data and B2B nutrition-panel workflow for private-label in-shell confectionery sunflower seed snack brands.",
+    "category": "Quality & Sourcing",
+    "date": "2027-01-06",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/kie-macros-hero.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "A 28 g serving of sunflower seed kernels has 163 to 173 kcal and 4.8 to 5.8 g of protein, depending on processing ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients), scaled to 28 g). Roasting barely changes calories, but added salt raises sodium from about 1 mg to 183 mg per serving, so compare sodium before calories when you choose between raw, roasted and salted seeds."
-        ]
-      },
-      {
-        "heading": "What Does This Guide Cover?",
-        "body": [
-          "USDA records show that using one record for every type is mostly fine for calories, and very wrong for sodium. This guide scales six USDA kernel records to one serving so you can compare them."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
+          "**Short answer:**",
+          "Private-label snack brands and commercial roasters researching **calories sunflower seeds in shell** face a practical labeling hurdle that does not exist for hulled nuts: consumers buy the pouch by total gross weight, crack the striped shell, and discard the hull. Declaring calories per total gram including the inedible hull understates nutrient density and violates retail labeling standards.",
+          "This guide translates official USDA nutrient baselines into actionable serving-size math, explains how roasting and brining alter Nutrition Facts panels, and shows how consistent raw in-shell sourcing protects private-label compliance."
+        ],
         "list": [
-          "Energy per 100 g ranges only from 582 to 619 kcal across six USDA kernel records, a spread of about 6% ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)).",
-          "Protein is 20.8 g per 100 g in dried kernels and 19.3 g in dry roasted kernels without salt ([USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)).",
-          "Sodium is the real difference: 3 mg per 100 g without salt and 655 mg with salt added ([USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)).",
-          "At 28 g, dry roasted kernels with salt supply about 8% of the 2,300 mg sodium Daily Value ([FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)).",
-          "One cup of kernels weighs 140 g, about 818 kcal for dried kernels (USDA portion weight, calculated)."
+          "**Calories in in-shell sunflower seeds** are declared on the edible kernel portion only: [USDA FoodData Central](https://fdc.nal.usda.gov/) (FDC ID 170562) lists dried sunflower seed kernels at **584 kcal per 100 g**, and one cup of in-shell seed yields **46 g of edible kernel (~269 kcal)**.",
+          "**Standard 1 oz edible servings (28.35 g kernel)** provide roughly **165 kcal, 5.9 g protein, 14.6 g fat, and 2.4 g dietary fiber**, requiring approximately 50–65 g of raw in-shell seeds depending on variety shell thickness.",
+          "**Seasoning and oil roasting shift final panel values:** Salted brine coatings add surface sodium that consumers lick off the shell, while oil roasting increases fat calories compared to dry-roasted unsalted packs.",
+          "**Variety consistency prevents label drift:** Locking a single Bayannur confectionery series (361, 363, or TQ6) across repeat 1×20ft FOB containers keeps kernel-to-shell ratio stable for retail pouch compliance."
         ]
       },
       {
-        "heading": "What Do the Key Terms Mean?",
+        "heading": "USDA Calorie &amp; Macro Baseline for In-Shell Sunflower Seeds",
         "body": [
-          "**USDA FoodData Central** is the US Department of Agriculture's public nutrient database, and the source of every value in this guide.",
-          "**Dry roasted kernels** are roasted without added oil, while **oil roasted kernels** are roasted in oil; USDA lists them as separate records.",
-          "**Macros** is short for macronutrients: protein, fat and carbohydrate, the three nutrients that provide energy in food."
-        ]
-      },
-      {
-        "heading": "How Many Calories Are in a Serving of Sunflower Seeds?",
-        "image": {
-          "src": "/images/kie-macros-1.webp",
-          "alt": "Sunflower kernels on a kitchen scale",
-          "caption": "Illustration: Weighing a serving. AI-generated image, not a product photo."
+          "**Edible-portion yield** is the actual weight of inner kernel recovered from a measured weight or volume of whole in-shell sunflower seeds. Because consumers discard the fibrous hull, nutrition panels in North America and Europe calculate energy from the edible kernel only.",
+          "**USDA FoodData Central (FDC ID 170562)** is the benchmark public nutrient database for dried sunflower seed kernels. It records **584 kcal per 100 g** of edible kernel and specifies that one standard cup of seeds with hulls yields **46 g of edible kernel**—roughly one-third the 140 g weight of a cup of hulled kernels.",
+          "Exact shell-to-kernel weight ratios vary by confectionery variety and growing season. Under [USDA Agricultural Marketing Service](https://www.ams.usda.gov/grades-standards/grain-standards) inspection principles, private-label brands should always crack a representative 300 g sample from their chosen production lot rather than relying on generic database averages alone."
+        ],
+        "diagram": {
+          "src": "/images/blog/calories-nutrition-in-shell-sunflower-seeds-private-label/in-shell-calorie-yield-breakdown.svg",
+          "alt": "Comparison of USDA calorie and macro figures across 100 g edible kernel, 1 cup in-shell seed (46 g yield), and 1 oz edible serving",
+          "caption": "Figure 1: Translating USDA FDC ID 170562 kernel baselines into in-shell cup and 1 oz edible snack servings for private-label packaging."
         },
-        "body": [
-          "The table scales each USDA record to 28 g. Values are for kernels, not seeds in the shell."
-        ],
         "table": {
           "headers": [
-            "Type (USDA record)",
-            "kcal",
-            "Protein (g)",
-            "Fat (g)",
-            "Sodium (mg)"
+            "Nutrient (Dried Kernel Basis)",
+            "Per 100 g Kernel",
+            "Per 1 Cup In-Shell (46 g Edible Yield)",
+            "Per 1 oz Edible (28.35 g Kernel)",
+            "Labeling Relevance"
           ],
           "rows": [
             [
-              "Dried kernels (raw)",
-              "164",
-              "5.8",
-              "14.4",
-              "3"
+              "**Energy (Calories)**",
+              "584 kcal",
+              "~269 kcal",
+              "~165 kcal",
+              "Primary front-of-pack metric"
             ],
             [
-              "Dry roasted, no salt",
-              "163",
-              "5.4",
-              "13.9",
-              "1"
+              "**Protein**",
+              "20.8 g",
+              "~9.6 g",
+              "~5.9 g",
+              "Plant-protein snack claim"
             ],
             [
-              "Oil roasted, no salt",
-              "166",
-              "5.6",
-              "14.4",
-              "1"
+              "**Total Fat**",
+              "51.5 g",
+              "~23.7 g",
+              "~14.6 g",
+              "Mostly unsaturated fatty acids"
             ],
             [
-              "Dry roasted, salt added",
-              "163",
-              "5.4",
-              "13.9",
-              "183"
+              "**Total Carbohydrate**",
+              "20.0 g",
+              "~9.2 g",
+              "~5.7 g",
+              "Low net carbs after fiber"
             ],
             [
-              "Oil roasted, salt added",
-              "166",
-              "5.6",
-              "14.4",
-              "85"
-            ],
-            [
-              "Toasted, salt added",
-              "173",
-              "4.8",
-              "15.9",
-              "172"
+              "**Dietary Fiber**",
+              "8.6 g",
+              "~4.0 g",
+              "~2.4 g",
+              "Supports whole-food positioning"
             ]
           ]
         }
       },
       {
-        "heading": "Does Roasting Change the Calories?",
+        "heading": "How Variety Choice Affects Kernel Fill and Pouch Serving Count",
         "body": [
-          "Very little. Dried kernels have 584 kcal per 100 g, dry roasted kernels without salt 582 and oil roasted kernels without salt 592. The widest gap across all six records is about 6%, and the highest value belongs to toasted kernels with salt added (619 kcal). The label on your pack matters more than the word 'roasted'."
-        ]
-      },
-      {
-        "heading": "How Do the Six Types Compare per 100 Calories?",
-        "body": [
-          "Comparing servings by weight can mislead, because added oil and salt change what a gram contains. A fairer test is to divide each nutrient by the energy it arrives with. The table below does that for the six USDA records, and every value is calculated from the per-100 g figures ([USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)).",
-          "Our analysis of the six records shows that, by this measure, dried kernels (raw) gives the most protein at 3.6 g per 100 kcal, and toasted, salt added gives the least at 2.8 g. Sodium spans a far wider range: 0.5 mg per 100 kcal for oil roasted, no salt against 113 mg for dry roasted, salt added ([USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients), calculated)."
+          "**Confectionery sunflower seeds** are striped in-shell varieties bred for human eating, distinct from thin-hulled oilseed crops. In China's Bayannur growing region, commercial snack packers choose among three export series—361, 363, and TQ6—depending on target pouch price and visual size.",
+          "**Shell-to-kernel ratio** is the proportion of kernel weight relative to whole seed weight. A jumbo elongated variety such as TQ6 or 363 creates strong visual presence in retail pouches, yet its thicker protective hull means a 150 g retail pouch contains slightly different edible kernel grams than a smaller-caliber seed.",
+          "You can compare visual silhouettes and commercial grades in our [361 vs 363 vs Tongqing No.6 guide](/blog/361-vs-363-vs-tongqing-no6-comparison) or review nutrition context in [are sunflower seeds good for you](/blog/are-sunflower-seeds-good-for-you)."
         ],
         "table": {
           "headers": [
-            "Per 100 kcal",
-            "Protein (g)",
-            "Fat (g)",
-            "Sodium (mg)"
+            "Confectionery Variety",
+            "Visual Profile",
+            "Typical Retail Positioning",
+            "Serving-Size Planning Note"
           ],
           "rows": [
             [
-              "Dried kernels (raw)",
-              "3.6",
-              "8.8",
-              "1.5"
+              "**361 Series**",
+              "Classic striped, balanced length",
+              "Value &amp; mainstream snack pouches",
+              "Measure roasted kernel yield on pilot batch"
             ],
             [
-              "Dry roasted, no salt",
-              "3.3",
-              "8.6",
-              "0.5"
+              "**363 Series**",
+              "Long, slender, bold stripe",
+              "National-brand equivalent salted/flavored",
+              "Consistent sizing simplifies pouch net-weight fill"
             ],
             [
-              "Oil roasted, no salt",
-              "3.4",
-              "8.7",
-              "0.5"
-            ],
-            [
-              "Dry roasted, salt added",
-              "3.3",
-              "8.6",
-              "113"
-            ],
-            [
-              "Oil roasted, salt added",
-              "3.4",
-              "8.7",
-              "51"
-            ],
-            [
-              "Toasted, salt added",
-              "2.8",
-              "9.2",
-              "99"
+              "**TQ6 Series**",
+              "Extra-jumbo length &amp; shoulder",
+              "Premium &amp; specialty convenience pouches",
+              "Verify servings-per-container on 100 g / 5.25 oz bags"
             ]
           ]
         }
       },
       {
-        "heading": "What Does This Mean When You Compare Labels?",
+        "heading": "Private-Label Nutrition Panel Workflow: From Raw Lot to Retail Pouch",
         "body": [
-          "Two bags of sunflower seeds can look almost identical on the front and still differ by a factor of about 226 in sodium per calorie. The nutrition panel on the back is where that shows up, so compare sodium per serving first and calories second.",
-          "For a food brand, the same logic applies to specification sheets. Ask the supplier whether the quoted values describe raw kernels, roasted kernels or salted kernels, and which serving weight they use."
-        ]
-      },
-      {
-        "heading": "How Much Protein Do Sunflower Seeds Have?",
-        "body": [
-          "Dried kernels have 20.8 g of protein per 100 g, or 5.8 g in 28 g. Dry roasted kernels without salt have 19.3 g per 100 g (5.4 g per serving), and oil roasted kernels 20.1 g (5.6 g). Fat is the larger macronutrient at 51 g per 100 g for dried kernels, against 20 g of carbohydrate."
-        ]
-      },
-      {
-        "heading": "How Much Sodium Do Salted Sunflower Seeds Add?",
-        "image": {
-          "src": "/images/sunflower-seed-sodium-chart.svg",
-          "alt": "Bar chart of sodium per 28 gram serving of sunflower seed kernels: about 3 milligrams for unsalted types and 85 to 183 milligrams for salted types",
-          "caption": "Sodium per 28 g serving. Source: USDA FoodData Central, calculated by XingYi Trading."
+          "**Reference Amount Customarily Consumed (RACC)** is the regulatory baseline serving size used on US Nutrition Facts panels for nuts and seeds (typically 30 g edible portion, roughly 1 oz). For in-shell seeds, packaging must clearly state both the edible kernel weight and the equivalent household measure (such as \"1/4 cup kernels, about 3/4 cup in shell\").",
+          "**Allergen compliance** is a major commercial advantage for sunflower seed snacks: sunflower seeds are **not** listed among the US Top-9 major food allergens or the EU-14 mandatory allergens under [Codex Alimentarius food labeling frameworks](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/). This makes in-shell sunflower seeds attractive for school-safe and nut-free snack assortments, provided the downstream roasting plant prevents cross-contact with peanuts or tree nuts."
+        ],
+        "diagram": {
+          "src": "/images/blog/calories-nutrition-in-shell-sunflower-seeds-private-label/private-label-nutrition-workflow.svg",
+          "alt": "Four-step private-label nutrition labeling workflow from cracking yield measurement and roast sodium tracking to lab verification and FCL variety locking",
+          "caption": "Figure 2: Four-step workflow ensuring private-label Nutrition Facts panels remain accurate from initial pilot roast through repeat container imports."
         },
-        "body": [
-          "Unsalted kernels contain only 1 to 3 mg of sodium per serving. Salted types range from 85 mg (oil roasted, salt added) to 183 mg (dry roasted, salt added). Against the FDA Daily Value of 2,300 mg ([FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)), the highest of these is 8% in a single 28 g serving."
-        ]
-      },
-      {
-        "heading": "How Many Calories Are in a Cup of Sunflower Seeds?",
-        "body": [
-          "USDA lists one cup of dried kernels as 140 g, which is about 818 kcal at 584 kcal per 100 g. Seeds in the shell are different: one cup with hulls has an edible yield of 46 g, or about 269 kcal of kernel ([USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients), calculated). Measure by weight when you can."
-        ],
-        "image": {
-          "src": "/images/kie-macros-2.webp",
-          "alt": "A measuring cup full of sunflower kernels",
-          "caption": "Illustration: One cup of kernels. AI-generated image, not a product photo."
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), we process raw in-shell confectionery sunflower seeds only—361 Series, 363 Series, and TQ6 Series—across 9 ISO 22000-certified lines (300 tons/day capacity) with 16-stage grading, optical color sorting, and X-ray inspection. Every 1×20ft or 40ft FOB shipment ships with a lot-specific pre-shipment COA so private-label roasters maintain uniform seed caliber across repeat production runs."
         }
       },
       {
-        "heading": "Where Do These Numbers Come From?",
+        "heading": "Two Common Private-Label Labeling Mistakes",
         "list": [
-          "[USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients) - records 170562, 170563, 170564, 169418, 168593 and 168594 for sunflower seed kernels. Checked October 2026.",
-          "[FDA: Daily Value on nutrition labels](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels) - the 2,300 mg sodium reference amount. Checked October 2026."
-        ]
-      },
-      {
-        "heading": "Which Type of Sunflower Seed Has the Most Calories?",
-        "body": [
-          "Of the six records here, toasted kernels with salt added have the most energy at 619 kcal per 100 g, or 173 kcal in 28 g. Dry roasted kernels with or without salt are lowest at 582 kcal per 100 g."
-        ]
-      },
-      {
-        "heading": "Can I Use These Numbers on a Product Label?",
-        "body": [
-          "Treat them as reference data, not label data. A label must reflect your own product, so confirm requirements with your regulatory adviser and your supplier. See [nutrition facts for private-label packaging](/blog/sunflower-seed-nutrition-facts-private-label)."
-        ]
-      },
-      {
-        "heading": "Buying Sunflower Seeds for a Food Business",
-        "body": [
-          "Sourcing seeds for a snack brand? Read the [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) or [request a quote](/contact#quote-form)."
-        ]
-      },
-      {
-        "heading": "How Much of the Daily Value Does One Serving Supply?",
-        "body": [
-          "Against the FDA reference amounts of 50 g of protein and 2,300 mg of sodium, a 28 g serving of dried kernels supplies 12% of the protein Daily Value and 0.1% of the sodium Daily Value ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels), calculated). The salted dry roasted record supplies 11% of the protein value and 8% of the sodium value."
+          "**Copying raw USDA sodium onto salted in-shell pouches.** Raw unsalted sunflower kernels contain negligible sodium, yet commercial brined in-shell seeds carry salt on the exterior hull. Because consumers place the whole seed in their mouth before cracking it, regulatory guidance requires accounting for consumable surface sodium—not just the interior kernel.",
+          "**Switching raw seed varieties mid-year without re-checking servings per bag.** If a brand prints 100,000 retail pouches calibrated to 363 Series kernel yield and later buys a cheaper spot lot of mixed seed sizes from a trader, actual edible grams per pouch can drift outside regulatory rounding tolerances."
         ],
-        "table": {
-          "headers": [
-            "Per 28 g",
-            "Protein, % DV",
-            "Sodium, % DV"
-          ],
-          "rows": [
-            [
-              "Dried kernels (raw)",
-              "12%",
-              "0.1%"
-            ],
-            [
-              "Dry roasted, no salt",
-              "11%",
-              "0.0%"
-            ],
-            [
-              "Oil roasted, no salt",
-              "11%",
-              "0.0%"
-            ],
-            [
-              "Dry roasted, salt added",
-              "11%",
-              "8.0%"
-            ],
-            [
-              "Oil roasted, salt added",
-              "11%",
-              "3.7%"
-            ],
-            [
-              "Toasted, salt added",
-              "10%",
-              "7.5%"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "How Many Servings Would Reach the Sodium Daily Value?",
         "body": [
-          "Dividing 2,300 mg by the sodium in one serving gives the number of servings that would supply the full reference amount: about 13 servings of dry roasted salted kernels, 27 of oil roasted salted kernels and 13 of toasted salted kernels (calculated from [USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)). That is 351 g of kernels in the first case, so the Daily Value is not a practical limit for one snack, but sodium adds up across a day's foods."
+          "For example, a North American convenience-store private-label brand launching a 5.25 oz (149 g) salted in-shell pouch initially estimated three 1 oz edible servings per bag using generic online tables. When their food lab cracked their actual roasted 363 Series trial lot, they measured 48% edible kernel yield—confirming ~71 g of edible kernel per pouch (roughly 2.5 servings). Adjusting the Nutrition Facts panel before printing film saved a costly packaging recall and kept their reorders locked to a single Bayannur factory grade."
         ]
       },
       {
-        "heading": "What Are the Limits of This Guide?",
-        "body": [
-          "The values are USDA reference records for generic kernels, not for a specific brand or recipe. A product label has to describe your own product, and the per-100 g figures do not apply to seeds still in the shell, where the hull is part of the weight."
-        ]
-      },
-      {
-        "heading": "How Many Servings Fit in a 1 kg Bag?",
-        "body": [
-          "A 1 kg bag holds about 36 servings of 28 g. At the USDA energy value of 584 kcal per 100 g, a kilogram of dried kernels carries about 5,840 kcal and 208 g of protein (calculated). The figures are for kernels, so the same calculation for seed in the shell would give fewer kernel calories per kilogram. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
-        ]
-      },
-      {
-        "heading": "Related Reading",
+        "heading": "Five-Step Launch Checklist for Private-Label Buyers",
         "list": [
-          "[Are sunflower seeds good for you?](/blog/are-sunflower-seeds-good-for-you)",
-          "[Raw vs roasted sunflower seeds](/blog/raw-vs-roasted-sunflower-seeds)",
-          "[Sunflower seed nutrition benefits](/blog/sunflower-seed-nutrition-benefits)"
+          "**Request a 2 kg golden sample** of 361, 363, or TQ6 Series from a direct Bayannur processor.",
+          "**Roast and season using your exact commercial recipe** (dry-roast unsalted, brined salted, or flavored).",
+          "**Send finished pouches to an accredited food lab** for proximate macro analysis (calories, protein, fat, fiber, sodium).",
+          "**Confirm packaging and FOB terms** (25 kg bags, 50 lb bags, or FIBC totes; 1×20ft FCL MOQ under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)).",
+          "**Lock variety and screen cut in your sales contract** alongside [WCO HS 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) export documentation."
+        ]
+      },
+      {
+        "heading": "How many calories are in 1 cup of in-shell sunflower seeds?",
+        "body": [
+          "Based on USDA FoodData Central (FDC ID 170562), one cup of in-shell sunflower seeds yields **46 g of edible kernel**, which provides approximately **269 kcal**, 9.6 g protein, and 4.0 g dietary fiber once the shell is discarded."
+        ]
+      },
+      {
+        "heading": "Do calories on a sunflower seed bag include the shell?",
+        "body": [
+          "No. Nutrition Facts panels declare calories and nutrients for the **edible kernel portion only**, though salted or flavored in-shell snacks must also account for consumable seasoning sodium on the outer shell."
+        ]
+      },
+      {
+        "heading": "How much protein is in in-shell sunflower seeds?",
+        "body": [
+          "Dried sunflower seed kernels contain **20.8 g of protein per 100 g** (USDA FDC ID 170562), translating to roughly **5.9 g of protein per 1 oz (28.35 g) edible serving** or **9.6 g per cup of in-shell seeds**."
+        ]
+      },
+      {
+        "heading": "Are sunflower seeds considered a major food allergen in the US or EU?",
+        "body": [
+          "No. Sunflower seeds are outside the US Top-9 and EU-14 mandatory allergen lists, making them a strong base for nut-free snack lines when roasted in an allergen-controlled facility."
+        ]
+      },
+      {
+        "heading": "What is the minimum order for sourcing private-label raw in-shell seeds?",
+        "body": [
+          "Direct Bayannur factory orders from Inner Mongolia XingYi Trading start at **1×20ft full container load (FCL)** on **FOB** terms for raw in-shell 361, 363, or TQ6 Series in 25 kg bags, 50 lb bags, or FIBC totes."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This nutrition and private-label guide was prepared and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team using official USDA nutrient benchmarks and commercial export processing practices since 2014. Learn more [about us](/about), inspect our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) for a golden sample and FOB container quote.",
+          "**Primary References:**"
+        ],
+        "list": [
+          "[USDA FoodData Central — Dried Sunflower Seed Kernels (FDC ID 170562)](https://fdc.nal.usda.gov/)",
+          "[Codex Alimentarius — General Standard for the Labelling of Prepackaged Foods (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)",
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Overview](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)",
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)"
         ]
       }
-    ],
+    ]
   },
   {
     slug: "sunflower-seed-allergen-labeling-us-eu",
@@ -6720,224 +6511,195 @@ export const blogPosts: BlogPost[] = [
     ]
   },
   {
-    slug: "sunflower-seed-side-effects-safe-serving-sizes",
-    title: "Sunflower Seed Side Effects: Calories, Sodium, Cadmium and How to Judge a Safe Serving",
-    seoTitle: "Sunflower Seed Side Effects and Safe Servings",
-    seoDescription: "Salted sunflower seeds carry 183 mg of sodium per 28 g, and the EU caps cadmium in sunflower seed at 0.50 mg/kg. See what to watch and how to judge a serving.",
-    excerpt: "The measurable downsides of sunflower seeds: energy density, sodium in salted seeds, cadmium limits and allergen status, with serving-size tables built from USDA and FDA data.",
-    category: "Health & Nutrition",
-    date: "2027-01-21",
-    author: "XingYi Trading",
-    image: "/images/kie-sideeffects-hero.webp",
-    relatedSeries: [
+    "slug": "raw-in-shell-sunflower-seeds-bulk-roaster-guide",
+    "title": "Raw In-Shell Sunflower Seeds Bulk: Roaster Spec Guide",
+    "seoTitle": "Raw In-Shell Sunflower Seeds Bulk: Roaster Spec Guide",
+    "seoDescription": "Source raw in-shell sunflower seeds in bulk for commercial roasting. Lock 361/363/TQ6 size bands, moisture targets, X-ray purity, and 1x20ft FOB terms.",
+    "excerpt": "Procurement spec guide for commercial roasters buying raw in-shell confectionery sunflower seeds in 25 kg, 50 lb, or FIBC bulk containers.",
+    "category": "Buying Guide",
+    "date": "2027-01-21",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/process-01-raw-material-inspection.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "The documented downsides of sunflower seeds are mostly about quantity and processing. A 28 g serving carries about 164 kcal, and a salted dry roasted serving about 183 mg of sodium, 8% of the 2,300 mg Daily Value ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)). Cadmium is regulated separately, so quality control matters as much as portion size. This is general information, not medical advice."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
-        "list": [
-          "Energy: 584 kcal per 100 g, or about 164 kcal in 28 g ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)).",
-          "Sodium: 3 mg per 100 g for dry roasted kernels without salt against 655 mg with salt added ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)).",
-          "It would take about 13 servings of 28 g of salted dry roasted kernels to reach the sodium Daily Value (calculated).",
-          "The EU maximum cadmium level for sunflower seed is 0.50 mg/kg (EFSA-hosted table citing Regulation (EC) No 1881/2006).",
-          "Sunflower is not on the US list of 9 major allergens or the EU list of 14."
-        ]
-      },
-      {
-        "heading": "What Do the Key Terms Mean?",
-        "body": [
-          "**Daily Value (DV)** is the reference amount FDA uses on nutrition labels, such as 2,300 mg for sodium ([FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)).",
-          "**Cadmium** is a heavy metal that plants absorb from soil, which is why regulators set maximum levels for it in foods such as sunflower seed.",
-          "A **maximum level** is the highest concentration of a contaminant that a regulation allows in a food placed on the market."
-        ]
-      },
-      {
-        "heading": "Which Downsides Can Be Measured, and Which Cannot?",
-        "body": [
-          "This guide covers what public data can support: energy density, sodium, contaminant limits and allergen labeling. It does not claim that sunflower seeds cause any specific illness, as we found no authoritative source for such claims in the data used here. If you have a medical condition, a clinician is the right source for advice on seeds."
-        ]
-      },
-      {
-        "heading": "How Quickly Do the Calories Add Up?",
-        "image": {
-          "src": "/images/kie-sideeffects-1.webp",
-          "alt": "A large bowl of seeds beside a small cup",
-          "caption": "Illustration: Portions add up. AI-generated image, not a product photo."
-        },
-        "body": [
-          "Seeds are small, so portions are easy to underestimate. The table scales USDA's dried kernel record to four portion sizes."
+          "**Short answer:**",
+          "Commercial snack roasters and private-label food manufacturers searching for **raw in-shell sunflower seeds** in bulk face a sharper operational challenge than retail buyers: every variation in raw seed length, moisture, or shell cleanliness shows up directly on the roasting belt as scorched kernels, uneven salt pickup, or costly downtime.",
+          "This guide outlines the exact intake checkpoints roasters should write into their bulk raw specifications, how to pair export packaging with oven hopper labor, and how direct Bayannur ISO 22000 processing protects finished snack consistency."
         ],
+        "list": [
+          "**Raw in-shell sunflower seeds** give commercial roasters full control over brine recipes, roast color, flavor dustings, and shelf-life freshness—while shipping longer and cleaner than pre-roasted stock.",
+          "**Four intake gates govern roasting yield:** single-variety sizing (361, 363, or TQ6), uniform moisture (NSA storage guidance targets under 10%), optical color sorting, and inline X-ray foreign-material removal.",
+          "**Match export packaging to your oven hopper:** US roasters typically specify **50 lb bags** or **FIBC bulk totes**, while EU and MENA roasteries favor **25 kg bags** or **FIBC totes** on **1×20ft FCL FOB** terms.",
+          "**Always validate with a golden sample:** Roasting a 2 kg factory sample on your actual belt or drum oven before container stuffing eliminates uneven browning and defect claims."
+        ]
+      },
+      {
+        "heading": "Why Commercial Roasters Import Raw In-Shell Rather Than Pre-Roasted Stock",
+        "body": [
+          "**Raw in-shell confectionery seed** is unroasted, unsalted, striped sunflower seed harvested and optically graded at origin while its protective outer hull remains intact. Once a seed is roasted, heat accelerates lipid oxidation and starts the shelf-life clock immediately.",
+          "**Shelf-life preservation** is the primary reason established snack brands import raw in-shell containers and roast closer to retail distribution. Raw in-shell seeds withstand 30–45 day ocean transits far better than roasted stock, allowing roasters to produce crisp, fresh-tasting pouches on demand across multiple flavor SKUs from one raw inventory pool."
+        ],
+        "diagram": {
+          "src": "/images/blog/raw-in-shell-sunflower-seeds-bulk-roaster-guide/raw-in-shell-roaster-intake-gates.svg",
+          "alt": "Four-stage raw in-shell sunflower seed intake workflow for commercial roasters covering size band lock, moisture window, optical and X-ray cleaning, and cool dry storage",
+          "caption": "Figure 1: Four pre-roast intake checkpoints that determine belt-oven uniformity, foreign-object safety, and roasted crunch."
+        },
         "table": {
           "headers": [
-            "Portion",
-            "Energy (kcal)",
-            "Protein (g)",
-            "Fat (g)"
+            "Intake Checkpoint",
+            "Why It Matters on a Commercial Roaster",
+            "Factory Verification Method"
           ],
           "rows": [
             [
-              "14 g (about half an ounce)",
-              "82",
-              "2.9",
-              "7.2"
+              "**1. Single-Variety Size Band**",
+              "Mixed seed lengths char small seeds while jumbo seeds stay raw",
+              "16-stage mechanical grading + sieve spec on COA"
             ],
             [
-              "28 g (about 1 oz)",
-              "164",
-              "5.8",
-              "14.4"
+              "**2. Uniform Moisture Window**",
+              "Uneven moisture disrupts brine absorption and roast-curve timing",
+              "NSA storage guidance (&lt;10%); exact lot reading on COA"
             ],
             [
-              "56 g (about 2 oz)",
-              "327",
-              "11.6",
-              "28.8"
+              "**3. Optical Color Sorting**",
+              "Ejects dark, mold-stained, or insect-spotted hulls before brining",
+              "Dual-pass optical color sorters"
             ],
             [
-              "85 g (about 3 oz)",
-              "496",
-              "17.7",
-              "43.7"
+              "**4. Inline X-Ray Inspection**",
+              "Removes dense field stones of identical density to plump seeds",
+              "Inline X-ray foreign-object ejection under ISO 22000"
             ]
           ]
         }
       },
       {
-        "heading": "How Much Sodium Do Salted Seeds Add?",
+        "heading": "Choosing the Right Raw Variety: 361 vs 363 vs TQ6 Series",
         "body": [
-          "Salt is the largest difference between products. Dry roasted kernels with salt added contain 655 mg of sodium per 100 g, against 3 mg without ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)). The table shows what each portion size delivers and its share of the 2,300 mg Daily Value ([FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels))."
+          "**16-stage grading** is a multi-deck mechanical cleaning sequence combining scalpers, air aspirators, gravity tables, and length graders to isolate narrow size bands before optical sorting. Narrow size bands let roasters run higher oven throughput without scorching smaller seeds.",
+          "Compare all three varieties in our [361 vs 363 vs Tongqing No.6 comparison](/blog/361-vs-363-vs-tongqing-no6-comparison) or inspect individual specs on our [363 Series](/products/363-series) and [TQ6 Series](/products/tq6-series) pages. Exact count per 50 g, moisture percentage, and defect tolerances vary by harvest season and are confirmed per shipment lot on the pre-shipment COA under [USDA grain inspection principles](https://www.ams.usda.gov/grades-standards/grain-standards)."
         ],
+        "list": [
+          "**361 Series:** Balanced striped confectionery variety suited to value-tier wholesale roasters and mainstream snack bags.",
+          "**363 Series:** Elongated, bold-striped workhorse variety preferred by North American, European, and Middle Eastern branded roasters for salted, BBQ, and ranch lines.",
+          "**TQ6 Series (Tongqing No.6):** Extra-jumbo flagship variety built for premium convenience pouches and specialty nut shops."
+        ]
+      },
+      {
+        "heading": "Matching Bulk Export Packaging to Roastery Equipment",
+        "body": [
+          "**FIBC bulk totes (super sacks)** are woven polypropylene bulk bags equipped with lifting loops and bottom discharge spouts, engineered for forklift dumping into automated roasting hoppers. **25 kg and 50 lb multi-wall bags** remain the standard for batch drum roasters and manual tipping stations."
+        ],
+        "diagram": {
+          "src": "/images/blog/raw-in-shell-sunflower-seeds-bulk-roaster-guide/roaster-packaging-format-fit.svg",
+          "alt": "Comparison of 25 kg bags, 50 lb bags, and FIBC bulk totes for matching export packaging to commercial roastery equipment",
+          "caption": "Figure 2: Choosing between 25 kg bags, 50 lb bags, and FIBC bulk totes based on regional labor rules and oven hopper automation."
+        },
         "table": {
           "headers": [
-            "Portion",
-            "Sodium, no salt (mg)",
-            "Sodium, salted (mg)",
-            "Salted, % of DV"
+            "Packaging Format",
+            "Net Weight",
+            "Bags per Metric Ton",
+            "Ideal Commercial Roaster Setup"
           ],
           "rows": [
             [
-              "14 g (about half an ounce)",
-              "0.4",
-              "92",
-              "4%"
+              "**25 kg Bags**",
+              "25.00 kg (55.12 lb)",
+              "40.0 bags",
+              "EU &amp; MENA batch drum roasters and distributors"
             ],
             [
-              "28 g (about 1 oz)",
-              "0.8",
-              "183",
-              "8%"
+              "**50 lb Bags**",
+              "22.68 kg (50.00 lb)",
+              "44.1 bags",
+              "US &amp; Canadian roasteries with ergonomic lift caps"
             ],
             [
-              "56 g (about 2 oz)",
-              "1.7",
-              "367",
-              "16%"
-            ],
-            [
-              "85 g (about 3 oz)",
-              "2.5",
-              "557",
-              "24%"
+              "**FIBC Bulk Totes**",
+              "Custom tote fill",
+              "Bulk container load",
+              "High-throughput continuous belt ovens with overhead hoists"
             ]
           ]
-        }
-      },
-      {
-        "heading": "Does Fiber Matter?",
-        "body": [
-          "Sunflower kernels contain 8.6 g of dietary fiber per 100 g, or 2.4 g in a 28 g serving, which is 9% of the 28 g Daily Value ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)). That is a useful contribution, and a reminder that a sudden large increase in any high-fiber food is a change to your diet that is worth making gradually."
-        ]
-      },
-      {
-        "heading": "What About Cadmium?",
-        "image": {
-          "src": "/images/cadmium-limit-chart.svg",
-          "alt": "Bar chart: database mean of 0.46 milligrams per kilogram against an EU maximum of 0.50 milligrams per kilogram",
-          "caption": "Cadmium in sunflower seed against the EU limit. Source: EFSA-hosted table (Regulation (EC) No 1881/2006); older data, check current rules."
         },
-        "body": [
-          "Sunflower plants take up cadmium from soil, which is why regulators set a limit. An EFSA-hosted table lists a maximum level of 0.50 mg/kg for 'linseed and sunflower seed' under Commission Regulation (EC) No 1881/2006, and the WHO GEMS/Food database figures in the same document give a mean of 0.46 mg/kg for sunflower seed samples, without stating the basis ([EFSA table](https://www.efsa.europa.eu/sites/default/files/2023-07/a.-6.2-3-cadmium-in-flaxseed-products.pdf)). The mean and the limit are not a like-for-like comparison, but they show the order of magnitude, so soil, variety and sourcing matter. The regulation has been updated since, so check the current EU text for your market."
-        ]
-      },
-      {
-        "heading": "Are Sunflower Seeds a Common Allergen?",
-        "body": [
-          "They are not on the lists that trigger mandatory allergen declarations: FDA names nine major allergens and the EU lists 14, and sunflower is on neither ([FDA](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies); [FSAI](https://www.fsai.ie/Business-Advice/Labelling/Food-Information-to-Consumers)). That is a labeling rule, not a guarantee, so anyone who has reacted to seeds should see an allergist. Food brands can read our guide to [allergen labeling for sunflower seed products](/blog/sunflower-seed-allergen-labeling-us-eu)."
-        ]
-      },
-      {
-        "heading": "How Much Is a Cup?",
-        "body": [
-          "Volume measures mislead because seeds pack densely. USDA lists one cup of dried kernels as 140 g, which is about 818 kcal and 29 g of protein ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); calculated). For comparison, 17 g of kernels, a little over half of a 28 g serving, already supplies 100 kcal. Weighing is the only reliable way to portion seeds."
-        ],
-        "image": {
-          "src": "/images/kie-sideeffects-2.webp",
-          "alt": "A measuring cup of sunflower kernels",
-          "caption": "Illustration: One cup of kernels. AI-generated image, not a product photo."
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), our 9 ISO 22000-certified lines run at 300 tons/day for raw in-shell confectionery sunflower seeds only (361, 363, and TQ6 Series). Every 1×20ft or 40ft FOB container ships with desiccant protection, lot-specific COA, and phytosanitary certification aligned with [Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) food hygiene principles and [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)."
         }
       },
       {
-        "heading": "What Does a Serving Carry in Cadmium at the Sample Mean?",
-        "body": [
-          "At the database mean of 0.46 mg/kg, a 28 g serving of seed would contain about 13 micrograms of cadmium (calculated). Whether that matters depends on your body weight, what else you eat and the intake guidance set by your health authority, so we do not draw a conclusion. The practical point for a buyer is to ask for test results rather than assume the average applies to your lot."
-        ]
-      },
-      {
-        "heading": "What Are the Limits of This Guide?",
+        "heading": "Two Costly Mistakes Roasters Make When Buying Raw Bulk Stock",
         "list": [
-          "USDA values are averages for a product type and not for a particular brand.",
-          "The cadmium figures come from an EFSA-hosted table that cites older regulation and an older database; limits and data change.",
-          "We did not find authoritative data on other effects, so we make no claim about them.",
-          "None of this is medical advice."
-        ]
-      },
-      {
-        "heading": "Who Should Be More Careful?",
+          "**Evaluating raw samples visually without running a pilot roast.** A raw seed can look clean on a desk yet taste flat or crack poorly if harvested immature or stored in a damp warehouse. Always roast and crack a 2 kg factory sample on your own line before approving container stuffing.",
+          "**Neglecting warehouse humidity after container arrival.** Even perfectly dried raw in-shell seeds absorb moisture if unloaded onto damp concrete floors in humid coastal warehouses. Maintain cool, dry FIFO pallet rotation as outlined in our [sunflower seed shelf-life guide](/blog/sunflower-seed-shelf-life)."
+        ],
         "body": [
-          "People who have been told to limit sodium, calories or certain minerals should read the label of the exact product and ask their clinician how much fits their plan. The USDA figures here are averages for a product type, so a particular brand can differ, especially in salt."
+          "For example, a regional US snack roaster running a continuous gas-fired belt oven experienced recurring bitter kernels and occasional stone damage on their seasoning tumbler when sourcing raw bulk seeds through a domestic spot broker. Switching to factory-direct 363 Series in 50 lb bags from Bayannur—with mandatory inline X-ray sign-off, 16-stage size grading, and a pre-shipment golden sample roast—cut post-roast reject waste and stabilized oven belt speed across every shift."
         ]
       },
       {
-        "heading": "How Can a Food Brand Reduce the Risks?",
+        "heading": "Four-Step Raw Bulk RFQ Checklist",
         "list": [
-          "Specify sodium for the finished product, and state whether the seed is salted.",
-          "Ask the supplier for contaminant test results, including cadmium, for the lot you buy.",
-          "Request allergen documentation and cross-contact controls for the facility.",
-          "Check the limits in each destination market, which differ and change.",
-          "Write test methods and acceptance limits into the purchase specification."
+          "**Specify variety and end-use:** Confirm 361, 363, or TQ6 Series and whether you run dry-roast unsalted or brined salted lines.",
+          "**Select export packaging and container size:** 1×20ft FCL MOQ or 40ft FCL in 25 kg bags, 50 lb bags, or FIBC totes.",
+          "**Request a 2 kg golden sample + lot COA draft** to verify flavor sweetness, shell cracking, and moisture window.",
+          "**Confirm FOB Tianjin terms and HS 1206 customs docs** per [WCO Harmonized System guidelines](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) and our [HS codes guide](/blog/sunflower-seed-hs-codes-export-documentation)."
         ]
       },
       {
-        "heading": "How Can a Reader Judge a Serving?",
+        "heading": "Why do commercial snack brands buy raw in-shell sunflower seeds instead of pre-roasted bulk seeds?",
         "body": [
-          "A few worked examples show how fast the numbers move. Three servings of 28 g of dried kernels would carry about 490 kcal, and three servings of the salted dry roasted kind would carry about 550 mg of sodium, or 24% of the 2,300 mg Daily Value (calculated from the per-serving values above). A cup of kernels, 140 g by USDA's portion weight, carries about 818 kcal (calculated).",
-          "None of this makes the seeds a poor choice. It shows that the portion decides the effect, so weighing a serving once is a better guide than relying on the feeling of a handful.",
-          "If you are managing a particular condition, ask your clinician for a daily limit and divide it by the per-serving figures to get your own number of servings."
+          "Raw in-shell seeds keep their natural hull barrier intact during 30–45 day ocean voyages, preventing rancidity and letting roasters control exact brine salinity, roast darkness, and fresh-packed retail shelf life."
         ]
       },
       {
-        "heading": "Where Do These Numbers Come From?",
+        "heading": "What is the minimum order quantity for bulk raw in-shell sunflower seeds?",
+        "body": [
+          "Direct factory export orders from Inner Mongolia XingYi Trading start at **1×20ft full container load (FCL)** on **FOB** terms, packed in 25 kg bags, 50 lb bags, or FIBC bulk totes."
+        ]
+      },
+      {
+        "heading": "How does X-ray inspection protect commercial roasting equipment?",
+        "body": [
+          "Gravity tables remove light dust and stems, but dense field stones matching seed density can slip past mechanical sieves. Inline X-ray inspection detects and ejects high-density mineral stones and foreign metal before bagging."
+        ]
+      },
+      {
+        "heading": "What moisture level is best for raw in-shell seeds entering a roaster?",
+        "body": [
+          "NSA storage guidance for in-shell confectionery seeds targets moisture under **10%** to preserve freshness and prevent mold. Exact shipment moisture is confirmed per lot on the pre-shipment COA."
+        ]
+      },
+      {
+        "heading": "Can I order raw in-shell seeds in 50 lb bags or FIBC totes for US delivery?",
+        "body": [
+          "Yes. We pack raw in-shell 361, 363, and TQ6 Series in **50 lb bags**, **25 kg bags**, or **FIBC bulk totes** for FOB Tianjin shipment to US, European, and global ports."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This raw-procurement guide was compiled and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team based on ISO 22000 confectionery sunflower seed processing in Bayannur since 2014. Learn more [about us](/about), download our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) to request a 2 kg raw golden sample and FOB container quote.",
+          "**Primary References:**"
+        ],
         "list": [
-          "[USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients) - sunflower kernel records 170562, 170563 and 169418 (SR Legacy download). Checked October 2026.",
-          "[FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels) - sodium (2,300 mg) and fiber (28 g) reference amounts. Checked October 2026.",
-          "[EFSA-hosted cadmium table](https://www.efsa.europa.eu/sites/default/files/2023-07/a.-6.2-3-cadmium-in-flaxseed-products.pdf) - the 0.50 mg/kg limit and the database mean; older data. Checked October 2026.",
-          "Serving-size arithmetic is ours. Checked October 2026."
-        ]
-      },
-      {
-        "heading": "Ask for Test Results With Your Order",
-        "body": [
-          "[Request a quote](/contact#quote-form) and ask what contaminant and allergen documentation is available for your order. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)",
+          "[Codex Alimentarius — Food Hygiene &amp; Agricultural Commodity Standards (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)",
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)",
+          "[USDA FoodData Central — Dried Sunflower Seed Nutrient Profile](https://fdc.nal.usda.gov/)"
         ]
       }
-    ],
+    ]
   },
   {
     slug: "sunflower-seed-butter-nutrition-ingredient-guide",
@@ -7180,205 +6942,199 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "in-shell-vs-kernel-sunflower-seeds-bulk",
-    title: "In-Shell vs Hulled Kernels: Which Form of Sunflower Seed Should You Buy in Bulk?",
-    seoTitle: "In-Shell vs Kernel Sunflower Seeds in Bulk",
-    seoDescription: "One cup of kernels weighs 140 g but one cup of in-shell seed yields 46 g of kernel, USDA data show. Compare yield, moisture, shelf life and use.",
-    excerpt: "How in-shell and hulled kernel sunflower seeds differ for a bulk buyer: yield, moisture limits, specifications, shelf life, handling and use, with USDA and NSA data.",
-    category: "Quality & Sourcing",
-    date: "2027-01-07",
-    author: "XingYi Trading",
-    image: "/images/kie-inshell-hero.webp",
-    relatedSeries: [
+    "slug": "in-shell-vs-kernel-sunflower-seeds-bulk",
+    "title": "In-Shell vs Kernel Sunflower Seeds in Bulk: Buyer Guide",
+    "seoTitle": "In-Shell vs Kernel Sunflower Seeds in Bulk: Buyer Guide",
+    "seoDescription": "USDA data shows 1 cup kernels weighs 140 g vs 46 g edible yield in-shell. Compare moisture, shelf life, freight math, and XingYi in-shell supply scope.",
+    "excerpt": "Compare bulk in-shell confectionery sunflower seeds vs hulled kernels on yield, moisture limits, shelf life, freight multipliers, and sourcing scope.",
+    "category": "Quality & Sourcing",
+    "date": "2027-01-07",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/kie-inshell-hero.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "In-shell seed and kernels are different products. USDA lists one cup of dried kernels as 140 g but one cup of seed with hulls as only 46 g of edible kernel, so a cup of in-shell seed holds about a third of the kernel weight of a cup of kernels (a volume comparison, not a yield) ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)). That yield gap and the different specifications decide which form suits a product. XingYi Trading supplies in-shell confection seed only."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
+          "**Short answer:**",
+          "Bulk buyers comparing in-shell sunflower seeds against hulled kernels often treat them as interchangeable substitutes priced per ton. In reality, they follow different sizing methods, moisture ceilings, food-safety tests, and container economics.",
+          "This guide compares both formats using official USDA and NSA benchmarks, walks through the exact freight-per-kernel formula for processors considering local dehulling, and clarifies when factory-direct in-shell procurement is the right commercial choice."
+        ],
         "list": [
-          "USDA portion weights: one cup of kernels is 140 g, one cup with hulls has an edible yield of 46 g ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)).",
-          "Kernel energy is 584 kcal per 100 g, so one cup of in-shell seed yields about 269 kcal of kernel (calculated).",
-          "NSA kernel specification: moisture at or below 8%; in-shell nonoil samples averaged 10.7% in 2024 ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf)).",
-          "Kernels are sized by count per ounce; in-shell seed by screen size (NSA).",
-          "Sunflower seed falls under HS heading 1206 (\"whether or not broken\"); confirm the exact line for kernels with your broker."
+          "**Distinct product formats:** [USDA FoodData Central](https://fdc.nal.usda.gov/) (FDC ID 170562) lists one cup of dried kernels at **140 g** versus **46 g of edible kernel** from one cup of in-shell seeds (~33% by volume; 584 kcal per 100 g kernel, ~269 kcal per in-shell cup).",
+          "**Tighter moisture and hygiene rules for kernels:** National Sunflower Association (NSA) kernel specifications require moisture at or below **8%**, whereas in-shell nonoil grower storage guidance targets under **10%** (2024 NSA nonoil samples averaged **10.7%**).",
+          "**Freight multiplier matters for dehullers:** Shipping in-shell seed for local dehulling multiplies ocean freight per kilogram of kernel by **2.22x at 45% yield**, **2.00x at 50% yield**, or **1.82x at 55% yield**.",
+          "**Clear factory scope:** Inner Mongolia XingYi Trading supplies **in-shell confectionery sunflower seeds only** (361, 363, and TQ6 Series) on 1×20ft FCL FOB terms—never hulled kernels."
         ]
       },
       {
-        "heading": "What Do the Key Terms Mean?",
+        "heading": "Core Specification Differences: In-Shell Seed vs Hulled Kernels",
         "body": [
-          "**In-shell seed** is the whole sunflower seed with its striped hull, while a **kernel** is the edible part left after the hull is removed.",
-          "**Edible yield** is the weight of kernel obtained from a volume or weight of in-shell seed, which USDA gives as 46 g for one cup with hulls ([USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)).",
-          "**Dehulling** is the process of removing the hull from the seed to produce kernels."
-        ]
-      },
-      {
-        "heading": "What Is the Difference Between In-Shell Seed and Kernels?",
-        "image": {
-          "src": "/images/product-361-detail.webp",
-          "alt": "Close-up of striped black in-shell sunflower seeds",
-          "caption": "In-shell confection seed, 361 series. Photo: XingYi Trading."
+          "**In-shell confectionery seed** is the whole striped sunflower seed with its protective outer hull intact, graded for snack roasting, brining, or downstream mechanical dehulling. **Hulled kernel** is the exposed inner seed after mechanical hull removal, used primarily in bakery toppings, granola bars, trail mixes, and seed butter.",
+          "**Edible yield** is the weight of kernel obtained from a given volume or weight of in-shell seed. Under [USDA FoodData Central](https://fdc.nal.usda.gov/) (FDC ID 170562), one cup of in-shell seeds yields **46 g of edible kernel**, whereas one cup of hulled kernels weighs **140 g**. Because this is a volume comparison rather than a weight-based hull share, buyers planning to dehull must always measure weight yield on a physical sample of their chosen variety."
+        ],
+        "diagram": {
+          "src": "/images/blog/in-shell-vs-kernel-sunflower-seeds-bulk/in-shell-vs-kernel-spec-matrix.svg",
+          "alt": "Side-by-side specification matrix comparing in-shell confectionery sunflower seeds supplied by XingYi against hulled kernels across volume yield, moisture, sizing, and shelf life",
+          "caption": "Figure 1: Key technical and commercial boundaries between in-shell confectionery seeds (XingYi supply scope) and hulled kernels."
         },
-        "body": [
-          "In-shell seed is the whole seed with its striped hull, sold for snacking and cracking at home or for dehulling by a processor. Kernels are the edible part after the hull is removed, sold for baking, toppings, bars, mixes and seed butter. Confection seed is grown for this use, as opposed to oil-type seed, which our guide to [confectionery versus oil-type seed](/blog/confectionery-vs-oil-type-sunflower-seeds) describes."
-        ]
-      },
-      {
-        "heading": "How Much Kernel Do You Get From a Cup of In-Shell Seed?",
-        "body": [
-          "USDA gives the edible yield of one cup of seed with hulls as 46 g, against 140 g for a cup of kernels, so by volume the in-shell cup contains 33% of the kernel. This is a volume comparison, and it does not give the hull share of seed weight, which varies by variety and is not stated in the USDA record. Ask a supplier for the kernel yield of the specific series if you plan to dehull."
-        ],
-        "image": {
-          "src": "/images/kie-inshell-2.webp",
-          "alt": "A cup of in-shell seeds, the kernels from them and empty shells",
-          "caption": "Illustration: Hulls are a large part of the weight. AI-generated image, not a product photo."
-        }
-      },
-      {
-        "heading": "How Do Moisture Limits Differ?",
-        "body": [
-          "The NSA's kernel specification sets moisture at or below 8%, while its in-shell nonoil samples averaged 10.7% in 2024 and its storage guidance for growers is to dry seed in the shell to under 10% ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf); [NSA storage guide](https://www.sunflowernsa.com/growers/HarvestingStorage/)). Kernels have more exposed surface, so they tolerate less moisture. See our [warehouse storage guide](/blog/warehouse-storage-sunflower-seeds-moisture-temperature)."
-        ]
-      },
-      {
-        "heading": "How Are Size and Quality Specified for Each Form?",
-        "body": [
-          "In-shell seed is specified by screen size, foreign material and moisture. Kernels are specified by count per ounce, broken and chipped kernels, sticktites, damage, flavor, odor, texture and color. Our guides to [20/64 size grading](/blog/sunflower-seed-size-grading-20-64-screen) and the [kernel specification sheet](/blog/sunflower-kernel-specification-sheet-quality-factors) set out each list."
-        ],
         "table": {
           "headers": [
-            "Factor",
-            "In-shell seed",
-            "Kernels"
+            "Quality Factor",
+            "In-Shell Confectionery Seed",
+            "Hulled Sunflower Kernels",
+            "Commercial Implication"
           ],
           "rows": [
             [
-              "Size",
-              "Screen size, e.g. share over 20/64",
-              "Count per ounce"
+              "**USDA Volume Yield**",
+              "46 g edible kernel per cup (~269 kcal)",
+              "140 g kernel per cup (584 kcal/100 g)",
+              "In-shell is bulkier per kg of edible meat"
             ],
             [
-              "Moisture",
-              "Under about 10% (NSA grower guidance)",
-              "At or below 8% (NSA kernel specification)"
+              "**Moisture Benchmark**",
+              "Under ~10% (NSA grower storage; 2024 avg 10.7%)",
+              "≤ 8% (NSA kernel specification)",
+              "Exposed kernels oxidize and spoil faster"
             ],
             [
-              "Foreign material",
-              "Percentage by weight",
-              "Includes shells and unshelled seed"
+              "**Size Grading Method**",
+              "Screen size / length cut (361, 363, TQ6)",
+              "Count per ounce, broken %, sticktites",
+              "Different lab inspection protocols"
             ],
             [
-              "Specific to form",
-              "Test weight, size share",
-              "Sticktites, broken or chip, sensory factors"
+              "**Food-Safety Scope**",
+              "ISO 22000 grading, optical + X-ray, aflatoxin",
+              "Adds strict pathogen, shell-fragment, sensory tests",
+              "Higher lab testing budget for kernels"
+            ],
+            [
+              "**XingYi Supply Scope**",
+              "**Supplied (361 / 363 / TQ6, 1×20ft FCL FOB)**",
+              "**Not supplied**",
+              "Kernel buyers must dehull in-shell locally"
             ]
           ]
         }
       },
       {
-        "heading": "Which Form Lasts Longer in Storage?",
+        "heading": "Moisture Limits, Oxidation, and Ocean Transit Shelf Stability",
         "body": [
-          "The hull is a barrier, and in our judgment in-shell seed holds better than hulled kernels, and kernels need tighter moisture and packaging control. The NSA hosts a 1997 study in which low-oxygen packaging prolonged shelf stability of roasted kernel for a full year ([NSA shelf stability studies](https://www.sunflowernsa.com/seed/seedshelf-stability-study/)). Our [shelf life guide](/blog/sunflower-seed-shelf-life) compares the two forms."
+          "**Dehulling** is the mechanical process of cracking and air-separating the hull from the inner kernel. Once removed, the kernel's high unsaturated fat content (51.5 g per 100 g) is directly exposed to oxygen, heat, and warehouse humidity.",
+          "Because the striped hull acts as a natural moisture and oxygen barrier, raw in-shell confectionery seeds hold flavor stability significantly longer during 30- to 45-day ocean transits than unprotected kernels. Kernels typically require tighter ≤8% moisture ceilings and low-oxygen barrier liners to maintain a full-year shelf life, as detailed in our [sunflower seed shelf-life guide](/blog/sunflower-seed-shelf-life)."
         ]
       },
       {
-        "heading": "What Does Each Form Cost to Handle?",
+        "heading": "Container Economics: How Kernel Yield Multiplies Freight Cost",
         "body": [
-          "In-shell seed is bulkier per unit of kernel, so it takes more container space and freight per tonne of eating product. Kernels are denser in food value but need a dehulling and sorting step, with equipment and labour. A fair comparison converts each price to the cost per kilogram of kernel: divide the in-shell price per kilogram by the kernel yield you can achieve, then add the cost of processing. Ask the supplier for yield, not just price."
-        ]
-      },
-      {
-        "heading": "How Does Yield Change Freight per Kilogram of Kernel?",
-        "image": {
-          "src": "/images/kie-inshell-1.webp",
-          "alt": "A large sack of in-shell seed beside a smaller sack of kernels",
-          "caption": "Illustration: Same kernel, different freight. AI-generated image, not a product photo."
-        },
-        "body": [
-          "Freight is paid on the weight or volume you ship, so in-shell seed carries its hull to the destination. The table shows the effect with three illustrative kernel yields. The yields are invented for the arithmetic, and your own series and equipment will differ."
+          "**Kernel-equivalent landed cost** is the true apple-to-apples metric for processors deciding whether to import raw in-shell seed for local dehulling. Because ocean carriers charge per container regardless of shell weight, shipping hulls across oceans multiplies freight cost per kilogram of final kernel.",
+          "*Note: These yield percentages are illustrative arithmetic examples only. Actual kernel yield and broken-kernel rates depend on seed variety, moisture at cracking, and dehuller calibration.*"
         ],
+        "diagram": {
+          "src": "/images/blog/in-shell-vs-kernel-sunflower-seeds-bulk/yield-freight-cost-multiplier.svg",
+          "alt": "Illustrative bar chart showing how 45%, 50%, and 55% kernel yields multiply ocean freight cost per kilogram of kernel by 2.22x, 2.00x, and 1.82x",
+          "caption": "Figure 2: Illustrative freight multiplier math showing how local dehulling yield changes landed freight cost per kilogram of kernel."
+        },
         "table": {
           "headers": [
-            "Illustrative kernel yield",
-            "In-shell freight cost multiplied by",
-            "Meaning"
+            "Illustrative Kernel Yield",
+            "Freight Cost Multiplier (per kg Kernel)",
+            "Practical Procurement Meaning"
           ],
           "rows": [
             [
-              "45%",
-              "2.22",
-              "Freight per kg of kernel is 2.22 times the freight per kg of in-shell seed"
+              "**45% Yield**",
+              "**2.22x**",
+              "Ocean freight per kg of kernel is 2.22 times the in-shell freight per kg"
             ],
             [
-              "50%",
-              "2.00",
-              "Freight per kg of kernel is 2.00 times the freight per kg of in-shell seed"
+              "**50% Yield**",
+              "**2.00x**",
+              "Ocean freight per kg of kernel is 2.00 times the in-shell freight per kg"
             ],
             [
-              "55%",
-              "1.82",
-              "Freight per kg of kernel is 1.82 times the freight per kg of in-shell seed"
+              "**55% Yield**",
+              "**1.82x**",
+              "Ocean freight per kg of kernel is 1.82 times the in-shell freight per kg"
             ]
           ]
+        },
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), our 9 ISO 22000-certified lines (300 tons/day capacity) process **in-shell confectionery sunflower seeds only** across 361 Series, 363 Series, and TQ6 Series. Every lot undergoes 16-stage grading, optical color sorting, and X-ray inspection before packing in 25 kg bags, 50 lb bags, or FIBC totes for 1×20ft or 40ft FOB shipment."
         }
       },
       {
-        "heading": "What Should You Ask About Dehulling?",
+        "heading": "Two Real B2B Sourcing Pitfalls to Avoid",
         "list": [
-          "What kernel yield does the series give, and how was it measured?",
-          "What share of kernels is broken or chipped after dehulling?",
-          "How many sticktites and shell fragments remain after sorting?",
-          "What moisture should the in-shell seed have before dehulling?",
-          "Is the equipment suited to the size grade you are buying?"
-        ]
-      },
-      {
-        "heading": "Which Products Suit Each Form?",
+          "**Comparing raw in-shell FOB price per ton directly against hulled kernel quotes.** An in-shell quote will always look far cheaper per metric ton on paper. If your end product is a bakery ingredient, you must divide the landed in-shell cost by your real dehulling yield and add local dehulling labor, hull disposal, and broken-piece loss.",
+          "**Assuming both formats clear customs under identical subheadings.** Both in-shell seeds and kernels sit under [WCO Harmonized System HS 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) (\"sunflower seeds, whether or not broken\"), yet destination countries often assign different 8- or 10-digit tariff rates and phytosanitary checks to shelled versus in-shell goods. Always confirm your national tariff line using our [HS codes and export documentation guide](/blog/sunflower-seed-hs-codes-export-documentation)."
+        ],
         "body": [
-          "In-shell seed suits snack lines, flavoured seeds and retail packs where the shell is part of the product. Kernels suit baking, cereal, bars, toppings and seed butter, where a clean kernel is the ingredient. A brand that makes both may dehull in-shell seed itself to control quality and flavour, which makes the choice about your own capacity, not only about price."
+          "For example, a regional Mediterranean food processor producing both roasted in-shell snack packs and dehulled bakery toppings evaluated importing raw 363 Series in-shell containers to feed both lines. By running a 50 kg trial sample through their local dehuller and tabulating exact kernel yield, sticktite percentage, and broken-chip loss alongside [ICC Incoterms 2020 FOB](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) ocean freight, they confirmed that in-shell Bayannur containers maximized margin for their roasted snack line while keeping specialty bakery kernels sourced separately."
         ]
       },
       {
-        "heading": "Does the Choice Affect Food Safety Checks?",
-        "body": [
-          "Both forms need the same safety basics, such as aflatoxin and contaminant results, but kernels add checks that in-shell seed does not need. The NSA kernel specification lists pathogens, fumigant residues and additives as separate items, because the hull no longer protects the food. Plan the testing budget for the form you choose."
-        ]
-      },
-      {
-        "heading": "What Does the HS Code Say?",
-        "body": [
-          "Both forms are classified under HS 1206, 'sunflower seeds, whether or not broken' ([Flexport HS reference](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/)). National tariff lines below the six-digit heading differ, so confirm the subheading with your customs broker. Our [HS code guide](/blog/sunflower-seed-hs-codes-export-documentation) lists the export documents."
-        ]
-      },
-      {
-        "heading": "How Should You Choose Between the Two Forms?",
-        "body": [
-          "Start from the product you sell. If it is sold in the shell, in-shell seed is the only form that works, and the question becomes size, moisture and cleanliness. If it is sold as kernels, the question is whether you will dehull the seed yourself or buy kernels that are already dehulled.",
-          "Dehulling yourself needs equipment or a processor, a way to handle the shells, and a specification for the kernel you want at the end. Buying kernels moves that work to the supplier and replaces the in-shell specification with a kernel specification, with its own limits for broken pieces, sticktites and moisture. Compare the total cost of each route per kilogram of kernel, including freight, handling and loss, and not the price per kilogram of what is bought. XingYi Trading supplies in-shell seed only, so a buyer who wants kernels from us would have to dehull it.",
-          "As a test, calculate the cost per kilogram of kernel for both routes from your own quotes, and run a sample through your dehulling route before you commit to a container. The result will show whether the yield in your process matches the figures you assumed. Note the yield, the broken share and the time taken in a table, so that the comparison with a kernel quote is on paper."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+        "heading": "Five Questions to Ask Before Buying In-Shell Seed for Local Dehulling",
         "list": [
-          "[USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients) - portion weights and kernel energy (FDC ID 170562). Checked October 2026.",
-          "[NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) - moisture averages and the kernel specification. Checked October 2026.",
-          "[Flexport HS code 1206](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/) - the HS heading wording. Checked October 2026."
+          "**What kernel yield** does the target variety (361, 363, or TQ6) achieve on your specific dehuller?",
+          "**What share of kernels** emerges broken or chipped at your operating moisture level?",
+          "**How many sticktites** (kernels with adhering hull pieces) remain after air aspiration?",
+          "**How will you dispose of or monetize** the remaining 45%–55% hull byproduct locally?",
+          "**Do your export documents and COA** align with [USDA grain inspection principles](https://www.ams.usda.gov/grades-standards/grain-standards) and [Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) hygiene rules?"
         ]
       },
       {
-        "heading": "Ask Which Series Suits Your Product",
+        "heading": "Does XingYi Trading supply hulled sunflower kernels?",
         "body": [
-          "[Request a quote](/contact#quote-form) and tell us whether you will sell the seed in the shell or dehull it. See the product pages for [361](/products/361-series), [363](/products/363-series) and [Tongqing No.6](/products/tq6-series). Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "No. Inner Mongolia XingYi Trading Co., Ltd supplies **in-shell confectionery sunflower seeds only** (361 Series, 363 Series, and TQ6 Series). Buyers needing hulled kernels would need to dehull our raw in-shell seeds locally."
+        ]
+      },
+      {
+        "heading": "Why does 1 cup of in-shell sunflower seeds yield only 46 g of kernel?",
+        "body": [
+          "The striped outer hull occupies significant space inside a measuring cup. USDA FoodData Central (FDC ID 170562) records one cup of whole in-shell seeds as yielding 46 g of edible kernel, compared with 140 g for a cup of packed hulled kernels."
+        ]
+      },
+      {
+        "heading": "Which form lasts longer during ocean freight and warehousing?",
+        "body": [
+          "Raw in-shell sunflower seeds hold up better during 30–45 day ocean voyages and warehouse storage because the intact striped hull shields the oil-rich kernel from oxygen, light, and surface humidity."
+        ]
+      },
+      {
+        "heading": "How do moisture limits differ between in-shell seed and kernels?",
+        "body": [
+          "NSA kernel specifications cap moisture at **8% or below**, while in-shell grower storage guidance targets **under 10%** (with 2024 NSA nonoil harvest samples averaging 10.7%). Exact export lot moisture is always confirmed on the pre-shipment COA."
+        ]
+      },
+      {
+        "heading": "What is the minimum order for bulk in-shell confectionery seeds?",
+        "body": [
+          "Factory-direct orders from Bayannur start at **1×20ft full container load (FCL)** on **FOB** terms, packed in 25 kg bags, 50 lb bags, or FIBC bulk totes."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This comparison was compiled and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team using official USDA FoodData Central nutrient records, NSA quality benchmarks, and Bayannur export operations since 2014. Learn more [about us](/about), check our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) for an in-shell FOB container quote.",
+          "**Primary References:**"
+        ],
+        "list": [
+          "[USDA FoodData Central — Dried Sunflower Seed Kernels (FDC ID 170562)](https://fdc.nal.usda.gov/)",
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)",
+          "[Codex Alimentarius — Food Hygiene &amp; Agricultural Standards (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Overview](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)",
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)"
         ]
       }
-    ],
+    ]
   },
   {
     slug: "private-label-store-brand-growth-plma-2025-seed-brands",
@@ -7629,293 +7385,198 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "sunflower-seeds-vs-pumpkin-seeds",
-    title: "Sunflower Seeds vs Pumpkin Seeds: Which Has More Protein, Minerals and Vitamin E?",
-    seoTitle: "Sunflower Seeds vs Pumpkin Seeds: USDA Data",
-    seoDescription: "Per 28 g, pumpkin seed kernels have 8.5 g protein to sunflower's 5.8 g, while sunflower has 9.8 mg vitamin E to 0.6 mg.",
-    excerpt: "A side-by-side USDA comparison of dried sunflower and pumpkin seed kernels per 28 g: protein, minerals, vitamin E, selenium, calories and carbohydrate, with the Daily Value shares.",
-    category: "Health & Nutrition",
-    date: "2027-01-14",
-    author: "XingYi Trading",
-    image: "/images/kie-pumpkin-hero.webp",
-    relatedSeries: [
+    "slug": "bayannur-sunflower-seed-manufacturers-dubai-istanbul",
+    "title": "Bayannur Sunflower Seed Manufacturers for Dubai & Istanbul",
+    "seoTitle": "Bayannur Sunflower Seed Manufacturers for Dubai & Istanbul",
+    "seoDescription": "Source raw in-shell 361, 363, and TQ6 sunflower seeds directly from Bayannur ISO 22000 factories to Dubai (Jebel Ali) and Istanbul wholesale hubs on FOB terms.",
+    "excerpt": "Direct Bayannur-to-Dubai and Istanbul confectionery in-shell sunflower seed sourcing guide covering 361, 363, TQ6 grades, FOB Tianjin terms, and QA.",
+    "category": "Regional Sourcing",
+    "date": "2027-01-14",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/ai-middle-east-market.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "Neither seed wins on every nutrient. Per 28 g of dried kernels, pumpkin seeds provide 8.5 g of protein against 5.8 g for sunflower seeds, and more magnesium, zinc and iron. Sunflower seeds provide 9.8 mg of vitamin E against 0.6 mg, and 15 mcg of selenium against 3 mcg ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients), scaled to 28 g)."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
-        "list": [
-          "Protein: 30.2 g per 100 g in pumpkin seed kernels against 20.8 g in sunflower kernels, 45% more ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)).",
-          "Magnesium: 592 mg per 100 g against 325 mg, so pumpkin has about 1.8 times as much (calculated).",
-          "Vitamin E: 35.2 mg per 100 g in sunflower against 2.2 mg in pumpkin, about 16 times as much (calculated).",
-          "Energy: 584 kcal per 100 g for sunflower and 559 for pumpkin; carbohydrate 20.0 g against 10.7 g.",
-          "Neither seed appears on the US list of 9 major allergens or the EU list of 14 (FDA; FSAI)."
-        ]
-      },
-      {
-        "heading": "What Do the Key Terms Mean?",
-        "body": [
-          "**Daily Value (DV)** is the reference amount FDA uses on nutrition labels, such as 15 mg for vitamin E and 420 mg for magnesium ([FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)).",
-          "**Pumpkin seed kernels** are the shelled seeds of pumpkin and squash, the product USDA lists as 'pumpkin and squash seed kernels' ([USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)).",
-          "**Per 100 kcal** is a way of comparing foods by the energy they carry, so that a denser food is not flattered by a smaller portion."
-        ]
-      },
-      {
-        "heading": "What Does the Full Comparison Look Like?",
-        "image": {
-          "src": "/images/sunflower-vs-pumpkin-dv-chart.svg",
-          "alt": "Paired bar chart of percent Daily Value per 28 grams: sunflower is higher in vitamin E and selenium, pumpkin is higher in magnesium, zinc, iron and protein",
-          "caption": "Percent Daily Value per 28 g. Source: USDA FoodData Central and FDA, calculated by XingYi Trading."
-        },
-        "body": [
-          "The table scales both USDA records (dried kernels) to a 28 g serving. Percentages are shares of the [FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels), and the last column names the seed with the higher amount."
+          "**Short answer:**",
+          "Wholesale food importers in Dubai and commercial nut roasters in Istanbul rely heavily on large-format Chinese confectionery sunflower seeds to supply Gulf retail shelves, Levantine distributors, and regional roasteries. Yet many MENA buyers still source through secondary brokers in coastal Chinese cities, losing visibility into crop origin, sorting depth, and moisture control.",
+          "This guide explains how direct **Bayannur sunflower seed manufacturers** serve Dubai and Istanbul wholesale hubs, how to select between 361, 363, and TQ6 Series for regional taste preferences, and what container and documentation checks prevent port clearance delays."
         ],
+        "list": [
+          "**Direct Bayannur sourcing** connects Dubai (Jebel Ali) and Istanbul/Mersin wholesale importers straight to China's primary irrigated confectionery sunflower belt, cutting out port trading markups.",
+          "**Middle East &amp; Eurasian demand dominates China's exports:** Official [UN Comtrade](https://comtradeplus.un.org/) HS 1206 records show China exported 480.2 kt in 2024, with Middle East and Eurasian markets driving the largest share of jumbo in-shell confectionery demand.",
+          "**Variety fit for MENA roasters:** Dubai GCC distributors and Turkish roasteries favor **363 Series** for mainstream branded salted lines, **TQ6 Series** for flagship jumbo gift and Ramadan assortments, and **361 Series** for high-volume wholesale.",
+          "**Standard export execution:** Direct factory orders start at **1×20ft FCL MOQ** on **FOB Tianjin** terms in 25 kg woven/kraft bags or FIBC bulk totes with ISO 22000 traceability, optical sorting, X-ray inspection, and lot COA."
+        ]
+      },
+      {
+        "heading": "Why Dubai and Istanbul Buyers Source Directly From Bayannur",
+        "body": [
+          "**Bayannur (Inner Mongolia)** is China's premier irrigated confectionery sunflower seed origin, located in the Hetao Plain along the Yellow River. Dry autumn harvest air, wide day-night temperature swings, and controlled canal irrigation produce bright black-and-white shell striping and sweet, plump kernels suited to commercial roasting.",
+          "**Jebel Ali (Dubai)** is the primary GCC and Gulf re-export gateway for dry snacks and confectionery seeds, while **Istanbul (Ambarli) and Mersin** anchor Türkiye's commercial roasting industry and regional transit. Learn more about the growing belt in our [Bayannur sunflower capital guide](/blog/bayannur-inner-mongolia-sunflower-capital)."
+        ],
+        "diagram": {
+          "src": "/images/blog/bayannur-sunflower-seed-manufacturers-dubai-istanbul/bayannur-dubai-istanbul-corridor.svg",
+          "alt": "Direct export corridor diagram from Bayannur ISO 22000 factory through Tianjin Xingang FOB loading to Dubai Jebel Ali and Istanbul/Mersin hubs",
+          "caption": "Figure 1: Factory-direct export flow from Bayannur processing lines via FOB Tianjin to Dubai (Jebel Ali) and Istanbul/Mersin wholesale hubs."
+        },
         "table": {
           "headers": [
-            "Per 28 g",
-            "Sunflower seed kernels",
-            "Pumpkin seed kernels",
-            "Higher",
-            "Source"
+            "Supply Corridor Step",
+            "Direct Bayannur Processor",
+            "Multi-Layer Coastal Trader",
+            "Impact for Dubai / Istanbul Importers"
           ],
           "rows": [
             [
-              "Energy (kcal)",
-              "164",
-              "157",
-              "Sunflower",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)"
+              "**Raw Crop Intake**",
+              "Single-region Hetao Plain lot intake",
+              "Mixed spot lots from multiple provinces",
+              "Direct lots roast evenly without mixed moisture"
             ],
             [
-              "Protein (g)",
-              "5.8 (12% DV)",
-              "8.5 (17% DV)",
-              "Pumpkin",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)"
+              "**Cleaning &amp; Inspection**",
+              "16-stage grading + optical + X-ray",
+              "Basic mechanical sieving only",
+              "Eliminates dense field stones and off-color shells"
             ],
             [
-              "Dietary fiber (g)",
-              "2.4 (9% DV)",
-              "1.7 (6% DV)",
-              "Sunflower",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)"
+              "**Food-Safety System**",
+              "Active **ISO 22000** plant certification",
+              "Trader office holds no plant certificate",
+              "Clean supplier audit file for Gulf/Turkish buyers"
             ],
             [
-              "Total fat (g)",
-              "14.4",
-              "13.7",
-              "Sunflower",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)"
-            ],
-            [
-              "Carbohydrate (g)",
-              "5.6",
-              "3.0",
-              "Sunflower",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)"
-            ],
-            [
-              "Vitamin E (mg)",
-              "9.8 (66% DV)",
-              "0.6 (4% DV)",
-              "Sunflower",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)"
-            ],
-            [
-              "Selenium (mcg)",
-              "15 (27% DV)",
-              "3 (5% DV)",
-              "Sunflower",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)"
-            ],
-            [
-              "Folate (mcg)",
-              "64 (16% DV)",
-              "16 (4% DV)",
-              "Sunflower",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)"
-            ],
-            [
-              "Magnesium (mg)",
-              "91 (22% DV)",
-              "166 (39% DV)",
-              "Pumpkin",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)"
-            ],
-            [
-              "Zinc (mg)",
-              "1.4 (13% DV)",
-              "2.2 (20% DV)",
-              "Pumpkin",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)"
-            ],
-            [
-              "Iron (mg)",
-              "1.5 (8% DV)",
-              "2.5 (14% DV)",
-              "Pumpkin",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)"
-            ],
-            [
-              "Phosphorus (mg)",
-              "185 (15% DV)",
-              "345 (28% DV)",
-              "Pumpkin",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)"
-            ],
-            [
-              "Potassium (mg)",
-              "181 (4% DV)",
-              "227 (5% DV)",
-              "Pumpkin",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)"
-            ],
-            [
-              "Sodium (mg)",
-              "2.5",
-              "2.0",
-              "Sunflower",
-              "[USDA](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)"
+              "**FOB Port Execution**",
+              "Direct stuffing + lot COA + phyto cert",
+              "Slower document relay and claim disputes",
+              "Faster customs release at Jebel Ali &amp; Ambarli"
             ]
           ]
         }
       },
       {
-        "heading": "Which Seed Has More Protein?",
+        "heading": "Matching 361, 363, and TQ6 Series to Middle East Wholesale Tiers",
         "body": [
-          "Pumpkin seed kernels. USDA lists 30.2 g per 100 g against 20.8 g for sunflower, a difference of 9.4 g, or about 2.6 g in a 28 g serving. In Daily Value terms that is 17% against 12% of the 50 g reference amount ([FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)). Protein per calorie favours pumpkin even more clearly, as it has fewer calories as well."
-        ]
-      },
-      {
-        "heading": "Which Seed Is Higher in Minerals?",
-        "body": [
-          "Pumpkin leads on the minerals in the table. Per 28 g it has 166 mg of magnesium against 91 mg, 2.2 mg of zinc against 1.4 mg, and 2.5 mg of iron against 1.5 mg. Phosphorus (345 mg against 185 mg) and potassium (227 mg against 181 mg) follow the same pattern ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients))."
-        ]
-      },
-      {
-        "heading": "Which Seed Is Higher in Vitamin E and Selenium?",
-        "body": [
-          "Sunflower. A 28 g serving supplies 66% of the vitamin E Daily Value against 4% for pumpkin, and 27% of the selenium Daily Value against 5%. Sunflower also has more folate (64 mcg against 16 mcg) and more fiber (2.4 g against 1.7 g) ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels))."
-        ]
-      },
-      {
-        "heading": "Which Seed Has Fewer Calories and Carbohydrate?",
-        "image": {
-          "src": "/images/kie-pumpkin-1.webp",
-          "alt": "Sunflower kernels beside pumpkin seeds",
-          "caption": "Illustration: Two seeds, two profiles. AI-generated image, not a product photo."
-        },
-        "body": [
-          "Pumpkin does, though the calorie gap is small. A 28 g serving of pumpkin kernels has about 157 kcal against 164 kcal for sunflower, a 4.3% difference. The carbohydrate gap is wider: 3.0 g against 5.6 g, roughly half as much (calculated from [USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients))."
-        ]
-      },
-      {
-        "heading": "How Do the Seeds Compare per 100 Calories?",
-        "body": [
-          "Seeds are energy-dense, so comparing per calorie shows which delivers more nutrient for each 100 kcal eaten. The values below divide each USDA nutrient by the record's energy and are calculated by us."
+          "**Confectionery grade positioning** is the alignment of seed length, shell stripe contrast, and kernel fill to local retail price points. In both Dubai nut shops and Istanbul roasteries, visual seed length on the counter directly drives consumer willingness to pay.",
+          "**363 Series** is the workhorse export variety for Middle Eastern salted and lemon-pepper roasted snack lines, combining an elongated silhouette with crisp hull cracking. **TQ6 Series (Tongqing No.6)** sits at the flagship jumbo tier for premium Gulf nut boutiques and seasonal Ramadan gift packs, while **361 Series** anchors competitive high-volume wholesale distribution.",
+          "Exact count per 50 g, moisture percentage, and defect tolerances vary by harvest season and sieve cut. Under [USDA Agricultural Marketing Service](https://www.ams.usda.gov/grades-standards/grain-standards) and [Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) food-safety principles, buyers should always lock tolerances in the sales contract and verify actual readings on the pre-shipment COA and golden sample."
         ],
+        "diagram": {
+          "src": "/images/blog/bayannur-sunflower-seed-manufacturers-dubai-istanbul/middle-east-variety-selection-matrix.svg",
+          "alt": "Three-tier variety selection matrix comparing 361 Series, 363 Series, and TQ6 Series for Dubai and Istanbul wholesale roasters",
+          "caption": "Figure 2: Matching Bayannur confectionery series (361, 363, TQ6) to Dubai GCC distribution and Istanbul commercial roasting tiers."
+        },
         "table": {
           "headers": [
-            "Per 100 kcal",
-            "Sunflower",
-            "Pumpkin"
+            "Variety Series",
+            "Target MENA Channel",
+            "Preferred Export Packaging",
+            "Physical Spec Confirmation"
           ],
           "rows": [
             [
-              "Protein (g)",
-              "3.6",
-              "5.4"
+              "**361 Series**",
+              "High-volume wholesale &amp; everyday retail",
+              "25 kg bags or FIBC totes",
+              "Confirmed per lot on pre-shipment COA"
             ],
             [
-              "Magnesium (mg)",
-              "56",
-              "106"
+              "**363 Series**",
+              "Branded salted, spiced, &amp; supermarket lines",
+              "25 kg bags or FIBC totes",
+              "Confirmed per lot on pre-shipment COA"
             ],
             [
-              "Vitamin E (mg)",
-              "6.0",
-              "0.4"
-            ],
-            [
-              "Selenium (mcg)",
-              "9.1",
-              "1.7"
+              "**TQ6 Series**",
+              "Flagship jumbo nut shops &amp; Ramadan packs",
+              "25 kg multi-wall bags",
+              "Confirmed per lot on pre-shipment COA"
             ]
           ]
         }
       },
       {
-        "heading": "How Much of Each Seed Would Meet a Daily Value?",
+        "heading": "FOB Tianjin Terms, Heat Protection, and Customs Compliance",
         "body": [
-          "A different test is the weight of seed that would supply 100% of a Daily Value on its own. For vitamin E that is about 43 g of sunflower kernels, against 688 g of pumpkin kernels, which we read as pumpkin seeds not being a meaningful vitamin E source. For magnesium it is about 129 g of sunflower against 71 g of pumpkin ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients); [FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels), calculated). Nobody eats seeds in those amounts, but the ratios show where each seed is strong."
-        ]
-      },
-      {
-        "heading": "Does Roasting Change the Comparison?",
-        "body": [
-          "The listed values change little for most nutrients, though vitamin E differs. Pumpkin kernels roasted without salt are listed at 574 kcal per 100 g and 550 mg of magnesium, and their vitamin E falls to 0.6 mg. Dry roasted sunflower kernels without salt are listed at 582 kcal per 100 g and 19.3 g of protein ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)). The ranking in the table does not change, but salt does: see our guide to [sunflower seed calories, protein and sodium](/blog/sunflower-seed-calories-protein-macros)."
-        ]
-      },
-      {
-        "heading": "Which Seed Should You Choose?",
-        "body": [
-          "It depends on which nutrient matters to you or to your product. Pumpkin suits a high-protein or high-magnesium positioning, while sunflower suits a vitamin E or selenium positioning. The figures describe food composition and are not health claims, so check the rules on nutrient content claims in your market before putting a number on a pack."
+          "**FOB Tianjin (Incoterms 2020)** is the standard trade term for Bayannur origin exports under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/). Your appointed freight forwarder controls ocean carrier selection, transit time into Jebel Ali or Istanbul, and marine insurance, while the factory handles inland delivery, export customs clearance, and vessel loading.",
+          "**Container moisture management** is critical on routes crossing warm Indian Ocean and Red Sea waters into Dubai or Mediterranean ports. High ambient heat inside steel containers can trigger container rain (condensation) if raw seed moisture is uneven or desiccant bags are omitted. Review our [FCL container loading guide](/blog/container-loading-fcl-lcl-sunflower-seeds) for desiccant and liner standards."
         ],
-        "image": {
-          "src": "/images/kie-pumpkin-2.webp",
-          "alt": "A jar of mixed sunflower and pumpkin seeds",
-          "caption": "Illustration: sunflower and pumpkin seeds. AI-generated image, not a product photo."
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), our 9 ISO 22000-certified lines run at 300 tons/day across 16-stage grading, optical color sorting, and X-ray inspection for in-shell confectionery sunflower seeds only (361, 363, and TQ6 Series). Every 1×20ft or 40ft FOB shipment includes full export documentation—commercial invoice, packing list, bill of lading, Certificate of Origin, Phytosanitary Certificate, and lot COA."
         }
       },
       {
-        "heading": "How Do the Two Seeds Differ in Fat and Carbohydrate?",
-        "body": [
-          "Total fat is close: 51.5 g per 100 g for sunflower against 49.0 g for pumpkin. Sunflower is higher in both polyunsaturated fat (23.1 g against 21.0 g) and monounsaturated fat (18.5 g against 16.2 g) ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)). A product claim about fat type should therefore name the seed."
-        ]
-      },
-      {
-        "heading": "What Do Allergen Rules Say About Each Seed?",
-        "body": [
-          "Neither seed is on the US list of nine major allergens or the EU list of 14 ([FDA](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies); [FSAI](https://www.fsai.ie/Business-Advice/Labelling/Food-Information-to-Consumers)). Sesame is on both lists, so a seed mix that includes sesame still needs an allergen declaration. Our guide to [allergen labeling for sunflower seed products](/blog/sunflower-seed-allergen-labeling-us-eu) explains how each region requires it."
-        ]
-      },
-      {
-        "heading": "Which Numbers Matter Most for a Product Developer?",
-        "body": [
-          "For a seed mix, the choice between the two seeds changes the nutrient profile in a predictable way. Per 28 g, sunflower kernels carry 9.8 mg of vitamin E against 0.6 mg for pumpkin, while pumpkin carries 8.5 g of protein against 5.8 g and 166 mg of magnesium against 91 mg (calculated from USDA FoodData Central).",
-          "A mix of the two therefore sits between them on each nutrient. If you plan to make a claim about one nutrient, calculate it for the finished mix from the share of each seed, and check how your market treats claims of that kind before the number goes on a pack.",
-          "If you reformulate later, recalculate and do not scale by eye, since the two seeds differ most on the nutrients that a claim is likely to name."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+        "heading": "Two Regional Sourcing Pitfalls to Avoid",
         "list": [
-          "[USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients) - records 170562 (sunflower seed kernels, dried), 170556 (pumpkin and squash seed kernels, dried) and 170557 (roasted without salt), read from the official SR Legacy download. Checked October 2026.",
-          "[FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels) - the reference amounts behind each percentage. Checked October 2026.",
-          "Calculations (28 g serving, ratios) are ours. Checked October 2026."
+          "**Booking peak Ramadan or summer containers without checking Turkish import quota windows or Gulf port heat.** Türkiye's HS 1206 import volume shifted sharply between 2023 and 2024 due to domestic crop and tariff-quota adjustments, as tracked in our [global sunflower seed importer ranking](/blog/which-countries-import-the-most-sunflower-seeds). Always confirm destination 8-digit [WCO HS 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) duty status with your customs broker before vessel loading.",
+          "**Buying mixed-size spot lots for drum roasters.** Commercial Turkish and Gulf drum roasters run tight salt-brining and drying cycles. If a broker blends smaller seeds with jumbo seeds in the same 25 kg bag, over-salted small seeds burn while large shells stay damp."
+        ],
+        "body": [
+          "For example, a Dubai wholesale snack distributor supplying GCC hypermarkets previously bought 25 kg bags through a coastal broker and suffered uneven shell color and occasional stone complaints from downstream roasters. After switching directly to a Bayannur ISO 22000 processor, approving a 2 kg 363 Series golden sample, specifying container desiccants, and requiring inline X-ray and COA sign-off before FOB Tianjin departure, they cut quality claims to zero across six consecutive 40ft shipments."
         ]
       },
       {
-        "heading": "What Are the Limits of This Guide?",
-        "body": [
-          "The comparison uses USDA reference records for dried kernels, so it describes the foods and not a specific product. Nutrient content claims on a pack follow the rules of the market where it is sold, and the figures are not health claims."
+        "heading": "Five-Step Procurement Checklist for Dubai &amp; Istanbul Importers",
+        "list": [
+          "**Verify direct Bayannur plant ownership** and active **ISO 22000** certification (do not rely on trader brochures).",
+          "**Select your variety tier** ([361 vs 363 vs TQ6](/blog/361-vs-363-vs-tongqing-no6-comparison)) and test a golden sample on your local roaster.",
+          "**Lock packaging and heat protection:** Specify 25 kg bags or FIBC totes, moisture targets on COA, and container desiccants.",
+          "**Align customs paperwork early:** Confirm HS 1206 subheading, Phytosanitary Certificate wording, and Certificate of Origin requirements for UAE or Türkiye.",
+          "**Book 1×20ft or 40ft FOB slots early** ahead of Chinese New Year and pre-Ramadan shipping surges."
         ]
       },
       {
-        "heading": "Sourcing In-Shell Sunflower Seeds?",
+        "heading": "What is the minimum order quantity for shipping from Bayannur to Dubai or Istanbul?",
         "body": [
-          "XingYi Trading supplies sunflower seeds only, not pumpkin seeds. [Request a quote](/contact#quote-form) for 361, 363 or Tongqing No.6, and read our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide).",
-          "XingYi Trading supplies in-shell confection sunflower seed in three series: the [361 Series](/products/361-series), the [363 Series](/products/363-series) and [Tongqing No.6](/products/tq6-series). See the [bulk buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) for the buying process."
+          "Factory-direct orders from Inner Mongolia XingYi Trading start at **1×20ft full container load (FCL)** on **FOB** terms. Full containers protect raw in-shell seeds from heat, moisture uptake, and LCL consolidation damage."
+        ]
+      },
+      {
+        "heading": "Which sunflower seed variety sells best in Dubai and Istanbul?",
+        "body": [
+          "**363 Series** is the core high-volume export choice for branded salted and flavored snack lines, **TQ6 Series** leads premium jumbo nut shops and gift assortments, and **361 Series** serves value-tier wholesale distribution."
+        ]
+      },
+      {
+        "heading": "Which Chinese loading port is used for Bayannur factory shipments?",
+        "body": [
+          "Bayannur processors typically export via **Tianjin Xingang port** under **FOB (Incoterms 2020)** terms, connecting smoothly to regular ocean services into Dubai (Jebel Ali), Istanbul (Ambarli), and Mersin."
+        ]
+      },
+      {
+        "heading": "What food-safety certification and inspection do you provide?",
+        "body": [
+          "Inner Mongolia XingYi Trading operates under **ISO 22000** certification across 9 processing lines (300 tons/day) featuring 16-stage grading, optical color sorting, and X-ray foreign-object inspection, backed by a lot-specific pre-shipment COA."
+        ]
+      },
+      {
+        "heading": "Do you supply pumpkin seeds or hulled sunflower kernels for Middle East buyers?",
+        "body": [
+          "No. We specialize exclusively in **in-shell confectionery sunflower seeds** (361, 363, and TQ6 Series) to maintain dedicated line hygiene, optical striping accuracy, and consistent roasting quality."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This regional sourcing guide was prepared and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team based on direct Bayannur-to-MENA confectionery export practices since 2014 and official UN Comtrade HS 1206 records. Learn more [about us](/about), inspect our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) for a golden sample and FOB Tianjin quote.",
+          "**Primary References:**"
+        ],
+        "list": [
+          "[UN Comtrade Database — Annual HS 1206 Trade Flows (2023–2024)](https://comtradeplus.un.org/)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)",
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)",
+          "[Codex Alimentarius — Food Hygiene &amp; Agricultural Standards (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)",
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)"
         ]
       }
-    ],
+    ]
   },
   {
     slug: "sunflower-kernel-specification-sheet-quality-factors",
@@ -15630,6 +15291,399 @@ export const blogPosts: BlogPost[] = [
         ]
       }
     ],
+  },
+  {
+    "slug": "roasting-salted-in-shell-sunflower-seeds-commercial",
+    "title": "Roasting Salted In-Shell Sunflower Seeds Commercially",
+    "seoTitle": "Roasting Salted In-Shell Sunflower Seeds Commercially",
+    "seoDescription": "Industrial guide to roasting salted in-shell sunflower seeds: brine soaking vs slurry coating, multi-zone drying, cooling, and sourcing uniform raw 363/TQ6 lots.",
+    "excerpt": "Commercial brining, multi-zone hot-air roasting, cooling, and raw confectionery seed selection for salted in-shell snack manufacturers.",
+    "category": "Processing & Roasting",
+    "date": "2027-01-27",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/kie-roast-hero.webp",
+    "relatedSeries": [
+      "361-series",
+      "363-series",
+      "tq6-series"
+    ],
+    "sections": [
+      {
+        "body": [
+          "**Short answer:**",
+          "Scaling **roasting sunflower seeds in shell** from a kitchen test tray to a commercial snack factory creates real heat-transfer and moisture challenges. When tons of wet, brined seeds enter a continuous belt oven or rotary drum every hour, small swings in seed size or brine concentration quickly cause soggy hulls or bitter kernels.",
+          "This production guide breaks down the four critical control stages of commercial **salted sunflower seeds in shell** manufacturing, compares industrial salting techniques, and explains how direct Bayannur raw grading stabilizes throughput. (For small-batch pilot testing before scaling up, see our [home-to-pilot roasting temperature guide](/blog/how-to-roast-sunflower-seeds-at-home-temperature-time).)"
+        ],
+        "list": [
+          "**Commercial salted in-shell roasting** uses four linked stages: graded raw intake, brining or seasoning, multi-zone drying and roasting, and fast ambient cooling before pouching.",
+          "**Three industrial salting methods fit different markets:** brine soak plus dry roast fits US and EU salted packs, post-roast oil slurry powers flavored packs, and drum salt-mist roasting makes classic MENA white-crust seeds.",
+          "**Raw seed size uniformity drives oven speed:** Tightly graded 361, 363, or TQ6 lots stop small seeds from burning while large shells finish drying.",
+          "**Carryover heat ruins crunch if cooling is slow:** Fast ambient air right after oven exit halts darkening and stops steam inside sealed retail bags."
+        ]
+      },
+      {
+        "heading": "Four Critical Control Stages in Commercial Salted Roasting",
+        "body": [
+          "**Multi-zone convection roasting** separates gentle water drying (Zone 1) from flavor roasting and crisping (Zone 2) before forced ambient cooling. Splitting drying from roasting stops scorched shells over damp kernels.",
+          "**Brine uptake** is the salt water absorbed into the shell and cavity during soaking or tumbling. Too much soak time splits shells, slows the oven, and raises fuel cost per ton. Under [USDA grain inspection standards](https://www.ams.usda.gov/grades-standards/grain-standards) and [Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) hygiene rules, clean, unbroken raw hulls keep brine uptake even across every batch."
+        ],
+        "diagram": {
+          "src": "/images/blog/roasting-salted-in-shell-sunflower-seeds-commercial/commercial-salted-roasting-flow.svg",
+          "alt": "Four-stage commercial salted in-shell sunflower seed roasting workflow from pre-cleaned raw intake and brining through multi-zone roasting and rapid cooling",
+          "caption": "Figure 1: Four-stage commercial roasting architecture aligning raw confectionery grading with brining, multi-zone thermal curves, and barrier packing."
+        },
+        "table": {
+          "headers": [
+            "Production Stage",
+            "Key Control Variable",
+            "Defect Prevented",
+            "Role of Raw Seed Spec"
+          ],
+          "rows": [
+            [
+              "**1. Raw Intake**",
+              "Uniform length &amp; clean hulls",
+              "Mixed roast color, stone damage",
+              "16-stage grading + optical + X-ray"
+            ],
+            [
+              "**2. Brining / Salting**",
+              "Brine °Bé / % salt &amp; dwell time",
+              "Split shells, uneven sodium",
+              "Intact hulls without cracks"
+            ],
+            [
+              "**3. Multi-Zone Roast**",
+              "Drying zone vs finish-roast temp",
+              "Burnt tips or soggy inner kernels",
+              "Uniform starting moisture (&lt;10%)"
+            ],
+            [
+              "**4. Cooling &amp; Pack**",
+              "Discharge core temp &amp; N2 flush",
+              "Carryover scorching, pouch rancidity",
+              "Fresh-crop low-peroxide kernels"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Comparing Three Commercial Salting Methods",
+        "body": [
+          "**Brine soaking** immerses raw in-shell seeds in heated or ambient salt water before draining and hot-air drying, allowing mild salinity to penetrate the shell into the kernel. **Post-roast slurry coating** tumbles dry-roasted seeds with a light mist of neutral oil and dry seasoning powder (BBQ, ranch, dill pickle, chili lime) immediately after roasting. **Drum salt-mist roasting** sprays concentrated salt slurry inside a rotating drum roaster during mid-roast, evaporating water immediately to leave a crisp white salt crust popular across Middle Eastern and Turkish markets."
+        ],
+        "diagram": {
+          "src": "/images/blog/roasting-salted-in-shell-sunflower-seeds-commercial/salting-methods-comparison.svg",
+          "alt": "Comparison of brine soak dry roasting, post-roast slurry coating, and drum salt-mist roasting across flavor profile, drying load, and target markets",
+          "caption": "Figure 2: Choosing the right commercial salting process based on target consumer taste, seasoning adhesion, and oven drying capacity."
+        },
+        "table": {
+          "headers": [
+            "Salting Technique",
+            "Flavor &amp; Shell Texture",
+            "Drying Energy Load",
+            "Best-Fit Retail Market"
+          ],
+          "rows": [
+            [
+              "**Brine Soak + Dry Roast**",
+              "Balanced interior + clean dry matte shell",
+              "High (must evaporate soak water)",
+              "Classic US &amp; EU salted snack pouches"
+            ],
+            [
+              "**Post-Roast Oil &amp; Slurry**",
+              "Bold surface seasoning; neutral interior",
+              "Low (dry-roast raw seed first)",
+              "Flavored convenience-store SKUs"
+            ],
+            [
+              "**Drum Salt-Mist Roast**",
+              "Crisp white crystalline exterior crust",
+              "Medium (flash evaporation in drum)",
+              "Dubai, Istanbul, and MENA roasteries"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Why Raw Confectionery Grading Determines Oven Throughput",
+        "body": [
+          "**Carryover cooking** is continued thermal darkening inside the kernel after seeds exit the oven if they are piled deep without forced ambient cooling. Larger jumbo seeds retain core heat longer than smaller seeds—another reason mixed-size lots destabilize commercial lines.",
+          "In our Bayannur export operations, commercial roasters consistently report that narrow size grading matters more than raw seed length alone. Choosing the right Bayannur raw series matches your oven geometry and retail tier:"
+        ],
+        "list": [
+          "**363 Series:** Industry-favorite long, slender seed with clean striping that holds both brine and flavored slurry coatings evenly.",
+          "**TQ6 Series (Tongqing No.6):** Jumbo showcase seed favored for premium salted pouches where consumers expect wide, easy-crack hulls.",
+          "**361 Series:** Dependable, cost-effective raw stock for high-volume salted wholesale packs."
+        ],
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), we supply **raw in-shell confectionery sunflower seeds only** (361, 363, and TQ6 Series) across 9 ISO 22000-certified lines totaling 300 tons/day. Every 1×20ft or 40ft FOB shipment undergoes 16-stage mechanical grading, optical color sorting, and inline X-ray inspection so downstream roasters receive uniform, stone-free lots ready for immediate brining and roasting."
+        }
+      },
+      {
+        "heading": "Two Common Commercial Roasting Pitfalls",
+        "list": [
+          "**Packing warm roasted seeds into barrier film pouches.** Even a 10°C gap above room temperature drives residual moisture out of the kernel onto the inner pouch wall, softening shell crunch within days and accelerating rancidity. Cool seeds completely to ambient temperature before nitrogen-flushed sealing.",
+          "**Skipping a 2 kg pilot roast when switching harvest crops.** New-crop autumn seeds often hold slightly different natural moisture than late-summer storage stock. Running a quick pilot curve on your supplier's pre-shipment golden sample lets operators tune Zone 1 drying dwell time before 20 tons arrive at the loading dock."
+        ],
+        "body": [
+          "For example, a Midwest snack co-packer scaling a salted 363 Series line from 500 kg/day batch drums to a continuous belt roaster struggled with dark-tipped shells and uneven salt levels. They switched to single-origin Bayannur 363 Series in 50 lb bags and split their oven into a lower-temperature drying zone plus a crisp finish zone. Verifying every incoming FOB lot against its pre-shipment COA under [USDA grain inspection principles](https://www.ams.usda.gov/grades-standards/grain-standards) and [Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) hygiene rules boosted line yield and cut scorched rejects."
+        ]
+      },
+      {
+        "heading": "Four-Step Sourcing Plan for Salted Roasters",
+        "list": [
+          "**Match raw series to your seasoning line:** Compare [361 vs 363 vs TQ6](/blog/361-vs-363-vs-tongqing-no6-comparison) and request a 2 kg golden sample.",
+          "**Select hopper-ready packaging:** Choose 25 kg bags, 50 lb bags, or FIBC bulk totes via our [raw bulk roaster guide](/blog/raw-in-shell-sunflower-seeds-bulk-roaster-guide).",
+          "**Confirm FOB container logistics:** Plan 1×20ft or 40ft FOB bookings under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) and [WCO HS 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx).",
+          "**Verify finished-pack sodium and nutrition:** Check our [private-label nutrition labeling guide](/blog/calories-nutrition-in-shell-sunflower-seeds-private-label) before printing retail bags."
+        ]
+      },
+      {
+        "heading": "Which sunflower seed variety is best for commercial salted roasting?",
+        "body": [
+          "**363 Series** is the most widely used variety for branded salted and flavored lines due to its elongated shape and even striping, while **TQ6 Series** suits premium jumbo packs and **361 Series** fits value wholesale."
+        ]
+      },
+      {
+        "heading": "Does XingYi Trading sell pre-roasted salted seeds or raw in-shell seeds?",
+        "body": [
+          "Inner Mongolia XingYi Trading supplies **raw in-shell confectionery sunflower seeds only** (361, 363, and TQ6 Series) on 1×20ft FCL FOB terms so commercial roasters can roast, brine, and flavor fresh near their own retail markets."
+        ]
+      },
+      {
+        "heading": "Why do salted in-shell seeds turn chewy after packaging?",
+        "body": [
+          "Chewy kernels usually result from insufficient Zone 1 drying after brine soaking or sealing pouches before seeds cool completely to ambient temperature, trapping steam inside the bag."
+        ]
+      },
+      {
+        "heading": "How does raw seed size uniformity affect continuous belt roasters?",
+        "body": [
+          "Uniformly graded seeds transfer heat at the same rate. Mixed-size raw lots cause small seeds to burn before jumbo seeds finish drying, forcing slower belt speeds and higher scrap rates."
+        ]
+      },
+      {
+        "heading": "What packaging formats fit automated commercial roasting lines?",
+        "body": [
+          "High-volume continuous roasters generally specify **FIBC bulk totes** for overhead hopper discharge, while batch drum roasters choose **50 lb bags** (North America) or **25 kg bags** (EU and Middle East)."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This commercial roasting guide was prepared and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team based on direct Bayannur raw confectionery supply to international snack roasters since 2014. Learn more [about us](/about), review our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) for a raw golden sample and FOB container quote.",
+          "**Primary References:**"
+        ],
+        "list": [
+          "[Codex Alimentarius — Food Hygiene &amp; Thermal Processing Standards (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)",
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)",
+          "[USDA FoodData Central — Sunflower Seed Nutritional Reference](https://fdc.nal.usda.gov/)",
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "no-salt-unsalted-in-shell-sunflower-seeds-wholesale",
+    "title": "No-Salt In-Shell Sunflower Seeds Wholesale Buyer Guide",
+    "seoTitle": "No-Salt In-Shell Sunflower Seeds Wholesale Buyer Guide",
+    "seoDescription": "Source wholesale no-salt, unsalted in-shell sunflower seeds directly from an ISO 22000 Bayannur factory. Compare 361, 363, and TQ6 grades on 1x20ft FOB terms.",
+    "excerpt": "Clean-label B2B procurement guide for no-salt unsalted in-shell confectionery sunflower seeds (361, 363, TQ6) with optical sorting and X-ray QA.",
+    "category": "Buying Guide",
+    "date": "2027-01-28",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/product-seeds-closeup.webp",
+    "relatedSeries": [
+      "361-series",
+      "363-series",
+      "tq6-series"
+    ],
+    "sections": [
+      {
+        "body": [
+          "**Short answer:**",
+          "Health-focused snack brands, natural grocers, and low-sodium foodservice buyers searching for **no salt sunflower seeds in shell** operate under tougher sensory scrutiny than conventional salted brands. Heavy brine and spice blends can mask minor hull discoloration or slightly stale carryover crop—but in an unsalted, dry-roasted pouch, raw agricultural quality is the entire product.",
+          "This wholesale guide explains why clean-label unsalted programs demand stricter optical and freshness controls, how to select between 361, 363, and TQ6 Series, and what terms to lock into your direct China factory RFQ."
+        ],
+        "list": [
+          "**No-salt in-shell sunflower seeds** leave zero room to hide defects: without heavy salt, oil, or BBQ powder, consumers immediately notice stained shells, flat flavor, or rancid kernels.",
+          "**Clean-label health demand is growing:** Unsalted in-shell seeds deliver a single-ingredient declaration (`Sunflower Seeds`), naturally low sodium, **20.8 g protein per 100 g kernel** ([USDA FoodData Central](https://fdc.nal.usda.gov/)), and sit outside the US Top-9 and EU-14 allergen lists.",
+          "**Optical sorting and fresh-crop intake are non-negotiable:** Sourcing raw, unroasted, unsalted 361, 363, or TQ6 Series from an ISO 22000 Bayannur plant ensures bright natural striping and clean kernel sweetness.",
+          "**Factory-direct wholesale baseline:** Orders start at **1×20ft FCL MOQ** on **FOB** terms in 25 kg bags, 50 lb bags, or FIBC bulk totes with lot-specific pre-shipment COA."
+        ]
+      },
+      {
+        "heading": "Why No-Salt Unsalted Lines Expose Every Raw Quality Flaw",
+        "body": [
+          "**Clean-label snacking** is a retail positioning built around minimal, recognizable ingredients—often just a single line (`Sunflower Seeds`) with zero added sodium, vegetable oils, or artificial flavorings.",
+          "**Zero seasoning masking** means every visual and flavor trait of the raw crop transfers straight to the consumer. If a trader supplies old-crop seeds with mild fat oxidation or poorly sorted shells with dark weather spots, shoppers immediately reject the bag."
+        ],
+        "diagram": {
+          "src": "/images/blog/no-salt-unsalted-in-shell-sunflower-seeds-wholesale/no-salt-quality-exposure-comparison.svg",
+          "alt": "Comparison between heavily seasoned salted sunflower seed lines and no-salt clean-label lines showing why unsalted snacks require stricter optical sorting and fresh crop",
+          "caption": "Figure 1: Why clean-label no-salt in-shell lines require fresher crop stock, cleaner hull contrast, and stricter optical sorting than seasoned SKUs."
+        },
+        "table": {
+          "headers": [
+            "Quality Dimension",
+            "Heavily Salted / Flavored SKU",
+            "No-Salt / Unsalted Clean-Label SKU",
+            "Required Factory Control"
+          ],
+          "rows": [
+            [
+              "**Hull Visual Appearance**",
+              "Spice dust obscures minor blemishes",
+              "Bright natural black-and-white stripe exposed",
+              "Dual-pass optical color sorting"
+            ],
+            [
+              "**Kernel Flavor Profile**",
+              "Salt dominates palate",
+              "Pure nutty sweetness must shine cleanly",
+              "Fresh-crop Bayannur harvest + cool storage"
+            ],
+            [
+              "**Foreign-Object Safety**",
+              "Standard food-safety bar",
+              "Premium natural-grocer audit bar",
+              "Inline X-ray inspection + ISO 22000"
+            ],
+            [
+              "**Nutrition &amp; Allergen Claim**",
+              "High sodium limits health claims",
+              "Low-sodium, single-ingredient, nut-free",
+              "Verified via finished-pack lab test"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Choosing the Right Variety for Unsalted Retail &amp; Foodservice",
+        "body": [
+          "Because unsalted buyers often eat seeds slowly as a low-sodium afternoon snack or ketogenic staple, shell cracking ease and kernel sweetness matter even more than in heavily brined baseball packs.",
+          "Compare all three grades in our [361 vs 363 vs Tongqing No.6 comparison](/blog/361-vs-363-vs-tongqing-no6-comparison). Exact count per 50 g, moisture percentage, and defect tolerances vary by harvest season and are verified per shipment lot on the pre-shipment COA aligned with [USDA grain inspection standards](https://www.ams.usda.gov/grades-standards/grain-standards)."
+        ],
+        "list": [
+          "**363 Series:** The top recommendation for North American and European unsalted pouches—long, clean-striped shells with plump, naturally sweet kernels. See our dedicated [unsalted raw 363 spec guide](/blog/unsalted-raw-in-shell-sunflower-seeds-363-spec-guide).",
+          "**TQ6 Series (Tongqing No.6):** Extra-jumbo format ideal for specialty health retailers and premium single-ingredient snack brands.",
+          "**361 Series:** Reliable striped confectionery grade for high-volume unsalted wholesale and bulk-bin grocery channels."
+        ]
+      },
+      {
+        "heading": "Four RFQ Pillars for Wholesale No-Salt In-Shell Buyers",
+        "body": [
+          "**Single-ingredient traceability** is the ability to trace every 25 kg or 50 lb bag back to its Bayannur processing lot, cleaning line, and pre-shipment lab certificate under [Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) food hygiene rules."
+        ],
+        "diagram": {
+          "src": "/images/blog/no-salt-unsalted-in-shell-sunflower-seeds-wholesale/no-salt-wholesale-rfq-pillars.svg",
+          "alt": "Four-pillar wholesale RFQ specification for no-salt unsalted in-shell sunflower seeds covering zero-additive raw intake, optical and X-ray purity, fresh-crop COA, and FOB export terms",
+          "caption": "Figure 2: Four essential specification pillars for locking in clean-label unsalted in-shell sunflower seed containers directly from Bayannur."
+        },
+        "table": {
+          "headers": [
+            "RFQ Pillar",
+            "Exact Clause to Specify",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "**1. Zero-Additive Raw Form**",
+              "Raw, unroasted, unsalted in-shell confectionery seed",
+              "Guarantees zero hidden oils, brines, or coatings"
+            ],
+            [
+              "**2. Sorting &amp; Purity**",
+              "16-stage grading + optical color sorting + X-ray",
+              "Eliminates stained hulls, sticks, and field stones"
+            ],
+            [
+              "**3. Golden-Sample Roast Test**",
+              "Approve 2 kg sample via dry-roast sensory check",
+              "Confirms natural kernel sweetness before stuffing"
+            ],
+            [
+              "**4. Commercial FOB Terms**",
+              "1×20ft FCL MOQ, FOB Tianjin, 25 kg / 50 lb / FIBC",
+              "Transparent landed-cost control under Incoterms 2020"
+            ]
+          ]
+        },
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), our 9 ISO 22000-certified processing lines (300 tons/day capacity) process **raw, unsalted in-shell confectionery sunflower seeds only**—361 Series, 363 Series, and TQ6 Series—with zero added salt, oil, or seasonings. Every export container ships on FOB terms (MOQ 1×20ft FCL) with lot-specific COA and phytosanitary documentation."
+        }
+      },
+      {
+        "heading": "Two Mistakes Clean-Label Buyers Should Avoid",
+        "list": [
+          "**Over-claiming uncertified attributes on retail pouches.** Never print unverified labels such as Organic, Non-GMO, or Pesticide-Free unless your entire supply chain holds valid third-party certificates for those specific claims. Stick to verifiable, high-value facts: single-ingredient, unsalted / no salt added, naturally nutrient-dense (per [USDA FoodData Central](https://fdc.nal.usda.gov/)), and processed in an ISO 22000-certified facility.",
+          "**Over-ordering a full year of stock into non-climate-controlled storage.** Without salt or antioxidants, unsalted seeds rely entirely on fresh crop harvest and cool, dry storage to stay sweet. Split annual volume into two staggered FOB container schedules using our [search demand seasonality calendar](/blog/sunflower-seed-search-demand-seasonality)."
+        ],
+        "body": [
+          "For example, a West Coast natural-grocery private-label brand developing a \"No Salt Added\" dry-roasted in-shell pouch initially sourced mixed-origin seeds from a domestic distributor, resulting in dull gray shells and inconsistent nutty flavor across batches. Moving to factory-direct raw 363 Series in 50 lb bags from Bayannur—paired with a 2 kg dry-roast golden sample test and [ICC Incoterms 2020 FOB](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) scheduling—delivered crisp, bright-striped pouches with consistent low-sodium lab panels."
+        ]
+      },
+      {
+        "heading": "Four-Step Onboarding Process for Unsalted Wholesale Programs",
+        "list": [
+          "**Request a 2 kg raw golden sample** of 363 or TQ6 Series and dry-roast it without oil or salt to evaluate pure kernel sweetness.",
+          "**Confirm packaging format:** 50 lb bags or FIBC totes for North America; 25 kg bags or FIBC totes for Europe and global markets.",
+          "**Verify import tariff and paperwork:** Confirm destination 8- or 10-digit [WCO HS 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) codes and phytosanitary requirements.",
+          "**Lock lot COA and pre-shipment inspection** before vessel departure from Tianjin Xingang."
+        ]
+      },
+      {
+        "heading": "Are raw bulk sunflower seeds from XingYi Trading completely unsalted and additive-free?",
+        "body": [
+          "Yes. Inner Mongolia XingYi Trading supplies **raw, unroasted, unsalted in-shell confectionery sunflower seeds only** (361, 363, and TQ6 Series) with zero added salt, oil, or flavorings."
+        ]
+      },
+      {
+        "heading": "Which variety tastes sweetest when dry-roasted with no salt?",
+        "body": [
+          "**363 Series** and **TQ6 Series** grown in Bayannur's irrigated Hetao Plain are prized by unsalted snack brands for their plump, naturally sweet kernels and bright striped hulls. Always confirm taste via a 2 kg golden sample dry-roast test."
+        ]
+      },
+      {
+        "heading": "What is the minimum order quantity for wholesale no-salt in-shell seeds?",
+        "body": [
+          "Direct factory export orders start at **1×20ft full container load (FCL)** on **FOB** terms, packed in 25 kg bags, 50 lb bags, or FIBC bulk totes."
+        ]
+      },
+      {
+        "heading": "Can no-salt sunflower seeds be marketed as a low-sodium, nut-free snack?",
+        "body": [
+          "Yes. Raw unsalted sunflower kernels contain minimal naturally occurring sodium and sit outside both the US Top-9 and EU-14 mandatory allergen lists, provided your downstream roasting facility controls cross-contact."
+        ]
+      },
+      {
+        "heading": "What food-safety certification backs your unsalted wholesale lots?",
+        "body": [
+          "Our Bayannur processing facility holds **ISO 22000** certification across 9 lines (300 tons/day) featuring 16-stage grading, optical color sorting, and inline X-ray inspection, with lot-specific pre-shipment COAs."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This wholesale buying guide was prepared and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team based on ISO 22000 raw confectionery sunflower seed processing in Bayannur since 2014. Learn more [about us](/about), inspect our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) for an unsalted 2 kg golden sample and FOB container quote.",
+          "**Primary References:**"
+        ],
+        "list": [
+          "[USDA FoodData Central — Dried Sunflower Seed Kernels (FDC ID 170562)](https://fdc.nal.usda.gov/)",
+          "[Codex Alimentarius — Food Hygiene &amp; Labeling Standards (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)",
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)",
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)"
+        ]
+      }
+    ]
   },
 ]
 

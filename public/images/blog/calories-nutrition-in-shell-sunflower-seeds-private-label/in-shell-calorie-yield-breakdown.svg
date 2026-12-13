@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" role="img" aria-labelledby="title desc">
+  <title id="title">In-Shell Sunflower Seed Edible Yield and Calorie Conversion (USDA FDC 170562)</title>
+  <desc id="desc">Visual breakdown showing 1 cup in-shell sunflower seeds yields 46 g edible kernel (269 kcal) versus 100 g kernel (584 kcal) and 1 cup kernels (140 g) for private-label nutrition panels.</desc>
+  <rect width="960" height="460" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">In-Shell Sunflower Seed Calories &amp; Edible Kernel Yield (USDA FDC)</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">How Shell Weight Changes Private-Label Serving Size and Calorie Declarations</text>
+
+  <!-- Card 1 -->
+  <rect x="24" y="116" width="290" height="316" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="24" y="116" width="290" height="50" rx="12" fill="#eff6ff" />
+  <text x="42" y="147" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#1e3a8a">100 g Edible Kernel</text>
+  <text x="42" y="198" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#0f172a">584 kcal</text>
+  <text x="42" y="232" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Protein: 20.8 g</text>
+  <text x="42" y="260" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Total Fat: 51.5 g</text>
+  <text x="42" y="288" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Dietary Fiber: 8.6 g</text>
+  <text x="42" y="316" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Carbs: 20.0 g</text>
+  <text x="42" y="364" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#1d4ed8">USDA FDC ID 170562</text>
+  <text x="42" y="390" font-family="system-ui, sans-serif" font-size="16" fill="#475569">Baseline dried kernel</text>
+
+  <!-- Card 2 -->
+  <rect x="335" y="116" width="290" height="316" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="335" y="116" width="290" height="50" rx="12" fill="#065f46" />
+  <text x="353" y="147" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#ffffff">1 Cup In-Shell (46 g Yield)</text>
+  <text x="353" y="198" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#064e3b">~269 kcal</text>
+  <text x="353" y="232" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• Edible yield: 46 g kernel</text>
+  <text x="353" y="260" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• Protein: ~9.6 g</text>
+  <text x="353" y="288" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• Fiber: ~4.0 g</text>
+  <text x="353" y="316" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• 33% of kernel cup wt</text>
+  <text x="353" y="364" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#047857">Snack Pouch Basis</text>
+  <text x="353" y="390" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">Shell discarded by eater</text>
+
+  <!-- Card 3 -->
+  <rect x="646" y="116" width="290" height="316" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5" />
+  <rect x="646" y="116" width="290" height="50" rx="12" fill="#fffbeb" />
+  <text x="664" y="147" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#92400e">1 oz Edible (28.35 g)</text>
+  <text x="664" y="198" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#0f172a">~165 kcal</text>
+  <text x="664" y="232" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Standard US RACC base</text>
+  <text x="664" y="260" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Needs ~50–65 g in-shell</text>
+  <text x="664" y="288" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  (varies by 361/363/TQ6)</text>
+  <text x="664" y="316" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Add salt sodium if brined</text>
+  <text x="664" y="364" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#b45309">Verify via Lot Lab Test</text>
+  <text x="664" y="390" font-family="system-ui, sans-serif" font-size="16" fill="#475569">Confirm roasted finish</text>
+</svg>

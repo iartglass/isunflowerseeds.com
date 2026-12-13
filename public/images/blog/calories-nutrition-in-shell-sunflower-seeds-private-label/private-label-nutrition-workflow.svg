@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+  <title id="title">Private-Label In-Shell Sunflower Seed Nutrition Labeling Workflow</title>
+  <desc id="desc">Four-step compliance workflow for private-label snack brands to calculate edible-portion calories, seasoning sodium, allergen statements, and retail pouch claims.</desc>
+  <rect width="960" height="440" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Private-Label Nutrition Panel Workflow for In-Shell Snack Pouches</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">From Raw Bayannur Confectionery Lot (361 / 363 / TQ6) to Compliant Retail Label</text>
+
+  <!-- Step 1 -->
+  <rect x="24" y="120" width="210" height="292" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="24" y="120" width="210" height="50" rx="12" fill="#eff6ff" />
+  <text x="40" y="151" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#1e3a8a">1. Measure Yield</text>
+  <text x="40" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Crack 300 g sample</text>
+  <text x="40" y="222" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  of chosen variety</text>
+  <text x="40" y="254" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Record exact kernel</text>
+  <text x="40" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  vs shell ratio</text>
+  <text x="40" y="312" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Repeat after roast</text>
+
+  <text x="241" y="266" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#2563eb">→</text>
+
+  <!-- Step 2 -->
+  <rect x="258" y="120" width="210" height="292" rx="12" fill="#ffffff" stroke="#0d9488" stroke-width="1.5" />
+  <rect x="258" y="120" width="210" height="50" rx="12" fill="#f0fdfa" />
+  <text x="274" y="151" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#115e59">2. Roast &amp; Season</text>
+  <text x="274" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Track oil pickup if</text>
+  <text x="274" y="222" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  oil-roasted</text>
+  <text x="274" y="254" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Measure shell vs</text>
+  <text x="274" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  kernel sodium</text>
+  <text x="274" y="312" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Log moisture loss</text>
+
+  <text x="475" y="266" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#0d9488">→</text>
+
+  <!-- Step 3 -->
+  <rect x="492" y="120" width="210" height="292" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5" />
+  <rect x="492" y="120" width="210" height="50" rx="12" fill="#fffbeb" />
+  <text x="508" y="151" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#92400e">3. Lab &amp; Allergen</text>
+  <text x="508" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Run finished-pack</text>
+  <text x="508" y="222" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  lab macro panel</text>
+  <text x="508" y="254" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Not a US Top-9</text>
+  <text x="508" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  or EU-14 allergen</text>
+  <text x="508" y="312" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Check plant lines</text>
+
+  <text x="709" y="266" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#d97706">→</text>
+
+  <!-- Step 4 -->
+  <rect x="726" y="120" width="210" height="292" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="726" y="120" width="210" height="50" rx="12" fill="#065f46" />
+  <text x="742" y="151" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#ffffff">4. Lock Spec &amp; FCL</text>
+  <text x="742" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• Keep same variety</text>
+  <text x="742" y="222" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">  across repeat FCLs</text>
+  <text x="742" y="254" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• Avoid label drift</text>
+  <text x="742" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">  between harvests</text>
+  <text x="742" y="312" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• ISO 22000 COA</text>
+</svg>

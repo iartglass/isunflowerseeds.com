@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+  <title id="title">Why No-Salt Unsalted In-Shell Sunflower Seeds Require Stricter Raw Grading</title>
+  <desc id="desc">Comparison showing how unsalted clean-label in-shell snacks expose raw kernel sweetness, shell cleanliness, and defect visibility without salt or flavor masking.</desc>
+  <rect width="960" height="440" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">No-Salt In-Shell Sunflower Seeds: Zero Seasoning Masking</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Why Clean-Label Unsalted Brands Demand Optical Sorting, Fresh Crop, and High-Sweetness Varieties</text>
+
+  <!-- Left: Salted/Flavored -->
+  <rect x="24" y="118" width="444" height="296" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+  <rect x="24" y="118" width="444" height="50" rx="12" fill="#f1f5f9" />
+  <text x="44" y="149" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#334155">Heavily Seasoned / BBQ / Salted Lines</text>
+  <text x="44" y="198" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Spice powder hides minor shell discoloration</text>
+  <text x="44" y="232" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Salt masks mild staleness in older crop lots</text>
+  <text x="44" y="266" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• High sodium limits low-sodium health claims</text>
+  <text x="44" y="300" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Multi-ingredient panel (salt, oil, spices)</text>
+  <text x="44" y="362" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#475569">Channel: Convenience &amp; sports retail</text>
+
+  <!-- Right: No-Salt Clean Label -->
+  <rect x="492" y="118" width="444" height="296" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="492" y="118" width="444" height="50" rx="12" fill="#065f46" />
+  <text x="512" y="149" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">No-Salt / Unsalted Clean-Label Lines</text>
+  <text x="512" y="198" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Bright stripe contrast must be naturally clean</text>
+  <text x="512" y="232" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Consumers taste pure kernel sweetness directly</text>
+  <text x="512" y="266" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Single-ingredient label: "Sunflower Seeds"</text>
+  <text x="512" y="300" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Requires optical sorting + X-ray + fresh crop</text>
+  <text x="512" y="362" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#047857">Channel: Natural grocery, keto, low-sodium</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+  <title id="title">Brine Soaking vs Surface Seasoning vs Dry Roasting for Commercial In-Shell Snacks</title>
+  <desc id="desc">Comparison of three commercial salting methods—brine soaking, post-roast slurry/oil seasoning, and dry salt roasting—across kernel flavor penetration, shell saltiness, and shelf life.</desc>
+  <rect width="960" height="440" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Commercial Salting Methods for In-Shell Sunflower Seeds</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Matching Seasoning Technique to Target Market Taste Profile and Drying Capacity</text>
+
+  <!-- Method 1 -->
+  <rect x="24" y="118" width="290" height="296" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="24" y="118" width="290" height="50" rx="12" fill="#065f46" />
+  <text x="42" y="149" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">1. Brine Soak + Dry Roast</text>
+  <text x="42" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Salt penetrates shell</text>
+  <text x="42" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">  to lightly season kernel</text>
+  <text x="42" y="256" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Clean, dry matte hull</text>
+  <text x="42" y="284" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Higher oven dry load</text>
+  <text x="42" y="336" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#047857">Best: Classic US/EU salted</text>
+
+  <!-- Method 2 -->
+  <rect x="335" y="118" width="290" height="296" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="335" y="118" width="290" height="50" rx="12" fill="#eff6ff" />
+  <text x="353" y="149" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">2. Post-Roast Slurry Coat</text>
+  <text x="353" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Bold BBQ, ranch, or</text>
+  <text x="353" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  dill-pickle exterior</text>
+  <text x="353" y="256" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Uses light oil tack</text>
+  <text x="353" y="284" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Fast continuous output</text>
+  <text x="353" y="336" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#1d4ed8">Best: Flavored C-store</text>
+
+  <!-- Method 3 -->
+  <rect x="646" y="118" width="290" height="296" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5" />
+  <rect x="646" y="118" width="290" height="50" rx="12" fill="#fffbeb" />
+  <text x="664" y="149" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#92400e">3. Drum Salt-Mist Roast</text>
+  <text x="664" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Salt slurry sprayed</text>
+  <text x="664" y="224" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  mid-roast in drum</text>
+  <text x="664" y="256" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• White crystalline crust</text>
+  <text x="664" y="284" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Lower water evaporation</text>
+  <text x="664" y="336" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#b45309">Best: MENA / Turkish style</text>
+</svg>

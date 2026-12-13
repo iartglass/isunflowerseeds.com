@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" role="img" aria-labelledby="title desc">
+  <title id="title">Commercial Salted In-Shell Sunflower Seed Roasting &amp; Brining Process Flow</title>
+  <desc id="desc">Four-stage industrial snack production flow: raw in-shell intake, brine soaking or tumbling, multi-zone hot-air roasting, and rapid ambient cooling before nitrogen-flushed packing.</desc>
+  <rect width="960" height="460" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Commercial Salted In-Shell Roasting Line: 4 Critical Control Stages</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">How Raw 361 / 363 / TQ6 Uniformity Prevents Uneven Brine Uptake and Scorched Shells</text>
+
+  <!-- Stage 1 -->
+  <rect x="24" y="120" width="210" height="310" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="24" y="120" width="210" height="50" rx="12" fill="#eff6ff" />
+  <text x="40" y="151" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#1e3a8a">1. Pre-Clean &amp; Grade</text>
+  <text x="40" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Start with X-ray &amp;</text>
+  <text x="40" y="222" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  optical-sorted raw</text>
+  <text x="40" y="254" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Uniform length cut</text>
+  <text x="40" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  for even airflow</text>
+  <text x="40" y="312" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Check raw moisture</text>
+
+  <text x="241" y="274" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#2563eb">→</text>
+
+  <!-- Stage 2 -->
+  <rect x="258" y="120" width="210" height="310" rx="12" fill="#ffffff" stroke="#0d9488" stroke-width="1.5" />
+  <rect x="258" y="120" width="210" height="50" rx="12" fill="#f0fdfa" />
+  <text x="274" y="151" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#115e59">2. Brining / Salting</text>
+  <text x="274" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Controlled brine</text>
+  <text x="274" y="222" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  soak or spray coat</text>
+  <text x="274" y="254" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Avoid over-soaking</text>
+  <text x="274" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  that splits shells</text>
+  <text x="274" y="312" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Drain surface brine</text>
+
+  <text x="475" y="274" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#0d9488">→</text>
+
+  <!-- Stage 3 -->
+  <rect x="492" y="120" width="210" height="310" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5" />
+  <rect x="492" y="120" width="210" height="50" rx="12" fill="#fffbeb" />
+  <text x="508" y="151" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#92400e">3. Multi-Zone Roast</text>
+  <text x="508" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Zone 1: gentle dry</text>
+  <text x="508" y="222" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  to remove brine H2O</text>
+  <text x="508" y="254" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Zone 2: flavor &amp;</text>
+  <text x="508" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  crispness develop</text>
+  <text x="508" y="312" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Monitor core temp</text>
+
+  <text x="709" y="274" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#d97706">→</text>
+
+  <!-- Stage 4 -->
+  <rect x="726" y="120" width="210" height="310" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="726" y="120" width="210" height="50" rx="12" fill="#065f46" />
+  <text x="742" y="151" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#ffffff">4. Cool &amp; Barrier Pack</text>
+  <text x="742" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• Rapid ambient air</text>
+  <text x="742" y="222" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">  halts carryover heat</text>
+  <text x="742" y="254" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• Optional oil/spice</text>
+  <text x="742" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">  tumbler glazing</text>
+  <text x="742" y="312" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• N2-flushed pouch</text>
+</svg>

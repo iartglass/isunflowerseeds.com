@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative Quote Normalization Trap: Metric Ton vs Short Ton vs Long Ton</title>
+  <desc id="desc">Three-supplier comparison demonstrating how a $950/short-ton quote actually costs $1,047.20/metric ton, making it more expensive than a $1,000/metric-ton FOB quote.</desc>
+  <rect width="960" height="440" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Why the "Cheapest" Quote Per Ton Can Be the Most Expensive</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Illustrative Normalization to Metric Ton (1,000 kg) — Always Convert Units Before Signing</text>
+
+  <!-- Supplier A -->
+  <rect x="24" y="118" width="290" height="296" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="24" y="118" width="290" height="50" rx="12" fill="#065f46" />
+  <text x="42" y="149" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Supplier A (Lowest True Cost)</text>
+  <text x="42" y="200" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">Stated Quote:</text>
+  <text x="42" y="232" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#0f172a">$1,000 / metric ton</text>
+  <text x="42" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">Normalized per MT:</text>
+  <text x="42" y="314" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#047857">$1,000.00 / MT</text>
+  <text x="42" y="366" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">40 bags x 25 kg = 1,000 kg</text>
+
+  <!-- Supplier B -->
+  <rect x="335" y="118" width="290" height="296" rx="12" fill="#fff7ed" stroke="#f97316" stroke-width="1.5" />
+  <rect x="335" y="118" width="290" height="50" rx="12" fill="#9a3412" />
+  <text x="353" y="149" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Supplier B (Unit Trap)</text>
+  <text x="353" y="200" font-family="system-ui, sans-serif" font-size="16" fill="#7c2d12">Stated Quote:</text>
+  <text x="353" y="232" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#0f172a">$950 / short ton</text>
+  <text x="353" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#9a3412">Normalized per MT (x1.1023):</text>
+  <text x="353" y="314" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#c2410c">$1,047.20 / MT</text>
+  <text x="353" y="366" font-family="system-ui, sans-serif" font-size="16" fill="#7c2d12">+$47.20/MT higher than A!</text>
+
+  <!-- Supplier C -->
+  <rect x="646" y="118" width="290" height="296" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="646" y="118" width="290" height="50" rx="12" fill="#eff6ff" />
+  <text x="664" y="149" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">Supplier C (Long Ton)</text>
+  <text x="664" y="200" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Stated Quote:</text>
+  <text x="664" y="232" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#0f172a">$1,050 / long ton</text>
+  <text x="664" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#1e3a8a">Normalized per MT (÷1.016):</text>
+  <text x="664" y="314" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#1d4ed8">$1,033.42 / MT</text>
+  <text x="664" y="366" font-family="system-ui, sans-serif" font-size="16" fill="#475569">Cheaper than B despite $1,050</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">How Kernel Yield Multiplies Ocean Freight Cost per Kilogram of Kernel</title>
+  <desc id="desc">Illustrative freight multiplier bars showing how 45%, 50%, and 55% dehulling yields translate to 2.22x, 2.00x, and 1.82x ocean freight cost per kilogram of kernel.</desc>
+  <rect width="960" height="420" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Illustrative Dehulling Math: Freight Cost per Kilogram of Kernel</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Formula: Kernel-Equivalent Cost = (In-Shell Price + Freight) ÷ Kernel Yield + Local Dehull Cost</text>
+
+  <rect x="24" y="116" width="912" height="280" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <!-- Row 1: 45% -> 2.22x -->
+  <text x="48" y="172" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#0f172a">45% Kernel Yield</text>
+  <rect x="240" y="150" width="444" height="32" rx="6" fill="#f97316" />
+  <text x="698" y="172" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#9a3412">2.22x in-shell freight / kg kernel</text>
+
+  <!-- Row 2: 50% -> 2.00x -->
+  <text x="48" y="242" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#0f172a">50% Kernel Yield</text>
+  <rect x="240" y="220" width="400" height="32" rx="6" fill="#3b82f6" />
+  <text x="654" y="242" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#1e3a8a">2.00x in-shell freight / kg kernel</text>
+
+  <!-- Row 3: 55% -> 1.82x -->
+  <text x="48" y="312" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#0f172a">55% Kernel Yield</text>
+  <rect x="240" y="290" width="364" height="32" rx="6" fill="#10b981" />
+  <text x="618" y="312" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#065f46">1.82x in-shell freight / kg kernel</text>
+
+  <text x="48" y="372" font-family="system-ui, sans-serif" font-size="16" fill="#475569">Note: Illustrative yields only. Run a sample through your own dehulling line to verify actual yield and broken-kernel share.</text>
+</svg>

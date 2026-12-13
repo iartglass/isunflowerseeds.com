@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" role="img" aria-labelledby="title desc">
+  <title id="title">In-Shell vs Hulled Kernel Sunflower Seeds: Bulk Specification Comparison</title>
+  <desc id="desc">Side-by-side B2B comparison of in-shell confectionery sunflower seeds versus hulled kernels across edible volume, moisture limits, sizing method, shelf stability, and XingYi supply scope.</desc>
+  <rect width="960" height="460" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">In-Shell Confectionery Seed vs Hulled Kernels: Bulk Buyer Matrix</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">USDA Portion Weights, NSA Moisture Guidance, and Supply Scope Boundaries</text>
+
+  <!-- Left Card: In-Shell -->
+  <rect x="24" y="116" width="444" height="320" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="24" y="116" width="444" height="52" rx="12" fill="#065f46" />
+  <text x="44" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">In-Shell Confectionery (XingYi Supply Scope)</text>
+  <text x="44" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Volume yield: 1 cup = 46 g edible kernel (~269 kcal)</text>
+  <text x="44" y="228" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Moisture: NSA grower storage guidance &lt; 10%</text>
+  <text x="44" y="260" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Sizing: Screen size &amp; length cut (361 / 363 / TQ6)</text>
+  <text x="44" y="292" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Shelf barrier: Natural hull slows oxidation in transit</text>
+  <text x="44" y="324" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">• Best for: Snack roasting, flavored packs, own dehull</text>
+  <rect x="44" y="352" width="404" height="62" rx="8" fill="#ffffff" stroke="#10b981" stroke-width="1.2" />
+  <text x="60" y="378" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#065f46">XingYi Bayannur Factory Supply:</text>
+  <text x="60" y="402" font-family="system-ui, sans-serif" font-size="16" fill="#064e3b">In-shell only · 1x20ft FCL FOB · 25kg/50lb/FIBC</text>
+
+  <!-- Right Card: Hulled Kernels -->
+  <rect x="492" y="116" width="444" height="320" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+  <rect x="492" y="116" width="444" height="52" rx="12" fill="#334155" />
+  <text x="512" y="148" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Hulled Kernels (Not Supplied by XingYi)</text>
+  <text x="512" y="196" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Volume yield: 1 cup = 140 g kernel (584 kcal/100g)</text>
+  <text x="512" y="228" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Moisture: NSA kernel spec ≤ 8% (stricter limit)</text>
+  <text x="512" y="260" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Sizing: Count per ounce, broken %, sticktites</text>
+  <text x="512" y="292" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Shelf barrier: Exposed fat; needs low-O2 barrier</text>
+  <text x="512" y="324" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Best for: Bakery, bars, cereal, seed butter</text>
+  <rect x="512" y="352" width="404" height="62" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" />
+  <text x="528" y="378" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#475569">Buyer Note:</text>
+  <text x="528" y="402" font-family="system-ui, sans-serif" font-size="16" fill="#475569">Buyers needing kernels must dehull in-shell locally</text>
+</svg>

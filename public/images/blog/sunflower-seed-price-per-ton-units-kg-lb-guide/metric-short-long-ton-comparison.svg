@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+  <title id="title">Metric Ton vs Short Ton vs Long Ton Weight Comparison (NIST Handbook 44)</title>
+  <desc id="desc">Horizontal bar comparison showing short ton (907.2 kg), metric ton (1,000 kg), and long ton (1,016.0 kg), highlighting the 9.3% weight gap between short ton and metric ton.</desc>
+  <rect width="960" height="440" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Three Definitions of a "Ton" in Sunflower Seed Quotes (NIST)</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">A Short Ton Carries 9.3% Less Seed Than a Metric Ton — Multiply Short-Ton Price by 1.1023</text>
+
+  <rect x="24" y="116" width="912" height="300" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <!-- Short ton: 907.2 kg -->
+  <text x="48" y="170" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#9a3412">Short Ton (US)</text>
+  <rect x="220" y="148" width="435" height="32" rx="6" fill="#f97316" />
+  <text x="670" y="170" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#9a3412">907.2 kg (2,000 lb · -9.3%)</text>
+
+  <!-- Metric ton: 1,000 kg -->
+  <text x="48" y="240" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#065f46">Metric Ton (Export)</text>
+  <rect x="220" y="218" width="480" height="32" rx="6" fill="#10b981" />
+  <text x="714" y="240" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#065f46">1,000.0 kg (2,204.6 lb)</text>
+
+  <!-- Long ton: 1,016.0 kg -->
+  <text x="48" y="310" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#1e3a8a">Long Ton (UK)</text>
+  <rect x="220" y="288" width="488" height="32" rx="6" fill="#3b82f6" />
+  <text x="722" y="310" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#1e3a8a">1,016.0 kg (2,240 lb · +1.6%)</text>
+
+  <text x="48" y="376" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Bag equivalents per metric ton: 40.0 bags of 25 kg (55.12 lb) = 44.1 bags of 50 lb (22.68 kg). Source: NIST Handbook 44.</text>
+</svg>
