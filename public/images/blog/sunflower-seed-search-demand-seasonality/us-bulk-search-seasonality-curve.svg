@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" role="img" aria-labelledby="title desc">
+  <title id="title">US Monthly Search Volume Seasonality for Bulk Sunflower Seeds (Oct 2025 – Sep 2026)</title>
+  <desc id="desc">Monthly bar chart of US Google Ads search volume for bulk sunflower seeds showing 1,300 trough in Nov-Dec 2025 rising to 2,900 in Mar-Apr and peaking at 3,600 in May 2026 (2.8x range).</desc>
+  <rect width="960" height="500" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="76" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">US Search Demand Seasonality: "bulk sunflower seeds" (Oct 2025 – Sep 2026)</text>
+  <text x="48" y="84" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Peak 3,600 (May) vs Trough 1,300 (Nov–Dec) = 2.8x Range · Mar–May = 38% of Annual Volume</text>
+
+  <!-- Chart Area -->
+  <rect x="24" y="116" width="912" height="360" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <!-- Average dashed line: avg 2,075 out of 4,000 max -> y = 410 - (2075/4000)*230 = 291 -->
+  <line x1="76" y1="291" x2="904" y2="291" stroke="#f59e0b" stroke-width="2" stroke-dasharray="8 6" />
+  <text x="720" y="281" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#b45309">12-Mo Avg: 2,075</text>
+
+  <!-- Baseline -->
+  <line x1="76" y1="410" x2="904" y2="410" stroke="#94a3b8" stroke-width="1.5" />
+
+  <!-- Bars: 12 months, step 68px, bar width 42px, x starts at 90. Scale: max 3600 -> height 210px (y = 410 - val/3600*210) -->
+  <!-- Oct 25: 1600 -> h=93, y=317 -->
+  <rect x="90" y="317" width="42" height="93" rx="4" fill="#94a3b8" />
+  <text x="111" y="309" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#334155">1.6k</text>
+  <text x="111" y="438" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Oct</text>
+
+  <!-- Nov 25: 1300 -> h=76, y=334 -->
+  <rect x="158" y="334" width="42" height="76" rx="4" fill="#64748b" />
+  <text x="179" y="326" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#334155">1.3k</text>
+  <text x="179" y="438" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Nov</text>
+
+  <!-- Dec 25: 1300 -> h=76, y=334 -->
+  <rect x="226" y="334" width="42" height="76" rx="4" fill="#64748b" />
+  <text x="247" y="326" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#334155">1.3k</text>
+  <text x="247" y="438" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Dec</text>
+
+  <!-- Jan 26: 1600 -> h=93, y=317 -->
+  <rect x="294" y="317" width="42" height="93" rx="4" fill="#94a3b8" />
+  <text x="315" y="309" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#334155">1.6k</text>
+  <text x="315" y="438" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Jan</text>
+
+  <!-- Feb 26: 1900 -> h=111, y=299 -->
+  <rect x="362" y="299" width="42" height="111" rx="4" fill="#60a5fa" />
+  <text x="383" y="291" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#1e3a8a">1.9k</text>
+  <text x="383" y="438" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Feb</text>
+
+  <!-- Mar 26: 2900 -> h=169, y=241 -->
+  <rect x="430" y="241" width="42" height="169" rx="4" fill="#2563eb" />
+  <text x="451" y="233" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">2.9k</text>
+  <text x="451" y="438" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">Mar</text>
+
+  <!-- Apr 26: 2900 -> h=169, y=241 -->
+  <rect x="498" y="241" width="42" height="169" rx="4" fill="#2563eb" />
+  <text x="519" y="233" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">2.9k</text>
+  <text x="519" y="438" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">Apr</text>
+
+  <!-- May 26: 3600 -> h=210, y=200 -->
+  <rect x="566" y="200" width="42" height="210" rx="4" fill="#1d4ed8" />
+  <text x="587" y="190" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1e3a8a">3.6k</text>
+  <text x="587" y="438" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1e3a8a">May</text>
+
+  <!-- Jun 26: 2400 -> h=140, y=270 -->
+  <rect x="634" y="270" width="42" height="140" rx="4" fill="#3b82f6" />
+  <text x="655" y="262" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">2.4k</text>
+  <text x="655" y="438" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1d4ed8">Jun</text>
+
+  <!-- Jul 26: 1900 -> h=111, y=299 -->
+  <rect x="702" y="299" width="42" height="111" rx="4" fill="#94a3b8" />
+  <text x="723" y="291" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#334155">1.9k</text>
+  <text x="723" y="438" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Jul</text>
+
+  <!-- Aug 26: 1900 -> h=111, y=299 -->
+  <rect x="770" y="299" width="42" height="111" rx="4" fill="#94a3b8" />
+  <text x="791" y="291" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#334155">1.9k</text>
+  <text x="791" y="438" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Aug</text>
+
+  <!-- Sep 26: 1600 -> h=93, y=317 -->
+  <rect x="838" y="317" width="42" height="93" rx="4" fill="#94a3b8" />
+  <text x="859" y="309" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#334155">1.6k</text>
+  <text x="859" y="438" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Sep</text>
+
+  <!-- Peak Window Callout -->
+  <rect x="424" y="132" width="260" height="44" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.2" />
+  <text x="554" y="160" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1e3a8a">Above-Avg Window: Mar–Jun</text>
+</svg>

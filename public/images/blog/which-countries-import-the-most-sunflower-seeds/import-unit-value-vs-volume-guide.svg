@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+  <title id="title">How to Read HS 1206 Sunflower Seed Import Unit Values and Trade Caveats</title>
+  <desc id="desc">Three-card B2B framework showing how CIF unit values ($0.48 to $1.40/kg), EU intra-bloc trade, and oilseed vs confectionery mixing affect HS 1206 market analysis.</desc>
+  <rect width="960" height="440" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Reading HS 1206 Import Data Correctly for Confectionery Sourcing</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Three Statistical Traps Buyers Must Filter Before Benchmarking Country Demand</text>
+
+  <!-- Card 1 -->
+  <rect x="24" y="116" width="292" height="300" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="24" y="116" width="292" height="48" rx="12" fill="#eff6ff" />
+  <text x="42" y="146" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#1e3a8a">1. Unit Value Spread (CIF)</text>
+  <text x="42" y="188" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">$0.48/kg (Portugal)</text>
+  <text x="42" y="212" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Bulk oilseed crushing mix</text>
+  <text x="42" y="252" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">$0.61–$0.77/kg (BG/NL/DE)</text>
+  <text x="42" y="276" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Port hubs &amp; mixed processing</text>
+  <text x="42" y="316" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">$1.40/kg (France)</text>
+  <text x="42" y="340" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Confectionery / sowing mix</text>
+  <text x="42" y="388" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#1d4ed8">IMTS 2010: Imports = CIF</text>
+
+  <!-- Card 2 -->
+  <rect x="334" y="116" width="292" height="300" rx="12" fill="#ffffff" stroke="#f97316" stroke-width="1.5" />
+  <rect x="334" y="116" width="292" height="48" rx="12" fill="#fff7ed" />
+  <text x="352" y="146" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#9a3412">2. HS 1206 Product Mixing</text>
+  <text x="352" y="188" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Global 4-digit HS 1206</text>
+  <text x="352" y="212" font-family="system-ui, sans-serif" font-size="16" fill="#334155">combines four distinct goods:</text>
+  <text x="352" y="248" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">• Oilseed for crushing</text>
+  <text x="352" y="276" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">• Confectionery in-shell</text>
+  <text x="352" y="304" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">• Agricultural sowing seed</text>
+  <text x="352" y="332" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">• Birdseed &amp; feed grades</text>
+  <text x="352" y="388" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#c2410c">Check 8/10-digit local codes</text>
+
+  <!-- Card 3 -->
+  <rect x="644" y="116" width="292" height="300" rx="12" fill="#ffffff" stroke="#10b981" stroke-width="1.5" />
+  <rect x="644" y="116" width="292" height="48" rx="12" fill="#ecfdf5" />
+  <text x="662" y="146" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#065f46">3. EU Re-Exports &amp; Flags</text>
+  <text x="662" y="188" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• 7 of top 10 are EU states</text>
+  <text x="662" y="216" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Totals include intra-EU</text>
+  <text x="662" y="240" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  port transit (Rotterdam)</text>
+  <text x="662" y="276" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• 7 of top 10 use UN</text>
+  <text x="662" y="300" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  estimated weights (e)</text>
+  <text x="662" y="336" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• 16 of 71 nations omitted</text>
+  <text x="662" y="388" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#047857">Compare against FOB quotes</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Food-Grade Eating Seeds vs Non-Food Grades and 5-Point Direct Supplier Vetting</title>
+  <desc id="desc">Comparison of edible confectionery in-shell sunflower seeds against birdseed and planting seed, plus five verification checks for direct China suppliers.</desc>
+  <rect width="960" height="520" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Bulk Sunflower Seeds for Eating: Grade Boundaries &amp; Direct Supplier Vetting</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Confectionery In-Shell Export Standard (361 / 363 / TQ6 Series) vs Non-Food Channels</text>
+
+  <!-- Left Column: Grade Comparison -->
+  <rect x="24" y="114" width="444" height="382" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="44" y="148" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="19" font-weight="700" fill="#0f172a">1. Food-Grade vs Non-Food Grades</text>
+
+  <!-- Edible Card -->
+  <rect x="44" y="166" width="404" height="106" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <text x="60" y="194" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#065f46">Confectionery Eating Grade (Export)</text>
+  <text x="60" y="220" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#064e3b">• Raw in-shell 361 / 363 / TQ6 varieties</text>
+  <text x="60" y="244" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#064e3b">• ISO 22000 plant, optical sorting + X-ray</text>
+  <text x="60" y="264" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#064e3b">• Lot COA + phytosanitary export docs</text>
+
+  <!-- Birdseed Card -->
+  <rect x="44" y="286" width="404" height="92" rx="10" fill="#fff7ed" stroke="#f97316" stroke-width="1.5" />
+  <text x="60" y="314" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#9a3412">Black Oil / Wildlife Birdseed (Non-Food)</text>
+  <text x="60" y="340" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#7c2d12">• Thin black hull, small oil-rich kernel</text>
+  <text x="60" y="364" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#7c2d12">• No human-food hygiene or X-ray controls</text>
+
+  <!-- Planting Seed Card -->
+  <rect x="44" y="392" width="404" height="88" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5" />
+  <text x="60" y="420" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" font-weight="700" fill="#991b1b">Agricultural Planting Seed (Do Not Eat)</text>
+  <text x="60" y="446" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#7f1d1d">• Often chemically treated for germination</text>
+  <text x="60" y="468" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#7f1d1d">• Strictly prohibited in food roasting lines</text>
+
+  <!-- Right Column: 5-Point Supplier Vetting -->
+  <rect x="488" y="114" width="448" height="382" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+  <text x="508" y="148" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="19" font-weight="700" fill="#0f172a">2. Five-Point Direct Supplier Audit</text>
+
+  <rect x="508" y="166" width="408" height="54" rx="8" fill="#f1f5f9" />
+  <text x="524" y="190" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Step 1: Verify Origin &amp; Plant Ownership</text>
+  <text x="524" y="211" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#334155">Bayannur processing lines vs port trader</text>
+
+  <rect x="508" y="230" width="408" height="54" rx="8" fill="#f1f5f9" />
+  <text x="524" y="254" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Step 2: Confirm ISO 22000 &amp; Sorting Tech</text>
+  <text x="524" y="275" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#334155">16-stage grading, color sorter, X-ray check</text>
+
+  <rect x="508" y="294" width="408" height="54" rx="8" fill="#f1f5f9" />
+  <text x="524" y="318" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Step 3: Lock Variety &amp; Lot COA Targets</text>
+  <text x="524" y="339" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#334155">361 / 363 / TQ6 specs confirmed per lot</text>
+
+  <rect x="508" y="358" width="408" height="54" rx="8" fill="#f1f5f9" />
+  <text x="524" y="382" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Step 4: Align Export Pack &amp; FCL MOQ</text>
+  <text x="524" y="403" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#334155">25 kg / 50 lb / FIBC; 1x20ft FOB terms</text>
+
+  <rect x="508" y="422" width="408" height="54" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.2" />
+  <text x="524" y="446" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#1e3a8a">Step 5: Run Golden-Sample Roast Test</text>
+  <text x="524" y="467" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#1e40af">Approve pre-shipment sample before load</text>
+</svg>

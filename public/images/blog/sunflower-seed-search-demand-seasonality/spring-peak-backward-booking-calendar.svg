@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+  <title id="title">Working Backward From US Spring Peak: FCL Confectionery Booking Calendar</title>
+  <desc id="desc">Four-stage B2B procurement timeline working backward from March-May US demand peak through ocean transit, pre-CNY Bayannur factory production, and December-January sample approval.</desc>
+  <rect width="960" height="440" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Backward Booking Calendar for US Spring Peak (Mar–May Arrival)</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">How Importers Align Bayannur FOB Production &amp; Ocean Transit Ahead of 2.8x Demand Surge</text>
+
+  <!-- Stage 1 -->
+  <rect x="24" y="120" width="210" height="292" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
+  <rect x="24" y="120" width="210" height="52" rx="12" fill="#eff6ff" />
+  <text x="40" y="152" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#1e3a8a">Nov–Dec (Trough)</text>
+  <text x="40" y="198" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Sample &amp; FOB Lock</text>
+  <text x="40" y="226" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Roast new-crop</text>
+  <text x="40" y="250" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  golden samples</text>
+  <text x="40" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Lock 361/363/TQ6</text>
+  <text x="40" y="304" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  FOB price &amp; pack</text>
+  <text x="40" y="334" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Reserve pre-CNY</text>
+  <text x="40" y="358" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  line slot</text>
+
+  <text x="241" y="270" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#2563eb">→</text>
+
+  <!-- Stage 2 -->
+  <rect x="258" y="120" width="210" height="292" rx="12" fill="#ffffff" stroke="#0d9488" stroke-width="1.5" />
+  <rect x="258" y="120" width="210" height="52" rx="12" fill="#f0fdfa" />
+  <text x="274" y="152" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#115e59">Jan (Pre-CNY)</text>
+  <text x="274" y="198" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Grade &amp; Stuff FCL</text>
+  <text x="274" y="226" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• 16-stage grading</text>
+  <text x="274" y="250" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Optical + X-ray</text>
+  <text x="274" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Issue lot COA &amp;</text>
+  <text x="274" y="304" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  phytosanitary cert</text>
+  <text x="274" y="334" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Rail/truck to</text>
+  <text x="274" y="358" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  Tianjin port</text>
+
+  <text x="475" y="270" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#0d9488">→</text>
+
+  <!-- Stage 3 -->
+  <rect x="492" y="120" width="210" height="292" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5" />
+  <rect x="492" y="120" width="210" height="52" rx="12" fill="#fffbeb" />
+  <text x="508" y="152" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#92400e">Feb (Ocean Transit)</text>
+  <text x="508" y="198" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Vessel &amp; Customs</text>
+  <text x="508" y="226" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• 25–40 day ocean</text>
+  <text x="508" y="250" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  sail to US ports</text>
+  <text x="508" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• File ISF + FDA</text>
+  <text x="508" y="304" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  prior notice early</text>
+  <text x="508" y="334" font-family="system-ui, sans-serif" font-size="16" fill="#334155">• Clear port dray</text>
+  <text x="508" y="358" font-family="system-ui, sans-serif" font-size="16" fill="#334155">  before Mar surge</text>
+
+  <text x="709" y="270" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#d97706">→</text>
+
+  <!-- Stage 4 -->
+  <rect x="726" y="120" width="210" height="292" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <rect x="726" y="120" width="210" height="52" rx="12" fill="#065f46" />
+  <text x="742" y="152" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Mar–May (Peak)</text>
+  <text x="742" y="198" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#064e3b">Roast &amp; Fulfill</text>
+  <text x="742" y="226" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• Stock ready for</text>
+  <text x="742" y="250" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">  38% annual spike</text>
+  <text x="742" y="280" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• Zero spot-buy</text>
+  <text x="742" y="304" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">  margin erosion</text>
+  <text x="742" y="334" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">• Plan Q3/Q4</text>
+  <text x="742" y="358" font-family="system-ui, sans-serif" font-size="16" fill="#065f46">  roasted snack run</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" role="img" aria-labelledby="title desc">
+  <title id="title">Direct Bayannur Processor vs Multi-Layer Trading Broker FOB Flow</title>
+  <desc id="desc">Visual workflow comparing direct factory sourcing from an ISO 22000 Bayannur processor against multi-layer trading brokers across traceability, sorting control, and FOB quoting.</desc>
+  <rect width="960" height="480" rx="16" fill="#f8fafc" />
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Direct Processor vs Multi-Layer Broker: Bulk Eating Seed Supply Chain</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">How Sourcing Channel Affects Lot Traceability, Optical Sorting Control, and FOB Lead Time</text>
+
+  <!-- Track A: Direct Processor -->
+  <rect x="24" y="114" width="912" height="162" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" />
+  <text x="44" y="146" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#065f46">Path A: Direct Bayannur Processor (ISO 22000, 9 Lines, 300 T/Day)</text>
+
+  <rect x="44" y="164" width="188" height="94" rx="10" fill="#ffffff" stroke="#10b981" stroke-width="1.2" />
+  <text x="60" y="192" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#0f172a">1. Origin Intake</text>
+  <text x="60" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#334155">Bayannur harvest</text>
+  <text x="60" y="238" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#334155">Lot-tagged intake</text>
+
+  <text x="240" y="216" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#059669">→</text>
+
+  <rect x="268" y="164" width="212" height="94" rx="10" fill="#ffffff" stroke="#10b981" stroke-width="1.2" />
+  <text x="284" y="192" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#0f172a">2. In-House Grading</text>
+  <text x="284" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#334155">16-stage screening</text>
+  <text x="284" y="238" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#334155">Optical + X-ray QA</text>
+
+  <text x="488" y="216" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#059669">→</text>
+
+  <rect x="516" y="164" width="188" height="94" rx="10" fill="#ffffff" stroke="#10b981" stroke-width="1.2" />
+  <text x="532" y="192" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#0f172a">3. Export Pack</text>
+  <text x="532" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#334155">25 kg / 50 lb / FIBC</text>
+  <text x="532" y="238" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#334155">Lot COA issued</text>
+
+  <text x="712" y="216" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#059669">→</text>
+
+  <rect x="740" y="164" width="176" height="94" rx="10" fill="#065f46" />
+  <text x="756" y="192" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#ffffff">4. Direct FOB</text>
+  <text x="756" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#d1fae5">1x20ft FCL MOQ</text>
+  <text x="756" y="238" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#d1fae5">Single QA owner</text>
+
+  <!-- Track B: Multi-Layer Broker -->
+  <rect x="24" y="294" width="912" height="162" rx="12" fill="#fff7ed" stroke="#f97316" stroke-width="1.5" />
+  <text x="44" y="326" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#9a3412">Path B: Multi-Layer Broker / Port Trader (Common Hidden Risks)</text>
+
+  <rect x="44" y="344" width="188" height="94" rx="10" fill="#ffffff" stroke="#fdba74" stroke-width="1.2" />
+  <text x="60" y="372" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#0f172a">1. Spot Aggregator</text>
+  <text x="60" y="396" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#7c2d12">Mixed crop lots</text>
+  <text x="60" y="418" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#7c2d12">Variable moisture</text>
+
+  <text x="240" y="396" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#ea580c">→</text>
+
+  <rect x="268" y="344" width="212" height="94" rx="10" fill="#ffffff" stroke="#fdba74" stroke-width="1.2" />
+  <text x="284" y="372" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#0f172a">2. Toll Cleaning</text>
+  <text x="284" y="396" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#7c2d12">Basic sieve only</text>
+  <text x="284" y="418" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#7c2d12">No X-ray guarantee</text>
+
+  <text x="488" y="396" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#ea580c">→</text>
+
+  <rect x="516" y="344" width="188" height="94" rx="10" fill="#ffffff" stroke="#fdba74" stroke-width="1.2" />
+  <text x="532" y="372" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#0f172a">3. Trader Margin</text>
+  <text x="532" y="396" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#7c2d12">Opaque origin</text>
+  <text x="532" y="418" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#7c2d12">Slow claim loop</text>
+
+  <text x="712" y="396" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#ea580c">→</text>
+
+  <rect x="740" y="344" width="176" height="94" rx="10" fill="#9a3412" />
+  <text x="756" y="372" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#ffffff">4. Roast Risk</text>
+  <text x="756" y="396" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#ffedd5">Uneven roast</text>
+  <text x="756" y="418" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#ffedd5">Defect disputes</text>
+</svg>

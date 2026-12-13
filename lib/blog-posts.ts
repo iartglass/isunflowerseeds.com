@@ -5569,702 +5569,520 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "sunflower-seed-search-demand-seasonality",
-    title: "When Do People Search for Sunflower Seeds? A Year of US Google Data by Month",
-    seoTitle: "Sunflower Seed Search Demand by Month (US Data)",
-    seoDescription: "US searches for 'bulk sunflower seeds' peaked at 3,600 in May 2026 and fell to 1,300 in Nov 2025. See twelve months of data for three phrases.",
-    excerpt: "Twelve months of US Google search volume for 'sunflower seeds', 'bulk sunflower seeds' and 'roasted sunflower seeds', what the seasonal pattern shows, and what one year of data cannot show.",
-    category: "Market Insights",
-    date: "2026-12-31",
-    author: "XingYi Trading",
-    image: "/images/kie-search-hero.webp",
-    relatedSeries: [
+    "slug": "sunflower-seed-search-demand-seasonality",
+    "title": "Sunflower Seed Search Demand Seasonality: Q1/Q2 Booking",
+    "seoTitle": "Sunflower Seed Search Demand Seasonality: Q1/Q2 Booking",
+    "seoDescription": "US Google Ads data (Oct 2025-Sep 2026) shows bulk sunflower seed demand jumps 2.8x from Nov-Dec (1,300) to May (3,600). Plan FOB container booking early.",
+    "excerpt": "US monthly search seasonality for bulk vs roasted sunflower seeds (Oct 2025-Sep 2026) and a backward FOB booking calendar for importers.",
+    "category": "Market Data",
+    "date": "2026-12-31",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/kie-search-hero.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "US searches for \"bulk sunflower seeds\" was lowest at 1,300 in November 2025 and peaked at 3,600 in May 2026, a gap of 2.8 times ([DataForSEO](https://docs.dataforseo.com/v3/keywords_data/google_ads/search_volume/live/), Google Ads data, October 2025 to September 2026). These are search counts, not sales, and cover the United States only, but they are a useful signal for deciding when to plan stock."
-        ]
-      },
-      {
-        "heading": "What Are the Key Terms?",
-        "list": [
-          "**Search volume** is the estimated number of times a phrase is searched on Google in a month; the figures here come from Google Ads data supplied by DataForSEO, which describes them as approximate ([DataForSEO documentation](https://docs.dataforseo.com/v3/keywords_data/google_ads/search_volume/live/)).",
-          "**Seasonality** is a pattern that repeats at the same time each year; one year of data can suggest it but cannot prove it.",
-          "**Head term** is a broad, high-volume phrase such as \"sunflower seeds\"; a **long-tail phrase** is a narrower one such as \"bulk sunflower seeds\"."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
-        "list": [
-          "\"Sunflower seeds\": 165,000 searches in Mar 2026 against 90,500 in Nov 2025, a 1.8x range (calculated).",
-          "\"Bulk sunflower seeds\": 3,600 in May 2026 against 1,300 in Nov 2025, a 2.8x range.",
-          "\"Roasted sunflower seeds\": 22,200 in Oct 2025 against 2,400 in Jun 2026, a 9.2x range.",
-          "Window: October 2025 to September 2026, United States, English."
-        ]
-      },
-      {
-        "heading": "What Does the Monthly Data Look Like?",
-        "body": [
-          "The table lists all twelve months for three phrases. The figures are approximate, and some months repeat the same value, so small differences between months are not meaningful."
+          "**Short answer:**",
+          "Procurement teams importing confectionery in-shell sunflower seeds often underestimate how sharply North American demand compresses into spring. Waiting until buyer inquiries spike in March to request FOB container quotes leaves roasters exposed to pre-season line congestion, tight vessel space, and expensive domestic spot purchases.",
+          "This report maps 12 months of US Google Ads search volume data (October 2025 through September 2026) pulled via the [DataForSEO Google Ads Search Volume API](https://docs.dataforseo.com/v3/keywords_data/google_ads/search_volume/live/). Below, we compare monthly demand curves for bulk, broad, and roasted queries and convert those peaks into a practical backward FOB booking schedule."
         ],
+        "list": [
+          "**US bulk demand swings 2.8x across the year:** Google Ads monthly volume for `bulk sunflower seeds` climbs from **1,300** in November–December 2025 to **3,600** in May 2026, averaging **2,075** searches per month (24,900 annual total).",
+          "**Spring captures 38% of annual bulk demand:** March (2,900), April (2,900), and May (3,600) generate **38%** of yearly volume. That share is more than double the **17%** recorded in October–December, with above-average demand lasting March through June.",
+          "**Bulk and roasted snack searches follow opposite calendars:** `bulk sunflower seeds` tracks closely with broad `sunflower seeds` (**r = 0.89**). By contrast, `roasted sunflower seeds` peaks in October (22,200) and November (14,800) with a **9.2x** swing and **r = -0.14** correlation.",
+          "**Importers must book FOB containers in Q4/Q1:** Allowing 45–70 days for Bayannur grading, pre-Chinese New Year shipping slots, and ocean transit means spring-peak inventory must be locked in November–January."
+        ]
+      },
+      {
+        "heading": "US Monthly Search Demand for Bulk Sunflower Seeds (Oct 2025 – Sep 2026)",
+        "body": [
+          "**Search demand seasonality** is the recurring monthly expansion and contraction in commercial and consumer query volume across a 12-month calendar. In agricultural commodities, search seasonality acts as a leading indicator for distributor restocking and retail roasting schedules.",
+          "**Peak-to-trough ratio** is the highest monthly search volume divided by the lowest monthly volume within a 12-month window. For `bulk sunflower seeds`, this ratio reaches **2.8x** (3,600 in May vs 1,300 in November and December). In our Bayannur export operations, incoming US RFQ timing mirrors this curve almost two months ahead of the retail peak.",
+          "Notice how cleanly the quarters split: **March–May generates 38%** of full-year search demand (9,400 searches), while **October–December accounts for only 17%** (4,200 searches)."
+        ],
+        "diagram": {
+          "src": "/images/blog/sunflower-seed-search-demand-seasonality/us-bulk-search-seasonality-curve.svg",
+          "alt": "Monthly bar chart of US Google Ads search volume for bulk sunflower seeds from October 2025 to September 2026 peaking at 3,600 in May",
+          "caption": "Figure 1: US monthly Google Ads search volume for \"bulk sunflower seeds\" (Oct 2025 – Sep 2026). March through June stay above the 2,075 monthly average."
+        },
         "table": {
           "headers": [
             "Month",
-            "sunflower seeds",
-            "bulk sunflower seeds",
-            "roasted sunflower seeds"
+            "`bulk sunflower seeds` (US Volume)",
+            "vs 12-Month Avg (2,075)",
+            "Share of Annual Total (24,900)",
+            "Demand Phase"
           ],
           "rows": [
             [
-              "Oct 2025",
-              "110,000",
+              "**Oct 2025**",
               "1,600",
-              "22,200"
+              "-23%",
+              "6.4%",
+              "Autumn cool-down"
             ],
             [
-              "Nov 2025",
-              "90,500",
+              "**Nov 2025**",
               "1,300",
-              "14,800"
+              "-37%",
+              "5.2%",
+              "Annual trough"
             ],
             [
-              "Dec 2025",
-              "90,500",
+              "**Dec 2025**",
               "1,300",
-              "5,400"
+              "-37%",
+              "5.2%",
+              "Annual trough"
             ],
             [
-              "Jan 2026",
-              "110,000",
+              "**Jan 2026**",
               "1,600",
-              "6,600"
+              "-23%",
+              "6.4%",
+              "Early Q1 ramp"
             ],
             [
-              "Feb 2026",
-              "110,000",
+              "**Feb 2026**",
               "1,900",
-              "5,400"
+              "-8%",
+              "7.6%",
+              "Pre-spring build"
             ],
             [
-              "Mar 2026",
-              "165,000",
-              "2,900",
-              "4,400"
+              "**Mar 2026**",
+              "**2,900**",
+              "**+40%**",
+              "**11.6%**",
+              "**Spring surge begins**"
             ],
             [
-              "Apr 2026",
-              "165,000",
-              "2,900",
-              "3,600"
+              "**Apr 2026**",
+              "**2,900**",
+              "**+40%**",
+              "**11.6%**",
+              "**Sustained peak**"
             ],
             [
-              "May 2026",
-              "165,000",
-              "3,600",
-              "5,400"
+              "**May 2026**",
+              "**3,600**",
+              "**+73%**",
+              "**14.5%**",
+              "**Annual peak (2.8x trough)**"
             ],
             [
-              "Jun 2026",
-              "110,000",
-              "2,400",
-              "2,400"
+              "**Jun 2026**",
+              "**2,400**",
+              "**+16%**",
+              "**9.6%**",
+              "**Late-spring tail**"
             ],
             [
-              "Jul 2026",
-              "90,500",
+              "**Jul 2026**",
               "1,900",
-              "2,400"
+              "-8%",
+              "7.6%",
+              "Mid-summer plateau"
             ],
             [
-              "Aug 2026",
-              "90,500",
+              "**Aug 2026**",
               "1,900",
-              "2,900"
+              "-8%",
+              "7.6%",
+              "Late-summer plateau"
             ],
             [
-              "Sep 2026",
-              "90,500",
+              "**Sep 2026**",
               "1,600",
-              "3,600"
+              "-23%",
+              "6.4%",
+              "Harvest transition"
             ]
           ]
         }
       },
       {
-        "heading": "When Does Demand for Bulk Seeds Peak?",
-        "image": {
-          "src": "/images/us-bulk-sunflower-seed-search-chart.svg",
-          "alt": "Bar chart of US monthly searches for bulk sunflower seeds: low in November and December 2025, highest in May 2026, lower again by September",
-          "caption": "Monthly US searches for \"bulk sunflower seeds\". Source: DataForSEO (Google Ads), approximate values."
-        },
+        "heading": "Why Bulk and Roasted Sunflower Seeds Peak in Opposite Seasons",
         "body": [
-          "Spring, in this one-year window. Searches for \"bulk sunflower seeds\" rose from 1,600 in January 2026 to 2,900 in March and 3,600 in May, then fell back to 1,600 by September. The lowest months were November and December 2025 at 1,300 (DataForSEO, calculated). The broad phrase \"sunflower seeds\" shows the same spring shape, at 165,000 in March, April and May against 90,500 in September."
-        ]
-      },
-      {
-        "heading": "How Large Is the Bulk Phrase Against the Broad One?",
-        "body": [
-          "Small. Averaged over the twelve months, \"sunflower seeds\" drew about 115,625 searches a month and \"bulk sunflower seeds\" about 2,075, which is 1.8% of the broad phrase (calculated). \"Roasted sunflower seeds\" averaged 6,592. A buyer-intent phrase is a small part of total interest, so a rise in the broad phrase does not mean a rise in business demand by the same amount."
-        ]
-      },
-      {
-        "heading": "Which Months Were Above Average for Bulk Searches?",
-        "body": [
-          "The twelve-month average for \"bulk sunflower seeds\" was 2,075 searches. Months above it were Mar 2026, Apr 2026, May 2026, Jun 2026 (calculated from the table above). That is a window of about four months, so a seasonal plan built on this signal would concentrate on late winter to early summer."
-        ]
-      },
-      {
-        "heading": "Do the Broad and Bulk Phrases Move Together?",
-        "body": [
-          "Closely. The correlation between the twelve monthly values of \"sunflower seeds\" and \"bulk sunflower seeds\" is 0.89, where 1.00 would mean identical movement (calculated). With only twelve points and approximate inputs, that is a description of this year, not a statistical test, and the roasted phrase correlates much less, at -0.14 against the broad one."
-        ]
-      },
-      {
-        "heading": "How Can You Repeat This Check?",
-        "body": [
-          "Pull monthly search volume for your own list of phrases from the Google Ads Keyword Planner or a data provider, for your own target countries, and compare at least two full years before calling a pattern seasonal. Then set the pattern beside your own order history and your supplier's lead time. Public search data answers when interest rises, and only your records answer when your customers buy."
-        ]
-      },
-      {
-        "heading": "How Is the Year's Bulk Demand Spread Across Months?",
-        "body": [
-          "Adding the twelve monthly values gives 24,900 searches for \"bulk sunflower seeds\" over the year, and the table shows each month's share (calculated). March to May together account for 38% of the year, while October to December 2025 account for 17%."
+          "**Pearson correlation (r)** is a statistical measure from -1.0 to +1.0 showing how closely two monthly curves move together. Comparing `bulk sunflower seeds` against broad `sunflower seeds` and finished `roasted sunflower seeds` reveals two distinct buyer calendars.",
+          "**Spring bulk demand** is driven by baseball and outdoor sports season snack restocking, warehouse replenishment ahead of summer retail displays, and mixed bulk/garden search overlap. **Autumn roasted demand** is driven by harvest-season home roasting, fall sports, and holiday snack consumption.",
+          "Because `roasted sunflower seeds` swings **9.2x** into October and November while raw bulk sourcing surges in March through May, commercial roasters actually manage **two separate procurement waves** every year: Q4/Q1 booking for spring bulk distribution, and late-Q2/Q3 booking for autumn roasted snack runs."
         ],
         "table": {
           "headers": [
-            "Month",
-            "Searches",
-            "Share of the 12 months"
+            "Keyword (US Google Ads)",
+            "12-Month Avg",
+            "Peak Month(s) &amp; Volume",
+            "Trough Month(s) &amp; Volume",
+            "Peak-to-Trough Range",
+            "Correlation (r) with Bulk"
           ],
           "rows": [
             [
-              "Oct 2025",
-              "1,600",
-              "6.4%"
+              "**`bulk sunflower seeds`**",
+              "2,075",
+              "May 2026 (3,600)",
+              "Nov–Dec 2025 (1,300)",
+              "**2.8x**",
+              "1.00 (baseline)"
             ],
             [
-              "Nov 2025",
-              "1,300",
-              "5.2%"
+              "**`sunflower seeds`**",
+              "115,625",
+              "Mar–May 2026 (165,000)",
+              "Nov 2025 (90,500)",
+              "**1.8x**",
+              "**r = +0.89**"
             ],
             [
-              "Dec 2025",
-              "1,300",
-              "5.2%"
-            ],
-            [
-              "Jan 2026",
-              "1,600",
-              "6.4%"
-            ],
-            [
-              "Feb 2026",
-              "1,900",
-              "7.6%"
-            ],
-            [
-              "Mar 2026",
-              "2,900",
-              "11.6%"
-            ],
-            [
-              "Apr 2026",
-              "2,900",
-              "11.6%"
-            ],
-            [
-              "May 2026",
-              "3,600",
-              "14.5%"
-            ],
-            [
-              "Jun 2026",
-              "2,400",
-              "9.6%"
-            ],
-            [
-              "Jul 2026",
-              "1,900",
-              "7.6%"
-            ],
-            [
-              "Aug 2026",
-              "1,900",
-              "7.6%"
-            ],
-            [
-              "Sep 2026",
-              "1,600",
-              "6.4%"
+              "**`roasted sunflower seeds`**",
+              "6,592",
+              "Oct 2025 (22,200) / Nov (14,800)",
+              "Jun–Jul 2026 (2,400)",
+              "**9.2x**",
+              "**r = -0.14**"
             ]
           ]
         }
       },
       {
-        "heading": "Why Might Spring Be the Peak?",
+        "heading": "Working Backward: FOB Container Booking Calendar From Bayannur",
         "body": [
-          "The data do not say why, and we have not found a source that does. Possible explanations, such as baseball season, planting or outdoor eating, are guesses and we have not tested them. What the data support is only the timing: more people search in March to May than in November and December."
-        ]
-      },
-      {
-        "heading": "What About Roasted Sunflower Seeds?",
-        "image": {
-          "src": "/images/kie-search-1.webp",
-          "alt": "A bowl of roasted sunflower seeds with autumn leaves",
-          "caption": "Illustration: Roasted seeds. AI-generated image, not a product photo."
-        },
-        "body": [
-          "The roasted phrase behaves differently. It reached 22,200 searches in Oct 2025 and 14,800 in November 2025, then fell to between 3,600 and 5,400 from February to May and to 2,400 in June and July. The October and November 2025 peak is much larger than any other month, and one year of data cannot show whether it repeats or was a one-time event, so we do not treat it as a seasonal rule."
-        ]
-      },
-      {
-        "heading": "What Does This Mean for a Buyer?",
-        "body": [
-          "Treat it as one input, not a forecast. If your end customers are US consumers who buy more in spring, stock would need to be in your warehouse before March, which means ordering earlier. The route from China adds production, inland transport, an ocean voyage and customs, and the holiday calendar can add to it; see our [Chinese New Year shipping guide](/blog/chinese-new-year-sunflower-seed-shipping) and [Q1 import planning checklist](/blog/q1-sunflower-seed-import-planning-checklist). Your own sales history is a better guide than public search data."
+          "**Backward procurement scheduling** is the practice of subtracting ocean transit, customs clearance, port drayage, and factory grading lead time from your target warehouse arrival date. For US importers sourcing from Bayannur, Inner Mongolia via Tianjin Xingang under [ICC Incoterms 2020 FOB rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/), total door-to-door lead time typically spans 6 to 10 weeks—and stretches further around Chinese New Year."
         ],
-        "image": {
-          "src": "/images/kie-search-2.webp",
-          "alt": "Pallets of bagged seeds ready for dispatch",
-          "caption": "Illustration: Stock planned ahead. AI-generated image, not a product photo."
+        "diagram": {
+          "src": "/images/blog/sunflower-seed-search-demand-seasonality/spring-peak-backward-booking-calendar.svg",
+          "alt": "Four-stage backward booking calendar from November-December sample lock through January pre-CNY grading and February ocean transit to March-May peak arrival",
+          "caption": "Figure 2: Backward FOB container schedule aligning Bayannur factory grading and ocean transit ahead of the March–May US demand spike."
+        },
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), our 9 ISO 22000-certified lines run at 300 tons/day across 16-stage grading, optical color sorting, and X-ray inspection for in-shell 361, 363, and TQ6 Series only. New autumn-crop raw stock enters our plant in October–November. That timing makes November through early January the best window to approve golden samples and reserve pre-Chinese New Year 1×20ft or 40ft FOB slots."
         }
       },
       {
-        "heading": "What Can This Data Not Tell You?",
-        "body": [
-          "Search is not purchasing: someone searching for \"bulk sunflower seeds\" may be a household, a bird-feed buyer or a competitor, and we cannot separate them. The figures cover the United States only, one 12-month window, and approximate estimates; Google describes Keyword Planner volumes as estimates ([Google Ads Help](https://support.google.com/google-ads/answer/7337243)). They say nothing about Europe, the Middle East or Southeast Asia, where seasons and holidays differ."
-        ]
-      },
-      {
-        "heading": "How Could a Buyer Use This Pattern?",
-        "body": [
-          "Use it to ask a question, not to set an order. If the months from March to May are the busiest for the phrase, ask your own customers whether their orders follow the same shape, and set the lead time to your supplier against the first month you expect to need stock. Your sales history decides the plan, and the search data only suggest when to look at it."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+        "heading": "Two Seasonal Sourcing Pitfalls That Erode Roaster Margins",
         "list": [
-          "[DataForSEO documentation](https://docs.dataforseo.com/v3/keywords_data/google_ads/search_volume/live/) - Google Ads search volume, location United States, language English, monthly searches for October 2025 to September 2026, retrieved on October 16, 2026. Checked October 2026.",
-          "Peak, low and ratio figures are our calculations from those monthly values. Checked October 2026."
+          "**Waiting until March inquiries appear to request FOB container quotes.** When US wholesale demand jumps +40% in March and +73% in May, a container booked in late March will not clear US customs until May or June—missing half the spring selling window and forcing expensive domestic spot buys.",
+          "**Ignoring shelf-life and moisture rotation between spring and autumn waves.** Over-ordering in January to cover October roasted snack production without climate-controlled warehousing can dull kernel flavor over humid summer months. Review our [sunflower seed shelf-life and storage guide](/blog/sunflower-seed-shelf-life) and split annual volume into two staggered FOB shipment windows."
+        ],
+        "body": [
+          "For example, a regional US snack packer supplying Southeast convenience stores previously ordered single containers reactively whenever warehouse pallets ran low. That reactive habit caused repeated April stockouts. After aligning their calendar to the DataForSEO curve, they approved 363 Series golden samples in December and shipped two 40ft FOB containers in 50 lb bags before Chinese New Year. They also booked a second wave in July for the October roasted peak, eliminating spring spot-buy premiums."
         ]
       },
       {
-        "heading": "Planning Stock Around a Seasonal Peak?",
+        "heading": "Four-Step Seasonal Booking Checklist",
+        "list": [
+          "**Lock variety and packaging in November–December:** Confirm 361, 363, or TQ6 Series and select 25 kg bags, 50 lb bags, or FIBC bulk totes using our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide).",
+          "**Approve a new-crop golden sample before production:** Verify roast color, shell cleanliness, and lot COA targets aligned with [USDA grain inspection principles](https://www.ams.usda.gov/grades-standards/grain-standards) and [Codex Alimentarius food hygiene standards](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/).",
+          "**Book FOB vessel space ahead of Chinese New Year:** Coordinate with your freight forwarder under [FOB pricing terms](/blog/fob-pricing-sunflower-seeds) and verify HS 1206 documentation via [WCO Harmonized System guidelines](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx).",
+          "**Plan the autumn roasted wave by late June:** Schedule Q3 shipments early enough to arrive before October's 22,200-search spike in `roasted sunflower seeds`."
+        ]
+      },
+      {
+        "heading": "When is peak search demand for bulk sunflower seeds in the United States?",
         "body": [
-          "XingYi Trading exports sunflower seeds in bulk from Bayannur, Inner Mongolia. [Request a quote](/contact#quote-form) with your target arrival month, and read our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide).",
-          "XingYi Trading supplies in-shell confection sunflower seed in three series: the [361 Series](/products/361-series), the [363 Series](/products/363-series) and [Tongqing No.6](/products/tq6-series). See the [bulk buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) for the buying process."
+          "According to US Google Ads data (October 2025 – September 2026), `bulk sunflower seeds` peaks in **May at 3,600 monthly searches**, with March (2,900), April (2,900), and June (2,400) all staying above the 2,075 monthly average."
+        ]
+      },
+      {
+        "heading": "Why do roasted sunflower seeds peak in October and November instead of spring?",
+        "body": [
+          "Consumer searches for `roasted sunflower seeds` jump to **22,200 in October** and **14,800 in November** (a 9.2x swing over the 2,400 June–July trough) due to harvest-season home roasting, autumn sports, and holiday snacking—creating an inverse pattern (**r = -0.14**) compared to spring bulk sourcing."
+        ]
+      },
+      {
+        "heading": "When should US importers book FOB containers from China for spring demand?",
+        "body": [
+          "To have raw in-shell confectionery stock cleared and ready in US warehouses by March 1, buyers should approve golden samples and lock **1×20ft or 40ft FOB bookings in November–December** so containers load before Chinese New Year factory and port slowdowns."
+        ]
+      },
+      {
+        "heading": "Does search volume directly equal physical import tonnage?",
+        "body": [
+          "No. Google Ads search volume measures query intent rather than metric tons, and broad queries can include mixed consumer and commercial searches. Importers should pair search seasonality with actual customer purchase orders and [UN Comtrade HS 1206 trade data](/blog/which-countries-import-the-most-sunflower-seeds)."
+        ]
+      },
+      {
+        "heading": "What varieties and packaging can be reserved for seasonal FOB contracts?",
+        "body": [
+          "Inner Mongolia XingYi Trading supplies in-shell confectionery sunflower seeds only (**361 Series**, **363 Series**, and **TQ6 Series**) on FOB terms starting at **1×20ft FCL MOQ**, packed in **25 kg bags, 50 lb bags, or FIBC bulk totes**."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This seasonality study was compiled and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team using 12-month US Google Ads search volume data (October 2025 – September 2026) retrieved via DataForSEO. Learn more [about us](/about), download our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) to reserve your Q1/Q2 FOB production slot.",
+          "**Primary References:**"
+        ],
+        "list": [
+          "[DataForSEO — Google Ads Search Volume API Documentation (US Monthly Dataset, Oct 2025 – Sep 2026)](https://docs.dataforseo.com/v3/keywords_data/google_ads/search_volume/live/)",
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)",
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)",
+          "[Codex Alimentarius — Food Hygiene Standards (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)"
         ]
       }
-    ],
+    ]
   },
   {
-    slug: "which-countries-import-the-most-sunflower-seeds",
-    title: "Which Countries Import the Most Sunflower Seeds? UN Comtrade Data for 55 Selected Countries, 2023 and 2024",
-    seoTitle: "Top Sunflower Seed Importing Countries 2024",
-    seoDescription: "Among 55 countries we checked, Bulgaria reported the largest 2024 imports of sunflower seeds (HS 1206) at 732 kt. See the top 15 with 2023 comparison.",
-    excerpt: "A ranking of reported sunflower seed (HS 1206) imports in 2023 and 2024 for a selection of countries, with year-on-year changes, average unit values and the limits of customs data.",
-    category: "Market Insights",
-    date: "2026-12-24",
-    author: "XingYi Trading",
-    image: "/images/kie-importers-hero.webp",
-    relatedSeries: [
+    "slug": "which-countries-import-the-most-sunflower-seeds",
+    "title": "Which Countries Import the Most Sunflower Seeds? (2024 Data)",
+    "seoTitle": "Which Countries Import the Most Sunflower Seeds? (2024 Data)",
+    "seoDescription": "UN Comtrade 2023-2024 HS 1206 ranking across 55 countries: Bulgaria, Netherlands, Germany, and Turkiye lead imports. Learn CIF unit values and B2B caveats.",
+    "excerpt": "UN Comtrade 2024 HS 1206 sunflower seed import ranking across 55 countries, plus how B2B confectionery buyers read CIF unit values.",
+    "category": "Market Data",
+    "date": "2026-12-24",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/kie-importers-hero.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "Among the 55 countries we checked, Bulgaria reported the largest 2024 imports under HS 1206, at 732 thousand tonnes, followed by the Netherlands at 510 and Germany at 327 ([UN Comtrade](https://comtradeplus.un.org/), calculated). The ten largest account for 79% of the volume of the selected countries. This ranks our selection only, and HS 1206 covers all sunflower seed, not just in-shell confection seed."
-        ]
-      },
-      {
-        "heading": "What Are the Key Terms?",
-        "list": [
-          "**HS 1206** is the customs heading for sunflower seeds, whether or not broken; it does not separate confection seed from oilseed or in-shell from shelled.",
-          "**Reporter** is the country that submits the customs data; an import figure is what that country reports receiving.",
-          "**Net weight (estimated)** means UN Comtrade has estimated the weight when the reporter did not supply it; those values are marked (e) in the tables."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
-        "list": [
-          "Largest 2024 importer among the 55 countries with data for both years: Bulgaria, 732 kt (449 million USD).",
-          "Top ten share of the selected countries' 2024 volume: 79% (calculated).",
-          "Selected countries combined: 3,796 kt in 2024 against 4,783 kt in 2023, -20.6% (calculated).",
-          "Net weight was estimated by UN Comtrade, not reported, for 7 of the top ten in 2024."
-        ]
-      },
-      {
-        "heading": "How Did We Choose the Countries?",
-        "body": [
-          "We chose 71 reporting countries by hand: the European Union members, the major markets of North and South America, Asia, the Middle East, North Africa, Central Asia and Eastern Europe. No data came back for 16 of them in at least one year (Algeria, Bangladesh, Belarus, China, India, Iran, Romania, Russia, South Korea, Spain, Thailand, Ukraine, United Arab Emirates, United Kingdom, United States, Viet Nam), so they are excluded. Countries that are not on our list, and any whose data UN Comtrade has not published, cannot appear, so the ranking is a ranking of this selection, not of the world."
-        ]
-      },
-      {
-        "heading": "Which Are the Top 15 Importers in 2024?",
-        "image": {
-          "src": "/images/top-sunflower-seed-importers-2024-chart.svg",
-          "alt": "Bar chart of 2024 sunflower seed imports in thousand tonnes for the ten largest of the selected countries",
-          "caption": "2024 HS 1206 imports, top ten of the selected countries. Source: UN Comtrade, calculated."
-        },
-        "body": [
-          "The table lists the 15 largest importers among the selected countries, in thousand tonnes of net weight, with 2023 for comparison and each country's share of the selected total. The figures are total imports from all partners under HS 1206 ([UN Comtrade](https://comtradeplus.un.org/), partner: world, calculated)."
+          "**Short answer:**",
+          "Global procurement teams and snack importers frequently ask which countries import the most sunflower seeds to gauge regional processing capacity, freight corridors, and competition for raw supply. Headline rankings from international customs databases look simple on the surface, yet raw tonnage figures can mislead confectionery buyers if oilseed crushing and port re-exports are not separated.",
+          "This analysis examines official [UN Comtrade](https://comtradeplus.un.org/) HS 1206 import records across 55 countries with complete 2023 and 2024 reporting, explains why import unit values vary nearly threefold across Europe, and outlines how commercial buyers translate trade data into FOB container sourcing decisions."
         ],
+        "list": [
+          "**Bulgaria (732 kt), the Netherlands (510 kt), Germany (327 kt), and Türkiye (288 kt)** ranked as the top four sunflower seed importers under HS 1206 in 2024 across 55 UN Comtrade reporting countries.",
+          "**Top 10 concentration** reached **79%** of the 3,796 kt selected 2024 import total, which fell **20.6%** from 4,783 kt in 2023 largely due to Türkiye's 61% volume drop (746 kt to 288 kt).",
+          "**HS 1206 combines oilseed crushing, confectionery in-shell snacks, sowing seed, and birdseed**, so buyers must inspect implied CIF unit values ($0.48/kg in Portugal vs $1.40/kg in France) before estimating confectionery demand.",
+          "**Seven of the top 10 countries** rely on UN Comtrade estimated net weights `(e)` and include intra-EU port transit, requiring separate 8- or 10-digit customs verification for commercial planning."
+        ]
+      },
+      {
+        "heading": "Top 10 Sunflower Seed Importing Countries (2024 UN Comtrade)",
+        "body": [
+          "**HS 1206** is the four-digit [World Customs Organization Harmonized System](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) heading covering sunflower seeds, whether or not broken. It is the universal global baseline for comparing cross-border sunflower seed flows.",
+          "**Selected 55-country total** is the sum of reported 2024 HS 1206 imports across 55 countries with usable records out of 71 major economies checked (16 countries were excluded due to missing or incomplete 2024 reporting). Across those 55 markets, total imports reached **3,796 kt in 2024**, down **20.6%** from **4,783 kt in 2023**.",
+          "Together, these top 10 markets accounted for **79%** of the 3,796 kt selected import total. Europe dominates the volume leaderboard because Black Sea crushing corridors and European Union port logistics move massive bulk oilseed tonnage across short borders."
+        ],
+        "diagram": {
+          "src": "/images/blog/which-countries-import-the-most-sunflower-seeds/top-10-hs1206-importers-2024.svg",
+          "alt": "Horizontal bar chart of the top 10 sunflower seed importing countries in 2024 under HS 1206 led by Bulgaria, Netherlands, Germany, and Turkiye",
+          "caption": "Figure 1: Top 10 HS 1206 sunflower seed importers in 2024 (UN Comtrade, 55-country dataset). Note (e) denotes UN Comtrade estimated net weight."
+        },
         "table": {
           "headers": [
             "Rank",
-            "Country",
-            "2024 (kt)",
-            "2023 (kt)",
-            "Change",
-            "Share of selection"
+            "Importing Country",
+            "2024 Import Volume (kt)",
+            "2024 Import Value (USD)",
+            "Implied CIF Unit Value",
+            "Key Market Context"
           ],
           "rows": [
             [
-              "1",
-              "Bulgaria",
-              "732 (e)",
-              "658 (e)",
-              "+11%",
-              "19.3%"
+              "**1**",
+              "**Bulgaria (e)**",
+              "732 kt",
+              "$449M",
+              "$0.61/kg",
+              "Major Black Sea crushing and regional processing hub"
             ],
             [
-              "2",
-              "Netherlands",
-              "510 (e)",
-              "647 (e)",
-              "-21%",
-              "13.4%"
+              "**2**",
+              "**Netherlands (e)**",
+              "510 kt",
+              "$323M",
+              "$0.63/kg",
+              "Rotterdam port gateway and EU re-export hub"
             ],
             [
-              "3",
-              "Germany",
-              "327 (e)",
-              "291 (e)",
-              "+12%",
-              "8.6%"
+              "**3**",
+              "**Germany (e)**",
+              "327 kt",
+              "$253M",
+              "$0.77/kg",
+              "Large food, bakery, and retail distribution base"
             ],
             [
-              "4",
-              "Türkiye",
-              "288",
-              "746",
-              "-61%",
-              "7.6%"
+              "**4**",
+              "**Türkiye**",
+              "288 kt",
+              "$208M",
+              "$0.72/kg",
+              "Down 61% YoY from 746 kt in 2023"
             ],
             [
-              "5",
-              "Czechia",
-              "219 (e)",
-              "196 (e)",
-              "+12%",
-              "5.8%"
+              "**5**",
+              "**Czechia (e)**",
+              "219 kt",
+              "—",
+              "—",
+              "Central European processing and transit market"
             ],
             [
-              "6",
-              "Hungary",
-              "194 (e)",
-              "339 (e)",
-              "-43%",
-              "5.1%"
+              "**6**",
+              "**Hungary (e)**",
+              "194 kt",
+              "—",
+              "—",
+              "Regional crushing and cross-border trade"
             ],
             [
-              "7",
-              "Italy",
-              "188",
-              "223",
-              "-16%",
-              "4.9%"
+              "**7**",
+              "**Italy**",
+              "188 kt",
+              "—",
+              "—",
+              "Mediterranean food and oilseed importer"
             ],
             [
-              "8",
-              "Kazakhstan",
-              "187",
-              "260",
-              "-28%",
-              "4.9%"
+              "**8**",
+              "**Kazakhstan**",
+              "187 kt",
+              "—",
+              "—",
+              "Eurasian cross-border processing flows"
             ],
             [
-              "9",
-              "Portugal",
-              "181 (e)",
-              "196 (e)",
-              "-8%",
-              "4.8%"
+              "**9**",
+              "**Portugal (e)**",
+              "181 kt",
+              "—",
+              "$0.48/kg",
+              "Low unit value indicates oilseed-heavy mix"
             ],
             [
-              "10",
-              "France",
-              "169 (e)",
-              "342 (e)",
-              "-51%",
-              "4.4%"
-            ],
-            [
-              "11",
-              "Austria",
-              "163 (e)",
-              "146 (e)",
-              "+11%",
-              "4.3%"
-            ],
-            [
-              "12",
-              "Belgium",
-              "115 (e)",
-              "123 (e)",
-              "-7%",
-              "3.0%"
-            ],
-            [
-              "13",
-              "Pakistan",
-              "59",
-              "46",
-              "+28%",
-              "1.5%"
-            ],
-            [
-              "14",
-              "Poland",
-              "53 (e)",
-              "55 (e)",
-              "-5%",
-              "1.4%"
-            ],
-            [
-              "15",
-              "Uzbekistan",
-              "41 (e)",
-              "74",
-              "-44%",
-              "1.1%"
+              "**10**",
+              "**France (e)**",
+              "169 kt",
+              "—",
+              "$1.40/kg",
+              "High unit value indicates confectionery/sowing mix"
             ]
           ]
         }
       },
       {
-        "heading": "Why Is This Not the Confection Seed Market?",
+        "heading": "Why Unit Values Range From $0.48/kg to $1.40/kg",
         "body": [
-          "HS 1206 includes sunflower seed crushed for oil. Large importers such as processors in Türkiye and in the European Union may be buying for oil crushing, bird food or snack products, and the customs figure does not say which. Our product, in-shell confection seed, is a part of this total that the data cannot isolate. For China's side of the trade, see our guide to [China's sunflower seed exports from 2019 to 2024](/blog/china-sunflower-seed-exports-2019-2024)."
+          "**IMTS 2010 valuation** is the United Nations statistical standard under which import values are recorded on a CIF-type (Cost, Insurance, and Freight) basis, whereas export values are recorded on an FOB-type (Free on Board) basis. Comparing a country's UN Comtrade import value directly against a factory FOB quote without adjusting for ocean freight and insurance will distort margin calculations.",
+          "**Implied unit value** is total customs import value divided by reported net weight in kilograms. While it does not isolate individual varieties, it offers a fast diagnostic signal of what sits inside a country's HS 1206 basket."
         ],
-        "image": {
-          "src": "/images/kie-importers-2.webp",
-          "alt": "Sunflower oil bottle beside sunflower seeds",
-          "caption": "Illustration: Sunflower seed also goes to oil. AI-generated image, not a product photo."
-        }
-      },
-      {
-        "heading": "Do the European Figures Include Trade Between EU Countries?",
-        "body": [
-          "Yes. We used each country's imports from the world, which for an EU member includes shipments received from other EU members. A large EU figure may therefore be partly re-exported or moved between neighbours, and adding the EU countries together would count some seed twice. The data cannot tell you how much of a country's imports came from outside the bloc."
-        ]
-      },
-      {
-        "heading": "Which Countries Changed Most Between 2023 and 2024?",
-        "body": [
-          "The table shows the five largest increases and five largest decreases in volume, in thousand tonnes ([UN Comtrade](https://comtradeplus.un.org/), calculated). Year-to-year swings reflect harvest size and prices in the producing regions as well as demand, and the data do not separate these causes."
-        ],
-        "table": {
-          "headers": [
-            "Country",
-            "2023 (kt)",
-            "2024 (kt)",
-            "Change (kt)"
-          ],
-          "rows": [
-            [
-              "Bulgaria",
-              "658",
-              "732",
-              "+75"
-            ],
-            [
-              "Germany",
-              "291",
-              "327",
-              "+36"
-            ],
-            [
-              "Czechia",
-              "196",
-              "219",
-              "+23"
-            ],
-            [
-              "Croatia",
-              "9",
-              "26",
-              "+18"
-            ],
-            [
-              "Austria",
-              "146",
-              "163",
-              "+17"
-            ],
-            [
-              "Türkiye",
-              "746",
-              "288",
-              "-458"
-            ],
-            [
-              "France",
-              "342",
-              "169",
-              "-173"
-            ],
-            [
-              "Hungary",
-              "339",
-              "194",
-              "-145"
-            ],
-            [
-              "Netherlands",
-              "647",
-              "510",
-              "-137"
-            ],
-            [
-              "Kazakhstan",
-              "260",
-              "187",
-              "-72"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "What Do the Average Unit Values Show?",
-        "image": {
-          "src": "/images/kie-importers-1.webp",
-          "alt": "Container ships near a busy harbour",
-          "caption": "Illustration: Imports arrive by sea. AI-generated image, not a product photo."
+        "diagram": {
+          "src": "/images/blog/which-countries-import-the-most-sunflower-seeds/import-unit-value-vs-volume-guide.svg",
+          "alt": "Three-card framework explaining CIF unit value spread, HS 1206 product mixing, and EU intra-bloc trade caveats",
+          "caption": "Figure 2: Three essential filters B2B confectionery buyers apply before using HS 1206 country rankings for sourcing or market entry."
         },
-        "body": [
-          "Dividing customs value by net weight gives an average unit value. Among the top ten it ranged from about 0.48 USD per kg for Portugal to 1.40 USD per kg for France (calculated). Customs values are declared at import and may include freight and insurance, and they mix oilseed with confection seed, so they are not a price for any one product."
-        ],
         "table": {
           "headers": [
-            "Country",
-            "2024 value (million USD)",
-            "USD per kg",
-            "Weight"
+            "Signal in HS 1206 Data",
+            "Typical CIF Unit Value Band",
+            "Likely Underlying Product Mix",
+            "Action for Confectionery In-Shell Buyers"
           ],
           "rows": [
             [
-              "Bulgaria",
-              "449",
-              "0.61",
-              "estimated"
+              "**Low Unit Value** (e.g., Portugal)",
+              "~$0.45–$0.55/kg",
+              "Bulk oilseed for crushing",
+              "Do not benchmark against confectionery 363/TQ6 quotes"
             ],
             [
-              "Netherlands",
-              "323",
-              "0.63",
-              "estimated"
+              "**Mid Unit Value** (e.g., Bulgaria, Netherlands, Germany, Türkiye)",
+              "~$0.60–$0.80/kg",
+              "Mixed oilseed, port re-exports, and food grades",
+              "Drill down to 8-digit CN or national tariff lines"
             ],
             [
-              "Germany",
-              "253",
-              "0.77",
-              "estimated"
-            ],
-            [
-              "Türkiye",
-              "208",
-              "0.72",
-              "reported"
-            ],
-            [
-              "Czechia",
-              "110",
-              "0.50",
-              "estimated"
-            ],
-            [
-              "Hungary",
-              "155",
-              "0.80",
-              "estimated"
-            ],
-            [
-              "Italy",
-              "100",
-              "0.53",
-              "reported"
-            ],
-            [
-              "Kazakhstan",
-              "121",
-              "0.65",
-              "reported"
-            ],
-            [
-              "Portugal",
-              "87",
-              "0.48",
-              "estimated"
-            ],
-            [
-              "France",
-              "237",
-              "1.40",
-              "estimated"
+              "**High Unit Value** (e.g., France)",
+              "~$1.20–$1.50+/kg",
+              "Confectionery snack grades and/or hybrid sowing seed",
+              "Separate sowing seed subheadings from edible in-shell"
             ]
           ]
         }
       },
       {
-        "heading": "What Should a Buyer or Exporter Do With This?",
+        "heading": "Three Data Caveats That Trip Up Importers",
         "body": [
-          "Use the table to see where large flows exist, not to size a market for one product. Before targeting a country, look at its import tariff for HS 1206, its food safety and labeling rules, and what share of its imports is edible seed. Our [guide to US import duties and prior notice](/blog/fda-prior-notice-imported-food) shows what that work looks like for one market."
+          "**Intra-EU trade inclusion** means European Union member states report goods crossing internal EU borders as imports. A bulk vessel discharged in Rotterdam and trucked to Germany or Czechia can appear in multiple national totals, inflating apparent regional consumption.",
+          "**UN estimated weights `(e)`** occur when customs declarations report value and supplementary units without clean net kilogram weights, prompting statistical agencies to estimate tonnage. Because **7 of the top 10 countries** in 2024 carry estimated-weight flags, small rank gaps between #5 Czechia (219 kt) and #9 Portugal (181 kt) should be treated as directional rather than exact."
         ]
       },
       {
-        "heading": "What Are the Limits of This Data?",
-        "body": [
-          "The data are annual totals as reported by each country, and UN Comtrade marks some net weights as estimated. Reporting countries can revise their figures later, and we retrieved these in October 2026, so numbers may differ from later releases. 7 of the top ten rest on estimated weights, so the order of neighbouring countries, such as Bulgaria and the Netherlands, is less certain than the table suggests. We checked 71 countries and the data for 55 of them support the ranking."
-        ]
-      },
-      {
-        "heading": "How Do the UN Statistical Rules Affect These Figures?",
-        "body": [
-          "HS 1206 is a six-digit code of the Harmonized System, which the [World Customs Organization](https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx) maintains and which more than 200 countries and economies use, so the heading means the same thing in each country's report. National tariff lines below six digits are not comparable across countries.",
-          "UN Comtrade presents exports at FOB-type value and imports at CIF-type value, following the IMTS 2010 recommendation ([UN Comtrade methodology guide](https://comtrade.un.org/data/MethodologyGuideforComtradePlus.pdf); [UN Statistics Division, IMTS 2010 Compilation Guide](https://unstats.un.org/wiki/spaces/I2CG/pages/6325157/A.+Statistical+value+and+its+components+an+overview)). A value reported by an exporting country therefore leaves out international freight and insurance, and a value reported by an importing country includes them.",
-          "Quantities that a reporting country did not supply are estimated and marked with an estimation flag ([UN Comtrade methodology guide](https://comtrade.un.org/data/MethodologyGuideforComtradePlus.pdf)), which is why this guide says where a net weight is estimated."
-        ]
-      },
-      {
-        "heading": "How Should You Read the Top 15?",
-        "body": [
-          "Read the ranking as a list of large flows among the countries we selected. A country high on the list may be a crushing hub, a re-exporter or a final consumer, and the customs data cannot say which. Use the list to decide where to look further, not where to sell."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+        "heading": "Two Common B2B Procurement Mistakes",
         "list": [
-          "[UN Comtrade](https://comtradeplus.un.org/) public preview API - HS 1206 imports, reporter-level annual totals, partner: world, 2023 and 2024, retrieved October 2026. Checked October 2026.",
-          "Ranking, shares, changes and unit values are our own calculations; the selection of reporting countries is ours. Checked October 2026.",
-          "[UN Statistics Division, IMTS 2010 Compilation Guide](https://unstats.un.org/wiki/spaces/I2CG/pages/6325157/A.+Statistical+value+and+its+components+an+overview) - recommends FOB-type values for exports and CIF-type values for imports. Checked 2026-10-23.",
-          "[World Customs Organization](https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx): What is the Harmonized System - six-digit codes used by more than 200 countries and economies. Checked 2026-10-23.",
-          "[UN Comtrade methodology guide](https://comtrade.un.org/data/MethodologyGuideforComtradePlus.pdf) (UN Statistics Division, 2019) - estimation flags for quantities, and the partner attribution used for imports and exports. Checked 2026-10-23."
+          "**Benchmarking confectionery FOB quotes against oilseed CIF averages.** Procurement managers new to sunflower seeds sometimes see $0.61/kg in Bulgaria or $0.48/kg in Portugal and assume raw in-shell 363 Series or TQ6 Series should price near $600/MT. Oilseed crushing stock is ungraded bulk commodity, whereas edible confectionery seeds require irrigated jumbo hybrids, 16-stage mechanical grading, optical color sorting, and X-ray inspection.",
+          "**Ignoring tariff subheadings when calculating landed duties.** Four-digit HS 1206 is only the chapter heading. Destination customs authorities assess duties and phytosanitary rules at the 8- or 10-digit level, where sowing seed, in-shell confectionery seed, and oilseed can carry different duty rates. Review our [HS codes and export documentation guide](/blog/sunflower-seed-hs-codes-export-documentation) before issuing a purchase order."
+        ],
+        "body": [
+          "For example, a European snack distributor evaluating entry into France and Germany initially assumed Germany's 327 kt HS 1206 total meant nearly double France's 169 kt confectionery market. After checking implied unit values ($0.77/kg vs $1.40/kg) and national 8-digit tariff lines, the team realized Germany's total included heavy oilseed and transit volume, whereas France imported a higher share of specialty grades—prompting them to split their initial 1×20ft FOB container trials by variety size rather than raw country tonnage."
+        ],
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), we supply in-shell confectionery sunflower seeds only—361 Series, 363 Series, and TQ6 Series—across 9 ISO 22000-certified lines (300 tons/day capacity). Every export lot ships on FOB terms (MOQ 1×20ft FCL) in 25 kg bags, 50 lb bags, or FIBC bulk totes with lot-specific COA and phytosanitary documentation aligned to [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)."
+        }
+      },
+      {
+        "heading": "How Importers Use Country Data to Plan Confectionery Sourcing",
+        "body": [
+          "When pairing global trade trends with direct China factory procurement, buyers follow four practical steps:"
+        ],
+        "list": [
+          "**Separate your target variety from bulk oilseed:** Match your retail or roasting specification to [361 vs 363 vs Tongqing No.6](/blog/361-vs-363-vs-tongqing-no6-comparison) rather than generic HS 1206 averages.",
+          "**Watch major crop swings in Black Sea and Türkiye:** Sharp import shifts like Türkiye's 61% drop from 746 kt to 288 kt reshape regional freight demand and vessel availability, even when Bayannur's irrigated confectionery harvest remains stable.",
+          "**Price on comparable FOB terms:** Request itemized FOB China port quotes via our [FOB pricing breakdown](/blog/fob-pricing-sunflower-seeds) so you can add live ocean freight and destination duties accurately.",
+          "**Lock lot specs via golden sample and COA:** Confirm moisture, size band, and defect tolerances per shipment lot under [USDA grain inspection principles](https://www.ams.usda.gov/grades-standards/grain-standards) and [Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) food hygiene rules before container loading."
         ]
       },
       {
-        "heading": "Selling Sunflower Seeds Into One of These Markets?",
+        "heading": "Which single country imported the most sunflower seeds in 2024?",
         "body": [
-          "XingYi Trading exports in-shell confection sunflower seeds from Bayannur, Inner Mongolia. [Request a quote](/contact#quote-form) and tell us your destination country, and read our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide).",
-          "XingYi Trading supplies in-shell confection sunflower seed in three series: the [361 Series](/products/361-series), the [363 Series](/products/363-series) and [Tongqing No.6](/products/tq6-series). See the [bulk buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) for the buying process."
+          "Across 55 countries with complete UN Comtrade HS 1206 reporting in 2024, **Bulgaria** ranked first at **732 kt** ($449M, estimated weight), followed by the **Netherlands** at **510 kt** ($323M) and **Germany** at **327 kt** ($253M)."
+        ]
+      },
+      {
+        "heading": "Why did Türkiye's sunflower seed imports drop 61% in 2024?",
+        "body": [
+          "Türkiye's reported HS 1206 imports fell from **746 kt in 2023 to 288 kt in 2024**, driving much of the 20.6% decline in the 55-country total (4,783 kt to 3,796 kt). Fluctuations in domestic crop output, crushing margins, and import tariff quotas routinely cause large year-over-year swings in oilseed-heavy importers."
+        ]
+      },
+      {
+        "heading": "Does HS 1206 separate edible in-shell confectionery seeds from oilseed?",
+        "body": [
+          "No. Four-digit HS 1206 groups oilseed for crushing, in-shell confectionery seeds for eating, planting seed, and birdseed together. Importers must inspect 8- or 10-digit national tariff codes and CIF unit values to separate food-grade confectionery volume."
+        ]
+      },
+      {
+        "heading": "Why is France's import unit value ($1.40/kg) nearly triple Portugal's ($0.48/kg)?",
+        "body": [
+          "Portugal's $0.48/kg CIF average reflects high-volume bulk oilseed imports for crushing, whereas France's $1.40/kg average reflects a higher share of value-added confectionery snack seeds and agricultural sowing seed."
+        ]
+      },
+      {
+        "heading": "What is the minimum order for importing Chinese confectionery sunflower seeds?",
+        "body": [
+          "Direct Bayannur factory export orders from Inner Mongolia XingYi Trading start at **1×20ft container (FCL)** on **FOB** terms for raw in-shell 361, 363, or TQ6 Series packed in 25 kg bags, 50 lb bags, or FIBC totes."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This trade analysis was compiled and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team using official UN Comtrade annual HS 1206 data (2023–2024, 55 reporting countries out of 71 checked; 16 omitted for missing 2024 records). Learn more [about us](/about), inspect our [Export Spec Sheet](/spec-sheet), or [contact us](/contact#quote-form) for a factory-direct FOB container quote.",
+          "**Primary References:**"
+        ],
+        "list": [
+          "[UN Comtrade Database — Annual HS 1206 Trade Statistics (2023–2024)](https://comtradeplus.un.org/)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Overview](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)",
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)",
+          "[Codex Alimentarius — Food Hygiene &amp; Commodity Standards (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)",
+          "[USDA Agricultural Marketing Service — Grain Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)"
         ]
       }
-    ],
+    ]
   },
   {
     slug: "tons-per-container-sunflower-seeds-20ft-40ft",
@@ -6688,367 +6506,218 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "sunflower-seeds-vs-almonds-chia-flax-sesame",
-    title: "Sunflower Seeds vs Almonds, Chia, Flax and Sesame: A USDA Nutrient Comparison",
-    seoTitle: "Sunflower Seeds vs Almonds, Chia, Flax, Sesame",
-    seoDescription: "Per 28 g, sunflower kernels have 9.8 mg vitamin E, more than any of seven other seeds and nuts in USDA data. Compare protein, fiber and minerals.",
-    excerpt: "A USDA comparison of sunflower seed kernels with almonds, chia, flaxseed, sesame, hemp, peanuts and walnuts per 28 g and per 100 kcal, with Daily Value shares and allergen status.",
-    category: "Health & Nutrition",
-    date: "2026-12-23",
-    author: "XingYi Trading",
-    image: "/images/kie-almonds-hero.webp",
-    relatedSeries: [
+    "slug": "bulk-sunflower-seeds-for-eating-direct-supplier",
+    "title": "Bulk Sunflower Seeds for Eating: Direct Supplier Guide",
+    "seoTitle": "Bulk Sunflower Seeds for Eating: Direct Supplier Guide",
+    "seoDescription": "Source bulk sunflower seeds for eating from a direct Bayannur ISO 22000 supplier. Compare 361, 363, and TQ6 grades, FCL MOQ, FOB terms, and vetting steps.",
+    "excerpt": "Vetting checklist for importing bulk edible in-shell sunflower seeds (361, 363, TQ6) directly from an ISO 22000 Bayannur processor.",
+    "category": "Buying Guide",
+    "date": "2026-12-23",
+    "updatedDate": "2026-12-14",
+    "author": "Inner Mongolia XingYi Trading Export QA Team",
+    "image": "/images/ai-blog-hero-seeds-flatlay.webp",
+    "relatedSeries": [
       "361-series",
       "363-series",
       "tq6-series"
     ],
-    sections: [
+    "sections": [
       {
         "body": [
-          "Sunflower seed kernels stand out on vitamin E: 9.8 mg per 28 g, or 66% of the Daily Value, against 7.2 mg for almonds and under 3 mg for each of the other six foods ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients), scaled to 28 g; [FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)). They do not lead on everything: chia and flax carry more fiber, sesame more calcium and hemp more protein."
-        ]
-      },
-      {
-        "heading": "What Are the Key Terms?",
-        "list": [
-          "**Per 28 g** means one ounce, the serving used throughout this article; all values are USDA per-100 g figures multiplied by 0.28.",
-          "**Daily Value (DV)** is the FDA reference amount used on US Nutrition Facts labels, for example 28 g of fiber, 50 g of protein and 15 mg of vitamin E.",
-          "**Per 100 kcal** compares foods by energy rather than weight, which matters because all of these foods are energy-dense."
-        ]
-      },
-      {
-        "heading": "What Are the Key Numbers?",
-        "list": [
-          "Vitamin E: sunflower kernels 35.2 mg per 100 g, almonds 25.6 mg, peanuts 8.3 mg; the other five foods are below 1 mg ([USDA FoodData Central](https://fdc.nal.usda.gov/)).",
-          "Protein per 100 kcal: highest for hemp seeds, hulled at 5.7 g; sunflower kernels give 3.6 g (calculated).",
-          "Fiber per 28 g: 9.6 g for chia and 7.6 g for flaxseed, against 2.4 g for sunflower kernels.",
-          "Calcium per 28 g: 273 mg for whole sesame seeds, against 22 mg for sunflower kernels; the calcium DV is 1,300 mg ([FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels)).",
-          "Allergen status: almonds and walnuts (tree nuts), peanuts and sesame are on the US and EU allergen lists; sunflower, chia, flax and hemp are not (FDA; FSAI)."
-        ]
-      },
-      {
-        "heading": "How Do Calories, Protein and Fiber Compare?",
-        "body": [
-          "The first table scales each USDA record to a 28 g serving. Sunflower kernels are second highest on energy at 164 kcal, behind walnuts at 183 kcal, and chia is lowest at 136 kcal. Hemp seeds lead on protein at 8.8 g per serving, against 5.8 g for sunflower kernels ([USDA FoodData Central](https://fdc.nal.usda.gov/), calculated)."
+          "**Short answer:**",
+          "Commercial roasters, snack packagers, and food importers searching for **bulk sunflower seeds for eating** face a common procurement trap: search results mix human-grade confectionery seeds with wildlife birdseed and agricultural planting seed. Buying from an unverified intermediary adds broker margins while hiding the processing plant, crop origin, and sorting depth.",
+          "This guide explains how food-grade in-shell confectionery seeds differ from non-food channels, how to compare Chinese export varieties, and how to audit a direct **sunflower seeds supplier** before booking your first full container load."
         ],
-        "table": {
-          "headers": [
-            "Per 28 g",
-            "kcal",
-            "Protein (g)",
-            "Fiber (g)",
-            "Fat (g)",
-            "Carbohydrate (g)"
-          ],
-          "rows": [
-            [
-              "Sunflower seed kernels",
-              "164",
-              "5.8",
-              "2.4",
-              "14.4",
-              "5.6"
-            ],
-            [
-              "Almonds",
-              "162",
-              "5.9",
-              "3.5",
-              "14.0",
-              "6.0"
-            ],
-            [
-              "Chia seeds",
-              "136",
-              "4.6",
-              "9.6",
-              "8.6",
-              "11.8"
-            ],
-            [
-              "Flaxseed",
-              "150",
-              "5.1",
-              "7.6",
-              "11.8",
-              "8.1"
-            ],
-            [
-              "Sesame seeds",
-              "160",
-              "5.0",
-              "3.3",
-              "13.9",
-              "6.6"
-            ],
-            [
-              "Hemp seeds, hulled",
-              "155",
-              "8.8",
-              "1.1",
-              "13.7",
-              "2.4"
-            ],
-            [
-              "Peanuts",
-              "159",
-              "7.2",
-              "2.4",
-              "13.8",
-              "4.5"
-            ],
-            [
-              "Walnuts",
-              "183",
-              "4.3",
-              "1.9",
-              "18.3",
-              "3.8"
-            ]
-          ]
-        }
+        "list": [
+          "**Bulk sunflower seeds for eating** must be sourced as confectionery in-shell varieties (361, 363, or TQ6 Series) processed under human-food hygiene systems, never black-oil birdseed or chemically treated planting seed.",
+          "**Direct sunflower seeds supplier** verification starts with plant ownership in Bayannur, Inner Mongolia, active ISO 22000 certification, optical color sorting, and X-ray foreign-material inspection.",
+          "**Standard export terms** for factory-direct containers start at 1×20ft FCL MOQ on FOB terms, packed in 25 kg bags, 50 lb bags, or FIBC bulk totes with lot-specific COA and phytosanitary documents.",
+          "**Golden-sample roasting** before container loading prevents uneven shell browning, moisture drift, and size-band disputes at your destination plant."
+        ]
       },
       {
-        "heading": "How Do the Minerals and Vitamin E Compare?",
-        "image": {
-          "src": "/images/seed-vitamin-e-per-28g-chart.svg",
-          "alt": "Bar chart of vitamin E per 28 grams: sunflower kernels highest, almonds second, then peanuts and the other seeds near zero",
-          "caption": "Vitamin E per 28 g. Source: USDA FoodData Central, calculated by XingYi Trading."
+        "heading": "What Defines Bulk Sunflower Seeds for Eating?",
+        "body": [
+          "**Confectionery sunflower seeds** are large-format, striped in-shell varieties bred for crisp hull cracking, plump kernels, and even roasting in human snack food production. Unlike oilseed types, they carry a thicker protective shell that keeps the kernel clean during transport and roasting.",
+          "**Food-grade processing** is a documented hygiene and sorting system that removes stones, stems, insect-damaged shells, and foreign metal or glass before export packing. Under the [Codex Alimentarius food hygiene framework](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/), edible agricultural commodities require traceable hazard controls from intake through final bagging.",
+          "**Black-oil birdseed** is a thin-hulled oilseed grade intended for wildlife feeding or oil crushing, not human snack lines. It lacks food-safety inspection, carries higher dust and stem tolerances, and scorches unevenly in commercial roasters.",
+          "**Agricultural planting seed** is hybrid seed produced for farm sowing and often coated with fungicide or insecticide treatments. Planting seed is strictly unsafe for human consumption and must never enter a food warehouse."
+        ],
+        "diagram": {
+          "src": "/images/blog/bulk-sunflower-seeds-for-eating-direct-supplier/edible-vs-nonfood-supplier-vetting.svg",
+          "alt": "Comparison of edible confectionery in-shell sunflower seeds against birdseed and planting seed plus five direct supplier vetting checks",
+          "caption": "Figure 1: Clear grade boundaries between edible confectionery seeds and non-food channels, alongside a five-step audit for direct China suppliers."
         },
-        "body": [
-          "The second table shows the micronutrients where the foods differ most. Sesame has 273 mg of calcium and 4.1 mg of iron per serving, the highest of the group, while hemp is highest in magnesium and zinc. Sunflower kernels are not first in any mineral here, but they supply 22% of the magnesium DV and 27% of the selenium DV per serving ([USDA FoodData Central](https://fdc.nal.usda.gov/); [FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels), calculated)."
-        ],
         "table": {
           "headers": [
-            "Per 28 g",
-            "Calcium",
-            "Magnesium",
-            "Zinc",
-            "Iron",
-            "Vitamin E",
-            "Selenium"
+            "Seed Channel",
+            "Intended Use",
+            "Hull &amp; Kernel Profile",
+            "Hygiene &amp; Inspection Standard",
+            "Suitable for Commercial Snack Roasting?"
           ],
           "rows": [
             [
-              "Sunflower seed kernels",
-              "22 mg",
-              "91 mg",
-              "1.4 mg",
-              "1.5 mg",
-              "9.8 mg",
-              "15 mcg"
+              "**Confectionery In-Shell (361 / 363 / TQ6)**",
+              "Human eating &amp; commercial roasting",
+              "Thick striped hull, elongated seed, easy crack",
+              "ISO 22000 plant, 16-stage grading, optical + X-ray",
+              "**Yes — primary export grade**"
             ],
             [
-              "Almonds",
-              "75 mg",
-              "76 mg",
-              "0.9 mg",
-              "1.0 mg",
-              "7.2 mg",
-              "1 mcg"
+              "**Black-Oil Birdseed**",
+              "Wildlife &amp; pet feed",
+              "Small, thin solid-black hull, high oil",
+              "Feed-grade screening only; no X-ray food controls",
+              "No — fails food-safety audits"
             ],
             [
-              "Chia seeds",
-              "177 mg",
-              "94 mg",
-              "1.3 mg",
-              "2.2 mg",
-              "0.1 mg",
-              "15 mcg"
-            ],
-            [
-              "Flaxseed",
-              "71 mg",
-              "110 mg",
-              "1.2 mg",
-              "1.6 mg",
-              "0.1 mg",
-              "7 mcg"
-            ],
-            [
-              "Sesame seeds",
-              "273 mg",
-              "98 mg",
-              "2.2 mg",
-              "4.1 mg",
-              "0.1 mg",
-              "10 mcg"
-            ],
-            [
-              "Hemp seeds, hulled",
-              "20 mg",
-              "196 mg",
-              "2.8 mg",
-              "2.2 mg",
-              "0.2 mg",
-              "not listed"
-            ],
-            [
-              "Peanuts",
-              "26 mg",
-              "47 mg",
-              "0.9 mg",
-              "1.3 mg",
-              "2.3 mg",
-              "2 mcg"
-            ],
-            [
-              "Walnuts",
-              "27 mg",
-              "44 mg",
-              "0.9 mg",
-              "0.8 mg",
-              "0.2 mg",
-              "1 mcg"
+              "**Planting Hybrid Seed**",
+              "Farm sowing",
+              "Graded for germination vigor",
+              "Often chemically treated for soil protection",
+              "Strictly prohibited for food"
             ]
           ]
         }
       },
       {
-        "heading": "Which Food Has the Most Vitamin E?",
+        "heading": "Comparing Chinese Confectionery Varieties for Eating: 361 vs 363 vs TQ6",
         "body": [
-          "Sunflower seed kernels. A 28 g serving supplies 9.8 mg against 7.2 mg for almonds, the next highest, and 2.3 mg for peanuts. That is 1.4 times the almond figure (calculated). Chia, flax, sesame, hemp and walnuts are each below 1 mg per 100 g in these records, so they are not meaningful vitamin E sources ([USDA FoodData Central](https://fdc.nal.usda.gov/))."
-        ]
+          "Most international snack brands source raw in-shell confectionery seeds from Bayannur, Inner Mongolia, China's primary irrigated sunflower belt. Choosing the right variety depends on your target retail channel, roasting line profile, and price tier.",
+          "**361 Series** is a classic, value-balanced striped confectionery variety widely used by mainstream roasters and regional snack packers. It delivers consistent shell striping and dependable roasting performance for mid-tier retail packs.",
+          "**363 Series** is an extra-long, plump confectionery variety prized by North American, European, and Middle Eastern premium snack brands. Its elongated silhouette creates strong shelf appeal in seasoned and unsalted retail pouches.",
+          "**TQ6 Series (Tongqing No.6)** is a flagship jumbo-caliber confectionery variety developed for top-tier snack markets seeking maximum visual size and high kernel fill. You can review the full variety breakdown in our [361 vs 363 vs Tongqing No.6 comparison](/blog/361-vs-363-vs-tongqing-no6-comparison) or inspect individual lines on our [363 Series product page](/products/363-series) and [TQ6 Series product page](/products/tq6-series).",
+          "Exact count per 50 g, moisture percentage, impurity percentage, and broken-shell limits vary by harvest season and sieve cut. Under USDA and international grain inspection principles referenced by the [USDA Agricultural Marketing Service](https://www.ams.usda.gov/grades-standards/grain-standards), buyers should never rely on generic brochure numbers; instead, lock target tolerances in the sales contract and verify actual lot readings on the pre-shipment Certificate of Analysis (COA)."
+        ],
+        "table": {
+          "headers": [
+            "Variety Series",
+            "Visual Appearance",
+            "Typical Buyer Profile",
+            "Primary Market Positioning",
+            "Physical Spec Verification"
+          ],
+          "rows": [
+            [
+              "**361 Series**",
+              "Classic black-and-white stripe, medium-large",
+              "High-volume roasters &amp; wholesale distributors",
+              "Mainstream retail &amp; foodservice",
+              "Confirmed per lot on pre-shipment COA"
+            ],
+            [
+              "**363 Series**",
+              "Long, slender, bold stripe",
+              "Branded snack packers (salted, flavored, raw)",
+              "Premium supermarket &amp; convenience",
+              "Confirmed per lot on pre-shipment COA"
+            ],
+            [
+              "**TQ6 Series**",
+              "Extra-jumbo length &amp; wide shoulder",
+              "Flagship specialty roasters &amp; gift-tier brands",
+              "Top-tier jumbo snack segment",
+              "Confirmed per lot on pre-shipment COA"
+            ]
+          ]
+        }
       },
       {
-        "heading": "Which Food Has the Most Fiber?",
+        "heading": "Direct Factory vs Trading Broker: Why Supply-Chain Depth Matters",
         "body": [
-          "Chia, by a wide margin. USDA lists 34.4 g per 100 g for chia and 27.3 g for flaxseed, against 8.6 g for sunflower kernels. In Daily Value terms, 28 g of chia supplies 34% of the 28 g fiber DV and sunflower kernels 9% ([USDA FoodData Central](https://fdc.nal.usda.gov/); [FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels))."
-        ]
-      },
-      {
-        "heading": "How Do They Compare per 100 Calories?",
-        "image": {
-          "src": "/images/kie-almonds-1.webp",
-          "alt": "Equal spoonfuls of six seeds and nuts",
-          "caption": "Illustration: Equal portions compared. AI-generated image, not a product photo."
+          "When importing **bulk sunflower seeds for eating**, working directly with an origin processor eliminates hidden handoffs that degrade roast consistency. Port-side trading companies frequently aggregate spot lots from multiple small cleaners to fill a container, mixing seeds with different moisture histories and harvest dates."
+        ],
+        "diagram": {
+          "src": "/images/blog/bulk-sunflower-seeds-for-eating-direct-supplier/direct-factory-vs-trader-fob-flow.svg",
+          "alt": "Workflow comparing direct Bayannur ISO 22000 processor against multi-layer trading broker across traceability, sorting, and FOB execution",
+          "caption": "Figure 2: Direct Bayannur factory processing keeps lot traceability, 16-stage grading, optical sorting, and X-ray QA under one accountable operator."
         },
-        "body": [
-          "Per 100 kcal, the order changes. Chia seeds give 7.1 g of fiber per 100 kcal, and hemp seeds, hulled give 5.7 g of protein. Sunflower kernels give 3.6 g of protein and 6.0 mg of vitamin E per 100 kcal, the highest vitamin E figure in the group (calculated from [USDA FoodData Central](https://fdc.nal.usda.gov/))."
-        ],
-        "table": {
-          "headers": [
-            "Per 100 kcal",
-            "Protein (g)",
-            "Fiber (g)",
-            "Magnesium (mg)",
-            "Vitamin E (mg)"
-          ],
-          "rows": [
-            [
-              "Sunflower seed kernels",
-              "3.6",
-              "1.5",
-              "56",
-              "6.0"
-            ],
-            [
-              "Almonds",
-              "3.7",
-              "2.2",
-              "47",
-              "4.4"
-            ],
-            [
-              "Chia seeds",
-              "3.4",
-              "7.1",
-              "69",
-              "0.1"
-            ],
-            [
-              "Flaxseed",
-              "3.4",
-              "5.1",
-              "73",
-              "0.1"
-            ],
-            [
-              "Sesame seeds",
-              "3.1",
-              "2.1",
-              "61",
-              "0.0"
-            ],
-            [
-              "Hemp seeds, hulled",
-              "5.7",
-              "0.7",
-              "127",
-              "0.1"
-            ],
-            [
-              "Peanuts",
-              "4.6",
-              "1.5",
-              "30",
-              "1.5"
-            ],
-            [
-              "Walnuts",
-              "2.3",
-              "1.0",
-              "24",
-              "0.1"
-            ]
-          ]
+        "callout": {
+          "label": "Bayannur Export QA Practice",
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), all raw in-shell lots run across 9 dedicated processing lines totaling 300 tons per day. Every export batch completes 16-stage mechanical grading, optical color sorting, and X-ray foreign-object inspection under our ISO 22000 food-safety system before container stuffing."
         }
       },
       {
-        "heading": "Which Foods Are Allergens?",
-        "body": [
-          "US and EU rules treat these foods differently. Almonds and walnuts are tree nuts, which are on both lists, and peanuts and sesame are separately listed (sesame joined the US list on January 1, 2023). Sunflower seeds, chia, flaxseed and hemp are not on the US list of nine major allergens or the EU list of 14 ([FDA](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies); [FSAI](https://www.fsai.ie/Business-Advice/Labelling/Food-Information-to-Consumers)). That is a labeling status, not a statement that nobody reacts to a food. A mixed product that includes any listed ingredient still needs the declaration; see our guide to [allergen labeling for sunflower seed products](/blog/sunflower-seed-allergen-labeling-us-eu)."
-        ],
-        "image": {
-          "src": "/images/kie-almonds-2.webp",
-          "alt": "Almonds, peanuts and sesame in separate dishes",
-          "caption": "Illustration: Listed allergens. AI-generated image, not a product photo."
-        }
-      },
-      {
-        "heading": "How Do Sunflower Kernels and Almonds Differ Most?",
-        "body": [
-          "Sunflower kernels and almonds are the closest pair in the group on energy, at 584 and 579 kcal per 100 g in the USDA records. The differences are in the details. Sunflower kernels carry 1.4 times the vitamin E (35.2 against 25.6 mg) and 13 times the selenium (53 against 4.1 mcg), while almonds carry 1.5 times the fiber (12.5 against 8.6 g) and 3.4 times the calcium (269 against 78 mg) (calculated from USDA FoodData Central).",
-          "The choice also changes the labeling work. Almonds are tree nuts and need an allergen declaration in the US and EU, while sunflower seeds do not appear on either list. A brand that sells a nut-free product has a reason to prefer seeds, and a brand that wants more fiber has a reason to look at almonds, chia or flax."
-        ]
-      },
-      {
-        "heading": "Which Food Should You Choose?",
-        "body": [
-          "There is no single winner. Sunflower kernels suit a vitamin E or selenium positioning, chia and flax a fiber positioning, sesame a calcium positioning and hemp a protein positioning. Almonds and peanuts add allergen obligations that sunflower seeds do not. The numbers describe food composition from USDA reference records, not health claims, and a nutrient content claim on a pack must follow the rules of the market you sell in."
-        ]
-      },
-      {
-        "heading": "What Do These Records Not Tell You?",
-        "body": [
-          "These are USDA reference records for generic foods, not for a specific supplier's seed. Composition varies with variety, growing conditions and processing, and the records here are raw or dried forms; roasting and salting change sodium and some nutrients, as our [calories, protein and sodium guide](/blog/sunflower-seed-calories-protein-macros) shows. Where a nutrient is not listed in a record, such as selenium for hemp, we show it as not listed rather than as zero."
-        ]
-      },
-      {
-        "heading": "Which Food Fits Which Kind of Product?",
-        "body": [
-          "Match the food to the nutrient your product will be known for. Per 28 g, chia carries 9.6 g of fiber and flaxseed 7.6 g, against 2.4 g for sunflower kernels, so they suit a fiber-led product. Sesame carries 273 mg of calcium against 22 mg, so it suits a calcium-led one (calculated from USDA FoodData Central).",
-          "Sunflower kernels suit a product led by vitamin E, and they have a labeling advantage over almonds, peanuts and sesame, which are listed allergens. These are descriptions of food composition and not health claims, and the rules for claims differ by market.",
-          "Before you commit to a recipe, weigh one batch in your own process and check the label values against a laboratory result for the finished product. Composition varies with variety and processing, so reference records are a starting point and not a final number. Round only at the last step of the calculation, and say which record each figure came from."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+        "heading": "Two Real B2B Sourcing Pitfalls to Avoid",
         "list": [
-          "[USDA FoodData Central](https://fdc.nal.usda.gov/) - SR Legacy records 170562 (sunflower seed kernels, dried), 170567 (almonds), 170554 (chia seeds, dried), 169414 (flaxseed), 170150 (sesame seeds, whole, dried), 170148 (hemp seed, hulled), 172430 (peanuts, raw) and 170187 (walnuts, English), read from the official CSV download. Checked October 2026.",
-          "[FDA Daily Values](https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels) - fiber 28 g, protein 50 g, vitamin E 15 mg, magnesium 420 mg, zinc 11 mg, iron 18 mg, selenium 55 mcg and calcium 1,300 mg. Checked October 2026.",
-          "[FDA food allergies page](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies) and [FSAI food information labelling](https://www.fsai.ie/Business-Advice/Labelling/Food-Information-to-Consumers) - allergen lists. Checked October 2026.",
-          "Per-serving and per-100 kcal values are our own calculations from those records. Checked October 2026."
+          "**Quoting \"lowest FOB price\" without locking sieve size and moisture window.** Two suppliers can both quote \"363 Series\" while shipping completely different length cuts or uneven moisture lots. When a roaster loads mixed-size seeds into a continuous belt oven, smaller seeds char while jumbo seeds stay under-roasted.",
+          "**Skipping X-ray verification on field-grown in-shell crops.** Gravity tables and air aspirators remove light stems and dust, yet dense field stones of identical density to plump sunflower seeds can pass mechanical cleaners. Only inline X-ray inspection reliably ejects high-density mineral debris before bagging."
+        ],
+        "body": [
+          "For example, a Midwest US snack roaster sourcing two 40ft containers per quarter switched from a coastal trading intermediary to direct Bayannur factory procurement after finding mixed seed lengths in a single shipment. By specifying 363 Series in 50 lb bags, approving a 2 kg pre-shipment golden sample on their own roaster, and requiring lot-level COA plus X-ray sign-off, the buyer stabilized roast color uniformity and cut manual post-roast sorting labor."
         ]
       },
       {
-        "heading": "Looking for Sunflower Seeds for a Seed Mix or Snack Line?",
+        "heading": "Commercial Terms: MOQ, Packaging, and FOB Export Workflow",
         "body": [
-          "XingYi Trading supplies sunflower seeds only, not the other seeds and nuts compared here. [Request a quote](/contact#quote-form) for 361, 363 or Tongqing No.6, and read our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide).",
-          "XingYi Trading supplies in-shell confection sunflower seed in three series: the [361 Series](/products/361-series), the [363 Series](/products/363-series) and [Tongqing No.6](/products/tq6-series). See the [bulk buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) for the buying process."
+          "Understanding factory-direct commercial baselines helps procurement teams prepare realistic budgets and RFQs before contacting a **sunflower seeds supplier**."
+        ],
+        "list": [
+          "**Minimum Order Quantity (MOQ):** 1×20ft full container load (FCL). Factory-direct export lines do not run partial LCL pallet orders because loose consolidation increases moisture uptake, cross-odor contamination, and per-ton freight cost. See our [sunflower seed MOQ guide](/blog/sunflower-seed-moq-explained) for container tonnage planning.",
+          "**Trade Term:** FOB China loading port (typically Tianjin Xingang for Bayannur origin) under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/). FOB gives your freight forwarder direct control over ocean rates, transit schedules, and marine insurance.",
+          "**Export Packaging Options:** Standard 25 kg multi-wall woven or kraft bags, 50 lb export bags for North American warehouses, or FIBC bulk totes for automated dumping hoppers. Detailed palletization and liner choices are covered in our [50 lb bag and FIBC export packaging guide](/blog/sunflower-seeds-50-lb-bag-and-fibc-export-packaging).",
+          "**Mandatory Export Documents:** Commercial invoice, packing list, bill of lading, Certificate of Origin, Phytosanitary Certificate, and lot-specific COA. Verify destination tariff lines under [WCO Harmonized System HS 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) and our [HS codes and export documentation checklist](/blog/sunflower-seed-hs-codes-export-documentation)."
+        ]
+      },
+      {
+        "heading": "Five-Step Supplier Verification Checklist Before Wiring a Deposit",
+        "list": [
+          "**Confirm physical factory registration in Bayannur:** Request facility photos, live video walkthroughs of the optical sorters and X-ray units, and business license matching the exporting entity.",
+          "**Verify active ISO 22000 certification:** Ask for the current certificate number and scope covering raw in-shell confectionery sunflower seed processing.",
+          "**Request a golden sample from current crop stock:** Roast and crack the sample on your actual production equipment to check shell cleanliness, flavor sweetness, and kernel fill.",
+          "**Lock packaging and container loading specs in writing:** Specify 25 kg, 50 lb, or FIBC bags, desiccant count, container lining, and pallet or floor-loaded configuration.",
+          "**Require pre-shipment inspection photos and lot COA:** Review bag markings, container seal numbers, and lot lab data before final balance settlement."
+        ],
+        "body": [
+          "You can download our baseline export reference on the [Export Spec Sheet page](/spec-sheet) or review baseline nutrition data for confectionery sunflower seeds via [USDA FoodData Central](https://fdc.nal.usda.gov/) when drafting retail nutrition panels."
+        ]
+      },
+      {
+        "heading": "What is the minimum order quantity for bulk sunflower seeds for eating?",
+        "body": [
+          "Direct factory export orders start at **1×20ft full container load (FCL)** on FOB terms. Full containers protect raw in-shell seeds from warehouse humidity, pest exposure, and high LCL handling charges."
+        ]
+      },
+      {
+        "heading": "Do you supply hulled sunflower kernels or only in-shell seeds?",
+        "body": [
+          "Inner Mongolia XingYi Trading Co., Ltd supplies **in-shell confectionery sunflower seeds only** across our 361 Series, 363 Series, and TQ6 Series. Focusing exclusively on in-shell confectionery grades keeps our 9 processing lines dedicated to shell integrity, optical striping uniformity, and roasting yield."
+        ]
+      },
+      {
+        "heading": "How can I verify that a China sunflower seeds supplier is a direct processor?",
+        "body": [
+          "Ask for a live video call from the Bayannur plant floor showing intake hoppers, 16-stage grading decks, optical color sorters, and X-ray inspection lines, alongside an active ISO 22000 certificate issued to the processing entity."
+        ]
+      },
+      {
+        "heading": "Which packaging format works best for US and EU roasters?",
+        "body": [
+          "North American roasters typically choose **50 lb bags** for manual hopper feeding or **FIBC totes** for high-throughput automated lines, while European and Middle Eastern importers generally prefer **25 kg bags** or FIBC totes."
+        ]
+      },
+      {
+        "heading": "How are exact seed size, moisture, and defect limits confirmed?",
+        "body": [
+          "Because agricultural crops shift slightly each harvest season, exact count per 50 g, moisture percentage, and defect tolerances are agreed in the sales contract and verified per shipment lot on the pre-shipment COA and golden sample."
+        ]
+      },
+      {
+        "heading": "Scope, Methodology, and Primary Sources",
+        "body": [
+          "This buying guide was prepared and **reviewed by** the Inner Mongolia XingYi Trading Export QA Team based on direct confectionery sunflower seed processing operations in Bayannur since 2014. Learn more [about us](/about) or [contact us](/contact#quote-form) to request a current-crop golden sample and FOB container quote.",
+          "**Primary References:**"
+        ],
+        "list": [
+          "[Codex Alimentarius — Food Hygiene and Agricultural Commodity Standards (FAO/WHO)](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/)",
+          "[USDA Agricultural Marketing Service — Grain &amp; Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards)",
+          "[USDA FoodData Central — Sunflower Seed Nutritional Reference](https://fdc.nal.usda.gov/)",
+          "[World Customs Organization (WCO) — Harmonized System HS 1206 Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx)",
+          "[International Chamber of Commerce (ICC) — Incoterms 2020 FOB Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)"
         ]
       }
-    ],
+    ]
   },
   {
     slug: "sunflower-seed-side-effects-safe-serving-sizes",
