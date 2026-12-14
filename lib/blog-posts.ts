@@ -200,7 +200,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "How do I request wholesale samples or an FOB container quote?",
         "body": [
-          "Review our [export spec sheet](/spec-sheet) and [bulk buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide), then [request a quote](/contact#quote-form) or message our team on WhatsApp with your target series, packaging format, and destination port."
+          "Review our [export spec sheet](/spec-sheet), use the 6-point Pre-RFQ checklist in our [striped in-shell sunflower seeds bulk buying guide](/blog/striped-in-shell-sunflower-seeds-bulk-buying-guide), or [request a quote](/contact#quote-form) directly with your target series, packaging format, and destination port."
         ]
       },
       {
@@ -226,7 +226,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "B2B roaster guide to unsalted raw in-shell sunflower seeds (363 Series): roasting uniformity, moisture control, sample workflow, and 1x20ft FOB export.",
     "category": "Quality & Sourcing",
     "date": "2026-12-14",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "XingYi Trading",
     "image": "/images/product-363-detail.webp",
     "relatedSeries": [
@@ -386,7 +386,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Export packaging guide for bulk in-shell sunflower seeds: 50 lb bags (North America), 25 kg woven bags, FIBC jumbo bags, and 1x20ft FOB container math.",
     "category": "Logistics & Packaging",
     "date": "2026-12-14",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "XingYi Trading",
     "image": "/images/process-12-automated-packaging.webp",
     "relatedSeries": [
@@ -515,10 +515,10 @@ export const blogPosts: BlogPost[] = [
     title: "Striped In-Shell Sunflower Seeds Bulk Buying Guide: Grades, Packaging & FOB Terms",
     seoTitle: "Striped In-Shell Sunflower Seeds: Bulk Guide",
     seoDescription: "Buy striped in-shell confectionery sunflower seeds in bulk from China: 361, 363 and TQ6 grades, 25 kg/50 lb/FIBC bags, 1×20ft MOQ, FOB terms and QC.",
-    excerpt: "How food businesses and importers source striped in-shell confectionery sunflower seeds in bulk from Bayannur, China — covering 361, 363 and TQ6 series, 16-stage grading, packaging formats, MOQ, FOB quotes and pre-shipment inspection.",
+    excerpt: "Technical procurement checklist for striped in-shell confectionery sunflower seeds from Bayannur, China — covering 361, 363 and TQ6 series, 16-stage grading, packaging formats, MOQ, FOB quotes and pre-shipment inspection.",
     category: "Quality & Sourcing",
     date: "2026-12-10",
-    updatedDate: "2026-12-10",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/product-seeds-closeup.webp",
     relatedSeries: ["361-series", "363-series", "tq6-series"],
@@ -526,14 +526,15 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "What Are Striped In-Shell Sunflower Seeds?",
         body: [
-          "**Striped in-shell sunflower seeds** are non-oil-type confectionery sunflower seeds with black-and-white striped hulls, grown and graded specifically for human snacking, roasting, baking, and private-label food packaging rather than industrial oil pressing.",
-          "For commercial food buyers, sourcing striped in-shell seeds in bulk requires aligning five decisions before issuing a purchase order: selecting the right series (361, 363, or Tongqing No.6), confirming packaging format (25 kg woven bag, 50 lb bag, or FIBC jumbo bag), meeting the one 20ft container minimum order, verifying 16-stage grading and ISO 22000 food safety controls, and locking in written FOB terms.",
+          "**Striped in-shell sunflower seeds** are non-oil-type confectionery sunflower seeds with black-and-white striped hulls, bred and graded specifically for human snacking, commercial roasting, baking, and private-label packaging rather than oil crushing.",
+          "This technical guide focuses on **series selection (361, 363, TQ6), bulk bag formats (25 kg, 50 lb, FIBC), 16-stage grading specs, and our 6-point Pre-RFQ checklist**. If you are still distinguishing food-grade wholesale seeds from black oil birdseed or planting seed, start with our [Wholesale In-Shell Sunflower Seeds Buying Guide](/blog/sunflower-seeds-in-shell-wholesale-buying-guide).",
         ],
       },
       {
         heading: "How Do 361, 363, and Tongqing No.6 (TQ6) Compare for Bulk Buyers?",
         body: [
-          "Chinese confectionery sunflower seed exporters separate bulk supply by grade series and cultivar. At [XingYi Trading](/about) in Bayannur, Inner Mongolia — operating since 2014 with 9 production lines and up to 300 tons of daily output — all three in-shell series pass through the same 16-stage grading line before packing. Material that misses the top-tier specification on one line can be allocated to a lower grade line rather than wasted.",
+          "Chinese confectionery exporters divide bulk supply by grade series and cultivar. At [XingYi Trading](/about) in Bayannur, Inner Mongolia—operating since 2014 with 9 production lines and up to 300 tons of daily output—every in-shell series runs through our 16-stage grading line before packing.",
+          "Material that misses the top-tier specification on one grade line can be routed to a lower grade line rather than wasted. For example, a North American snack roaster may book 361 Series for bulk food-service bags while ordering 363 Series or TQ6 for branded retail pouches.",
         ],
         table: {
           headers: ["Series", "Grade Positioning", "Best Commercial Application", "Product Page"],
@@ -547,14 +548,15 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "What Product Scope Should Importers Verify First?",
         body: [
-          "One of the fastest ways to waste time during supplier qualification is sending an RFQ to a processor that handles a different seed category. Many B2B directory listings bundle in-shell confectionery seeds, hulled bakery kernels, oil-type black seeds, and pumpkin seeds under one storefront.",
-          "Confirm scope before asking for a price list. XingYi Trading supplies **in-shell confection sunflower seeds only** across the [361](/products/361-series), [363](/products/363-series), and [Tongqing No.6](/products/tq6-series) series. We sell strictly to food businesses (B2B) and do not sell to individual consumers, and we do not supply hulled kernels or pumpkin seeds. Our seeds are not certified organic, and we make no non-GMO or pesticide-free claims — if your destination market requires specific lab tests, list them in your inquiry so testing scope is agreed upfront.",
+          "Sending an RFQ to a trader that handles a different crop wastes weeks during qualification. Many directory listings bundle in-shell confectionery seeds, hulled bakery kernels, oil-type black seeds, and pumpkin seeds under one profile.",
+          "XingYi Trading supplies **in-shell confection sunflower seeds only** across the [361](/products/361-series), [363](/products/363-series), and [Tongqing No.6](/products/tq6-series) series strictly to B2B food businesses. We do not sell to individual consumers, and we do not supply hulled kernels or pumpkin seeds.",
+          "Our seeds are not certified organic, and we make no non-GMO or pesticide-free claims. If your destination market requires specific laboratory tests, list them in your inquiry so inspection scope is agreed upfront.",
         ],
       },
       {
         heading: "Which Bulk Packaging Format Fits Your Warehouse and Repacking Line?",
         body: [
-          "Packaging affects container payload, warehouse handling speed, and downstream repacking labor. Choose the bag format before requesting a formal quotation so the supplier can write the exact bag weight and number of bags per container into your quote.",
+          "Bag format directly affects container payload, warehouse handling speed, and downstream repacking labor. Choose your bag format before requesting a quotation so we can write the exact bag weight and total number of bags per 20ft container onto your quote.",
         ],
         table: {
           headers: ["Packaging Format", "Typical Buyer Profile", "Key Operational Advantage", "Custom / Private Label"],
@@ -569,29 +571,33 @@ export const blogPosts: BlogPost[] = [
         heading: "How Does 16-Stage Grading Protect Commercial Seed Quality?",
         image: { src: "/images/product-grading-caliper.jpg", alt: "Striped in-shell sunflower seeds measured with a caliper during grading quality control", caption: "Size and grading verification on in-shell confectionery sunflower seeds before export packing." },
         body: [
-          "Raw harvested sunflower seeds arrive from farms with dust, broken hulls, small stones, discolored shells, and unfilled seeds. For food brands and importers, foreign-matter contamination or uneven kernel sizing creates roasting inconsistency and customer complaints.",
-          "At our Linhe First Farm facility in Bayannur, every bulk lot passes through a **16-stage grading line** covering screening, stone removal, color sorting, gravity separation, and X-ray inspection under an **ISO 22000** food safety management system. Screening and gravity separation remove light, empty, or undersized seeds; optical color sorting removes stained or damaged shells; and X-ray inspection provides a final check against dense foreign matter before bagging.",
-          "For deeper technical context on how buyers inspect incoming lots, see our guides on [moisture content and purity standards](/blog/sunflower-seed-moisture-content-purity-standards) and [361 vs. 363 vs. Tongqing No.6 grading](/blog/361-vs-363-vs-tongqing-no6-comparison).",
+          "**16-stage grading** is a multi-step automated cleaning and inspection sequence combining screening, stone removal, optical color sorting, gravity separation, and X-ray inspection. Raw farm crops arrive with dust, hollow shells, small stones, and weathered hulls that would otherwise cause uneven roasting.",
+          "At our Linhe First Farm facility in Bayannur, every bulk lot passes through this 16-stage line under an **[ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html)** food safety management system. Screening and gravity separation remove light or undersized hulls, color sorting ejects stained shells, and X-ray inspection catches dense foreign matter before bagging.",
+          "For deeper technical context, read our guides on [moisture content and purity standards](/blog/sunflower-seed-moisture-content-purity-standards) and [361 vs. 363 vs. Tongqing No.6 grading](/blog/361-vs-363-vs-tongqing-no6-comparison).",
         ],
+        callout: {
+          label: "Bayannur Export QA Practice",
+          text: "Every container lot processed across our 9 Bayannur production lines undergoes in-line X-ray inspection under ISO 22000. Buyers are welcome to visit Linhe First Farm in person or appoint an independent third-party inspection company prior to container loading.",
+        },
       },
       {
         heading: "What Commercial Terms Apply to Bulk Container Orders?",
         body: [
-          "Transparent commercial terms prevent last-minute surprises between sample approval and bill of lading release. Review these confirmed ordering parameters before requesting your first [bulk quote](/contact#quote-form):",
+          "**FOB metric-tonne quoting** is a commercial pricing format under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) that states unit price per 1,000 kg delivered on board at the Chinese loading port, alongside exact bag weight and total bags per 20ft container. Review these confirmed ordering parameters before requesting your first [bulk quote](/contact#quote-form):",
         ],
         list: [
-          "**Minimum Order Quantity (MOQ)**: One 20ft container (FCL). See our [MOQ explained guide](/blog/sunflower-seed-moq-explained) for how buyers plan their first container.",
-          "**Trade Term & Unit Pricing**: Quoted **FOB** in metric tonnes, with both the bag weight and the number of bags per container written out clearly on the quotation. Read our [FOB pricing guide](/blog/fob-pricing-sunflower-seeds) for how FOB splits port and freight responsibilities.",
+          "**Minimum Order Quantity (MOQ)**: One 20ft container (FCL). See our [MOQ explained guide](/blog/sunflower-seed-moq-explained) for container-fill planning.",
+          "**Trade Term & Unit Pricing**: Quoted **FOB** in metric tonnes, with bag weight and bags per container written out clearly. Read our [FOB pricing guide](/blog/fob-pricing-sunflower-seeds) for the cost-stack breakdown.",
           "**Payment Terms**: T/T for most orders; an L/C can be discussed for larger orders.",
-          "**Export Documents**: Each shipment includes a commercial invoice and packing list (classified under [HS code 1206](/blog/sunflower-seed-hs-codes-export-documentation)). If your destination customs authority requires additional certificates, specify them before ordering.",
-          "**Samples & Factory Visits**: Samples are available so your QC team can roast, taste, and measure the lot before committing — the buyer pays the shipping cost. Buyers are also welcome to visit our Bayannur factory in person.",
-          "**Third-Party Inspection & Freight Forwarder**: We cooperate with the buyer's own third-party inspection company prior to shipment, and you are free to use your own chosen freight forwarder.",
+          "**Export Documents**: Each shipment includes a commercial invoice and packing list (classified under [HS code 1206](/blog/sunflower-seed-hs-codes-export-documentation)). Specify any extra destination certificates before ordering.",
+          "**Samples & Factory Visits**: Samples are provided so your QC team can roast and measure the lot first (the buyer pays courier shipping). Factory visits in Bayannur are welcome in person.",
+          "**Third-Party Inspection & Freight Forwarder**: We cooperate with your own third-party inspection company before shipment, and you may nominate your own freight forwarder.",
         ],
       },
       {
         heading: "Pre-RFQ Checklist: What to Include When Requesting a Bulk Quote",
         body: [
-          "To receive an accurate FOB quotation in metric tonnes without multiple back-and-forth emails, include these six details in your initial inquiry:",
+          "To receive an accurate FOB quotation in metric tonnes without extra back-and-forth, include these six details in your initial inquiry:",
         ],
         list: [
           "**Target Series**: 361 Series, 363 Series, or Tongqing No.6 (TQ6), plus your intended end use (roasting, retail snacking, private label, or redistribution).",
@@ -611,13 +617,13 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Can Buyers Request Samples Before Booking a Full Container?",
         body: [
-          "Yes. XingYi Trading provides product samples so food businesses can inspect shell appearance, size consistency, and roasting performance before ordering a 20ft container. The buyer pays the courier shipping cost. You are also welcome to visit our facility in Bayannur, Inner Mongolia, in person.",
+          "Yes. XingYi Trading provides physical samples so food businesses can inspect shell appearance, size consistency, and roasting performance before ordering a 20ft container. The buyer pays the courier shipping cost, and in-person visits to our Bayannur factory are welcome.",
         ],
       },
       {
         heading: "How Are Bulk Sunflower Seeds Quoted and Paid For?",
         body: [
-          "All bulk orders are quoted FOB in metric tonnes, with the bag weight and total number of bags per container stated on the quote. Most orders are settled via T/T, and an L/C can be discussed for larger orders. You may also work with your own freight forwarder and third-party inspection company.",
+          "All bulk orders are quoted FOB in metric tonnes, with bag weight and total bags per container stated on the quote. Most orders are settled via T/T, while an L/C can be discussed for larger orders. You may also work with your own freight forwarder and third-party inspection company.",
         ],
       },
       {
@@ -629,14 +635,14 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Ready to Request a Bulk Quote for Striped In-Shell Sunflower Seeds?",
         body: [
-          "Explore all three confectionery series on our [Products Overview](/products) page, compare sourcing direct versus a trading company on our [Compare](/compare) page, or send your series, packaging format, and destination details through our [Quote Request Form](/contact#quote-form) to receive an FOB quotation in metric tonnes.",
+          "Explore all three confectionery series on our [Products Overview](/products) page, compare sourcing models on our [Compare](/compare) page, or send your inquiry through our [Quote Request Form](/contact#quote-form) for an FOB metric-tonne quotation.",
         ],
       },
       {
         heading: "What International Standards and Trade Rules Apply to Bulk Shipments?",
         body: [
-          "Commercial buyers align their purchase contracts with internationally recognized food-safety, customs, and shipping frameworks rather than informal verbal specs.",
-          "In-shell confectionery sunflower seeds trade internationally under HS heading 1206 ([Flexport HS 1206 reference](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/)). Facility food-safety controls at XingYi Trading operate under [ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html), the international food safety management standard covering hazard control across processing and packing. Commercial handover and freight cost allocation follow [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) FOB rules, while baseline nutritional reference figures for private-label packaging draw from [USDA FoodData Central](https://fdc.nal.usda.gov/).",
+          "Commercial buyers align purchase contracts with recognized food-safety, customs, and shipping frameworks rather than informal verbal specs.",
+          "In-shell confectionery sunflower seeds trade under HS heading 1206 ([Flexport HS 1206 reference](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/)). XingYi Trading operates under [ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html) for facility food-safety control. Handover and cost allocation follow [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) FOB rules, while baseline nutritional figures draw from [USDA FoodData Central](https://fdc.nal.usda.gov/).",
         ],
         list: [
           "[ISO 22000 Food Safety Management](https://www.iso.org/iso-22000-food-safety-management.html) — international food safety management system standard held by XingYi Trading.",
@@ -1144,7 +1150,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Six-year UN Comtrade HS 1206 analysis of China's sunflower seed exports: 480.2 kt volume, $819.3M value, and $1,706/tonne average customs value.",
     "category": "Importing & Trade",
     "date": "2027-01-13",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/kie-cn-exports-hero.webp",
     "relatedSeries": [
@@ -1381,7 +1387,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Six-year UN Comtrade HS 1206 trade breakdown for Viet Nam, Thailand, and Indonesia plus tropical humidity protection for 25 kg FOB shipments.",
     "category": "Regional Markets",
     "date": "2027-03-04",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/kie-sea-hero.webp",
     "relatedSeries": [
@@ -1585,7 +1591,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Ranking China's top 12 HS 1206 sunflower seed export destinations from 2019 to 2024, unit values, and compliance checks for international buyers.",
     "category": "Regional Markets",
     "date": "2027-02-11",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/kie-whobuys-hero.webp",
     "relatedSeries": [
@@ -1865,7 +1871,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "NIST weight definitions and exact conversion formulas for metric tons, short tons, 25 kg bags, and 50 lb bags in bulk sunflower seed RFQs.",
     "category": "Importing & Trade",
     "date": "2027-01-20",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/kie-units-hero.webp",
     "relatedSeries": [
@@ -2538,7 +2544,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Compare HS 1206 CIF customs unit values for China vs Romania, Ukraine, Bulgaria, and France in Spain, Germany, and Turkiye.",
     "category": "Quality & Sourcing",
     "date": "2027-02-04",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/kie-blacksea-hero.webp",
     "relatedSeries": [
@@ -3088,7 +3094,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "USITC HTS 1206.00.00 tariff structure, Chapter 99 China tariff verification, FDA entry rules, and 2024 US sunflower seed import origins.",
     "category": "Regional Markets",
     "date": "2027-02-24",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/kie-usduty-hero.webp",
     "relatedSeries": [
@@ -3306,7 +3312,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "2019-2024 UN Comtrade trade trends for Spain and Germany importing Chinese sunflower seeds, plus EU allergen, cadmium, and documentation checks.",
     "category": "Regional Markets",
     "date": "2027-02-18",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/kie-europe-hero.webp",
     "relatedSeries": [
@@ -3525,7 +3531,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Six-year UN Comtrade HS 1206 trade breakdown across Turkiye, Iraq, UAE, Saudi Arabia, Uzbekistan, and Iran for regional importers.",
     "category": "Regional Markets",
     "date": "2027-02-17",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/kie-middleeast-hero.webp",
     "relatedSeries": [
@@ -3774,7 +3780,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "USDA edible-yield calorie data and B2B nutrition-panel workflow for private-label in-shell confectionery sunflower seed snack brands.",
     "category": "Quality & Sourcing",
     "date": "2027-01-06",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/kie-macros-hero.webp",
     "relatedSeries": [
@@ -3981,7 +3987,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Compare US FDA 9 major food allergens vs EU Regulation 1169/2011 14 allergens, cross-contact checks, and labeling duties for sunflower seed brands.",
     "category": "Importing & Trade",
     "date": "2027-03-03",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/kie-allergen-hero.webp",
     "relatedSeries": [
@@ -4641,7 +4647,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "US monthly search seasonality for bulk vs roasted sunflower seeds (Oct 2025-Sep 2026) and a backward FOB booking calendar for importers.",
     "category": "Market Data",
     "date": "2026-12-31",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/kie-search-hero.webp",
     "relatedSeries": [
@@ -4903,7 +4909,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "UN Comtrade 2024 HS 1206 sunflower seed import ranking across 55 countries, plus how B2B confectionery buyers read CIF unit values.",
     "category": "Market Data",
     "date": "2026-12-24",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/kie-importers-hero.webp",
     "relatedSeries": [
@@ -5157,7 +5163,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Exact 20ft and 40ft container tonnage math for in-shell confectionery sunflower seeds from test weight, usable volume, bag stacking, and freight impact.",
     "category": "Logistics & Packaging",
     "date": "2027-03-11",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/kie-container-hero.webp",
     "relatedSeries": [
@@ -5348,7 +5354,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "How 20/64 inch (7.94 mm) screen grading works, 5-year NSA crop benchmarks, and how to specify 361, 363, and TQ6 in-shell caliber on B2B contracts.",
     "category": "Quality & Sourcing",
     "date": "2027-03-10",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/kie-grading-hero.webp",
     "relatedSeries": [
@@ -5538,7 +5544,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Vetting checklist for importing bulk edible in-shell sunflower seeds (361, 363, TQ6) directly from an ISO 22000 Bayannur processor.",
     "category": "Buying Guide",
     "date": "2026-12-23",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/ai-blog-hero-seeds-flatlay.webp",
     "relatedSeries": [
@@ -5752,7 +5758,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Procurement spec guide for commercial roasters buying raw in-shell confectionery sunflower seeds in 25 kg, 50 lb, or FIBC bulk containers.",
     "category": "Buying Guide",
     "date": "2027-01-21",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/process-01-raw-material-inspection.webp",
     "relatedSeries": [
@@ -5943,7 +5949,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "How grocery chains and snack brands source raw Bayannur in-shell sunflower seeds for private-label packaged retail pouches.",
     "category": "Buying Guide",
     "date": "2027-02-03",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/packaging-worker.webp",
     "relatedSeries": [
@@ -6136,7 +6142,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Compare bulk in-shell confectionery sunflower seeds vs hulled kernels on yield, moisture limits, shelf life, freight multipliers, and sourcing scope.",
     "category": "Quality & Sourcing",
     "date": "2027-01-07",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/kie-inshell-hero.webp",
     "relatedSeries": [
@@ -6331,7 +6337,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "PLMA 2025 US store-brand metrics ($282.8B, 21.3% dollar share, 23.5% unit share) and a five-stage B2B roadmap for private-label sunflower seed programs.",
     "category": "Importing & Trade",
     "date": "2027-02-25",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/kie-plma-hero.webp",
     "relatedSeries": [
@@ -6525,7 +6531,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Direct Bayannur-to-Dubai and Istanbul confectionery in-shell sunflower seed sourcing guide covering 361, 363, TQ6 grades, FOB Tianjin terms, and QA.",
     "category": "Regional Sourcing",
     "date": "2027-01-14",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/ai-middle-east-market.webp",
     "relatedSeries": [
@@ -6719,7 +6725,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Complete B2B buyer guide to writing and verifying in-shell confectionery sunflower seed specification sheets (361, 363, TQ6) before FOB loading.",
     "category": "Quality & Sourcing",
     "date": "2027-02-10",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/kie-spec-hero.webp",
     "relatedSeries": [
@@ -7693,10 +7699,11 @@ export const blogPosts: BlogPost[] = [
     slug: "private-label-sunflower-seeds",
     title: "Private-Label Sunflower Seeds: What Snack Brands and Distributors Should Know",
     seoTitle: "Private-Label Sunflower Seeds Guide",
-    seoDescription: "How private-label sunflower seed manufacturing works for snack brands and distributors, from formulation through packaging and the supplier relationship.",
-    excerpt: "How the private-label process actually works for a snack brand or distributor building a sunflower seed product under their own name — not the bag mechanics, but the business relationship.",
+    seoDescription: "How private-label sunflower seed sourcing works for snack brands and distributors: 361/363/TQ6 grades, ISO 22000 16-stage QC, custom packaging, MOQ, and FOB terms.",
+    excerpt: "How B2B snack brands and distributors build a private-label in-shell sunflower seed line — covering grade selection, custom packaging, 1×20ft container MOQ, FDA labeling basics, and FOB quoting.",
     category: "Quality & Sourcing",
     date: "2026-11-04",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/packaging-worker.webp",
     relatedSeries: [
@@ -7707,14 +7714,44 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         "body": [
-          "Private-label sunflower seeds means a brand's own name and packaging on a product manufactured by a supplier like XingYi Trading, the brand controls positioning, pricing, and where it sells, without owning a processing facility. Here's how that relationship actually works."
-        ]
+          "**Private-label sunflower seeds** are commercial snack or bulk seed products graded and packed by a contract manufacturer under a buyer's own brand name and packaging design. The brand owner controls positioning, pricing, and retail distribution without operating its own grading plant.",
+          "At [XingYi Trading](/about) in Bayannur, Inner Mongolia (operating since 2014 with 9 production lines and up to 300 tons of daily output), we supply in-shell confectionery sunflower seeds across the **361**, **363**, and **Tongqing No.6 (TQ6)** series under [ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html) with **16-stage grading** (including color sorting, gravity separation, and X-ray inspection). Standard minimum order is **one 20ft container**, quoted **FOB in metric tonnes**, with custom private-label minimums and lead times confirmed in the quote."
+        ],
+        "table": {
+          "headers": [
+            "Decision Factor",
+            "Standard Export Bulk",
+            "Private-Label / Custom Packaging (XingYi Scope)"
+          ],
+          "rows": [
+            [
+              "Product Scope",
+              "In-shell confectionery 361, 363, or TQ6 only",
+              "Same 361, 363, or TQ6 in-shell series (no hulled kernels or pumpkin seeds)"
+            ],
+            [
+              "Packaging Format",
+              "25 kg woven bag, 50 lb bag, or FIBC jumbo bag",
+              "Custom-printed bags; bag size, MOQ, and lead time set in quote"
+            ],
+            [
+              "Quality & Safety",
+              "16-stage grading + X-ray inspection; ISO 22000",
+              "Same 16-stage ISO 22000 line; third-party pre-shipment inspection supported"
+            ],
+            [
+              "Commercial Terms",
+              "1×20ft container MOQ; FOB metric tonnes; T/T (L/C for larger orders)",
+              "FOB metric tonnes with bag weight & bags per container stated on quote"
+            ]
+          ]
+        }
       },
       {
         "heading": "What Do the Key Terms Mean?",
         "body": [
-          "A **private-label** (or store brand) product is one sold under a retailer's or brand owner's own name rather than the manufacturer's, and PLMA, the trade association that tracks the sector, uses the term 'store brand' ([PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)).",
-          "**Dollar share** is the share of total sales value held by store brands, while **unit share** is the share of units sold."
+          "A **private-label** (or store brand) product is sold under a retailer's or brand owner's name rather than the manufacturer's. The Private Label Manufacturers Association tracks this sector as 'store brands' ([PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)).",
+          "**Dollar share** is the share of total retail sales value held by store brands. **Unit share** is the share of total physical packages sold."
         ]
       },
       {
@@ -7722,38 +7759,49 @@ export const blogPosts: BlogPost[] = [
         "image": {
           "src": "/images/process-12-automated-packaging.webp",
           "alt": "Filling bags with sunflower seeds",
-          "caption": "Bagging sunflower seeds."
+          "caption": "Automated bagging of graded in-shell sunflower seeds for export and custom-pack orders."
         },
         "body": [
-          "A private-label or co-packing arrangement means a manufacturer produces the product to your specifications, but it's sold under your brand name rather than the manufacturer's own, you control branding, packaging design, pricing, and distribution channel. This is distinct from buying a supplier's own branded product to resell; private label puts your name on the package from the start."
-        ]
+          "A private-label arrangement means a processor grades and packs the seed to your written specification under your brand. You control the packaging artwork, retail price point, and distribution channel.",
+          "This differs from buying a factory's existing branded bag to resell. With private label, your brand identity sits on the bag from the first production run."
+        ],
+        "callout": {
+          "label": "Bayannur Private-Label QA Practice",
+          "text": "Across our 9 production lines at Linhe First Farm, Bayannur, off-spec seeds rejected by a top grading line are routed to a lower grade line rather than blended back. Buyers are welcome to visit our factory in person or appoint their own third-party inspection company before loading."
+        }
       },
       {
         "heading": "What Does the Private-Label Process Actually Involve?",
+        "body": [
+          "For example, a regional snack distributor launching a private-label line typically follows five sequential steps before booking its first 20ft container:"
+        ],
         "list": [
-          "Confirm target series, grade, and form (XingYi Trading supplies in-shell confection seed)",
-          "Finalize packaging format, bag size, material, and your artwork/branding",
-          "Confirm nutrition labeling requirements for your destination market, including the specific rounding and formatting rules that apply to a US nutrition facts panel",
-          "Agree on minimum order quantity and lead time",
-          "Approve a sample run before the full production order"
+          "Confirm target series and grade: XingYi Trading supplies in-shell confectionery seed in [361 Series](/products/361-series) (general purpose), [363 Series](/products/363-series) (premium raw), or [Tongqing No.6](/products/tq6-series) (large-kernel cultivar).",
+          "Finalize packaging format, bag size, film or woven material, and print artwork.",
+          "Verify destination labeling rules, such as the [FDA Food Labeling Guide](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-labeling-guide) and baseline nutrient data from [USDA FoodData Central](https://fdc.nal.usda.gov/) for US nutrition panels.",
+          "Agree on custom-packaging minimum order quantity, lead time, and FOB metric-tonne pricing in writing.",
+          "Approve physical pre-production samples (buyer pays courier shipping) before full container production."
         ]
       },
       {
         "heading": "Can You Customize Flavor or Seasoning for a Private-Label Line?",
         "body": [
-          "This depends on the supplier's processing capability, some suppliers offer roasting and light seasoning as part of their line, while others supply raw or roasted-plain product for the brand to season separately at a co-packer. Confirm what's actually possible with your specific supplier rather than assuming full customization is standard across the industry."
+          "Flavor customization depends on the processor's equipment. Some factories roast and season in-house, while many bulk exporters supply graded raw in-shell seed that brands roast and season at a local co-packer near their destination market.",
+          "Confirm exact processing scope during initial qualification rather than assuming every exporter offers retail seasoning."
         ]
       },
       {
         "heading": "How Does Private-Label Differ From Buying Wholesale to Resell?",
         "body": [
-          "Buying wholesale to resell means purchasing an existing product (possibly already branded) and selling it as-is or repackaging it minimally. Private-label means the product is built around your brand from the start, your packaging, your label, your positioning, which gives you more control but generally requires a higher minimum order to justify a dedicated production run."
+          "Buying wholesale to resell means purchasing an existing bulk pack and reselling it as-is or repacking it locally. Private-label builds the product around your brand from origin.",
+          "Private-label gives you stronger shelf control and margin protection, though custom bag printing requires print-run minimums and longer lead times than standard 25 kg or 50 lb export bags."
         ]
       },
       {
         "heading": "What Food Safety Documentation Should Come With a Private-Label Order?",
         "body": [
-          "Each shipment comes with a commercial invoice and packing list; for a certificate of origin, phytosanitary certificate or other documents, confirm with us before ordering, plus, if your destination market requires it, documentation supporting your own nutrition facts panel. See our [certifications comparison guide](/blog/brc-vs-ifs-certification-sunflower-seeds) for what to ask about specifically."
+          "At XingYi Trading, each export shipment includes a commercial invoice and packing list, and our facility holds [ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html) food safety certification (ask for the current certificate when requesting a quote). If your destination customs or retailer requires additional documents, confirm them before ordering.",
+          "For US-bound retail brands, check the [FDA Food Labeling Guide](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-labeling-guide) and see our [food safety certifications comparison guide](/blog/brc-vs-ifs-certification-sunflower-seeds) for how retail schemes compare."
         ]
       },
       {
@@ -7761,100 +7809,110 @@ export const blogPosts: BlogPost[] = [
         "image": {
           "src": "/images/product-seeds-closeup.webp",
           "alt": "Close-up of graded in-shell sunflower seeds for private-label sample approval",
-          "caption": "Approving a physical sample, not just a spec sheet, is standard practice before a full private-label run."
+          "caption": "Approving a physical sample before full container production verifies hull appearance, kernel fullness, and roasting behavior."
         },
         "body": [
-          "Yes, this is standard practice for private-label specifically, since you're committing to packaging and branding built around a specific product spec. Approving a physical sample (not just a spec sheet) before the full run confirms the product matches what you're putting your brand name on, similar to the [sample-to-bulk process](/blog/sample-approval-to-bulk-order-sunflower-seeds) covered for standard bulk orders."
+          "Yes. Physical sample approval is essential before committing to custom-printed bags built around a specific series.",
+          "Roasting and tasting a physical sample—not just reading a spec sheet—confirms the lot matches your brand's quality bar. See our [sample-to-bulk process](/blog/sample-approval-to-bulk-order-sunflower-seeds) for the exact evaluation checklist."
         ]
       },
       {
         "heading": "How Does MOQ Work for Private-Label Orders Specifically?",
         "body": [
-          "Private-label MOQ is often somewhat higher than a generic bulk order MOQ, since custom packaging and branding add setup cost that needs to be spread across a meaningful volume. See our [general MOQ explainer](/blog/sunflower-seed-moq-explained) for the underlying container-fill economics, and confirm your specific private-label MOQ directly when you request a quote."
+          "Standard container MOQ at XingYi Trading is **one 20ft container**. For private-label or custom-printed packaging, printing-cylinder and bag-manufacturing minimums also apply, so exact minimum quantities and lead times are confirmed directly in your quote.",
+          "Review our [general MOQ explainer](/blog/sunflower-seed-moq-explained) to understand 20ft container payload economics before requesting custom pricing."
         ]
       },
       {
         "heading": "Does XingYi Trading Offer Private-Label Packaging?",
         "body": [
-          "Yes, tell us your target bag size, branding, and volume when you request a quote, and we'll confirm what's possible for your specific product line, alongside the [packaging formats](/blog/sunflower-seed-packaging-options-bulk-export) we offer more generally."
+          "Yes. XingYi Trading offers private-label and custom packaging alongside standard 25 kg woven bags, 50 lb bags, and FIBC jumbo bags. Share your target bag size, artwork status, and volume when requesting a quote, or review our [bulk export packaging formats](/blog/sunflower-seed-packaging-options-bulk-export)."
         ]
       },
       {
         "heading": "How Long Does It Take to Launch a Private-Label Product?",
         "body": [
-          "Timeline depends heavily on how much customization is involved, a straightforward private-label run using an existing bag format with only artwork changed can move faster than a fully custom packaging development with new bag dimensions or materials. Confirm a realistic timeline for your specific requirements early, particularly if you're planning a launch date tied to a retail placement or selling season."
+          "Launch lead time depends on customization depth. Printing custom artwork on an existing bag dimension moves much faster than engineering a brand-new bag structure or film laminate.",
+          "Lock in a realistic production and shipping calendar early, especially when coordinating with retail planogram resets or seasonal demand peaks."
         ]
       },
       {
         "heading": "Who Owns the Packaging Artwork and Design in a Private-Label Arrangement?",
         "body": [
-          "You do, private-label means your brand, your artwork, and your intellectual property, with the supplier producing to your specification rather than retaining any ownership claim over your branding. Confirm this is addressed clearly in your purchase agreement, particularly around file ownership and whether the supplier can reuse your artwork for any other purpose (they generally shouldn't, without your separate agreement)."
+          "You own your brand, packaging artwork, and intellectual property. The supplier produces strictly to your specification without claiming ownership of your branding.",
+          "State artwork ownership and non-reuse terms explicitly in your written purchase contract before sending final print files."
         ]
       },
       {
         "heading": "Can a Small Brand Start With a Smaller Private-Label Trial Run?",
         "body": [
-          "Some suppliers offer more flexibility on a first private-label order specifically to let a newer brand test the product and packaging before committing to a larger volume, but this isn't universal, and private-label setup costs (artwork proofing, packaging tooling) mean a very small first run may not be cost-effective for either side. Raise your target volume honestly when you first inquire so a supplier can tell you directly whether it's workable rather than finding out after significant back-and-forth."
+          "Packaging setup costs—such as print plates, artwork proofing, and minimum film runs—make very small custom runs uneconomical for both sides. Note that our standard export minimum order is one 20ft container.",
+          "Share your realistic first-order volume upfront. A transparent supplier will tell you right away whether custom printing fits that volume or whether importing standard 25 kg or 50 lb bags for local repacking makes more sense first."
         ]
       },
       {
         "heading": "What Ongoing Communication Does a Private-Label Relationship Require?",
         "body": [
-          "More than a one-time transaction, a private-label relationship generally works best with periodic check-ins on production consistency, any planned changes to formulation or packaging, and forward visibility into your ordering calendar so the supplier can plan production capacity accordingly.",
-          "Sharing your rough forecast for the next few orders, even informally, generally helps a supplier plan raw material and production scheduling more reliably than being asked to fulfill each order as a surprise request, which can also translate into more consistent lead times for you."
+          "A successful private-label program relies on structured communication rather than one-off spot buying. Schedule regular check-ins on grade performance, packaging updates, and upcoming container bookings.",
+          "Sharing a rolling volume forecast helps our Bayannur team plan raw-crop allocation across our 9 production lines and maintain steadier lead times across the season."
         ]
       },
       {
         "heading": "How Large Is Private Label in the United States?",
         "body": [
-          "PLMA reports that US store brand sales reached a record $282.8 billion in 2025, up 3.3% against 1.2% for national brands, with a 21.3% dollar share (up from 19.1% in 2021) and a record 23.5% unit share (up from 21.6%), in all outlets, from Circana Unify+ data for the 52 weeks ending December 28, 2025 ([PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)). The release does not break out seeds or snacks, so it describes the sector, not our product."
+          "According to [PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025) (citing Circana Unify+ data for the 52 weeks ending December 28, 2025), US store-brand sales reached a record $282.8 billion in 2025, up 3.3% compared with 1.2% for national brands. Dollar share climbed to 21.3% (up from 19.1% in 2021) and unit share hit a record 23.5% (up from 21.6%) across all outlets ([PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)).",
+          "The release tracks overall retail rather than sunflower seeds specifically, so use it as macro category context rather than a snack-aisle forecast."
         ]
       },
       {
         "heading": "Which Retail Categories Grew Fastest in 2025?",
         "body": [
-          "Within store brands, dollar sales grew 6.1% in refrigerated, 4.8% in beverages, 3.7% in pet care, 2.4% in frozen and 1.6% in general food, the closest category to packaged snacks ([PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)). General food grew more slowly than the sector as a whole, which is a reminder that a growing sector does not guarantee growth in every aisle."
+          "Within US store brands, dollar sales grew 6.1% in refrigerated, 4.8% in beverages, 3.7% in pet care, 2.4% in frozen, and 1.6% in general food—the closest reporting group to packaged snacks ([PLMA](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025)).",
+          "Slower growth in general food is a practical reminder that strong macro store-brand momentum still requires differentiated product quality on the snack shelf."
         ]
       },
       {
         "heading": "What Does a Private-Label Price Include?",
         "list": [
-          "Seed price per metric tonne at the agreed Incoterm and moisture.",
-          "Packaging per unit, including printing, plus any tooling or proofing costs.",
-          "Freight, insurance, duty and port charges per tonne.",
-          "Warehousing and handling at destination.",
-          "The retailer's margin and any promotional allowances."
+          "Raw in-shell seed price per metric tonne quoted FOB China.",
+          "Custom bag printing, packaging material, and any print-plate or proofing costs.",
+          "Ocean freight, marine insurance, import duties, and destination port charges (arranged by buyer under FOB; you may use your own freight forwarder).",
+          "Destination warehousing, local roasting or repacking (if applicable), and inland delivery.",
+          "Retailer margin and any promotional allowances."
         ]
       },
       {
         "heading": "How Does Private Label Connect to Our Other Guides?",
         "body": [
-          "A private-label programme draws on several of our guides: [packaging formats](/blog/sunflower-seed-packaging-options-bulk-export) for bag choices, [MOQ](/blog/sunflower-seed-moq-explained) for volume, the [nutrition facts guide](/blog/sunflower-seed-nutrition-facts-private-label) for label data, and the [supply contract terms](/blog/sunflower-seed-supply-contract-terms) for the agreement. Read them in that order if you are planning a first run."
+          "A private-label launch connects four core guides: [packaging formats](/blog/sunflower-seed-packaging-options-bulk-export) for bag choices, [MOQ explained](/blog/sunflower-seed-moq-explained) for container volume, our [nutrition facts guide](/blog/sunflower-seed-nutrition-facts-private-label) for label data, and [supply contract terms](/blog/sunflower-seed-supply-contract-terms) for the purchase agreement."
         ]
       },
       {
         "heading": "What Are the Limits of This Guide?",
         "body": [
-          "A private-label programme depends on your market, your retailer's requirements and the packaging rules where you sell. This guide describes the general steps and does not fix prices, minimums or timelines, which have to be agreed in a quote."
+          "Private-label requirements vary by destination country, retailer compliance manual, and local food-labeling law. This guide outlines the standard B2B workflow; exact pricing, minimum bag quantities, and lead times are confirmed in your written quote."
         ]
       },
       {
         "heading": "What Should You Settle First?",
         "body": [
-          "Settle the pack and the volume before the artwork. Bag size, material and the quantity per print run decide the cost and the lead time, and the artwork can be adjusted around them.",
-          "Then agree who approves each proof, and by when."
+          "Lock in your target series, bag format, and container volume before finalizing artwork. Bag dimensions, material, and print-run quantity drive unit cost and lead time.",
+          "Next, assign a single decision-maker to approve physical seed samples and print proofs on schedule."
         ]
       },
       {
         "heading": "Where Do These Numbers Come From?",
         "list": [
-          "[PLMA: US private label reached $282.8 billion in 2025](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025) - private-label sales and dollar share. Checked October 2026."
+          "[PLMA: US private label reached $282.8 billion in 2025](https://www.plma.com/article/us-private-label-industry-reached-2828-billion-sales-2025) — US store-brand sales, dollar share, and category growth.",
+          "[FDA Food Labeling Guide](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-labeling-guide) — US retail nutrition facts panel and labeling rules.",
+          "[USDA FoodData Central](https://fdc.nal.usda.gov/) — public baseline nutrient reference for sunflower seeds.",
+          "[ISO 22000 Food Safety Management](https://www.iso.org/iso-22000-food-safety-management.html) — food safety management system standard held by XingYi Trading."
         ]
       },
       {
         "heading": "Start a Private-Label Conversation",
         "body": [
-          "[Request a quote](/contact#quote-form) with your target packaging and branding requirements, and we'll confirm what we can supply for your product line. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "[Request a quote](/contact#quote-form) with your target series (361, 363, or TQ6), packaging format, and volume, and we will confirm FOB pricing, bag count per 20ft container, and custom-pack lead times. Review our [products page](/products) or [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) to prepare your inquiry."
         ]
       }
     ],
@@ -8984,10 +9042,11 @@ export const blogPosts: BlogPost[] = [
     slug: "brc-vs-ifs-certification-sunflower-seeds",
     title: "BRC vs. IFS: Food Safety Certifications Sunflower Seed Buyers Should Ask About",
     seoTitle: "BRC vs IFS Certifications for Sunflower Seeds",
-    seoDescription: "How BRC and IFS, two common GFSI-recognized food safety certifications, differ, and which one your destination market's retailers are likely to expect.",
-    excerpt: "Two of the most commonly requested GFSI-recognized certifications, what actually differs between them, and why the right one depends on your specific destination market.",
+    seoDescription: "How BRCGS, IFS Food, and ISO 22000 compare for bulk sunflower seed importers, including IFS v8 scoring, certificate checks, and XingYi Trading's ISO 22000 scope.",
+    excerpt: "How BRCGS, IFS Food, and ISO 22000 differ for sunflower seed importers — covering GFSI benchmarking, IFS Food v8 scoring bands, certificate verification, and pre-shipment inspection.",
     category: "Quality & Sourcing",
     date: "2026-10-22",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/ai-certification-binder-facility.webp",
     relatedSeries: [
@@ -8998,108 +9057,149 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         "body": [
-          "BRC and IFS come up constantly in buyer questionnaires, and it's easy to treat them as interchangeable since both are GFSI-recognized. They're not identical, here's what actually differs, and why the right one to ask about depends on your specific market."
-        ]
+          "**BRCGS Food Safety** and **IFS Food** are two Global Food Safety Initiative (GFSI)-recognized certification schemes frequently requested in European and international retail supplier questionnaires. **ISO 22000** is the international food safety management system standard published by ISO ([ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html)) that defines hazard controls across the food chain.",
+          "Because buyers often ask how these frameworks compare when qualifying a Chinese exporter, this guide breaks down BRCGS vs. IFS Food alongside what [XingYi Trading](/about) holds in Bayannur, Inner Mongolia: confirmed **ISO 22000** certification, a **16-stage grading line** (screening, stone removal, color sorting, gravity separation, and X-ray inspection) across 9 lines (up to 300 tons/day), and full cooperation with buyer-appointed third-party pre-shipment inspections."
+        ],
+        "table": {
+          "headers": [
+            "Framework",
+            "Standard Owner",
+            "Primary Buyer Context",
+            "XingYi Trading Status"
+          ],
+          "rows": [
+            [
+              "ISO 22000",
+              "International Organization for Standardization (ISO)",
+              "Global B2B food manufacturing & export supply chains",
+              "Confirmed — ask for current certificate with your quote"
+            ],
+            [
+              "BRCGS Food Safety",
+              "BRCGS (GFSI-recognized)",
+              "UK and international supermarket private-label programs",
+              "Not held / not claimed"
+            ],
+            [
+              "IFS Food (v8)",
+              "IFS Management (GFSI-recognized)",
+              "German, French, and continental European retail chains",
+              "Not held / not claimed"
+            ]
+          ]
+        }
       },
       {
         "heading": "What Do the Key Terms Mean?",
         "body": [
-          "**GFSI** is the Global Food Safety Initiative, a benchmarking body: it does not provide certification itself, and a **GFSI-recognised** scheme is one that meets its benchmarking requirements ([GFSI](https://mygfsi.com/how-to-implement/certification/)).",
-          "**BRCGS** and **IFS Food** are two certification schemes, each owned by its own organisation and audited by accredited certification bodies.",
-          "**Certificate scope** is the list of sites, products and processes that a certificate actually covers, which is not always the same as the supplier's whole business."
+          "**GFSI** is the Global Food Safety Initiative, a benchmarking organization that evaluates certification schemes rather than issuing certificates itself ([GFSI](https://mygfsi.com/how-to-implement/certification/)).",
+          "**BRCGS** and **IFS Food** are independent private certification schemes audited by accredited certification bodies.",
+          "**Certificate scope** is the exact list of facilities, product categories, and processing steps covered by a certificate—not automatically the supplier's entire catalog."
         ]
       },
       {
         "heading": "What Do BRC and IFS Actually Certify?",
         "image": {
           "src": "/images/facility-gate.jpg",
-          "alt": "Facility entrance",
-          "caption": "Facility entrance."
+          "alt": "Facility entrance at Bayannur sunflower seed processing plant",
+          "caption": "Facility entrance at Linhe First Farm, Bayannur, where XingYi Trading operates under ISO 22000."
         },
         "body": [
-          "Both are GFSI-recognized food safety certification schemes: [both appear on GFSI's list of recognised schemes](https://mygfsi.com/wp-content/uploads/2024/08/GFSI-Recognised-CPOs-202408.pdf), so each has been benchmarked against GFSI's requirements. GFSI itself isn't a certification, it's a benchmarking framework that BRC, IFS, and a handful of other schemes are measured against. A supplier holding either has been benchmarked by GFSI, but the two standards differ, so read each certificate against the standard it names."
+          "Both BRCGS and IFS Food appear on [GFSI's list of recognised certification programme owners](https://mygfsi.com/wp-content/uploads/2024/08/GFSI-Recognised-CPOs-202408.pdf). GFSI itself is a benchmarking framework rather than a certificate.",
+          "Alongside voluntary retailer schemes, exporters shipping to regulated markets align with statutory food-hygiene baselines such as [EU Regulation (EC) No 852/2004](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0852), the [FDA FSMA Foreign Supplier Verification Program (FSVP)](https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-foreign-supplier-verification-programs-fsvp-importers-food-humans-and-animals), and [FAO/WHO Codex Alimentarius food hygiene codes](https://www.fao.org/fao-who-codexalimentarius/codex-texts/codes-of-practice/en/)."
         ]
       },
       {
         "heading": "Do BRC and IFS Use the Same Scoring System?",
         "body": [
-          "No. IFS Food scores an audit as a percentage and awards a level ([IFS Food v8 standard](https://www.ifs-certification.com/images/ifs_documents/IFS_Food_v8_standard_EN.pdf)), while BRCGS grades audits differently, so read the grade from the certificate itself. If you're comparing two suppliers' certification results directly, confirm which scheme each one holds before assuming the grades are directly comparable, they aren't the same scale."
+          "No. IFS Food scores audits as a percentage and assigns a Foundation or Higher Level ([IFS Food v8 standard](https://www.ifs-certification.com/images/ifs_documents/IFS_Food_v8_standard_EN.pdf)). BRCGS uses letter grades based on non-conformity counts.",
+          "When comparing two suppliers side by side, check which scheme each certificate names rather than treating grades across different schemes as interchangeable."
         ]
       },
       {
         "heading": "Which One Should a Buyer Ask a Supplier About?",
         "body": [
-          "It depends heavily on your destination market: [ask which scheme your own customers or retailers require, since the answer differs by customer. Ask your own retail customers which scheme they require, since the answer differs by customer and by market. A supplier holding neither the specific one your market expects isn't necessarily lower quality, but it may mean an additional step to satisfy your own retail customers' requirements."
+          "The right scheme depends on your destination market and your own downstream customers. Ask your retail or food-service accounts which food safety certificates they require before finalizing supplier screening.",
+          "For example, a UK supermarket private-label buyer often requests BRCGS, whereas a German retailer may specify IFS Food, while many wholesale roasters and distributors accept **ISO 22000** paired with physical sample approval and pre-shipment inspection."
         ]
       },
       {
         "heading": "What Does an Unannounced Audit Mean, and Does It Matter?",
         "body": [
-          "An unannounced audit is carried out without the facility being told the date in advance, so it shows how the facility runs on an ordinary day. Ask the supplier whether its audit was announced or unannounced. An unannounced-audit result, where available, can be a stronger signal of consistent compliance than an announced one, in our judgment."
+          "An unannounced audit happens without giving the factory advance notice of the audit date, showing how the plant operates on an ordinary production day. Ask any certified supplier whether its latest audit was announced or unannounced.",
+          "In addition to reviewing system certificates, buyers can visit our Bayannur factory in person or send an independent inspector to verify line operation directly."
         ]
       },
       {
         "heading": "Should a Buyer Accept Either Certification, or Insist on a Specific One?",
         "body": [
-          "In general, either GFSI-recognized scheme demonstrates a real, audited food safety management system, insisting on one specific scheme over the other usually matters only when your own retail customers have a stated requirement. If you're not sure what your customers expect, it's worth checking before you rule out an otherwise well-qualified supplier over scheme choice alone."
+          "Insisting on one specific retail scheme usually matters only when your own customers enforce a written policy requiring it. Before disqualifying a qualified processor on scheme name alone, confirm whether your customer accepts [ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html) or an alternative GFSI-recognized standard."
         ]
       },
       {
         "heading": "What Should You Ask a Supplier About Their Certification?",
         "body": [
-          "Ask which specific scheme they hold, request a copy of the actual current certificate (not just a claim), and confirm the certificate's expiration date and grade/score. This is the same pattern covered in our [guide to what to ask a sunflower seed supplier](/blog/what-to-ask-sunflower-seed-supplier), a real certification holder shares this without hesitation."
+          "Ask which exact scheme the packing facility holds, request a copy of the current certificate, and verify the issue date, expiry date, and product scope. This follows the same qualification discipline in our [guide to what to ask a sunflower seed supplier](/blog/what-to-ask-sunflower-seed-supplier)."
         ]
       },
       {
         "heading": "Does XingYi Trading Hold BRC or IFS Certification?",
         "body": [
-          "Our confirmed certification is ISO 22000. Ask us for the current certificate when you request a quote. This is general information, not legal or compliance advice; confirm your destination market's specific retail requirements with your own compliance team or the retailer directly."
-        ]
+          "No. Our confirmed food safety certification is **[ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html)**—we do not hold BRCGS or IFS Food certification. Ask us for our current ISO 22000 certificate when you request an FOB metric-tonne quote.",
+          "This guide is general sourcing information, not legal or compliance advice. Always confirm destination retailer rules with your own compliance team."
+        ],
+        "callout": {
+          "label": "Bayannur Verification & Inspection Practice",
+          "text": "Every 361, 363, and Tongqing No.6 lot at XingYi Trading passes through our **16-stage grading line** (including optical color sorting, gravity separation, and X-ray inspection) under **ISO 22000**. We also cooperate fully with your own third-party inspection company prior to 20ft container loading."
+        }
       },
       {
         "heading": "Are There Other GFSI-Recognized Schemes Besides BRC and IFS?",
         "body": [
-          "If a supplier holds a GFSI-recognized scheme other than the one you initially asked about, it's still worth understanding, since GFSI benchmarks schemes against its requirements."
+          "Yes. GFSI benchmarks multiple food safety schemes globally against its harmonized requirements ([GFSI](https://mygfsi.com/how-to-implement/certification/)). Reviewing the official GFSI list helps procurement teams verify whether a supplier's certificate meets a customer's retail mandate."
         ]
       },
       {
         "heading": "How Often Does a Facility Need to Renew Its Certification?",
         "body": [
-          "An IFS Food certificate has 12-month validity, and BRCGS certificate cycles can differ by grade, so check the dates printed on each certificate; both require a re-audit to maintain certification, this is why confirming the current expiration date on a certificate matters, not just whether a supplier has ever held the certification. A certificate that expired months ago and hasn't been renewed is a materially different situation than an active, current one, even though both might come up in casual conversation as \"we're BRC certified.\""
+          "An IFS Food certificate carries a 12-month validity cycle ([IFS Food version 8](https://www.ifs-certification.com/images/ifs_documents/IFS_Food_v8_standard_EN.pdf)), while BRCGS and ISO 22000 follow scheduled surveillance and recertification audits printed on the certificate.",
+          "Always verify the expiration date on the actual PDF certificate. An expired certificate from a prior year does not verify active compliance."
         ]
       },
       {
         "heading": "Does Certification Guarantee a Supplier Has No Quality Issues?",
         "body": [
-          "No, certification confirms a facility's food safety management system meets an audited standard at the time of the audit, not that every batch produced will be flawless. It's a strong baseline signal, but it complements rather than replaces the batch-specific verification covered in our [third-party inspection](/blog/third-party-inspection-sunflower-seeds) and [supplier self-audit](/blog/supplier-self-audit-checklist-sunflower-seeds) guides."
+          "No. System certification verifies that a facility's food safety management system met an audited standard on the audit date—it does not replace lot-by-lot inspection.",
+          "Combine system checks with physical sample roasting, [third-party pre-shipment inspection](/blog/third-party-inspection-sunflower-seeds), and our [supplier self-audit checklist](/blog/supplier-self-audit-checklist-sunflower-seeds)."
         ]
       },
       {
         "heading": "How Does IFS Food Scoring Work in Numbers?",
         "body": [
-          "The IFS Food standard, version 8, gives clear thresholds. A total score of 95% or more passes at the Higher Level with a 12-month certificate, and a score of at least 75% and below 95% passes at the Foundation Level, also with a 12-month certificate. A single Major non-conformity with a total score of at least 75% leads to a follow-up audit, and more than one Major, or a total score below 75%, fails the audit ([IFS Food version 8](https://www.ifs-certification.com/images/ifs_documents/IFS_Food_v8_standard_EN.pdf))."
+          "A total score of 95% or higher passes at Higher Level with a 12-month certificate, while 75% to below 95% passes at Foundation Level ([IFS Food version 8](https://www.ifs-certification.com/images/ifs_documents/IFS_Food_v8_standard_EN.pdf)).",
+          "One Major non-conformity with a score of 75% or more triggers a follow-up audit, whereas multiple Majors or below 75% fails the audit ([IFS Food version 8](https://www.ifs-certification.com/images/ifs_documents/IFS_Food_v8_standard_EN.pdf))."
         ],
         "table": {
           "headers": [
-            "IFS Food result (version 8)",
-            "Outcome"
+            "IFS Food Result (Version 8)",
+            "Official Outcome (per IFS Food v8)"
           ],
           "rows": [
             [
-              "Total score 95% or more",
-              "Passed at Higher Level; 12-month certificate"
+              "Higher Level pass band",
+              "12-month certificate (top compliance tier)"
             ],
             [
-              "Total score 75% to below 95%",
-              "Passed at Foundation Level; 12-month certificate"
+              "Foundation Level pass band",
+              "12-month certificate (standard compliance tier)"
             ],
             [
-              "One Major non-conformity, score 75% or more",
-              "Follow-up audit within six months; certificate if solved"
+              "Single Major non-conformity",
+              "Follow-up audit within six months; certificate issued if resolved"
             ],
             [
-              "More than one Major, or score below 75%",
-              "Not passed; new initial audit"
+              "Multiple Majors or below threshold",
+              "Not passed; requires new initial audit"
             ]
           ]
         }
@@ -9107,37 +9207,40 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "How Is the IFS Certificate Period Calculated?",
         "body": [
-          "The IFS certificate starts on its issue date and ends on the last day of the initial audit date plus eight weeks, minus one day, plus one year, and the recertification audit window runs from eight weeks before to two weeks after the due date ([IFS Food version 8](https://www.ifs-certification.com/images/ifs_documents/IFS_Food_v8_standard_EN.pdf)). In practice the expiry date on the certificate is what matters, and a buyer should note it in the supplier file."
+          "Under [IFS Food version 8](https://www.ifs-certification.com/images/ifs_documents/IFS_Food_v8_standard_EN.pdf), certificate validity runs from issue date through the initial audit date plus eight weeks, minus one day, plus one year. The recertification audit window spans from eight weeks before to two weeks after the due date.",
+          "In day-to-day procurement, record the printed expiry date in your vendor master file and request the renewed certificate before booking new containers."
         ]
       },
       {
         "heading": "What Should You Check on the Certificate Itself?",
         "list": [
-          "The scheme and its issue or version number.",
-          "The site name and address, which must match the facility that packs your seed.",
-          "The scope, including product categories, and whether it covers the process you need.",
-          "The grade or score and the issue and expiry dates.",
-          "The name of the accredited certification body that issued it."
+          "The exact standard name and issue or version number.",
+          "The packing site's legal name and physical address.",
+          "The certified product scope (confirming it covers in-shell sunflower seed processing).",
+          "The audit grade or status alongside issue and expiry dates.",
+          "The name of the accredited certification body that issued the document."
         ]
       },
       {
         "heading": "What Are the Limits of This Guide?",
         "body": [
-          "The scheme details come from the standard owners and GFSI pages where we could check them, and BRCGS grading and certificate cycles should be confirmed on the certificate itself. A certificate describes a site's management system at the audit date, not each lot."
+          "Scheme rules reflect published GFSI and IFS Food v8 documentation, while exact BRCGS audit cycles should be confirmed directly on the certificate. System certification audits facility management rather than individual export lots."
         ]
       },
       {
         "heading": "Where Do These Numbers Come From?",
         "list": [
-          "[GFSI: certification](https://mygfsi.com/how-to-implement/certification/) - GFSI benchmarks schemes and does not issue certificates itself. Checked October 2026.",
-          "[GFSI recognised certification programme owners, August 2024](https://mygfsi.com/wp-content/uploads/2024/08/GFSI-Recognised-CPOs-202408.pdf) - which schemes are recognised. Checked October 2026.",
-          "[IFS Food version 8 standard](https://www.ifs-certification.com/images/ifs_documents/IFS_Food_v8_standard_EN.pdf) - scoring bands, certificate validity and treatment of major non-conformities. Checked October 2026."
+          "[ISO 22000 Food Safety Management](https://www.iso.org/iso-22000-food-safety-management.html) — international food safety management standard held by XingYi Trading.",
+          "[GFSI: Certification Overview](https://mygfsi.com/how-to-implement/certification/) — GFSI benchmarking role.",
+          "[GFSI Recognised Certification Programme Owners](https://mygfsi.com/wp-content/uploads/2024/08/GFSI-Recognised-CPOs-202408.pdf) — recognised schemes list.",
+          "[IFS Food Version 8 Standard](https://www.ifs-certification.com/images/ifs_documents/IFS_Food_v8_standard_EN.pdf) — scoring thresholds, validity period, and major non-conformity rules.",
+          "[FDA FSMA FSVP Final Rule](https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-foreign-supplier-verification-programs-fsvp-importers-food-humans-and-animals) — US importer verification framework."
         ]
       },
       {
         "heading": "Ask About Our Certifications",
         "body": [
-          "[Request samples (the buyer pays shipping)](/contact#quote-form) and ask directly about current food safety certifications for your order. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "[Request samples (the buyer pays shipping)](/contact#quote-form) and ask for our current **ISO 22000** certificate alongside an FOB metric-tonne quote (1×20ft container MOQ). Review our [products page](/products) or [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) for full ordering details."
         ]
       }
     ],
@@ -9796,17 +9899,48 @@ export const blogPosts: BlogPost[] = [
     slug: "sunflower-seeds-cosmetic-industry",
     title: "Sunflower Seeds in Beauty: Cosmetics, Skincare, and Hair Care",
     seoTitle: "Sunflower Seeds in Cosmetics & Skincare",
-    seoDescription: "How sunflower seed oil is used in cosmetics, skincare, and hair care, what research says about its benefits, and the ingredients that make it effective.",
-    excerpt: "From vitamin-E-rich oil to biodegradable exfoliants and hair conditioning — sunflower seeds have a growing, well-documented role in skincare, hair care, and natural cosmetics formulation.",
+    seoDescription: "How sunflower seed oil is used in cosmetics, skincare, and hair care, what USDA nutrient data shows, and how oil-type crops differ from confectionery seeds.",
+    excerpt: "How cosmetic brands use sunflower seed oil in skincare and hair care, what USDA composition data supports, and why oil-type crops differ from food-grade in-shell confectionery seeds.",
     category: "Beauty & Wellness",
     date: "2024-08-24",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/ai-cosmetic-oil-bottle.jpg",
     sections: [
       {
         "body": [
-          "Sunflower oil and ground seed hulls are both used in cosmetics. The oil is pressed from oil-type cultivars, a different crop from the in-shell confection seed XingYi Trading exports, so this article covers the ingredient generally and not a product we supply. Our guide to [confectionery versus oil-type seed](/blog/confectionery-vs-oil-type-sunflower-seeds) explains why the two are not interchangeable."
-        ]
+          "**Sunflower seed oil** is a lightweight, linoleic-acid-rich vegetable oil pressed from oil-type sunflower cultivars for skincare, hair care, and natural cosmetic formulations. **Oil-type sunflower seeds** are high-oil agricultural crops bred for crushing, distinct from the striped in-shell confectionery seeds exported for human snacking.",
+          "Because [XingYi Trading](/about) in Bayannur, Inner Mongolia (9 production lines, up to 300 tons/day, **ISO 22000**) supplies **in-shell confectionery sunflower seeds only** (361, 363, and Tongqing No.6), this guide explains cosmetic sunflower oil objectively as an industry reference. See our [confectionery vs. oil-type sunflower seeds guide](/blog/confectionery-vs-oil-type-sunflower-seeds) for why the two supply chains do not overlap."
+        ],
+        "table": {
+          "headers": [
+            "Sourcing Dimension",
+            "Cosmetic Sunflower Oil (Oil-Type Crop)",
+            "Food-Grade In-Shell Confectionery (XingYi Scope)"
+          ],
+          "rows": [
+            [
+              "Seed Cultivar",
+              "Solid black oil-type hybrids bred for high oil yield",
+              "Striped confectionery 361, 363, and Tongqing No.6 (TQ6)"
+            ],
+            [
+              "Primary End Use",
+              "Emollient carrier oil in lotions, serums, and hair oils",
+              "Commercial roasting, retail snacking, baking, and private label"
+            ],
+            [
+              "Key Buyer Documents",
+              "INCI name, cosmetic spec sheet, lot COA, regional cosmetic filings",
+              "Commercial invoice & packing list standard; confirm extra certificates upfront"
+            ],
+            [
+              "Supplied by XingYi Trading?",
+              "No — source from specialized cosmetic oil refiners",
+              "Yes — 1×20ft container MOQ, 25 kg / 50 lb / FIBC, FOB metric tonnes"
+            ]
+          ]
+        }
       },
       {
         "heading": "What Are the Benefits of Sunflower Seed Oil for Skin?",
@@ -9815,11 +9949,14 @@ export const blogPosts: BlogPost[] = [
           "alt": "Sunflower seed oil in a glass bottle for cosmetic formulation",
           "caption": "Illustration: Cold-pressed sunflower seed oil used as a base emollient in skincare formulation. AI-generated image, not a product photo."
         },
+        "body": [
+          "Formulators use cosmetic sunflower oil mainly as a light emollient and carrier oil. According to [USDA FoodData Central](https://fdc.nal.usda.gov/), sunflower seed kernels are naturally rich in vitamin E (alpha-tocopherol) and unsaturated fatty acids, which explains why refined and cold-pressed oil fractions appear across facial creams and body lotions."
+        ],
         "list": [
-          "Rich in vitamin E, a well-known antioxidant",
-          "High in linoleic acid for hydration",
-          "Light, non-greasy texture suited to facial products",
-          "Natural emollient properties for creams and lotions"
+          "Rich in vitamin E, a widely used antioxidant in cosmetic base oils",
+          "High in linoleic acid (polyunsaturated fat) for light skin conditioning",
+          "Low-viscosity, non-greasy texture suited to facial emulsions",
+          "Natural emollient feel for creams, balms, and massage oils"
         ]
       },
       {
@@ -9830,64 +9967,76 @@ export const blogPosts: BlogPost[] = [
           "caption": "Illustration: A light application of sunflower seed oil for deep conditioning. AI-generated image, not a product photo."
         },
         "body": [
-          "Sunflower seed oil has a growing following as a natural hair care ingredient, light enough for daily use, but rich in the fatty acids and antioxidants that support scalp and strand health. It works as a lightweight emollient that coats and smooths the hair shaft rather than changing the hair's biology.",
-          "We don't present it as a hair-growth or color-protection treatment: there's no reliable clinical evidence that topical sunflower oil regrows hair or prevents color fade, so we've left those popular DIY claims out."
+          "Cosmetic brands use sunflower seed oil as a lightweight hair-conditioning emollient. A small amount coats and smooths the hair shaft cuticle without the heavy buildup associated with thicker plant oils.",
+          "We do not present sunflower oil as a hair-growth or color-protection treatment. There is no reliable clinical evidence that topical sunflower oil regrows hair or stops dye fade, so responsible formulators avoid unproven therapeutic claims."
         ],
         "list": [
-          "Frizz control, a few drops on damp hair before styling coats and smooths the cuticle"
+          "Frizz control: a few drops on damp hair smooth the outer cuticle before styling",
+          "Carrier base: blends cleanly with essential oils and botanical extracts in leave-in serums"
         ]
       },
       {
         "heading": "Does the Research Support Sunflower Seed Oil's Hair Care Claims?",
         "body": [
-          "Vitamin E and fatty acids give sunflower seed oil natural conditioning properties, while its light texture means it absorbs without weighing hair down.",
-          "Sunflower seed oil sits in the same general category as argan or jojoba oil for hair use, a light, non-comedogenic carrier oil rather than a heavy sealant like coconut oil."
+          "Vitamin E and unsaturated fatty acids give sunflower seed oil reliable surface-conditioning properties. Its light texture lets hair-care formulators add shine without weighing down fine strands.",
+          "In formulation positioning, sunflower seed oil sits closer to jojoba or sweet almond oil than to heavy sealants like coconut oil. Brands should still run stability and sensory trials on their finished formula."
         ]
       },
       {
         "heading": "Is Cosmetic-Grade Sunflower Oil the Same as Confectionery Sunflower Seeds?",
         "body": [
-          "No, oil-type and confectionery-type sunflower are bred, grown, and processed differently. Oil-type cultivars are bred for maximum oil yield per seed, while confectionery types are bred for kernel size, appearance, and eating quality, so a supplier of one isn't necessarily a supplier of the other.",
-          "If your interest is in whole, in-shell sunflower seeds for a snack, retail, or food-service product rather than an oil ingredient, see our [Capabilities](/about#capabilities) section for how those seeds are inspected and processed."
-        ]
+          "No. **Confectionery sunflower seeds** are larger, black-and-white striped seeds bred for kernel size, hull crackability, and human eating quality. Oil-type cultivars are bred for maximum oil extraction per hectare, so an oil refiner and a confectionery seed processor operate completely different equipment and supply chains.",
+          "For example, at our Linhe First Farm facility in Bayannur (operating since 2014), all 9 production lines focus exclusively on **16-stage grading**—screening, stone removal, color sorting, gravity separation, and X-ray inspection—for whole in-shell confectionery seeds under [ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html). If you are sourcing food-grade whole seeds for roasting or retail, review our [Capabilities](/about#capabilities)."
+        ],
+        "callout": {
+          "label": "Bayannur Product Scope Clarification",
+          "text": "XingYi Trading exports **in-shell confectionery sunflower seeds only** (361, 363, and Tongqing No.6) to B2B food businesses. We do not crush oil-type seed or supply cosmetic sunflower oil, hulled kernels, or pumpkin seeds."
+        }
       },
       {
         "heading": "Is sunflower seed oil comedogenic or likely to cause breakouts?",
         "body": [
-          "Sunflower seed oil is generally considered low on the comedogenic scale, which is part of why it shows up in facial formulations rather than being reserved for body products only. As with any oil-based ingredient, individual skin response varies, and a formulator would typically patch-test a new blend before full production."
+          "Sunflower seed oil is generally rated low on the comedogenic scale, which is why skincare brands include it in facial moisturizers and cleansing oils. Individual skin response still varies, so cosmetic teams typically patch-test new formulas before commercial scale-up."
         ]
       },
       {
         "heading": "What's the difference between refined and cold-pressed sunflower oil for cosmetics?",
         "body": [
-          "Cold-pressed, unrefined oil retains more of its natural vitamin E and a fuller scent profile, which formulators often prefer for leave-on skincare and hair products. Refined oil has a lighter scent and longer shelf stability, which can matter more for large-batch commercial production. Both come from the same kernel, the difference is entirely in processing, not the raw material."
+          "Cold-pressed, unrefined oil retains more natural tocopherols and a fuller nutty aroma, which boutique skincare brands often prefer. Refined oil offers a neutral odor, lighter color, and longer oxidative stability for large-batch commercial production.",
+          "Both grades come from oil-type sunflower kernels. The difference lies in extraction temperature, filtration, and refining rather than the base crop."
         ]
       },
       {
         "heading": "How Should a Brand Source an Oil Ingredient?",
         "body": [
-          "A cosmetic brand buying sunflower oil should ask the oil supplier for the ingredient's INCI name, a written specification, a certificate of analysis for the lot and the documents its market requires for cosmetic raw materials. The oil is a different product from the whole seeds we export, so the questions go to a supplier of oil and not to a seed exporter.",
-          "Ask also what grade the oil is, how it was refined or pressed, and how it is packed and stored, since these affect stability. Treat marketing claims about hair or skin results with caution: this article states only what the sources support, and it leaves out claims that lack reliable evidence."
+          "A cosmetic brand sourcing sunflower oil should request the official INCI name (`Helianthus Annuus Seed Oil`), a written technical specification, and a batch certificate of analysis from an oil refiner. Check official ingredient listings in the [European Commission CosIng database](https://ec.europa.eu/growth/tools-databases/cosing/) for EU compliance and review the [FDA Cosmetics Labeling Guide](https://www.fda.gov/cosmetics/cosmetics-labeling/cosmetics-labeling-guide) for US market rules.",
+          "For example, before approving a cosmetic drum shipment, verify refining grade, peroxide value limits, packaging type, and storage temperature. Direct these questions to a dedicated cosmetic oil supplier rather than a whole-seed exporter."
         ]
       },
       {
         "heading": "What Does the Nutrient Data Say About Sunflower Seed Composition?",
         "body": [
-          "The cosmetic uses described above start from the composition of the seed. USDA FoodData Central lists dried sunflower kernels at 35.2 mg of vitamin E per 100 g, with 23.1 g of polyunsaturated fat and 18.5 g of monounsaturated fat per 100 g (the same record we use in our nutrition guides). Those are food-composition values for kernels, not data on skin or hair effects.",
-          "That distinction matters when you read product claims. Composition tells you what the seed contains; it does not show what a lotion, scrub or hair oil made from it does for skin or hair. Treat any benefit claim as unproven unless the seller shows a study of the finished product.",
-          "For buyers sourcing seed for cosmetic or industrial use, the practical questions are specification questions: which seed type you need, the size and cleanliness required, the packaging, and the destination rules. XingYi Trading supplies in-shell confection seed only (361, 363 and Tongqing No.6), in 25 kg woven bags, 50 lb bags or FIBC bags, quoted FOB in metric tonnes. Samples are available with the buyer paying shipping."
+          "Cosmetic interest starts from the seed's baseline nutrient profile. [USDA FoodData Central](https://fdc.nal.usda.gov/) lists dried sunflower seed kernels at 35.2 mg of vitamin E, 23.1 g of polyunsaturated fat, and 18.5 g of monounsaturated fat per 100 g. Those values measure food-kernel composition, not clinical skin or hair outcomes.",
+          "Composition shows what nutrients exist inside the raw seed, not what a finished lotion or hair serum will deliver on skin. Treat finished-product performance claims as unproven unless backed by product-level testing.",
+          "For B2B food buyers sourcing whole confectionery seeds instead of oil, confirm series (361, 363, or TQ6), packaging (25 kg woven bag, 50 lb bag, or FIBC), and destination rules. XingYi Trading quotes **FOB in metric tonnes** with a **one 20ft container MOQ** and provides samples with the buyer covering shipping."
         ]
       },
       {
         "heading": "What Are the Limits of This Guide?",
         "body": [
-          "This article describes the ingredient in general terms and is not a formulation or regulatory guide. Claims about skin or hair results need evidence for your own product and must follow the rules of your market."
+          "This article summarizes cosmetic sunflower oil use for general reference and is not a formulation or regulatory manual. Cosmetic safety assessments and label claims must comply with your destination market's regulations."
+        ],
+        "list": [
+          "[USDA FoodData Central](https://fdc.nal.usda.gov/) — baseline vitamin E and fatty-acid composition of sunflower seed kernels.",
+          "[FDA Cosmetics Labeling Guide](https://www.fda.gov/cosmetics/cosmetics-labeling/cosmetics-labeling-guide) — US cosmetic ingredient and labeling requirements.",
+          "[European Commission CosIng Database](https://ec.europa.eu/growth/tools-databases/cosing/) — EU INCI ingredient reference for Helianthus Annuus Seed Oil.",
+          "[ISO 22000 Food Safety Management](https://www.iso.org/iso-22000-food-safety-management.html) — food safety management standard held by XingYi Trading for in-shell confectionery seeds."
         ]
       },
       {
         "heading": "Looking for Whole Sunflower Seeds Instead of Oil?",
         "body": [
-          "If your business is sourcing whole seeds for snacking, retail, or food-service use rather than an oil ingredient, browse our [361, 363, and Tongqing No.6](/products) series, or [request samples (the buyer pays shipping)](/contact#quote-form) directly. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "If your business is sourcing whole in-shell confectionery seeds for snacking, roasting, or retail rather than cosmetic oil, browse our [361, 363, and Tongqing No.6](/products) series or [request samples (the buyer pays shipping)](/contact#quote-form). For the full container-ordering workflow, read our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
         ]
       }
     ],
@@ -11392,7 +11541,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "What is built into a bulk in-shell sunflower seed FOB quote, how to sanity-check prices against UN Comtrade customs data ($1,706/MT average), and how to compare competing exporters line by line.",
     "category": "Importing & Trade",
     "date": "2026-07-29",
-    "updatedDate": "2026-12-13",
+    "updatedDate": "2026-12-14",
     "author": "XingYi Trading",
     "image": "/images/ai-port-cargo-weighing.webp",
     "relatedSeries": [
@@ -11403,8 +11552,8 @@ export const blogPosts: BlogPost[] = [
     "sections": [
       {
         "body": [
-          "**Short answer:** **FOB (Free on Board)** is a standard [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) pricing basis where the exporter covers raw seed grading, export bags, inland trucking to the Chinese loading port, and export customs clearance, while the buyer arranges ocean freight and marine insurance.",
-          "As a broad macro sanity check, China's 2024 HS 1206 sunflower seed exports averaged **$1,706 per metric tonne** (480 kt worth $819 million, per [UN Comtrade](https://comtradeplus.un.org/)). Because individual grades vary widely around that average, smart importers compare FOB quotes line by line across series, packaging, bag count per 20ft container, and included certificates."
+          "**Short answer:** **FOB (Free on Board)** is a standard [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) pricing basis where the exporter covers raw seed grading, export bags, inland trucking to the Chinese loading port, and export clearance, while the buyer arranges ocean freight and marine insurance.",
+          "This guide focuses on **how a Chinese FOB metric-tonne price is calculated, benchmarked, and audited line by line**. If you are comparing trade-rule responsibilities and marine insurance clauses across FOB, CIF, CFR, EXW, and DDP, see our [FOB, CIF, and Incoterms explainer](/blog/incoterms-sunflower-seeds-fob-cif). As a broad macro check, China's 2024 HS 1206 exports averaged **$1,706 per metric tonne** (480 kt worth $819 million, per [UN Comtrade](https://comtradeplus.un.org/))."
         ],
         "table": {
           "headers": [
@@ -11487,8 +11636,8 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "What Real FOB Quoting Pitfalls Inflate Total Landed Cost?",
         "body": [
-          "**Pitfall 1 — Unmatched unit weights and missing bag counts:** Buyers sometimes confuse **metric tonnes (1,000 kg)** with **short tons (907 kg)**—a 10.2% weight gap. Even when both quotes use metric tonnes, one exporter may quote floor-loaded 25 kg bags while another assumes palletized cargo that fits fewer tonnes into a 20ft container, raising per-kg ocean freight. Always confirm total bags per container alongside our [MOQ and container-fill guide](/blog/sunflower-seed-moq-explained).",
-          "**Pitfall 2 — Expired quotes or omitted destination certificates:** Most agricultural FOB quotes hold for 7 to 14 days due to currency and crop movement. Comparing an old quote against a fresh quote creates false price gaps. Similarly, if a low quote omits a required Phytosanitary Certificate or COA, port demurrage quickly exceeds the upfront savings. Check [HS codes and export documentation](/blog/sunflower-seed-hs-codes-export-documentation) before signing."
+          "**Pitfall 1 — Unmatched unit weights and missing bag counts:** Buyers sometimes confuse **metric tonnes (1,000 kg)** with **US short tons (907.18 kg)**—a 10.2% weight gap per [NIST SI unit conversion tables](https://www.nist.gov/pml/owm/metric-si/si-units). Even when both quotes use metric tonnes, one exporter may quote floor-loaded 25 kg bags while another assumes palletized cargo that fits fewer tonnes into a 20ft container. Always confirm total bags per container alongside our [MOQ and container-fill guide](/blog/sunflower-seed-moq-explained).",
+          "**Pitfall 2 — Expired quotes or omitted destination certificates:** Most agricultural FOB quotes hold for 7 to 14 days due to currency and crop movement. Comparing an old quote against a fresh quote creates false price gaps. Similarly, confirm any extra destination certificates beyond the standard commercial invoice and packing list upfront—see [HS codes and export documentation](/blog/sunflower-seed-hs-codes-export-documentation)."
         ],
         "diagram": {
           "src": "/images/blog/fob-pricing-sunflower-seeds/fob-quote-comparison-checklist.svg",
@@ -11509,8 +11658,8 @@ export const blogPosts: BlogPost[] = [
         "list": [
           "**Normalize product scope:** Confirm both quotes cover in-shell confectionery seeds of the same series (361, 363, or TQ6) and test samples via our [361 vs. 363 vs. TQ6 comparison](/blog/361-vs-363-vs-tongqing-no6-comparison).",
           "**Match unit weight and container payload:** Convert both quotes to USD per metric tonne (1,000 kg) and check exact bag count (25 kg, 50 lb, or FIBC) per 1×20ft container.",
-          "**Verify quality controls:** Confirm 16-stage grading, optical color sorting, X-ray inspection, ISO 22000 certification, and written COA packing-date terms per our [shelf-life guide](/blog/sunflower-seed-shelf-life).",
-          "**Audit included documents & validity:** Confirm commercial invoice, packing list, Phytosanitary Certificate, COO, quote expiration date, and T/T or L/C payment terms."
+          "**Verify quality controls:** Confirm 16-stage grading, optical color sorting, X-ray inspection, [ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html) certification, and optional pre-shipment third-party inspection per our [shelf-life guide](/blog/sunflower-seed-shelf-life).",
+          "**Audit included documents & validity:** Confirm standard commercial invoice and packing list, any extra destination certificates required, quote expiration date, and T/T or L/C payment terms."
         ],
         "table": {
           "headers": [
@@ -11532,7 +11681,7 @@ export const blogPosts: BlogPost[] = [
             [
               "Quality Basis",
               "Verbal \"Grade A\"",
-              "Written series (361 / 363 / TQ6), ISO 22000, pre-shipment COA"
+              "Written series (361 / 363 / TQ6), ISO 22000, pre-shipment inspection option"
             ],
             [
               "Validity Window",
@@ -11724,10 +11873,11 @@ export const blogPosts: BlogPost[] = [
     slug: "incoterms-sunflower-seeds-fob-cif",
     title: "FOB, CIF, and Incoterms Explained for First-Time Sunflower Seed Importers",
     seoTitle: "FOB, CIF & Incoterms for Sunflower Seed Imports",
-    seoDescription: "FOB, CIF, and other Incoterms explained plainly for first-time sunflower seed importers, with who pays freight, insurance, and risk at each stage.",
-    excerpt: "What FOB, CIF, and other common Incoterms actually mean for who pays what and who bears risk when — explained plainly for a first-time agricultural commodity importer.",
+    seoDescription: "FOB vs. CIF and ICC Incoterms 2020 explained for sunflower seed importers: risk transfer, marine insurance, port responsibilities, and XingYi Trading FOB terms.",
+    excerpt: "How FOB, CIF, CFR, EXW, DAP, and DDP split freight, marine insurance, and risk under ICC Incoterms 2020 — plus how buyers compare quotes against XingYi Trading's FOB metric-tonne terms.",
     category: "Importing & Trade",
     date: "2026-08-05",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/ai-incoterms-port-handoff.webp",
     relatedSeries: [
@@ -11738,8 +11888,55 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         "body": [
-          "[Incoterms](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/), the standardized trade terms published by the International Chamber of Commerce, define exactly where the seller's responsibility ends and the buyer's begins. For a first-time importer, getting this wrong can mean an unexpected cost or an insurance gap. Here's what the terms you'll see most often actually mean."
-        ]
+          "**Incoterms 2020** are the standardized international trade rules published by the [International Chamber of Commerce (ICC)](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) that define where an exporter's cost and cargo risk end and an importer's begin. Getting the trade rule wrong on a first bulk shipment can trigger unexpected port charges or a marine insurance gap.",
+          "This guide focuses on **choosing the right trade rule, risk-transfer point, and insurance level** across FOB, CIF, CFR, EXW, DAP, and DDP. For a line-by-line cost-stack breakdown of how Chinese FOB metric-tonne quotes are built and audited, see our companion [FOB pricing guide](/blog/fob-pricing-sunflower-seeds). At [XingYi Trading](/about) in Bayannur, Inner Mongolia (9 lines, up to 300 tons/day, **ISO 22000**, 16-stage grading), we quote **FOB in metric tonnes** with a **one 20ft container MOQ** and work with the buyer's chosen freight forwarder."
+        ],
+        "table": {
+          "headers": [
+            "Incoterm (2020)",
+            "Export Clearance",
+            "Main Ocean Freight & Insurance",
+            "Risk Transfers to Buyer",
+            "XingYi Trading Status"
+          ],
+          "rows": [
+            [
+              "FOB (Free on Board)",
+              "Seller",
+              "Buyer arranges & pays both",
+              "Loaded on board vessel at export port",
+              "Confirmed — standard quote basis (MT)"
+            ],
+            [
+              "CFR (Cost and Freight)",
+              "Seller",
+              "Seller pays freight; buyer insures",
+              "Loaded on board vessel at export port",
+              "Not confirmed"
+            ],
+            [
+              "CIF (Cost, Insurance & Freight)",
+              "Seller",
+              "Seller pays freight + Clause (C) min. insurance",
+              "Loaded on board vessel at export port",
+              "Not confirmed"
+            ],
+            [
+              "EXW (Ex Works)",
+              "Buyer",
+              "Buyer arranges & pays all from factory",
+              "At seller's factory premises",
+              "Not confirmed"
+            ],
+            [
+              "DAP / DDP",
+              "Seller",
+              "Seller arranges freight (DDP adds import duty)",
+              "At named destination place",
+              "Not confirmed"
+            ]
+          ]
+        }
       },
       {
         "heading": "What Is FOB (Free on Board)?",
@@ -11749,80 +11946,90 @@ export const blogPosts: BlogPost[] = [
           "caption": "Illustration: FOB and CIF differ mainly in who arranges freight and insurance to the destination port. AI-generated image, not a product photo."
         },
         "body": [
-          "Under FOB, the seller delivers the goods loaded onto the vessel nominated by the buyer at the named port of shipment, handling export customs and loading costs. From that point on, the buyer takes on the cost and risk of freight, marine insurance, and import duties. FOB is common for buyers who want to control their own freight booking and insurance relationships."
+          "**FOB (Free on Board)** is a maritime trade rule where the seller delivers goods loaded on board the buyer's nominated vessel at the named port of shipment, covering export customs clearance and loading costs ([trade.gov](https://www.trade.gov/know-your-incoterms)).",
+          "Once the 20ft container is on board at the export port, ocean freight, marine insurance, and import duties transfer to the buyer. Importers with an established freight forwarder prefer FOB because they control vessel schedules and freight margins directly."
         ]
       },
       {
         "heading": "What Is CIF (Cost, Insurance and Freight)?",
         "body": [
-          "Under CIF, the seller pays for carriage to the named port of destination and must arrange minimum insurance coverage to that point, but risk actually transfers to the buyer once the goods are loaded onto the vessel at the port of shipment, even though the seller is the one paying for freight and insurance. The buyer handles everything from the destination port onward, including import clearance and inland transport."
+          "**CIF (Cost, Insurance and Freight)** is a maritime rule where the seller pays ocean carriage to the named destination port and arranges minimum marine insurance ([ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)).",
+          "Crucially, cargo risk still passes to the buyer when the container is loaded on board at the export port—even though the seller paid freight and insurance. The buyer handles destination port discharge, customs clearance, and inland delivery."
         ]
       },
       {
         "heading": "What's the Practical Difference Between FOB and CIF for a Buyer?",
         "body": [
-          "FOB gives the buyer more control (and more responsibility) over freight and insurance arrangements, which suits buyers with existing freight-forwarder relationships. CIF is more hands-off for the buyer upfront, since the seller arranges freight and insurance, but it's worth confirming exactly what insurance coverage level the seller has arranged, since the ICC's default minimum coverage level under CIF may be less comprehensive than a buyer would choose on their own."
-        ]
+          "FOB gives the importer full control over carrier selection, freight rates, and cargo insurance coverage. CIF looks more hands-off upfront, but the seller chooses the shipping line and only has to buy minimum Clause (C) insurance unless broader coverage is negotiated.",
+          "For example, a snack importer comparing an FOB China quote from XingYi Trading (in metric tonnes, stating bag weight and bags per 20ft container) against a competing CIF quote should ask its own freight forwarder for an ocean freight and Clause (A) insurance estimate so both offers land on the same destination port."
+        ],
+        "callout": {
+          "label": "Bayannur FOB Export Operations Practice",
+          "text": "XingYi Trading quotes **FOB in metric tonnes** across our in-shell [361](/products/361-series), [363](/products/363-series), and [TQ6](/products/tq6-series) series (25 kg woven bag, 50 lb bag, or FIBC; 1×20ft MOQ). You may nominate your own freight forwarder and appoint a third-party inspector before shipment."
+        }
       },
       {
         "heading": "Are There Other Incoterms Worth Knowing?",
         "list": [
-          "CFR (Cost and Freight), like CIF but without an insurance obligation on the seller, meaning the buyer needs to arrange their own cargo insurance",
-          "EXW (Ex Works), the buyer handles everything from the seller's factory door onward, including export customs formalities, which puts the most responsibility on the buyer of any common term",
-          "DAP (Delivered at Place), the seller delivers to the buyer's named location, but the buyer still handles import clearance and duties",
-          "DDP (Delivered Duty Paid), the seller delivers to the buyer's location with import duties already paid, the most seller-responsible common term"
+          "CFR (Cost and Freight): seller pays ocean freight to the destination port, while the buyer arranges its own cargo insurance.",
+          "EXW (Ex Works): buyer handles inland pickup, export customs, and ocean freight directly from the factory door.",
+          "DAP (Delivered at Place): seller delivers to the buyer's named destination, while the buyer handles import customs and duties.",
+          "DDP (Delivered Duty Paid): seller delivers to the named destination with import clearance and duties paid."
         ]
       },
       {
         "heading": "Why Would a First-Time Importer Prefer DAP or DDP Over FOB?",
         "body": [
-          "DAP and DDP shift more of the logistics burden onto the seller, which can be appealing if you don't yet have established freight-forwarder or customs-broker relationships of your own. The tradeoff is generally a higher quoted price, since the seller is pricing in the freight, insurance, and (for DDP) duty costs they're taking on, so it's worth comparing the all-in cost against arranging FOB and your own logistics separately since the difference depends on your own freight and clearance costs."
+          "DAP and DDP shift international shipping coordination onto the exporter, which can feel simpler for a company without a customs broker or freight forwarder.",
+          "The tradeoff is reduced cost visibility, because the exporter builds freight, insurance, and risk buffers into the quoted price. Comparing an FOB quote plus your own forwarder's rate against DAP or DDP usually clarifies the real landed cost."
         ]
       },
       {
         "heading": "How Does the Incoterm Affect Your FOB Price Comparison?",
         "body": [
-          "Always compare quotes on the same Incoterm basis, an FOB quote and a CIF quote for the same product aren't directly comparable without adding in freight and insurance costs. See our [FOB pricing guide](/blog/fob-pricing-sunflower-seeds) for what's built into an FOB number specifically."
+          "Always normalize competing quotes to the exact same Incoterm and weight unit before comparing prices. An FOB quote and a CIF quote are never directly comparable until you add identical ocean freight and marine insurance figures to the FOB rate.",
+          "To audit every cost layer inside a Chinese exporter's FOB metric-tonne offer—including UN Comtrade benchmarks and bag-count traps—read our [FOB pricing breakdown guide](/blog/fob-pricing-sunflower-seeds)."
         ]
       },
       {
         "heading": "Where Should the Chosen Incoterm Appear in Your Paperwork?",
         "body": [
-          "The agreed Incoterm should appear explicitly on the commercial invoice and the sales contract or proforma invoice, not left as a verbal understanding. This matters because the Incoterm determines exactly which costs and risks sit with which party, and having it clearly documented avoids a dispute later if something goes wrong in transit. Our guide to [supply contract terms](/blog/sunflower-seed-supply-contract-terms) covers what else belongs alongside the Incoterm in a well-documented agreement, and a freight forwarder's [customs-clearance and Incoterms explainer](https://www.kuehne-nagel.com/how-to/customs-clearance/incoterms) covers how the term interacts with clearance specifically."
+          "Write the agreed Incoterm, named port, and edition (for example, `FOB Tianjin, Incoterms 2020`) explicitly on the proforma invoice, sales contract, and commercial invoice. Leaving the trade rule verbal creates avoidable disputes if cargo is damaged in transit.",
+          "See our [supply contract terms guide](/blog/sunflower-seed-supply-contract-terms) for other clauses to lock in, alongside [Kuehne+Nagel's customs and Incoterms explainer](https://www.kuehne-nagel.com/how-to/customs-clearance/incoterms). Each XingYi Trading shipment includes a commercial invoice and packing list; confirm any extra destination certificates before ordering."
         ]
       },
       {
         "heading": "What Insurance Coverage Should a Buyer Confirm Under CIF?",
         "body": [
-          "Under CIF, the ICC's default minimum coverage level is Institute Cargo Clauses (C), which covers a narrower set of risks than higher coverage tiers like Clauses (A). If you want broader coverage than the default minimum, that needs to be negotiated and confirmed explicitly with the seller, don't assume a CIF quote automatically includes comprehensive insurance unless it's been specified."
+          "Under CIF, the ICC default minimum is Institute Cargo Clauses (C), which covers major named perils rather than all-risk transit damage. Buyers who want broader protection—such as Institute Cargo Clauses (A)—must negotiate and confirm it in writing before shipment."
         ]
       },
       {
         "heading": "How Do FOB and CIF Differ in Trade Statistics?",
         "body": [
-          "The International Chamber of Commerce issues 11 Incoterms rules, and each states when the risk of loss or damage passes from seller to buyer ([trade.gov](https://www.trade.gov/know-your-incoterms)). The UN's recommendation for trade statistics values exports at FOB-type value and imports at CIF-type value ([UN Statistics Division](https://unstats.un.org/wiki/spaces/I2CG/pages/6325157/A.+Statistical+value+and+its+components+an+overview)). The FOB-type value is the transaction value plus the cost of delivering goods to the exporting country's border, and the CIF-type value adds the cost of carrying them to the importing country's border.",
-          "This is one reason an importer's declared value per tonne is usually higher than an exporter's for the same seed: it includes freight and insurance. XingYi Trading quotes on FOB terms, so when you compare our quote with a CIF quote, add the freight and insurance to ours before you compare."
+          "The ICC publishes 11 Incoterms rules defining delivery and risk handover ([trade.gov](https://www.trade.gov/know-your-incoterms)). Meanwhile, the [UN Statistics Division](https://unstats.un.org/wiki/spaces/I2CG/pages/6325157/A.+Statistical+value+and+its+components+an+overview) recommends valuing international merchandise exports on an FOB-type basis and imports on a CIF-type basis.",
+          "FOB-type statistical value reflects goods delivered to the exporting border, whereas CIF-type value adds international freight and insurance to the importing border. That is why an importer's customs unit value per tonne almost always sits higher than the exporter's FOB quote."
         ]
       },
       {
         "heading": "What Are the Limits of This Guide?",
         "body": [
-          "The terms are explained in general. The exact responsibilities depend on the Incoterms edition and on what the contract says, so agree the term and the named place in writing."
+          "This guide explains Incoterms 2020 rules in general commercial terms. Exact legal obligations depend on the edition cited and the written sales contract, so confirm the rule and named port in writing with your forwarder and supplier."
         ]
       },
       {
         "heading": "Where Do These Numbers Come From?",
         "list": [
-          "[iccwbo.org](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) - cited for: Incoterms. Checked 2026-10-24.",
-          "[kuehne-nagel.com](https://www.kuehne-nagel.com/how-to/customs-clearance/incoterms) - cited for: customs-clearance and Incoterms explainer. Checked 2026-10-24.",
-          "[unstats.un.org](https://unstats.un.org/wiki/spaces/I2CG/pages/6325157/A.+Statistical+value+and+its+components+an+overview) - cited for: UN Statistics Division. Checked 2026-10-24."
+          "[ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) — official Incoterms 2020 rules and insurance minimums.",
+          "[U.S. Trade.gov: Know Your Incoterms](https://www.trade.gov/know-your-incoterms) — 11 Incoterms rules and risk-transfer overview.",
+          "[UN Statistics Division](https://unstats.un.org/wiki/spaces/I2CG/pages/6325157/A.+Statistical+value+and+its+components+an+overview) — FOB-type export vs. CIF-type import statistical valuation.",
+          "[Kuehne+Nagel: Incoterms & Customs](https://www.kuehne-nagel.com/how-to/customs-clearance/incoterms) — practical customs clearance interaction."
         ]
       },
       {
         "heading": "Get a FOB Quote",
         "body": [
-          "[Request a quote](/contact#quote-form) and note that XingYi Trading quotes on FOB terms. For the wider buying checklist, see our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide).",
-          "XingYi Trading supplies in-shell confection sunflower seed in three series: the [361 Series](/products/361-series), the [363 Series](/products/363-series) and [Tongqing No.6](/products/tq6-series). See the [bulk buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) for the buying process."
+          "[Request a quote](/contact#quote-form) for our in-shell confectionery [361 Series](/products/361-series), [363 Series](/products/363-series), or [Tongqing No.6](/products/tq6-series) quoted **FOB in metric tonnes** (1×20ft container MOQ). Next, read our [FOB pricing cost-stack guide](/blog/fob-pricing-sunflower-seeds) or [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
         ]
       }
     ],
@@ -11965,11 +12172,11 @@ export const blogPosts: BlogPost[] = [
     slug: "sourcing-sunflower-seeds-southeast-asia",
     title: "Sourcing Confectionery Sunflower Seeds for Southeast Asia's Snack Industry",
     seoTitle: "Sourcing Sunflower Seeds for Southeast Asia",
-    seoDescription: "Growing snack demand across Southeast Asia and what it means for confectionery sunflower seed buyers: sourcing routes, ports, lead times, and packaging.",
-    excerpt: "Growing snack food demand across Southeast Asia and what it means for buyers sourcing confectionery sunflower seeds in the region.",
+    seoDescription: "Sourcing bulk in-shell confectionery sunflower seeds for Southeast Asia: UN Comtrade volumes, humidity & packaging, ASEAN tariff checks, and 1×20ft FOB terms.",
+    excerpt: "Practical B2B guide to importing in-shell confectionery sunflower seeds into Viet Nam, Thailand, Indonesia, and ASEAN markets — covering Comtrade volumes, humidity control, packaging, and FOB terms.",
     category: "Regional Markets",
     date: "2026-08-12",
-    updatedDate: "2026-12-10",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/ai-southeast-asia-market.webp",
     relatedSeries: [
@@ -11981,102 +12188,111 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Southeast Asia Import Reference: Moisture Control & Customs Checks",
         body: [
-          "**Southeast Asian confectionery sunflower seed imports** face elevated ambient heat and relative humidity at destination ports, making raw in-shell quality, proper moisture control, and clean container loading critical for snack brands and distributors.",
-          "Importers across ASEAN markets verify national tariff lines and plant-quarantine rules via the [ASEAN Trade Repository](https://atr.asean.org/) and [IPPC standards](https://www.ippc.int/en/core-activities/standards-setting/ispms/), while commercial shipments from Bayannur trade under [HS code 1206](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/) and [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) FOB terms with a one-20ft-container minimum order.",
+          "**Southeast Asian confectionery sunflower seed imports** are bulk commercial shipments of striped in-shell sunflower seeds sourced from China by snack roasters, packers, and distributors across ASEAN. Because destination ports experience high heat and relative humidity, clean **16-stage grading**, export packaging choice, and pre-shipment inspection protect lot quality.",
+          "**HS Heading 1206** is the international customs classification for sunflower seeds, whether or not broken ([Flexport HS 1206](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/)). ASEAN buyers verify national duty lines via the [ASEAN Trade Repository](https://atr.asean.org/) and plant-health rules under [IPPC standards](https://www.ippc.int/en/core-activities/standards-setting/ispms/). At [XingYi Trading](/about) in Bayannur (9 lines, up to 300 tons/day, [ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html)), shipments trade on [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) **FOB** terms with a **one 20ft container MOQ**.",
         ],
         table: {
           headers: ["Operational Area", "Southeast Asia Buyer Consideration", "Confirmed XingYi Trading Option"],
           rows: [
             ["Series Selection", "General snacking vs. differentiated large-kernel lines", "361 Series, 363 Series, or Tongqing No.6 (TQ6) in-shell"],
             ["Packaging", "25 kg woven bags for wholesale; FIBC for roasters", "25 kg woven bag, 50 lb bag, or FIBC jumbo bag"],
-            ["Quality Control", "Minimize foreign matter and mold risk in humid climates", "16-stage grading, color sorting, gravity separation & X-ray"],
-            ["Customs Documents", "National plant-quarantine rules vary by ASEAN port", "Invoice & packing list standard; list extra certificates before ordering"],
+            ["Quality Control", "Minimize foreign matter and mold risk in humid climates", "16-stage grading, color sorting, gravity separation & X-ray (ISO 22000)"],
+            ["Customs & Logistics", "National plant-quarantine rules vary by ASEAN port", "Invoice & packing list standard; buyer may use own forwarder & inspector"],
           ],
         },
       },
       {
         "body": [
-          "China's reported exports of sunflower seed to Viet Nam were 26.4 thousand tonnes in 2024, to Thailand 13.8 and to Indonesia 7.2 ([UN Comtrade](https://comtradeplus.un.org/), HS 1206). This guide sets out what buyers sourcing for Southeast Asia should check, including humidity, packaging and local import rules."
+          "**FOB China pricing** is a maritime quote basis where the exporter handles grading, export bagging, inland freight, and export clearance to the loading port, while the buyer arranges ocean carriage and destination clearance. China's reported HS 1206 exports in 2024 reached 26.4 thousand tonnes to Viet Nam, 13.8 thousand tonnes to Thailand, and 7.2 thousand tonnes to Indonesia ([UN Comtrade](https://comtradeplus.un.org/))."
         ]
       },
       {
         "heading": "Do Roasted Seeds Command a Premium in This Market?",
         "body": [
-          "See our comparison of [raw vs. roasted seeds for bulk buyers](/blog/raw-vs-roasted-sunflower-seeds) for the shelf-life tradeoffs involved."
+          "Many ASEAN snack brands import raw in-shell confectionery seed and roast or flavor it locally to match regional seasoning preferences and maximize shelf freshness. See our comparison of [raw vs. roasted seeds for bulk buyers](/blog/raw-vs-roasted-sunflower-seeds) for the shelf-life tradeoffs involved."
         ]
       },
       {
         "heading": "Is Southeast Asia Better Suited to Kernel or In-Shell Product?",
         "image": {
           "src": "/images/process-09-secondary-screening.webp",
-          "alt": "Secondary screening equipment separating sunflower seed seeds by size",
-          "caption": "Screening and grading equipment."
+          "alt": "Secondary screening equipment separating sunflower seeds by size",
+          "caption": "Secondary screening stage on XingYi Trading's 16-stage grading line in Bayannur."
         },
         "body": [
-          "Both formats have a place, and the right choice depends on your specific product line rather than a single regional preference, confectionery/kernel demand has been reported as meaningful across Thailand, Vietnam, and South Korea specifically, but that doesn't rule out in-shell demand in other channels or countries within the region. Confirm with your own distribution partners which format their end customers expect before committing to a packaging line."
-        ]
+          "Both formats serve distinct channels across Southeast Asia, and the right format depends on your downstream buyer rather than a single regional rule. Whole in-shell snacks remain popular across retail and street-snack channels, while bakery and confectionery plants use kernels.",
+          "Confirm product scope early before issuing an RFQ: XingYi Trading supplies **in-shell confectionery sunflower seeds only** (361, 363, and TQ6) and does not supply hulled kernels or pumpkin seeds."
+        ],
+        "callout": {
+          "label": "Bayannur-to-ASEAN Sourcing Practice",
+          "text": "For example, a Thai or Vietnamese snack roaster booking its first **1×20ft container** from our Linhe First Farm facility in Bayannur typically tests physical samples of [361](/products/361-series) and [363](/products/363-series) first (buyer pays courier shipping), selects 25 kg woven bags or FIBC jumbo bags, and appoints a third-party inspector before loading."
+        }
       },
       {
         "heading": "How Competitive Is This Market Already?",
         "body": [
-          "That's worth knowing going in: this is a functioning, somewhat competitive trade market rather than an untapped one, so differentiating on documentation quality, consistency, and responsiveness matters as much as price."
+          "Southeast Asia is an active, competitive sunflower seed trade corridor rather than an untapped niche. Established importers compete on roasting consistency, clean hulls, reliable container scheduling, and accurate customs paperwork—not just the lowest FOB price."
         ]
       },
       {
         "heading": "What Should You Confirm Before Sourcing for Southeast Asia?",
         "body": [
-          "Import documentation and food safety requirements vary by country in the region, so confirm your specific destination market's requirements rather than assuming uniform rules across Southeast Asia. [UN Comtrade](https://comtradeplus.un.org/) country-level trade data is worth checking as a starting point for scoping which markets already import meaningful volume. Our [HS codes and documentation guide](/blog/sunflower-seed-hs-codes-export-documentation) covers the general document set, but destination-specific rules should be confirmed with a customs broker."
+          "Import documentation and plant-quarantine rules differ across Viet Nam, Thailand, Indonesia, Malaysia, and the Philippines. Never assume one ASEAN country's document checklist applies to another.",
+          "Review country-level volumes in [UN Comtrade](https://comtradeplus.un.org/) and check our [HS codes and export documentation guide](/blog/sunflower-seed-hs-codes-export-documentation), then confirm your exact destination checklist with a local customs broker before ordering."
         ]
       },
       {
         "heading": "Does Order Size Typically Differ From Middle East or North American Buyers?",
         "body": [
-          "See our [MOQ guide](/blog/sunflower-seed-moq-explained) and [container loading guide](/blog/container-loading-fcl-lcl-sunflower-seeds) for how to think through order sizing either way."
+          "Regional importers often start with a single 20ft container (FCL) to validate transit moisture stability and local roasting yield before scaling to multi-container contracts. See our [MOQ guide](/blog/sunflower-seed-moq-explained) and [container loading guide](/blog/container-loading-fcl-lcl-sunflower-seeds) for container-fill planning."
         ]
       },
       {
         "heading": "What Language or Labeling Considerations Apply in This Region?",
         "body": [
-          "Labeling language and format requirements vary meaningfully across Southeast Asian countries, so confirm the specific requirements for your target market rather than assuming a single regional standard applies. This is worth clarifying with your own distribution partner or a local compliance specialist alongside the general export documentation your supplier provides."
+          "Retail and wholesale bag labeling rules vary widely across ASEAN—including local-language ingredient declarations, importer addresses, and shelf-life formatting. Confirm destination labeling requirements with your local compliance team or distributor before finalizing custom or private-label bag artwork."
         ]
       },
       {
         "heading": "Do Import Tariffs or Trade Agreements Affect Sourcing Cost in This Region?",
         "body": [
-          "Tariff treatment on sunflower seeds varies by importing country and by whether China holds a specific trade agreement or preferential arrangement with that market, some ASEAN member countries apply different duty schedules to agricultural commodities than others, and preferential rates under regional trade agreements can meaningfully change the landed cost comparison between sourcing from China versus a competing origin. Confirming the applicable HS code and current duty rate for your specific destination country, rather than assuming a flat regional rate, is worth doing before finalizing a sourcing decision based on price alone.",
-          "This is also an area that shifts over time as trade agreements are renegotiated or updated, so a duty rate confirmed a year or two ago is worth re-checking rather than assumed to still be current, particularly for a buyer planning a large or recurring order. A customs broker familiar with your specific destination country's current schedule is generally a more reliable source for this than a general regional overview, and worth engaging early enough that a tariff surprise doesn't derail a landed-cost estimate you've already shared internally."
+          "Yes. Tariff treatment on HS 1206 sunflower seeds varies by ASEAN member state and preferential trade agreement eligibility. Confirm your destination country's exact national tariff line and current duty rate in the [ASEAN Trade Repository](https://atr.asean.org/) before comparing origins on landed cost.",
+          "Because duty schedules and rules of origin can change over time, re-verify rates with your customs broker ahead of recurring container orders rather than relying on last year's landed-cost sheet."
         ]
       },
       {
         "heading": "What Do China's Export Figures Show for the Region?",
         "body": [
-          "China-reported exports under HS 1206 to Viet Nam were 26.4 thousand tonnes in 2019 and 26.4 in 2024, to Thailand 7.7 and 13.8, and to Indonesia 12.0 and 7.2 ([UN Comtrade](https://comtradeplus.un.org/)). Thailand's volume grew over the period, while Indonesia's fell.",
-          "Customs data show shipments and not final sales, and they cover all sunflower seed. Humidity is a practical concern for the region, so agree the moisture limit and the packaging before you order."
+          "According to [UN Comtrade](https://comtradeplus.un.org/), China's reported exports under HS 1206 to Viet Nam stood at 26.4 thousand tonnes in both 2019 and 2024. Over the same span, shipments to Thailand rose from 7.7 to 13.8 thousand tonnes, while Indonesia moved from 12.0 to 7.2 thousand tonnes.",
+          "Customs records track total HS 1206 shipments rather than retail snack sell-through. Because tropical port humidity stresses stored seeds, confirm packaging format and pre-shipment inspection before booking your container."
         ]
       },
       {
         "heading": "How Large Are the Three Markets?",
         "body": [
-          "In the Comtrade figures above, Viet Nam, Thailand and Indonesia together account for 9.9% of China's reported 2024 sunflower seed exports by volume (Viet Nam 5.5%, Thailand 2.9%, Indonesia 1.5%). Each market is small next to the Middle East, so a buyer here is often one of a few importers rather than part of a large trade.",
-          "Check the import rules of your own country before you order, including labelling and plant-health requirements, and agree the documents with your supplier. XingYi Trading supplies in-shell confection seed only, quotes FOB, and each shipment comes with a commercial invoice and packing list."
+          "In 2024 export data, Viet Nam (5.5%), Thailand (2.9%), and Indonesia (1.5%) together represented 9.9% of China's reported sunflower seed export volume ([UN Comtrade](https://comtradeplus.un.org/)). Compared with major Middle Eastern destinations, each ASEAN market is more concentrated, making supplier reliability and consistent grading key differentiators.",
+          "Confirm local plant-health and labeling rules before shipping. XingYi Trading supplies in-shell confectionery seed only, quotes **FOB in metric tonnes** (stating bag weight and bags per container), and provides a commercial invoice and packing list with each shipment."
         ]
       },
       {
         "heading": "What Are the Limits of This Guide?",
         "body": [
-          "The regional figures are customs records and do not show final sales or prices. Import rules differ by country and change over time, so confirm them locally before you ship."
+          "Trade figures reflect reported customs shipments and do not show retail prices or final consumer demand. National import duties and quarantine rules evolve, so confirm them with your local customs broker prior to booking."
         ]
       },
       {
         "heading": "Where Do These Numbers Come From?",
         "list": [
-          "[comtradeplus.un.org](https://comtradeplus.un.org/) - cited for: UN Comtrade. Checked 2026-10-24."
+          "[UN Comtrade Database](https://comtradeplus.un.org/) — China HS 1206 export tonnage and share to Viet Nam, Thailand, and Indonesia (2019 and 2024).",
+          "[ASEAN Trade Repository](https://atr.asean.org/) — national tariff schedules and non-tariff measures across ASEAN.",
+          "[IPPC International Standards (ISPMs)](https://www.ippc.int/en/core-activities/standards-setting/ispms/) — phytosanitary framework for agricultural trade.",
+          "[ISO 22000 Food Safety Management](https://www.iso.org/iso-22000-food-safety-management.html) — food safety standard held by XingYi Trading."
         ]
       },
       {
         "heading": "Source Confectionery Sunflower Seeds for Southeast Asia",
         "body": [
-          "[Request a quote](/contact#quote-form) with your target country and volume, and we'll confirm pricing, series, and documentation for your order. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "[Request a quote](/contact#quote-form) with your destination port, target series (361, 363, or TQ6), and packaging preference (25 kg, 50 lb, or FIBC). Explore our [products page](/products) or [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) to prepare your container order."
         ]
       }
     ],
@@ -12221,10 +12437,11 @@ export const blogPosts: BlogPost[] = [
     slug: "confectionery-vs-oil-type-sunflower-seeds",
     title: "Confectionery vs. Oil-Type Sunflower Seeds: Why the Distinction Matters for Buyers",
     seoTitle: "Confectionery vs Oil-Type Sunflower Seeds",
-    seoDescription: "The real difference between confectionery and oil-type sunflower seeds in kernel size, stripes, use, and price, and why the distinction matters for importers.",
-    excerpt: "The real agricultural and industry distinction between confectionery and oil-type sunflower seeds — and why it matters when you're sourcing for a snack or food product.",
+    seoDescription: "Confectionery vs. oil-type sunflower seeds compared for B2B importers: striped vs. black hull, USDA/NSA crop data, 361/363/TQ6 grades, and 1×20ft FOB sourcing.",
+    excerpt: "How confectionery and oil-type sunflower seeds differ in hull, kernel size, oil yield, and USDA/NSA crop benchmarks — and why commercial food buyers must specify the right class.",
     category: "Quality & Sourcing",
     date: "2026-08-19",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/ai-confectionery-vs-oil-comparison.jpg",
     relatedSeries: [
@@ -12235,8 +12452,38 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         "body": [
-          "Confection sunflower seeds are usually striped and larger than oil-type seeds, with a lower oil percentage and test weight, according to the [Northern Crops Institute](https://www.northern-crops.com/crops-of-the-northern-region/2014/3/15/sunflowers). Confusing the two can mean sourcing the wrong product, so name the type in every specification. This guide sets out the distinction and why it matters to buyers."
-        ]
+          "**Confectionery sunflower seeds** are larger, black-and-white striped sunflower seeds bred specifically for human eating, roasting, and retail snack packaging. **Oil-type sunflower seeds** are smaller, solid-black-hull hybrids bred for high oil yield, crushing, and wild birdseed ([Northern Crops Institute](https://www.northern-crops.com/crops-of-the-northern-region/2014/3/15/sunflowers)).",
+          "Naming the exact seed class in every RFQ prevents costly sourcing mismatches. At [XingYi Trading](/about) in Bayannur, Inner Mongolia (9 production lines, up to 300 tons/day, **ISO 22000**), we supply **in-shell confectionery sunflower seeds only** across the **361**, **363**, and **Tongqing No.6 (TQ6)** series, graded through a **16-stage line** and quoted **FOB in metric tonnes** (1×20ft container MOQ)."
+        ],
+        "table": {
+          "headers": [
+            "Attribute",
+            "Confectionery Sunflower Seeds",
+            "Oil-Type Sunflower Seeds"
+          ],
+          "rows": [
+            [
+              "Hull Appearance",
+              "Larger, thicker black-and-white striped shell; cracks cleanly",
+              "Smaller, thin solid-black shell"
+            ],
+            [
+              "Primary End Use",
+              "Human snacking, commercial roasting, bakery, private label",
+              "Cooking oil crushing, cosmetic oil, industrial oil, wild birdseed"
+            ],
+            [
+              "Processing Focus",
+              "16-stage screening, stone removal, color sorting, gravity separation & X-ray",
+              "Oil extraction yield and fatty-acid profile"
+            ],
+            [
+              "XingYi Trading Supply",
+              "Yes — 361, 363, and TQ6 in-shell only (25 kg / 50 lb / FIBC, FOB MT)",
+              "No — XingYi does not supply oil-type seed or hulled kernels"
+            ]
+          ]
+        }
       },
       {
         "heading": "What's the Difference Between Confectionery and Oil-Type Sunflower Seeds?",
@@ -12246,95 +12493,104 @@ export const blogPosts: BlogPost[] = [
           "caption": "Illustration: Confectionery-type seeds have a distinctive striped black-and-white shell, larger and thicker than oil-type seeds. AI-generated image, not a product photo."
         },
         "body": [
-          "According to the [Northern Crops Institute](https://www.northern-crops.com/crops-of-the-northern-region/2014/3/15/sunflowers) and the [USDA's Agricultural Marketing Resource Center](https://www.agmrc.org/commodities-products/grains-oilseeds/sunflower-profile), the two types differ across several dimensions:"
+          "According to the [Northern Crops Institute](https://www.northern-crops.com/crops-of-the-northern-region/2014/3/15/sunflowers) and the [USDA Agricultural Marketing Resource Center](https://www.agmrc.org/commodities-products/grains-oilseeds/sunflower-profile), the two sunflower classes diverge across three physical traits:"
         ],
         "list": [
-          "Shell appearance, confectionery seeds have a striped black-and-white shell; oil-type seeds have a smaller, solid black shell",
-          "Size, confectionery seeds are larger and plumper; oil-type seeds are smaller",
-          "Oil content, oil-type seeds run considerably higher in oil percentage; confectionery seeds are bred for kernel size and eating quality, not oil yield"
+          "Shell appearance: confectionery seeds have a striped black-and-white hull; oil-type seeds have a smaller, solid-black hull.",
+          "Kernel & seed size: confectionery seeds are bred larger and plumper for clean cracking; oil-type seeds are compact.",
+          "Oil content: oil-type hybrids target maximum oil extraction; confectionery hybrids prioritize eating texture and roast appearance."
         ]
       },
       {
         "heading": "Why Does This Distinction Matter for Buyers?",
         "body": [
-          "A supplier of oil-type sunflower isn't necessarily a supplier of confectionery-type, and vice versa, the two are bred, grown, and processed differently because they're bred for entirely different end uses. If your product is a whole-seed snack, a bakery inclusion, or a garnish, you need confectionery-type seed; if you're sourcing an oil ingredient for cosmetics or cooking oil, that's a different crop and a different supplier relationship entirely. We've covered this distinction before in the context of [sunflower seed oil in cooking](/blog/sunflower-seeds-recipes) and [cosmetic/hair-care use](/blog/sunflower-seeds-cosmetic-industry), both articles clarify that the oil ingredient discussed there comes from oil-type cultivars, a different crop from XingYi's own confectionery catalog."
-        ]
+          "An oil-type sunflower processor rarely operates confectionery grading lines, and vice versa. For example, if your company sells roasted in-shell snacks, bakery toppings, or private-label pouches, you need graded confectionery seed rather than oilseed.",
+          "Conversely, buyers sourcing sunflower oil for cooking or cosmetics need an oil-type crusher. We note this same boundary in our guides to [sunflower seeds in recipes](/blog/sunflower-seeds-recipes) and [sunflower seeds in cosmetics](/blog/sunflower-seeds-cosmetic-industry)."
+        ],
+        "callout": {
+          "label": "Bayannur Confectionery Grading Practice",
+          "text": "At Linhe First Farm in Bayannur (operating since 2014), XingYi Trading runs 9 dedicated confectionery lines under [ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html). Material that misses the top-tier spec on one grade line can be routed to a lower grade line across our 361, 363, and TQ6 series."
+        }
       },
       {
         "heading": "What Sub-Classes Exist Within Confectionery Sunflower Seed?",
         "image": {
           "src": "/images/process-08-secondary-stone-removal.webp",
           "alt": "Secondary stone removal equipment on the sunflower seed processing line",
-          "caption": "Sunflower seed cleaning equipment."
+          "caption": "Gravity stone-removal stage on our 16-stage confectionery grading line in Bayannur."
         },
         "body": [
-          "Confectionery sunflower is generally sorted into in-shell (roasted or salted for direct snacking, larger/jumbo grades), kernel (dehulled, medium size), and smaller grades used for other purposes. Our [361, 363, and Tongqing No.6](/products) series fall within this confectionery category."
+          "**In-shell confectionery grades** are whole striped sunflower seeds sorted by size, hull contrast, and kernel fullness for direct roasting and snacking. Across the wider industry, confectionery crops are divided into large in-shell snacking lots and medium dehulled kernel lots.",
+          "XingYi Trading focuses exclusively on in-shell confectionery supply: [361 Series](/products/361-series) (general purpose), [363 Series](/products/363-series) (premium raw), and [Tongqing No.6](/products/tq6-series) (named large-kernel cultivar). We do not supply hulled kernels or pumpkin seeds."
         ]
       },
       {
         "heading": "Are Oil-Type Sunflower Seeds Also Divided Into Sub-Types?",
         "body": [
-          "Yes, oil-type sunflower hybrids are generally split into linoleic (the traditional, regular-oil type), NuSun (a mid-oleic variant), and high-oleic classes, each bred for a different fatty-acid profile suited to different industrial and food-oil uses. This is a separate breeding program entirely from confectionery sunflower, reinforcing that oil-type and confectionery-type aren't just two grades of the same crop, they're different breeding lines bred toward different goals from the outset."
+          "Yes. Oil-type hybrids are grouped into linoleic (traditional), NuSun (mid-oleic), and high-oleic classes, each bred for a specific fatty-acid profile for frying or industrial oil use.",
+          "These breeding programs are entirely separate from confectionery sunflower genetics—confirming that oil-type and confectionery-type are distinct crops, not just two sizes of the same harvest."
         ]
       },
       {
         "heading": "Is a Sunflower \"Seed\" Actually a Botanical Seed?",
         "body": [
-          "Not technically, what's commonly called a sunflower seed (in its shell) is [botanically a cypsela](https://en.wikipedia.org/wiki/Sunflower_seed), a type of dry, one-seeded fruit characteristic of the Asteraceae (daisy) plant family that sunflowers belong to. This is a minor point but worth knowing if you ever need to discuss classification with a customs official or lab using precise botanical terminology."
+          "Not strictly. What trade contracts call an in-shell sunflower seed is [botanically a cypsela](https://en.wikipedia.org/wiki/Sunflower_seed)—a dry, one-seeded fruit typical of the Asteraceae family.",
+          "Knowing this terminology can help when discussing plant-quarantine definitions or laboratory reports with customs officials."
         ]
       },
       {
         "heading": "Can a Single Farm Grow Both Types?",
         "body": [
-          "It's possible in principle, but in practice growers generally specialize in one type or the other, since the two are bred for different agronomic goals and often require different downstream buyers and processing infrastructure."
+          "In principle a farm could plant both, but commercial growers usually specialize in one class. Confectionery and oil-type crops require different harvest timing, drying targets, and downstream processing plants."
         ]
       },
       {
         "heading": "How Can a Buyer Verify Which Type They're Actually Being Offered?",
         "body": [
-          "Shell appearance is the most immediate visual check, striped black-and-white shells indicate confectionery type, while smaller, solid black shells indicate oil type, but for a bulk order, requesting a sample and confirming the specific cultivar or grade with your supplier in writing is the more reliable approach than relying on appearance alone from a photo."
+          "Shell striping is the fastest visual check: striped black-and-white hulls indicate confectionery seed, while solid-black hulls indicate oil-type seed. Before booking a 20ft container, request physical samples (buyer pays shipping) and confirm the exact series in writing rather than relying on catalog photos."
         ]
       },
       {
         "heading": "Does XingYi Trading Supply Oil-Type Sunflower Seeds?",
         "body": [
-          "No, XingYi Trading exports whole, in-shell confectionery sunflower seeds only. If your business is sourcing an oil ingredient rather than a whole seed for snacking, retail, or food-service use, you'll want a supplier specializing in oil-type cultivars instead."
+          "No. XingYi Trading exports whole, in-shell confectionery sunflower seeds only to B2B food businesses. If your company needs oil-type seed for crushing or birdfeed, contact a specialist oilseed trader."
         ]
       },
       {
         "heading": "Is Confectionery Sunflower a Smaller Market Than Oil-Type Globally?",
         "body": [
-          "Yes, oil-type sunflower is the larger category in the US data below, since it feeds a much larger downstream market (cooking oil, industrial and food-oil applications) than whole-seed snacking does. Confectionery-type is a genuine specialty within the broader sunflower category, grown by a smaller set of regions and suppliers that have built the specific agronomic expertise and processing infrastructure the crop requires.",
-          "A supplier whose core business is confectionery seed, rather than one for whom it's an occasional secondary product, may have processing experience specific to whole-seed quality."
+          "Yes. Oil-type sunflower represents the much larger global tonnage because it supplies edible cooking oil and industrial oil markets, whereas confectionery seed serves a specialized snacking and food-ingredient niche.",
+          "Working with a processor dedicated exclusively to confectionery grading—and verifying lots via pre-shipment third-party inspection—protects roasting consistency and hull cleanliness."
         ]
       },
       {
         "heading": "What Do the US Crop Numbers Show About the Two Types?",
         "body": [
-          "The [NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) reports average test weight of 29.0 to 31.7 lb per bushel for oil-type seed against 21.1 to 24.0 for confection seed, and foreign material of 3.7% to 4.7% against 11.6% to 12.8%. Oil content of the oil-type samples ranged from 42.2% to 44.9%.",
-          "Production differs too: USDA NASS lists 2024 production at 947,060 thousand pounds of oil-type sunflower and 198,545 thousand pounds of non-oil ([USDA NASS](https://www.nass.usda.gov/Publications/Todays_Reports/reports/cropan25.pdf)). A buyer should therefore state which type, and which specification, a quote is for."
+          "In the [NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf), oil-type seed averaged 29.0 to 31.7 lb per bushel versus 21.1 to 24.0 lb per bushel for confection seed, with foreign material of 3.7% to 4.7% versus 11.6% to 12.8% and oil-type oil content ranging from 42.2% to 44.9% ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf)).",
+          "Production scale also diverges sharply: [USDA NASS](https://www.nass.usda.gov/Publications/Todays_Reports/reports/cropan25.pdf) reports 2024 US output at 947,060 thousand pounds of oil-type sunflower versus 198,545 thousand pounds of non-oil (confection) sunflower, reinforcing why buyers should align specifications with [USDA AMS grain and oilseed standards](https://www.ams.usda.gov/grades-standards/grain-standards) and state the exact class on every quote."
         ]
       },
       {
         "heading": "What Are the Limits of This Guide?",
         "body": [
-          "The comparison rests on US sources and describes typical differences. Particular varieties can vary, so name the type and the specification in every quote."
+          "Crop benchmarks above reflect published US harvest reports and illustrate structural differences between the two classes. Individual cultivars vary by growing region and season, so specify your exact series and tolerances in writing."
         ]
       },
       {
         "heading": "Where Do These Numbers Come From?",
         "list": [
-          "[northern-crops.com](https://www.northern-crops.com/crops-of-the-northern-region/2014/3/15/sunflowers) - cited for: Northern Crops Institute. Checked 2026-10-24.",
-          "[agmrc.org](https://www.agmrc.org/commodities-products/grains-oilseeds/sunflower-profile) - cited for: USDA's Agricultural Marketing Resource Center. Checked 2026-10-24.",
-          "[en.wikipedia.org](https://en.wikipedia.org/wiki/Sunflower_seed) - cited for: botanically a cypsela. Checked 2026-10-24.",
-          "[sunflowernsa.com](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) - cited for: NSA 2024 Crop Quality Report. Checked 2026-10-24.",
-          "[nass.usda.gov](https://www.nass.usda.gov/Publications/Todays_Reports/reports/cropan25.pdf) - cited for: USDA NASS. Checked 2026-10-24."
+          "[Northern Crops Institute](https://www.northern-crops.com/crops-of-the-northern-region/2014/3/15/sunflowers) — confection vs. oil-type traits.",
+          "[USDA Agricultural Marketing Resource Center](https://www.agmrc.org/commodities-products/grains-oilseeds/sunflower-profile) — sunflower market profile.",
+          "[NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) — test weight, foreign material, and oil content.",
+          "[USDA NASS Crop Production Summary](https://www.nass.usda.gov/Publications/Todays_Reports/reports/cropan25.pdf) — 2024 US oil-type vs. non-oil production.",
+          "[USDA AMS Grain Standards](https://www.ams.usda.gov/grades-standards/grain-standards) — commercial grading principles.",
+          "[ISO 22000 Food Safety Management](https://www.iso.org/iso-22000-food-safety-management.html) — food safety standard held by XingYi Trading."
         ]
       },
       {
         "heading": "Source Confectionery Sunflower Seeds",
         "body": [
-          "If you're sourcing whole seeds for snacking, retail, or food-service use, [request samples (the buyer pays shipping)](/contact#quote-form) across our [361, 363, or Tongqing No.6](/products) series. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "Sourcing whole striped seeds for roasting, retail, or food-service use? [Request samples (the buyer pays shipping)](/contact#quote-form) across our [361, 363, or Tongqing No.6](/products) series, or read our [wholesale in-shell sunflower seeds buying guide](/blog/sunflower-seeds-in-shell-wholesale-buying-guide)."
         ]
       }
     ],
@@ -14328,7 +14584,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Commercial brining, multi-zone hot-air roasting, cooling, and raw confectionery seed selection for salted in-shell snack manufacturers.",
     "category": "Processing & Roasting",
     "date": "2027-01-27",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/kie-roast-hero.webp",
     "relatedSeries": [
@@ -14524,7 +14780,7 @@ export const blogPosts: BlogPost[] = [
     "excerpt": "Clean-label B2B procurement guide for no-salt unsalted in-shell confectionery sunflower seeds (361, 363, TQ6) with optical sorting and X-ray QA.",
     "category": "Buying Guide",
     "date": "2027-01-28",
-    "updatedDate": "2026-12-14",
+    "updatedDate": "2026-12-13",
     "author": "Inner Mongolia XingYi Trading Export QA Team",
     "image": "/images/product-seeds-closeup.webp",
     "relatedSeries": [
