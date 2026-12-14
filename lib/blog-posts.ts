@@ -7121,10 +7121,11 @@ export const blogPosts: BlogPost[] = [
     slug: "inside-sunflower-seed-processing-line",
     title: "Inside a Modern Sunflower Seed Processing Line: From Raw Seed to Export-Ready Bag",
     seoTitle: "Inside a Sunflower Seed Processing Line",
-    seoDescription: "A stage-by-stage walkthrough of what happens to raw sunflower seed between arriving at a processing facility and leaving as an export-ready, inspected bag.",
-    excerpt: "A stage-by-stage look at what actually happens to raw sunflower seed between arriving at a processing facility and leaving as an export-ready, inspected bag.",
+    seoDescription: "Stage-by-stage walkthrough of a 16-stage sunflower seed processing line: screening, stone removal, color sorting, gravity separation, X-ray inspection, and ISO 22000 packing.",
+    excerpt: "Stage-by-stage walkthrough of a modern 16-stage sunflower seed grading line—from raw intake and stone removal to optical color sorting, X-ray inspection, and export bagging.",
     category: "Quality & Sourcing",
     date: "2026-11-25",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/processing-line.webp",
     relatedSeries: [
@@ -7135,174 +7136,177 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         "body": [
-          "Raw sunflower seed arriving at a processing facility looks very different from the export-ready bag that ships. This guide walks through the stages in between, from raw material inspection to screening, stone removal, color sorting and X-ray inspection, with the stages confirmed for XingYi Trading's 16-stage grading line marked as such (XingYi Trading company data, 2026)."
+          "**A sunflower seed processing line** is a multi-stage mechanical, optical, and X-ray cleaning system that converts raw farm-delivered seed into size-graded, export-ready confectionery lots. **16-stage grading** is the sequential cleaning workflow operated by [XingYi Trading](/about) in Bayannur—combining screening, stone removal, color sorting, gravity separation, and X-ray inspection under [ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html).",
+          "Raw seed arriving from farms carries field debris, broken hulls, and uneven sizes. This walkthrough maps each processing stage to the quality defects it removes so B2B buyers can audit supplier claims objectively."
         ]
       },
       {
-        "heading": "What Do the Key Terms Mean?",
+        "heading": "What Do the Key Processing Terms Mean?",
         "body": [
-          "A **color sorter** is a machine that scans each seed with cameras at high speed and ejects those whose color shows damage, mold or age.",
-          "A **gravity separator** is a machine that separates seed by density, so that stones, soil and lighter debris leave the stream.",
-          "**Foreign material** is anything in a lot that is not the seed being graded, such as stalk, leaf and head debris, and the NSA reports it for every crop ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf))."
+          "A **color sorter** is an optical machine that scans every seed with high-speed cameras and ejects kernels or shells showing mold, discoloration, or surface damage.",
+          "A **gravity separator** is a density-sorting deck that separates heavier stones and soil from sound seeds while lifting lighter empty shells out of the stream.",
+          "**Foreign material** is any non-seed matter in a delivered lot—such as stalk, leaf, and head debris—tracked annually in the [NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf)."
         ]
       },
       {
         "heading": "What Happens First When Raw Seed Arrives?",
         "image": {
           "src": "/images/process-01-raw-material-inspection.webp",
-          "alt": "Sunflower seeds on a conveyor",
-          "caption": "Sunflower seeds on a conveyor."
+          "alt": "Raw in-shell sunflower seeds entering inspection on a processing conveyor",
+          "caption": "Raw intake inspection checks moisture and visible debris before seed enters the 16-stage line."
         },
         "body": [
-          "Raw material inspection, checking [moisture content](https://www.sunflowernsa.com/growers/HarvestingStorage/), visible foreign material, and general batch condition before the seed enters the rest of the line. This first checkpoint matters because any moisture or contamination issue is far cheaper to catch here than after the batch has already been through multiple downstream processing stages."
+          "Every incoming lot begins with raw material inspection—checking [moisture content](https://www.sunflowernsa.com/growers/HarvestingStorage/), visible foreign material, and overall odor and appearance before the seed enters storage silos.",
+          "Catching damp or damaged deliveries at intake prevents cross-contamination across clean silos and saves downstream sorting capacity."
         ]
       },
       {
         "heading": "What Do the Cleaning and Screening Stages Remove?",
         "image": {
           "src": "/images/process-00-cleaning-screen.webp",
-          "alt": "Sunflower seed cleaning and screening equipment",
-          "caption": "Cleaning and screening remove undersized, misshapen, and foreign material before finer sorting begins."
+          "alt": "Sunflower seed cleaning and screening equipment in Bayannur",
+          "caption": "Mechanical cleaning screens remove undersized, misshapen, and coarse foreign material before finer sorting."
         },
         "body": [
-          "Primary screening removes undersized and misshapen seeds using mechanical sieves sized to the target grade, while stone removal and gravity separation equipment pull out stones, soil, and lighter debris by density difference. These are mechanical, physical separation stages, no chemicals involved, that narrow the batch down to seed matching the target size and density profile before it moves to optical sorting."
+          "Primary and secondary screening use precision mechanical sieves to strip out undersized, oversized, and misshapen seeds. Destoners and gravity separators then remove stones, soil clods, and light empty shells strictly by density.",
+          "Because these stages rely on physical separation rather than chemical treatment, they establish uniform seed geometry before optical sorting begins."
         ]
       },
       {
-        "heading": "What Does Color Sorting Actually Detect?",
+        "heading": "What Do Color Sorting and X-Ray Inspection Detect?",
         "image": {
           "src": "/images/process-06-color-sorting.webp",
-          "alt": "Color sorting equipment on the sunflower seed production line",
-          "caption": "Optical color sorters remove discolored seeds that can indicate mold or age."
+          "alt": "Optical color sorting equipment on the sunflower seed production line",
+          "caption": "Optical color sorters eject discolored seeds indicating mold, heat damage, or age."
         },
         "body": [
-          "Optical color-sorting equipment scans seed at high speed and rejects anything discolored, a possible sign of mold, age, or damage, that wouldn't be caught reliably by visual manual inspection alone at production volume."
+          "High-speed optical color sorters examine shell surfaces and reject discolored, stained, or visibly moldy seeds that manual sorting would miss at commercial throughput.",
+          "Downstream **X-ray inspection** detects dense foreign objects and internal insect-damaged seeds that look normal on the outside, aligning physical hazard control with [Codex Alimentarius food hygiene principles](https://www.fao.org/fao-who-codexalimentarius/codex-texts/codes-of-practice/en/)."
         ]
+      },
+      {
+        "heading": "How Does Final X-Ray Verification Protect Export Lots?",
+        "image": {
+          "src": "/images/process-11-xray-inspection.webp",
+          "alt": "X-ray inspection unit checking graded sunflower seeds before export packaging",
+          "caption": "X-ray inspection on XingYi Trading's 16-stage line screens for dense foreign matter and internal defects."
+        },
+        "body": [
+          "Placing X-ray inspection near the end of the grading line acts as a final physical checkpoint before bagging. It catches stones, metal fragments, or dense contaminants that match seed size too closely for mechanical sieves to catch."
+        ],
+        "callout": {
+          "label": "Bayannur 16-Stage Processing Capacity (XingYi Trading)",
+          "text": "At Linhe First Farm in Bayannur (operating since 2014), XingYi Trading runs **9 production lines** with up to **300 tons of daily output** under **ISO 22000**. Each in-shell confectionery lot ([361](/products/361-series), [363](/products/363-series), or [TQ6](/products/tq6-series)) passes through **16 stages** including screening, stone removal, color sorting, gravity separation, and X-ray inspection. Factory visits are welcome, samples are available (buyer pays shipping), and orders start at **one 20ft container** on FOB terms."
+        }
       },
       {
         "heading": "How Does the Seed Get Packed After Inspection?",
         "image": {
           "src": "/images/process-12-automated-packaging.webp",
-          "alt": "Filling bags with sunflower seeds",
-          "caption": "Bagging sunflower seeds."
+          "alt": "Automated bagging line filling export woven bags with graded sunflower seeds",
+          "caption": "Automated bagging into 25 kg woven bags, 50 lb bags, or FIBC jumbo bags after final inspection."
         },
         "body": [
-          "Once a batch clears every inspection stage, it moves to automated packaging, filled into the [bag format](/blog/sunflower-seed-packaging-options-bulk-export) specified for that order, whether standard PP woven bags, private-label bags, or another format. Packaging is generally the last stage before a batch moves to storage or directly to loading for shipment."
-        ]
-      },
-      {
-        "heading": "How Many Total Stages Does a Batch Pass Through?",
-        "body": [
-          "Our grading line has [16 stages](/about#capabilities), including screening, stone removal, color sorting, gravity separation and X-ray inspection (XingYi Trading company data, 2026)."
+          "Once a batch clears optical and X-ray checks, it moves directly to automated weighing and bagging. Export lots are packed into [25 kg woven bags, 50 lb bags, or FIBC jumbo bags](/blog/sunflower-seed-packaging-options-bulk-export), including private-label or custom packaging when agreed in the quote.",
+          "Quotes specify metric tonnes, exact bag weight, and total bags per container so buyers can verify net weight during pre-shipment inspection."
         ]
       },
       {
         "heading": "Does Every Supplier's Processing Line Look Like This?",
         "body": [
-          "[GFSI-benchmarked schemes](https://mygfsi.com/how-to-implement/certification/) give a common reference for what a certified facility is audited against, and independent inspectors are one way to verify a specific facility's actual process against the claim."
+          "No. Line configurations vary widely between small local cleaners and full export processors. [GFSI-benchmarked schemes](https://mygfsi.com/how-to-implement/certification/) and [ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html) describe structured food-safety management systems, while a factory visit or buyer-appointed third-party inspector verifies what equipment actually runs on the floor."
         ]
       },
       {
-        "heading": "What Happens to Seed That Gets Rejected During Sorting or Inspection?",
+        "heading": "What Happens to Seed Rejected During Sorting?",
         "body": [
-          "Rejected material is separated out and doesn't enter the export-grade batch, depending on the reason for rejection, it may be reprocessed for a lower grade product, sold into a different market with different specifications, or discarded if it fails a food-safety threshold like mold or contamination. This is part of why a facility running multiple grade lines (like our [361, 363, and TQ6 series](/products)) can make productive use of material that doesn't meet the top-tier spec, rather than treating every rejection as waste."
+          "Rejected material is diverted out of the export-grade stream. Seed failing a food-safety threshold—such as mold or contamination—is discarded, whereas sound seed that misses a top-tier size or cosmetic spec can be re-routed.",
+          "Across XingYi Trading's [361, 363, and TQ6 series](/products), material that misses the top-tier spec can be used on a lower grade line rather than being wasted."
         ]
       },
       {
-        "heading": "How Much Material Does the Line Have to Remove?",
+        "heading": "How Much Material Does a Cleaning Line Actually Remove?",
         "body": [
-          "The NSA's 2024 samples of US confection seed averaged 11.6% foreign material at delivery to processors, and the five-year range was 11.6% to 12.8% ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf)). On those figures, every delivered tonne holds roughly 116 kg of material that cleaning must remove (calculated). These are US figures taken before cleaning, but they show why the early screening and stone removal stages carry so much of the work."
+          "In the [NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf), US confection sunflower deliveries averaged 11.6% foreign material within a five-year range of 11.6% to 12.8%, equal to roughly 116 kg of non-seed debris per delivered tonne (calculated from NSA data). Although these are US pre-cleaning figures, they explain why early screening and destoning do the heaviest lifting."
         ]
       },
       {
         "heading": "Which Quality Factor Does Each Stage Address?",
         "body": [
-          "The table links the stages described above to the measures a buyer reads on a test certificate. The mapping is ours and shows what each stage is designed to improve."
+          "The table maps each processing stage to the physical defect it removes and the corresponding metric buyers verify during inspection."
         ],
         "table": {
           "headers": [
-            "Stage",
-            "What it targets",
-            "Measure on a certificate"
+            "Processing Stage",
+            "Target Defect / Contaminant",
+            "Verification Metric"
           ],
           "rows": [
             [
               "Raw material inspection",
-              "Wet or contaminated deliveries",
-              "Moisture; visible foreign material"
+              "Wet, heated, or contaminated farm deliveries",
+              "Moisture level; visible foreign material"
             ],
             [
-              "Primary and secondary screening",
-              "Undersized and misshapen seed",
-              "Size share over a named screen"
+              "Primary & secondary screening",
+              "Undersized, broken, and misshapen seed",
+              "Screen retention share (e.g., over 20/64)"
             ],
             [
-              "Stone removal and gravity separation",
-              "Stones, soil, light debris",
-              "Foreign material"
+              "Stone removal & gravity separation",
+              "Stones, soil clods, light empty hulls",
+              "Foreign material & hollow-seed rate"
             ],
             [
-              "Color sorting",
-              "Discolored or damaged seed",
-              "Damage; appearance"
+              "Optical color sorting",
+              "Discolored, stained, or visibly damaged seed",
+              "Surface damage & cosmetic uniformity"
             ],
             [
               "X-ray inspection",
               "Internal insect damage; dense foreign objects",
-              "Foreign objects; insect damage"
+              "Foreign objects; internal defect count"
             ],
             [
               "Automated packaging",
-              "Weight accuracy and clean packing",
-              "Net weight; bag integrity"
+              "Weight variance and bag sealing faults",
+              "Net bag weight; bag integrity & count"
             ]
           ]
         }
       },
       {
-        "heading": "What Do the Capacity Figures Mean in Practice?",
+        "heading": "What Do Capacity Figures Mean in Practice?",
         "body": [
-          "XingYi Trading reports 9 production lines, up to 300 tons of daily output (company data, 2026). That is an average of about 33 tons per line per day at full output (calculated). Ask any supplier for both numbers and for the typical share in use."
+          "XingYi Trading operates 9 production lines with up to 300 tons of daily output, averaging roughly 33 tons per line per day at full run rate (XingYi Trading company data, 2026).",
+          "When vetting any supplier, ask both for nameplate capacity and for how many lines run on your target grade during peak post-harvest months."
         ]
       },
       {
-        "heading": "How Do You Check the Size Stage Afterwards?",
+        "heading": "How Should Buyers Verify Size Grading After Processing?",
         "body": [
-          "Screening sets size, but the finished lot should be checked against the size line in your specification, using a screen test for the lot and calipers for spot checks. Our guide to [20/64 size grading](/blog/sunflower-seed-size-grading-20-64-screen) explains the measure and the US crop figures behind it."
-        ]
-      },
-      {
-        "heading": "How Do the Confirmed Facts Fit Together?",
-        "body": [
-          "Three facts frame the line described above. XingYi Trading operates nine lines with capacity of up to 300 tonnes a day, on a grading line of 16 stages that includes screening, stone removal, color sorting, gravity separation and X-ray inspection (company data, 2026). Lower-grade material is used on the lines for other grades.",
-          "For a buyer, the practical use is to compare these stages with the specification you need. Ask which stages remove the defects that matter to your market, for example stones and foreign material, and which are done by machine. Everything on this page about stages other than those listed is general description of how seed lines work, not a statement about our line.",
-          "Factory visits are welcome, and samples are available with the buyer paying shipping, so a buyer can see the line and test the seed before ordering. Orders start at one 20ft container."
+          "Mechanical screens set the size cut, but buyers should still verify finished bags against their written specification using lot screen tests and caliper spot checks. Our guide to [20/64 size grading](/blog/sunflower-seed-size-grading-20-64-screen) explains standard sizing benchmarks."
         ]
       },
       {
         "heading": "What Are the Limits of This Guide?",
         "body": [
-          "The description of the line is the company's own account of its processing steps and has not been checked by an independent party. Capacity and quality figures for your order should come from the supplier's records and from your own testing."
+          "The 16-stage summary reflects XingYi Trading's confirmed processing workflow; buyers should verify equipment and finished lots directly via factory visits, sample testing, or their own third-party inspection company before shipment."
         ]
       },
       {
-        "heading": "How Can You Check a Supplier's Account of Its Line?",
-        "body": [
-          "Ask which stages exist, what each one removes and how each is checked. Customers are welcome to visit our factory, and a visit lets you compare the account with what you see. If you cannot travel, ask for the same answers in writing and compare them with what the samples show.",
-          "Keep the answers in your supplier file and compare them again at the next order."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+        "heading": "Where Do These Numbers and Standards Come From?",
         "list": [
-          "[NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) - moisture, test weight and production figures for US confection seed. Checked October 2026.",
-          "[NSA: harvesting and storage](https://www.sunflowernsa.com/growers/HarvestingStorage/) - moisture guidance for stored seed. Checked October 2026."
+          "[NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) — 11.6% average foreign material (5-year range 11.6%–12.8%) in delivered confection seed.",
+          "[NSA Harvesting & Storage Guide](https://www.sunflowernsa.com/growers/HarvestingStorage/) — raw seed moisture handling reference.",
+          "[ISO 22000 Food Safety Management](https://www.iso.org/iso-22000-food-safety-management.html) — food safety management standard held by XingYi Trading.",
+          "[Codex Alimentarius Codes of Practice](https://www.fao.org/fao-who-codexalimentarius/codex-texts/codes-of-practice/en/) & [GFSI](https://mygfsi.com/how-to-implement/certification/) — international food hygiene and audit benchmarks."
         ]
       },
       {
-        "heading": "See Our Process Firsthand",
+        "heading": "See Our Processing Line Firsthand",
         "body": [
-          "[Request samples (the buyer pays shipping)](/contact#quote-form), or visit our facility in Bayannur. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "[Request samples (buyer pays shipping)](/contact#quote-form) or arrange an in-person factory visit in Bayannur. Browse our [products page](/products) and [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) to prepare your first container inquiry."
         ]
       }
     ],
@@ -7502,10 +7506,11 @@ export const blogPosts: BlogPost[] = [
     slug: "repeat-orders-long-term-sunflower-seed-partner",
     title: "From First Container to Long-Term Partner: What Changes When You Become a Repeat Sunflower Seed Buyer",
     seoTitle: "Repeat Sunflower Seed Orders: Long-Term Partners",
-    seoDescription: "What changes operationally and commercially after a first order, and what is worth renegotiating once a real track record exists with your supplier.",
-    excerpt: "The first order is mostly about verification. What changes once you're on your second, third, or tenth — and what's worth renegotiating once a real track record exists.",
+    seoDescription: "What changes from your first 20ft container to repeat bulk sunflower seed orders: rolling forecasts, T/T vs L/C payment options, UN Comtrade price trends, and annual reviews.",
+    excerpt: "The first container is about verification. Here is what shifts on your second, third, or tenth container—forecasts, payment structures, price benchmarks, and annual reviews.",
     category: "Quality & Sourcing",
     date: "2026-11-12",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/facility-gate.webp",
     relatedSeries: [
@@ -7516,181 +7521,166 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         "body": [
-          "A first order is mostly about verification: samples, documents and a trial shipment to confirm that everything works as promised. A repeat order is a different relationship, in which forecasts, agreed terms and a track record matter more. This guide sets out what changes after the first container and what a buyer can do to make the second one easier."
-        ]
-      },
-      {
-        "heading": "What Do the Key Terms Mean?",
-        "body": [
-          "A **repeat buyer** is a customer who places a series of orders over time, which suppliers treat differently from a one-off purchase because the volume can be planned for.",
-          "A **forecast** is a buyer's estimate of the volumes it expects to order over the coming months, shared with the supplier so that production and raw material can be planned.",
-          "**Allocation** is a supplier's decision to ration limited supply between customers in a short year, and it is where a track record helps most."
-        ]
-      },
-      {
-        "heading": "What Typically Changes on a Second or Third Order?",
-        "list": [
-          "Faster quote turnaround, since the supplier already has your specs and history on file",
-          "More room to negotiate on MOQ, payment terms, or lead time based on your actual order pattern",
-          "Less need for full documentation review each time, once a consistent track record is established",
-          "A more direct communication relationship, fewer formal introductions, more working-level coordination"
-        ]
-      },
-      {
-        "heading": "Should You Renegotiate Payment Terms Once You're a Repeat Buyer?",
-        "body": [
-          "It's worth raising, a supplier who required a larger deposit or stricter terms for a first, unproven order may be willing to adjust for a buyer with a demonstrated payment history. This isn't automatic, so ask directly rather than assuming terms are fixed indefinitely."
-        ]
-      },
-      {
-        "heading": "Does MOQ Flexibility Change for Repeat Buyers?",
-        "body": [
-          "If your typical order sits close to a supplier's stated minimum, a documented track record is a reasonable basis to ask whether some flexibility exists for a specific repeat order."
-        ]
-      },
-      {
-        "heading": "How Should You Handle a Quality or Timing Issue With a Trusted Repeat Supplier?",
-        "body": [
-          "The same way you would with any supplier, document the specific issue clearly, raise it directly, and confirm how it will be resolved before the next order. A strong track record with a supplier doesn't mean lowering your standards on inspection or documentation; it means you have a better basis for a direct, solution-focused conversation when something does go wrong."
-        ]
-      },
-      {
-        "heading": "Should You Still Request Samples for Every Reorder?",
-        "body": [
-          "Not necessarily for every single reorder, but it's reasonable to periodically re-confirm quality, especially around harvest season transitions, when [seasonal timing can affect availability and, occasionally, quality consistency](/blog/seasonal-harvest-timing-sunflower-seed-availability). Some repeat buyers scale back from full sample-checking to periodic third-party inspections once trust is well established, rather than dropping verification altogether."
-        ]
-      },
-      {
-        "heading": "Is It Worth Formalizing a Long-Term Supply Relationship in Writing?",
-        "image": {
-          "src": "/images/ai-contract-signing-desk.jpg",
-          "alt": "A commercial supply contract being reviewed and signed at a desk",
-          "caption": "Illustration: Written agreement. AI-generated image, not a product photo."
-        },
-        "body": [
-          "For buyers planning multiple orders over an extended period, yes, a longer-term supply agreement can lock in pricing stability, priority production scheduling, and agreed terms rather than renegotiating from scratch on every order. See our [guide to supply contract terms](/blog/sunflower-seed-supply-contract-terms) for what's worth including."
-        ]
-      },
-      {
-        "heading": "At What Point Does a Buyer Typically Become a 'Repeat' Buyer Rather Than a One-Off?",
-        "body": [
-          "If you know upfront that you're planning a recurring buying relationship rather than a one-time purchase, it's worth saying so early; a supplier may plan, and sometimes price, differently for a buyer who signals long-term intent from the start."
-        ]
-      },
-      {
-        "heading": "Can Priority Production Scheduling Really Make a Difference for Repeat Buyers?",
-        "body": [
-          "Yes, particularly around harvest-season demand spikes when [processing capacity gets tighter across the industry](/blog/seasonal-harvest-timing-sunflower-seed-availability). A supplier who knows a buyer places predictable, recurring orders has a practical incentive to slot that buyer's production earlier in the queue rather than treating every order as first-come, first-served, but this typically has to be discussed and agreed on directly, not assumed."
-        ]
-      },
-      {
-        "heading": "What Should You Do If a Long-Term Supplier's Pricing Starts Drifting From Market Rates?",
-        "body": [
-          "Raise it directly and ask for an explanation before assuming bad faith, input costs, freight rates, and currency movements genuinely shift a supplier's cost base over time, and a long-term relationship doesn't mean pricing stays frozen indefinitely. Checking [broader trade data on sunflower seed values](https://comtradeplus.un.org/) can help you tell whether a price change reflects the wider market or is specific to your supplier. What a strong relationship should get you is transparency about why a price is moving and advance notice before it changes, rather than a surprise on your next invoice."
-        ]
-      },
-      {
-        "heading": "Do Repeat Buyers Get Any Advantage During Tight-Supply Periods?",
-        "body": [
-          "Often, yes, though it's rarely formalized as an explicit guarantee, a supplier managing constrained capacity during a tight-supply period (post-harvest demand spikes, pre-Chinese-New-Year rushes) is generally more inclined to prioritize a buyer with a known, reliable order history over a new or infrequent one, simply because the relationship carries more expected future value. This isn't the same as a contractually guaranteed allocation unless it's specifically negotiated as part of a supply agreement, so a buyer who wants that certainty rather than an informal expectation should raise it directly and get it documented."
-        ]
-      },
-      {
-        "heading": "How Much Can Prices Drift Over Several Years?",
-        "body": [
-          "China's average customs value for sunflower seed exports rose from $1,293 per tonne in 2019 to $1,789 in 2023, then eased to $1,706 in 2024, a rise of 32% over five years ([UN Comtrade](https://comtradeplus.un.org/), HS 1206, all seed types)."
+          "**Repeat sunflower seed sourcing** is an ongoing multi-container purchasing relationship where buyer and exporter coordinate rolling volume forecasts, standardized bag specs, and scheduled production slots rather than starting from zero on every order. **Rolling demand forecasting** is a buyer's quarterly or monthly volume projection shared with the processor ahead of harvest and peak shipping seasons.",
+          "A first container focuses on physical samples, facility verification, and trial shipment execution. Once both sides have a real track record, planning and commercial workflows shift significantly."
         ],
         "table": {
           "headers": [
-            "Year",
-            "Average value per tonne ($)",
-            "Change on prior year"
+            "Operational Dimension",
+            "First Trial Container (1×20ft)",
+            "Repeat Partner Shipments"
           ],
           "rows": [
             [
-              "2019",
-              "1,293",
-              "-"
+              "Specification & Bag Setup",
+              "Physical samples tested; bag weight & markings approved",
+              "Saved grade spec (361 / 363 / TQ6) & faster quote turnaround"
             ],
             [
-              "2020",
-              "1,275",
-              "-1.4%"
+              "Payment Structure",
+              "Standard T/T payment terms",
+              "T/T standard; L/C can be discussed for larger multi-container orders"
             ],
             [
-              "2021",
-              "1,373",
-              "+7.6%"
+              "Inspection Cadence",
+              "Full pre-shipment third-party inspection",
+              "Periodic or harvest-transition third-party inspections"
             ],
             [
-              "2022",
-              "1,527",
-              "+11.2%"
-            ],
-            [
-              "2023",
-              "1,789",
-              "+17.1%"
-            ],
-            [
-              "2024",
-              "1,706",
-              "-4.6%"
+              "Production Planning",
+              "Spot slot after deposit confirmation",
+              "Forecast-aligned scheduling ahead of harvest & CNY peaks"
             ]
           ]
         }
       },
       {
-        "heading": "How Much Can Supply Vary From Year to Year?",
+        "heading": "What Do the Key Supply-Relationship Terms Mean?",
         "body": [
-          "The US record shows the scale: confection production changed +45% in 2022, +22% in 2023 and -33% in 2024 ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf), calculated). Chinese supply has its own patterns, so these are an illustration of how volatile an agricultural crop can be, and a reason why suppliers favour buyers who share forecasts. Our guide to [supply risks](/blog/sunflower-seed-supply-risks-weather-yield-freight) covers the planning side."
+          "A **repeat buyer** is a B2B importer placing recurring container orders across multiple quarters, enabling the processor to plan raw intake and bagging inventory.",
+          "A **forecast** is a non-binding volume estimate by quarter or month that helps align grading line capacity and packaging lead times.",
+          "**Allocation** is how a processor prioritizes limited crop supply during a short harvest year—where an established order history carries practical weight."
         ]
       },
       {
-        "heading": "What Should a Forecast Contain?",
+        "heading": "What Typically Changes on a Second or Third Order?",
         "list": [
-          "Expected volume by month or quarter, with a range rather than a single number.",
-          "The series, grade and bag format for each period.",
-          "Destination ports and the Incoterm you expect to use.",
-          "How much flexibility you have to move shipments earlier or later.",
-          "When you will update the forecast, and who at your company owns it."
+          "Faster quote turnaround because series, bag format, and loading specs are already on file.",
+          "Clearer discussion on payment terms (such as L/C for larger orders) and private-label bag lead times.",
+          "Streamlined onboarding once standard invoice, packing list, and freight forwarder routines work smoothly.",
+          "Direct working-level coordination around vessel cutoffs and seasonal harvest transitions."
         ]
       },
       {
-        "heading": "What Should You Review Once a Year?",
+        "heading": "Should You Discuss Payment Terms Once You Scale Up?",
+        "body": [
+          "Yes. While T/T is standard for most orders—especially an initial trial container—larger recurring volume creates a natural point to discuss whether an L/C or adjusted milestone structure makes sense.",
+          "Treat payment changes as an explicit negotiation rather than an automatic upgrade, and write agreed terms into each contract."
+        ]
+      },
+      {
+        "heading": "How Should You Handle a Quality or Timing Issue With a Trusted Supplier?",
+        "body": [
+          "Handle deviations with the same discipline you used on order one: photograph the bags, document lot numbers, raise the issue promptly in writing, and confirm corrective steps before the next booking.",
+          "A strong partnership does not mean dropping inspection standards—it gives both teams a direct, factual basis to resolve issues quickly."
+        ]
+      },
+      {
+        "heading": "Should You Still Request Samples for Every Reorder?",
+        "body": [
+          "Not necessarily for every container within the same harvest lot, but re-testing samples around autumn crop transitions is smart practice because [seasonal harvest timing shifts raw seed characteristics](/blog/seasonal-harvest-timing-sunflower-seed-availability).",
+          "Many repeat importers pair annual new-crop sample checks with periodic third-party pre-shipment inspections rather than dropping verification altogether."
+        ]
+      },
+      {
+        "heading": "Is It Worth Formalizing a Multi-Order Relationship in Writing?",
+        "image": {
+          "src": "/images/ai-contract-signing-desk.webp",
+          "alt": "A commercial sunflower seed supply contract being reviewed at an importer's desk",
+          "caption": "Illustration: Written multi-order supply terms align pricing review windows and shipment schedules. AI-generated image, not a product photo."
+        },
+        "body": [
+          "For importers planning several containers a year, a written supply framework clarifies specification tolerances, shipment windows, and price-review triggers under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/). See our [supply contract terms guide](/blog/sunflower-seed-supply-contract-terms) for key clauses to include."
+        ],
+        "callout": {
+          "label": "Working Long-Term With XingYi Trading (Bayannur)",
+          "text": "Operating from Linhe First Farm in Bayannur since 2014 (9 production lines, up to 300 tons/day, **ISO 22000**), XingYi Trading supplies B2B food businesses with **in-shell confectionery sunflower seeds** (361, 363, TQ6) starting at **one 20ft container** on **FOB metric-tonne** quotes. Payment is **T/T** for most orders, with **L/C** open for discussion on larger orders. Private-label packaging minimums and lead times are confirmed in each quote, and we cooperate with your chosen freight forwarder and third-party inspector on every shipment."
+        }
+      },
+      {
+        "heading": "When Does Priority Scheduling Matter Most?",
+        "body": [
+          "Scheduling matters most during post-harvest autumn peaks and pre-Chinese New Year shipping rushes, when processing lines and vessel space tighten across China.",
+          "Sharing a rolling forecast early helps your supplier slot grading and custom-bag runs ahead of spot buyers—though formal allocation requires explicit written agreement."
+        ]
+      },
+      {
+        "heading": "How Do You Check Whether a Supplier's Price Drift Matches the Market?",
+        "body": [
+          "Agricultural raw-material costs, inland logistics, and exchange rates shift across crop years. Checking public trade benchmarks such as [UN Comtrade](https://comtradeplus.un.org/) helps distinguish broad market movement from supplier-specific pricing.",
+          "Raise questions directly and ask for clear cost drivers before assuming bad faith."
+        ]
+      },
+      {
+        "heading": "How Much Can Export Prices Drift Over Five Years?",
+        "image": {
+          "src": "/images/warehouse-storage.webp",
+          "alt": "Stacked export bags of graded sunflower seeds inside a clean warehouse ready for repeat container loading",
+          "caption": "Stacked export bags ready for scheduled container loading at XingYi Trading's Bayannur facility."
+        },
+        "body": [
+          "China's average customs export value for HS 1206 sunflower seeds climbed 32% over five years—from $1,293 per tonne in 2019 to $1,789 in 2023 before easing 4.6% to $1,706 in 2024 ([UN Comtrade](https://comtradeplus.un.org/), HS 1206, all seed types)."
+        ],
+        "table": {
+          "headers": [
+            "Year",
+            "China Avg Export Value ($/tonne)",
+            "Annual Direction (UN Comtrade HS 1206)"
+          ],
+          "rows": [
+            ["2019", "1,293", "Baseline year"],
+            ["2020", "1,275", "Slight dip (down $18/t)"],
+            ["2021", "1,373", "Moderate rise (up $98/t)"],
+            ["2022", "1,527", "Strong rise (up $154/t)"],
+            ["2023", "1,789", "Five-year peak (up $262/t)"],
+            ["2024", "1,706", "Modest pullback (down $83/t)"]
+          ]
+        }
+      },
+      {
+        "heading": "How Much Can Annual Crop Supply Swing?",
+        "body": [
+          "Public US crop records show how sharply confectionery harvests can move: US confection production shifted +45% in 2022, +22% in 2023, and −33% in 2024 ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf), calculated).",
+          "While Chinese harvests follow regional weather in Inner Mongolia, global volatility explains why processors value buyers who share forecasts. Read our [sunflower seed supply risks guide](/blog/sunflower-seed-supply-risks-weather-yield-freight) for risk-planning steps."
+        ]
+      },
+      {
+        "heading": "What Should a Rolling Forecast and Annual Review Include?",
         "list": [
-          "On-time delivery and the reasons for any delay.",
-          "Test results against the specification, such as moisture, foreign material and size.",
-          "Price against the movement in market benchmarks.",
-          "Certificate expiry dates and any change to the supplier's scope.",
-          "Complaints raised and how they were closed."
+          "Expected container volume by quarter, stated as a realistic range.",
+          "Target series (361, 363, or TQ6) and bag format (25 kg, 50 lb, or FIBC) for each slot.",
+          "Destination ports, FOB scheduling flexibility, and named forecast owner.",
+          "Annual scorecard covering on-time shipment, third-party inspection findings, market-benchmark pricing, and ISO 22000 certificate validity."
         ]
       },
       {
         "heading": "What Are the Limits of This Guide?",
         "body": [
-          "A supplier relationship depends on the people and terms involved, and this guide gives general practice, not a promise of price, supply or priority. Terms for repeat orders have to be written into the contract."
-        ]
-      },
-      {
-        "heading": "How Do You Keep a Repeat Relationship Healthy?",
-        "body": [
-          "Keep a simple record of each order: the specification, the test results received, any deviation and how it was settled. When the next order is placed, send the same specification and ask the supplier to confirm that nothing has changed. A repeat relationship runs on such records, since memory of who agreed what fades quickly.",
-          "Share a forecast when you have one, and say when it changes. Raise a problem on the first occasion and in writing, and agree what will be done about it. Review the relationship once a year against the list you started with: quality, delivery, documents and communication. If one of them is slipping, it is easier to say so early. These are general practices for a long supply relationship, not a promise from any supplier.",
-          "A useful test of a healthy relationship is whether either side could write down the terms of the last three orders from the file without asking the other. If neither can, improve the record before you place the next order."
+          "This guide summarizes general B2B sourcing practices rather than a binding promise of price, allocation, or payment terms. Any repeat-order arrangement must be documented in each signed purchase contract."
         ]
       },
       {
         "heading": "Where Do These Numbers Come From?",
         "list": [
-          "[UN Comtrade](https://comtradeplus.un.org/) - HS 1206 trade data used for the figures in this guide, downloaded 16 October 2026. Checked October 2026.",
-          "[NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) - moisture, test weight and production figures for US confection seed. Checked October 2026."
+          "[UN Comtrade Database](https://comtradeplus.un.org/) — China HS 1206 export average values (2019–2024).",
+          "[NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) — annual US confection sunflower production swings (+45%, +22%, −33%).",
+          "[ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) & [ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html) — trade-term and food-safety system references."
         ]
       },
       {
-        "heading": "Start Building a Long-Term Relationship",
+        "heading": "Start Building a Long-Term Supply Relationship",
         "body": [
-          "[Request samples (the buyer pays shipping)](/contact#quote-form) for your first order, with an eye toward what a repeat relationship could look like down the line. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "[Request samples (buyer pays shipping)](/contact#quote-form) to validate your first 20ft container and discuss your annual forecast. Review our [products page](/products) and [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) to get started."
         ]
       }
     ],
@@ -7921,10 +7911,11 @@ export const blogPosts: BlogPost[] = [
     slug: "us-china-tariffs-duty-drawback-sunflower-seeds",
     title: "How U.S.–China Tariffs Affect the Cost of Importing Sunflower Seeds (Including Duty Drawback)",
     seoTitle: "US-China Tariffs & Sunflower Seed Import Costs",
-    seoDescription: "How US-China tariffs affect sunflower seed import costs, why your HS subheading matters, and how duty drawback can recover duties on re-exports.",
-    excerpt: "Tariff status changes over time and depends on your exact HS subheading — here's the general framework for understanding the cost impact, plus how duty drawback can recover duties on re-exported product.",
+    seoDescription: "How US HTS 1206.00.00, Section 301 tariffs, MPF/HMF fees, and CBP duty drawback (up to 99% refund) affect landed cost for bulk sunflower seed imports from China.",
+    excerpt: "How US HTS 1206.00.00 base rates, Section 301 trade actions, and CBP duty drawback (up to 99% refund on re-exports) shape landed cost for sunflower seed importers.",
     category: "Importing & Trade",
     date: "2026-12-03",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/ai-customs-duty-calculator-desk.webp",
     relatedSeries: [
@@ -7935,184 +7926,173 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         "body": [
-          "Tariff status on US-China trade shifts over time, and it varies by exact HS subheading, this article is a general framework for understanding how tariffs affect your landed cost, not a source for current rates. This is general information, not legal or compliance advice; confirm current rates with a licensed customs broker or CBP directly before finalizing a cost estimate."
-        ]
-      },
-      {
-        "heading": "What Do the Key Terms Mean?",
-        "body": [
-          "**HTS** is the Harmonized Tariff Schedule of the United States, published by the US International Trade Commission; for sunflower seeds under 1206.00.00 the general rate is Free and the column 2 rate is 4.4 cents per kilogram ([USITC](https://hts.usitc.gov/)).",
-          "An **ad valorem duty** is a duty charged as a percentage of the declared value of the goods, as opposed to a duty charged per kilogram.",
-          "**Duty drawback** is a CBP programme that refunds up to 99% of duties, taxes and certain fees paid on imported goods that are later exported or destroyed ([J.M. Rodgers](https://www.jmrodgers.com/services/duty-drawback/what-is-duty-drawback/))."
-        ]
-      },
-      {
-        "heading": "What's the Current State of US-China Tariffs as of Late 2026?",
-        "image": {
-          "src": "/images/ai-customs-duty-calculator-desk.jpg",
-          "alt": "A customs broker's desk with a calculator and shipping documents",
-          "caption": "Illustration: Tariff agreements between the US and China are subject to renewal and change — confirm current status before finalizing a cost estimate. AI-generated image, not a product photo."
-        },
-        "body": [
-          "We cannot give a current rate, and we do not want to repeat one that we cannot verify. A June 4, 2026 law-firm alert reports two US trade actions: the US Trade Representative sought comments on a new 'Board of Trade' intended to manage US-China bilateral trade relations, with comments due July 10 and rebuttals July 27, 2026, following a May 2026 meeting of the two presidents; and a new Section 301 proposed forced-labor action covers 59 countries and the European Union, without saying how China is treated ([Dorsey](https://www.dorsey.com/newsresources/publications/client-alerts/2026/6/new-section-301-tariffs)). The alert does not mention sunflower seeds, so confirm current status directly with [USTR](https://ustr.gov/issue-areas/enforcement/section-301-investigations/tariff-actions) or a customs broker before relying on any number."
-        ]
-      },
-      {
-        "heading": "Are Sunflower Seeds Specifically Subject to Section 301 Tariffs?",
-        "body": [
-          "This depends on your exact HS subheading and current product-specific rulings, Section 301 tariffs apply to specific tariff lines, not blanket categories, and coverage has changed over time as lists and exclusions have been updated. Confirm your specific classification's current status using the [USITC's HTS lookup tool](https://hts.usitc.gov/) (see our [HS codes guide](/blog/sunflower-seed-hs-codes-export-documentation) for how to search it) or directly with a customs broker rather than assuming either way."
-        ]
-      },
-      {
-        "heading": "How Should a Buyer Estimate Landed Cost Given Tariff Uncertainty?",
-        "body": [
-          "Request a current duty estimate as part of your [FOB quote](/blog/fob-pricing-sunflower-seeds) discussion rather than calculating it yourself from a general tariff article, a customs broker or your freight forwarder can confirm the actual applicable rate for your specific HS subheading and current entry date, which is the only way to get a number you can actually rely on for budgeting."
-        ]
-      },
-      {
-        "heading": "What Is Duty Drawback, and How Could It Apply to a Sunflower Seed Import?",
-        "image": {
-          "src": "/images/global-export-map.jpg",
-          "alt": "World map illustration",
-          "caption": "Illustration: World map. AI-generated image, not a product photo."
-        },
-        "body": [
-          "[Duty drawback is a CBP program allowing up to a 99% refund of duties paid on imported goods that are later exported or destroyed](https://www.jmrodgers.com/services/duty-drawback/what-is-duty-drawback/), relevant if you're importing sunflower seed into the US and then re-exporting some portion of it (for example, a distributor redistributing into Canada or Mexico) rather than selling everything into the US market."
-        ]
-      },
-      {
-        "heading": "What Are the Main Types of Duty Drawback?",
-        "list": [
-          "Manufacturing drawback, duties recovered on imported material used to produce goods that are later exported",
-          "Unused merchandise drawback, duties recovered on imported goods exported without being used domestically",
-          "Rejected merchandise drawback, duties recovered on goods that didn't meet spec and were exported back or destroyed"
-        ]
-      },
-      {
-        "heading": "How Do You File a Duty Drawback Claim?",
-        "body": [
-          "A drawback claim is built from records that prove the duties paid on the import and the later export of the goods, so keep the import entry, the commercial invoices and the export proof together from the start. [A drawback claim has to be filed within five years of the date of importation, according to a drawback specialist](https://www.jmrodgers.com/services/duty-drawback/what-is-duty-drawback/); confirm the current deadline and the processing time with your broker."
-        ]
-      },
-      {
-        "heading": "Is Duty Drawback Worth Pursuing for a Sunflower Seed Redistribution Business?",
-        "body": [
-          "If a meaningful share of your imported volume gets re-exported rather than sold domestically, it's worth evaluating, the potential refund can be significant on a bulk commodity shipment. Given the documentation and filing complexity, many importers work with a customs broker or drawback specialist to handle the claim rather than filing independently, particularly for a first claim."
-        ]
-      },
-      {
-        "heading": "Are There Other Costs Beyond Tariffs That Affect Landed Cost?",
-        "list": [
-          "Ocean freight and any peak-season or bunker fuel surcharges",
-          "Customs broker fees and merchandise processing fee (MPF)",
-          "Harbor maintenance fee (HMF) for US ocean shipments",
-          "Destination port handling and drayage to your warehouse",
-          "Any applicable state or local taxes at the point of sale"
-        ]
-      },
-      {
-        "heading": "Can a Customs Broker Help Reduce Duty Exposure Beyond Drawback?",
-        "body": [
-          "Sometimes, a broker can confirm whether your specific product qualifies for a more favorable HS classification than what you might assume, whether any exclusion currently applies to your subheading, and whether your sourcing and shipping pattern makes duty drawback or bonded warehousing worth setting up. This is exactly the kind of case-by-case analysis that's worth a broker consultation rather than guessing from a general article."
-        ]
-      },
-      {
-        "heading": "How Often Does US-China Tariff Policy Actually Change?",
-        "body": [
-          "More often than a buyer might expect, Section 301 tariff lists, exclusions, and bilateral agreements have been revised multiple times over the past several years, and the new Board of Trade consultation described above shows that the framework itself is still being developed. This is the core reason we don't publish a specific duty percentage in this article: any number would likely be outdated by the time you're reading it."
-        ]
-      },
-      {
-        "heading": "How Does XingYi Trading Support Buyers Navigating Tariff Uncertainty?",
-        "body": [
-          "We provide the commercial invoice and packing list that your broker needs to confirm duty treatment for your order. Confirm with us before you order whether you need other documents, such as a certificate of origin."
-        ]
-      },
-      {
-        "heading": "What Is the General Rate for Sunflower Seeds, and Where Does Chinese Seed Stand in US Imports?",
-        "body": [
-          "The general rate for HTS 1206.00.00 is Free, and the column 2 rate is 4.4 cents per kilogram ([USITC](https://hts.usitc.gov/)). Any additional duties on goods of Chinese origin sit outside that rate, so the broker's current check matters. The exposure is small in volume terms: US-reported imports from China were about 1.0 thousand tonnes in 2024, against 51 thousand tonnes from Bulgaria ([UN Comtrade](https://comtradeplus.un.org/)). Our guide to [US import duty](/blog/us-import-duty-sunflower-seeds-hts-1206) lists the sources in detail."
-        ]
-      },
-      {
-        "heading": "How Would an Added Duty Change the Cost of One Container?",
-        "body": [
-          "Assume a 20ft container holding about 9.7 tonnes at an illustrative value of $1,706 per tonne (China's 2024 export average for all sunflower seed, used here only as an example), a declared value of about $16,550 (calculated; see our guide to [how many tons fit in a container](/blog/tons-per-container-sunflower-seeds-20ft-40ft)). The table shows what hypothetical ad valorem add-on rates would cost. The rates are invented for arithmetic, not forecasts."
+          "**US–China sunflower seed tariffs** are the combined customs duties—comprising base [USITC HTS 1206.00.00](https://hts.usitc.gov/) rates plus any active country-of-origin trade remedies such as Section 301—assessed on Chinese sunflower seed entering the United States. **Duty drawback** is a [U.S. Customs and Border Protection (CBP)](https://www.cbp.gov/trade/programs-administration/entry-summary/drawback-overview) program that refunds up to 99% of eligible duties paid on imported goods later exported or destroyed.",
+          "Because bilateral tariff actions change frequently, this guide provides a landed-cost framework rather than live duty rates. Always verify entry-date rates with a licensed US customs broker before signing a contract."
         ],
         "table": {
           "headers": [
-            "Hypothetical added duty",
-            "Duty on the container ($)",
-            "Duty per tonne ($)"
+            "Landed-Cost Component",
+            "Governing Reference",
+            "Paid By (Under FOB China)",
+            "Eligible for Duty Drawback?"
           ],
           "rows": [
             [
-              "0%",
-              "0",
-              "0"
+              "FOB China Goods Value",
+              "[ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)",
+              "Buyer pays exporter per contract",
+              "No (merchandise cost)"
             ],
             [
-              "10%",
-              "1,655",
-              "171"
+              "US HTS 1206.00.00 Base Duty",
+              "[USITC HTS](https://hts.usitc.gov/) (General: Free; Col. 2: 4.4¢/kg)",
+              "Importer of record (buyer)",
+              "Yes, if duty paid & re-exported"
             ],
             [
-              "25%",
-              "4,138",
-              "427"
+              "Additional Origin Tariffs (e.g., Section 301)",
+              "[USTR Tariff Actions](https://ustr.gov/issue-areas/enforcement/section-301-investigations/tariff-actions)",
+              "Importer of record (buyer)",
+              "Confirm eligibility by statute with broker"
             ],
             [
-              "50%",
-              "8,275",
-              "853"
+              "MPF, HMF & Ocean Freight",
+              "U.S. CBP entry fees & carrier quote",
+              "Buyer / buyer's freight forwarder",
+              "Certain fees eligible under CBP rules"
             ]
           ]
         }
       },
       {
-        "heading": "How Long Do You Have to File a Drawback Claim?",
+        "heading": "What Do the Key Tariff Terms Mean?",
         "body": [
-          "J.M. Rodgers, a customs broker, states that claims can generally be filed up to five years from the date of importation, and lists manufacturing, unused merchandise, rejected merchandise, destruction and petroleum derivatives drawback as the main types ([J.M. Rodgers](https://www.jmrodgers.com/services/duty-drawback/what-is-duty-drawback/)). Keep import and export records together from the start, because the claim depends on proving both."
+          "**HTS** is the Harmonized Tariff Schedule of the United States maintained by the [USITC](https://hts.usitc.gov/). Under heading 1206.00.00 (sunflower seeds), the General column rate is Free and the Column 2 rate is 4.4 cents per kilogram.",
+          "An **ad valorem duty** is a tariff calculated as a percentage of declared customs value rather than a flat rate per kilogram.",
+          "**Duty drawback** is a CBP refund mechanism allowing up to a 99% recovery of qualifying import duties when goods are re-exported or destroyed ([CBP Drawback Overview](https://www.cbp.gov/trade/programs-administration/entry-summary/drawback-overview))."
         ]
       },
       {
-        "heading": "What Should You Do Before Signing a US-Bound Quote?",
+        "heading": "Why Do US–China Tariff Rates Require Live Broker Verification?",
+        "image": {
+          "src": "/images/ai-customs-duty-calculator-desk.webp",
+          "alt": "A customs broker's desk with a calculator and US import tariff documents",
+          "caption": "Illustration: Bilateral tariff schedules change frequently—verify live rates with a licensed US customs broker. AI-generated image, not a product photo."
+        },
+        "body": [
+          "We do not publish a static duty percentage because US trade actions evolve repeatedly. For example, a June 4, 2026 [Dorsey client alert](https://www.dorsey.com/newsresources/publications/client-alerts/2026/6/new-section-301-tariffs) noted USTR public-comment proceedings on bilateral trade governance and new Section 301 actions without specifying sunflower seed exclusions.",
+          "Section 301 coverage applies to exact 8- or 10-digit tariff lines rather than broad agricultural categories. Confirm your exact subheading directly on the [USITC HTS lookup tool](https://hts.usitc.gov/) and [USTR Section 301 portal](https://ustr.gov/issue-areas/enforcement/section-301-investigations/tariff-actions), or review our [HS codes guide](/blog/sunflower-seed-hs-codes-export-documentation)."
+        ]
+      },
+      {
+        "heading": "How Should a Buyer Estimate Landed Cost Under Tariff Uncertainty?",
+        "body": [
+          "Request a dated duty calculation from your US customs broker alongside your [FOB quote](/blog/fob-pricing-sunflower-seeds). That pairs your exporter's metric-tonne price with live ocean freight, MPF, HMF, and entry-date duties.",
+          "Write duty-change allocation into your purchase contract too. Incoterms define transport and risk transfer—not how buyer and seller share a surprise tariff hike between contract signature and vessel arrival."
+        ]
+      },
+      {
+        "heading": "What Is Duty Drawback, and When Does It Apply?",
+        "image": {
+          "src": "/images/global-export-map.webp",
+          "alt": "Global maritime trade routes illustrating re-export eligibility for US duty drawback",
+          "caption": "Illustration: Re-exporting imported sunflower seeds from the US to Canada or Mexico may qualify for CBP duty drawback. AI-generated image, not a product photo."
+        },
+        "body": [
+          "Under [CBP Duty Drawback rules](https://www.cbp.gov/trade/programs-administration/entry-summary/drawback-overview), importers can recover up to 99% of eligible duties paid on imported merchandise that is later exported or destroyed ([J.M. Rodgers](https://www.jmrodgers.com/services/duty-drawback/what-is-duty-drawback/)).",
+          "This program matters most for US-based distributors importing bulk seed and re-exporting part of the volume into Canada, Mexico, or Caribbean markets rather than selling exclusively inside the United States."
+        ]
+      },
+      {
+        "heading": "What Are the Main Types of Duty Drawback?",
         "list": [
-          "Ask your broker for the current duty treatment of your exact ten-digit HTS line.",
-          "Ask whether any additional duties apply to the country of origin on the entry date.",
-          "State which party pays duty in the contract.",
-          "Build a margin for a rate change between order and arrival.",
-          "Keep a dated copy of the rate and the broker's confirmation."
+          "Manufacturing drawback — recovers duties on imported seed processed into finished food goods that are later exported.",
+          "Unused merchandise drawback — recovers duties on imported seed re-exported without domestic consumption or processing.",
+          "Rejected merchandise drawback — recovers duties on off-spec cargo exported back or destroyed under CBP supervision."
+        ]
+      },
+      {
+        "heading": "How Long Do You Have to File a Drawback Claim?",
+        "body": [
+          "Drawback claims generally must be filed within five years of importation, backed by matching import entry summaries, commercial invoices, and proof of export ([J.M. Rodgers](https://www.jmrodgers.com/services/duty-drawback/what-is-duty-drawback/)).",
+          "Keep import and export paperwork linked from day one, and work with a licensed customs broker or drawback specialist on your first filing."
+        ]
+      },
+      {
+        "heading": "What Other Costs Beyond Tariffs Shape Landed Cost?",
+        "list": [
+          "Ocean freight plus peak-season or bunker fuel surcharges.",
+          "US customs broker entry fees and Merchandise Processing Fee (MPF).",
+          "Harbor Maintenance Fee (HMF) on US ocean arrivals.",
+          "Destination port handling, terminal fees, and drayage to your warehouse.",
+          "Bonded warehousing or drawback-filing fees if re-exporting."
+        ]
+      },
+      {
+        "heading": "What Export Documents Does XingYi Trading Provide for US Shipments?",
+        "body": [
+          "XingYi Trading quotes **FOB in metric tonnes**, stating bag weight (25 kg woven bag, 50 lb bag, or FIBC) and total bags per container. With each export shipment, we provide a **commercial invoice and packing list** so your US customs broker can prepare the entry.",
+          "If your broker requires any additional origin or agricultural certificates, confirm those items in writing before placing your order."
+        ],
+        "callout": {
+          "label": "Bayannur FOB Export Scope for US Importers",
+          "text": "XingYi Trading (Bayannur, Inner Mongolia; operating since 2014; **ISO 22000**, 9 lines, up to 300 tons/day) supplies **in-shell confectionery sunflower seeds only** (361, 363, TQ6) with a **one 20ft container MOQ**. We quote **FOB** and cooperate with your chosen freight forwarder and third-party inspector; your US customs broker handles HTS 1206.00.00 classification, live duty calculation, and any CBP drawback filing."
+        }
+      },
+      {
+        "heading": "Where Does Chinese Seed Stand in US Imports?",
+        "body": [
+          "Under [USITC HTS 1206.00.00](https://hts.usitc.gov/), the General rate is Free and Column 2 is 4.4 cents/kg, with any China-specific tariffs layered on top. In trade-volume terms, US-reported HS 1206 imports from China were about 1.0 thousand tonnes in 2024 versus 51 thousand tonnes from Bulgaria ([UN Comtrade](https://comtradeplus.un.org/)).",
+          "See our dedicated [US import duty HTS 1206 guide](/blog/us-import-duty-sunflower-seeds-hts-1206) for full source breakdowns."
+        ]
+      },
+      {
+        "heading": "How Would an Added Duty Change the Cost of One 20ft Container?",
+        "body": [
+          "Consider an illustrative 20ft container holding 9.7 tonnes at $1,706/tonne—China's 2024 average HS 1206 export value per [UN Comtrade](https://comtradeplus.un.org/)—for a declared value of $16,550 (calculated; see our [container payload guide](/blog/tons-per-container-sunflower-seeds-20ft-40ft)). The hypothetical scenarios below illustrate arithmetic sensitivity only, not live tariff rates."
+        ],
+        "table": {
+          "headers": [
+            "Hypothetical Scenario (Illustrative)",
+            "Illustrative Duty per 20ft Container",
+            "Illustrative Duty per Tonne"
+          ],
+          "rows": [
+            ["Zero add-on (General base, USITC)", "$0", "$0"],
+            ["Ten-point ad valorem add-on", "$1,655", "$171"],
+            ["Twenty-five-point ad valorem add-on", "$4,138", "$427"],
+            ["Fifty-point ad valorem add-on", "$8,275", "$853"]
+          ]
+        }
+      },
+      {
+        "heading": "Pre-Order Checklist Before Signing a US-Bound Quote",
+        "list": [
+          "Obtain a written, dated broker confirmation for your exact 10-digit HTS line.",
+          "Verify whether any additional origin tariffs apply on the projected entry date.",
+          "State clearly in the contract which party bears duty increases between order and arrival.",
+          "If re-exporting to Canada or Mexico, set up drawback recordkeeping before the first entry arrives."
         ]
       },
       {
         "heading": "What Are the Limits of This Guide?",
         "body": [
-          "Tariff measures change often, and this guide is general information as of the date written, not customs or legal advice. Duty drawback eligibility depends on your own entries and records, so confirm with a customs broker."
+          "This article provides general commercial trade information, not legal or customs advice. Tariff rates, Section 301 exclusions, and CBP drawback rules change over time and must be confirmed with a licensed US customs broker."
         ]
       },
       {
-        "heading": "How Should You Plan for Tariff Uncertainty?",
-        "body": [
-          "Write the allocation of duty into the contract instead of assuming it. The Incoterm says who pays for transport, and it does not decide who bears a change in duty after the order is placed, so say what happens if the rate changes between order and arrival.",
-          "Keep a dated copy of the rate and the schedule line you relied on, and ask your customs broker to confirm both before each shipment. If a duty-drawback claim might apply, keep the entry and export records together from the start, because the claim depends on matching them. This is general guidance and not legal or customs advice.",
-          "Review the position again at each new order, since the same product can face different duties as measures change."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+        "heading": "Where Do These Numbers and Rules Come From?",
         "list": [
-          "[USITC Harmonized Tariff Schedule](https://hts.usitc.gov/) - HTS 1206.00.00 description and rates. Checked October 2026.",
-          "[J.M. Rodgers: what is duty drawback](https://www.jmrodgers.com/services/duty-drawback/what-is-duty-drawback/) - drawback percentage and filing period. Checked October 2026.",
-          "[Dorsey client alert, 4 June 2026](https://www.dorsey.com/newsresources/publications/client-alerts/2026/6/new-section-301-tariffs) - new Section 301 actions. Checked October 2026.",
-          "[UN Comtrade](https://comtradeplus.un.org/) - HS 1206 trade data used for the figures in this guide, downloaded 16 October 2026. Checked October 2026.",
-          "[USTR: China Section 301 tariff actions](https://ustr.gov/issue-areas/enforcement/section-301-investigations/tariff-actions) - the list of Section 301 actions on China. Checked 2026-10-23."
+          "[USITC Harmonized Tariff Schedule (HTS 1206.00.00)](https://hts.usitc.gov/) — General (Free) and Column 2 (4.4¢/kg) base rates.",
+          "[U.S. CBP Drawback Overview](https://www.cbp.gov/trade/programs-administration/entry-summary/drawback-overview) & [J.M. Rodgers](https://www.jmrodgers.com/services/duty-drawback/what-is-duty-drawback/) — up to 99% duty refund and 5-year filing window.",
+          "[USTR Section 301 Tariff Actions](https://ustr.gov/issue-areas/enforcement/section-301-investigations/tariff-actions) & [Dorsey Client Alert (June 2026)](https://www.dorsey.com/newsresources/publications/client-alerts/2026/6/new-section-301-tariffs) — ongoing bilateral tariff framework.",
+          "[UN Comtrade Database](https://comtradeplus.un.org/) — 2024 US HS 1206 import volumes (China ~1.0 kt vs. Bulgaria ~51 kt) and $1,706/t export average."
         ]
       },
       {
-        "heading": "Get a Current Cost Estimate",
+        "heading": "Get a Current FOB Quote for Your Broker's Landed-Cost Sheet",
         "body": [
-          "[Request a quote](/contact#quote-form), and we'll help you get the documentation needed for your broker to confirm current landed cost. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "[Request a quote](/contact#quote-form) specifying 50 lb bags or FIBC jumbo bags, and we will supply FOB metric-tonne pricing and container bag counts for your broker's landed-cost calculation. Browse our [products page](/products) and [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
         ]
       }
     ],
@@ -9792,10 +9772,11 @@ export const blogPosts: BlogPost[] = [
     slug: "sunflower-seeds-recipes",
     title: "Sunflower Seed Recipes: A Complete Cooking Guide",
     seoTitle: "Sunflower Seed Recipes: 8 Creative Cooking Ideas",
-    seoDescription: "Eight creative recipes for cooking with sunflower seeds, from crunchy coatings and salad toppers to pesto and baked goods, with simple step-by-step tips.",
-    excerpt: "Eight creative recipes, cooking with sunflower seed oil, and using seeds as a salad topping — a complete guide to turning XingYi Trading's sunflower seeds into a versatile kitchen ingredient.",
+    seoDescription: "Eight practical recipes for cooking with sunflower seeds, USDA nutrition facts, roasting temperatures, and how B2B food brands source in-shell confectionery seed.",
+    excerpt: "Eight practical sunflower seed recipes, USDA nutrient benchmarks, roasting guidelines, and how commercial food brands source graded in-shell confectionery seeds.",
     category: "Recipes & Cooking",
     date: "2024-08-25",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/ai-salad-sunflower-seeds.webp",
     relatedSeries: [
@@ -9806,127 +9787,176 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         "body": [
-          "Sunflower seeds are used well beyond snacking. Ground, roasted, or blended, they work as a coating, a sauce base, a salad topping, and even a candy, here are the main ways sunflower kernels show up in the kitchen. XingYi Trading supplies in-shell confection seed (see our [products](/products)); the recipes use shelled kernels."
-        ]
+          "**Sunflower seed recipes** are culinary preparations that use roasted or raw sunflower kernels as a nut-free coating, pesto base, butter spread, bakery inclusion, or salad topping. **Confectionery sunflower seeds** are striped, large-kernel cultivars bred for human eating rather than oil crushing.",
+          "According to [USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients), dried sunflower seed kernels provide 584 kcal, 20.8 g of protein, and 35.2 mg of vitamin E per 100 g. Note the commercial scope clearly: [XingYi Trading](/about) supplies **in-shell confectionery sunflower seeds only** (361, 363, and Tongqing No.6) to B2B food businesses, whereas the kitchen recipes below use shelled kernels."
+        ],
+        "table": {
+          "headers": [
+            "Culinary Application",
+            "Format Used in Kitchen",
+            "Recommended Roast / Prep",
+            "Commercial Confectionery Grade Context"
+          ],
+          "rows": [
+            [
+              "Crunchy poultry or fish crust",
+              "Coarsely ground shelled kernels",
+              "Light dry-toast before grinding",
+              "Even kernel sizing improves crust texture consistency"
+            ],
+            [
+              "Basil pesto & savory sauces",
+              "Whole shelled kernels (nut-free)",
+              "Raw or lightly toasted at 149°C (300°F)",
+              "Mild flavor lets herbs and cheese lead"
+            ],
+            [
+              "Energy balls & snack brittle",
+              "Whole roasted kernels",
+              "300°F (149°C) for 10–15 minutes",
+              "[361 Series](/products/361-series) is a general-purpose in-shell snacking & baking grade"
+            ],
+            [
+              "Gourmet salad & bakery topping",
+              "Large whole roasted kernels",
+              "Dry-toast, cool, then season",
+              "[363 Series](/products/363-series) (premium raw) or [TQ6](/products/tq6-series) (large-kernel cultivar)"
+            ]
+          ]
+        }
       },
       {
         "heading": "What Are Eight Ways to Cook With Sunflower Seeds?",
         "image": {
           "src": "/images/product-361-detail.webp",
-          "alt": "Sunflower seed seeds arranged for recipe preparation",
-          "caption": "Sunflower seeds."
+          "alt": "Graded 361 Series in-shell sunflower seeds inspected for culinary and snack applications",
+          "caption": "Graded in-shell confectionery sunflower seeds from Bayannur; kitchen recipes below use dehulled kernels."
         },
         "list": [
-          "Crunchy Sunflower Seed Crusted Chicken, a healthier fried-chicken alternative using ground sunflower kernels as the coating",
-          "Sunflower Seed Pesto, a nutty pasta sauce built on Tongqing No.6 (TQ6) seeds",
-          "Sunflower Seed Energy Balls, no-bake snacks combining 361 Series seeds with dates, oats, and honey",
-          "Sunflower Seed Butter, a homemade spread made by processing roasted seeds with oil and honey",
-          "Sunflower Seed Encrusted Salmon, a crispy fish coating using crushed seeds with Dijon mustard and honey",
-          "Sunflower Seed Brittle, a sweet candy incorporating seeds into caramelized sugar",
-          "Sunflower Seed Crusted Goat Cheese Salad, a gourmet salad with warm, seed-crusted cheese",
-          "Sunflower Seed Oil Vinaigrette, a simple dressing combining seed oil with vinegar and mustard"
+          "Crunchy Sunflower Seed Crusted Chicken — ground sunflower kernels replace breadcrumbs for a crisp baked coating.",
+          "Sunflower Seed Pesto — a nut-free basil pasta sauce that swaps pine nuts for mild sunflower kernels.",
+          "Sunflower Seed Energy Balls — no-bake snack bites combining toasted kernels with dates, oats, and honey.",
+          "Sunflower Seed Butter — roasted kernels blended smooth into a peanut-free spread.",
+          "Sunflower Seed Encrusted Salmon — crushed kernels paired with Dijon mustard and honey over baked fish.",
+          "Sunflower Seed Brittle — toasted kernels folded into caramelized sugar for crisp confectionery.",
+          "Sunflower Seed Crusted Goat Cheese Salad — warm cheese rolled in toasted kernels over bitter greens.",
+          "Sunflower Seed Oil Vinaigrette — refined or cold-pressed oil whisked with vinegar and mustard."
         ]
       },
       {
         "heading": "Why Do Sunflower Seeds Work So Well in These Recipes?",
         "body": [
-          "Sunflower kernels bring a naturally nutty flavor and a genuinely dense nutrient profile, including a very high concentration of vitamin E according to [USDA FoodData Central](https://fdc.nal.usda.gov/). That means a coating, sauce, or topping built on them adds real nutritional value to the dish, not just texture. For the fuller nutritional picture, see our companion guide on [sunflower seed nutrition](/blog/sunflower-seed-nutrition-benefits)."
+          "Sunflower kernels deliver a mild, nutty flavor alongside dense micronutrients. Data from [USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients) lists 35.2 mg of vitamin E (alpha-tocopherol) and 20.8 g of protein per 100 g of dried kernels.",
+          "Because the flavor is gentler than walnuts or sesame, kernels adapt equally well to sweet brittle and savory crusts. For a fuller nutritional breakdown, read our companion guide on [sunflower seed nutrition benefits](/blog/sunflower-seed-nutrition-benefits)."
         ]
       },
       {
-        "heading": "Which Sunflower Seed Series Should You Use for Which Recipe?",
+        "heading": "Which Sunflower Seed Series Fits Different Food-Business Uses?",
+        "body": [
+          "Commercial roasters and food brands select in-shell confectionery cultivars based on end-product positioning before dehulling or retail roasting."
+        ],
         "list": [
-          "For everyday cooking such as energy balls, brittle and general snacking, [361 Series](/products/361-series) is our general-purpose grade",
-          "For recipes where texture and appearance matter, like the crusted chicken or salmon coating, choose well-sized, clean kernels",
-          "For dishes where the seed itself is the visual centerpiece, like the goat cheese salad, [Tongqing No.6 (TQ6)](/products/tq6-series) is a named large-kernel cultivar"
-        ]
+          "Everyday snacking, baking, and garnishing: [361 Series](/products/361-series) is XingYi Trading's general-purpose in-shell grade.",
+          "Branded or health-focused lines: [363 Series](/products/363-series) is our premium raw in-shell grade.",
+          "Large-kernel visual centerpiece: [Tongqing No.6 (TQ6)](/products/tq6-series) is a named large-kernel cultivar."
+        ],
+        "callout": {
+          "label": "Bayannur Supply Scope for Food Brands",
+          "text": "Operating from Bayannur, Inner Mongolia since 2014 (9 production lines, up to 300 tons/day, **ISO 22000**), XingYi Trading supplies **in-shell confectionery sunflower seeds only**—not hulled kernels or sunflower oil. Food businesses with their own dehulling or roasting lines can order from **one 20ft container** (FOB metric tonnes, 25 kg / 50 lb / FIBC bags) and request physical samples (buyer pays shipping)."
+        }
       },
       {
         "heading": "How Do You Cook With Sunflower Seed Oil?",
         "image": {
-          "src": "/images/ai-oil-pouring-pan.jpg",
-          "alt": "Sunflower seed oil being poured for cooking",
-          "caption": "Illustration: Refined sunflower oil's high smoke point suits high-heat cooking methods. AI-generated image, not a product photo."
+          "src": "/images/product-seeds-closeup.webp",
+          "alt": "Close-up of striped confectionery sunflower seeds contrasting with oil-type seed crops",
+          "caption": "Striped confectionery sunflower seeds are bred for eating; cooking oil is pressed from separate black oil-type cultivars."
         },
         "body": [
-          "Sunflower seed oil, typically pressed from oil-type sunflower cultivars grown specifically for oil content, a different crop from the confectionery, in-shell seeds we export, is one of the more versatile oils in the kitchen thanks to its mild flavor and high smoke point. See our [full breakdown of the confectionery-vs-oil-type distinction](/blog/confectionery-vs-oil-type-sunflower-seeds) for why the two aren't interchangeable from a sourcing standpoint.",
-          "Refined sunflower oil has a considerably higher smoke point than unrefined, cold-pressed versions, because refining removes impurities that break down first under heat. In practice, refined oil is the better choice for stir-frying, deep frying, and roasting, while an unrefined, cold-pressed oil is better reserved for dressings and finishing, where its lower heat tolerance doesn't matter and its fuller flavor comes through."
+          "**Sunflower seed oil** is a vegetable cooking oil pressed from high-oil sunflower cultivars rather than striped confectionery crops. Read our [confectionery vs. oil-type sunflower seeds breakdown](/blog/confectionery-vs-oil-type-sunflower-seeds) to see why the two supply chains stay separate.",
+          "Refined sunflower oil tolerates higher cooking heat than unrefined, cold-pressed oil because refining removes heat-sensitive compounds. Use refined oil for stir-frying, roasting, and baking; reserve cold-pressed oil for cold dressings and finishing."
         ]
       },
       {
         "heading": "What Are Eight Ways to Use Sunflower Seed Oil in the Kitchen?",
         "list": [
-          "Salad dressings, a neutral base that lets other ingredients shine",
-          "Stir-frying, high smoke point suited to wok cooking, with subtle nutty undertones",
-          "Baking, can replace butter or other oils for moist results",
-          "Marinades, helps distribute flavor while tenderizing meat",
-          "Homemade mayonnaise, a lighter base than many store-bought oils",
-          "Vegetable roasting, crisp exteriors, tender interiors",
-          "Smoothies, a source of vitamin E and healthy fats",
-          "Finishing oil, drizzled over soups, meats, and vegetables for depth of flavor"
+          "Salad dressings — neutral carrier oil that keeps herbs and citrus prominent.",
+          "Stir-frying — refined oil handles high wok heat cleanly.",
+          "Baking — liquid oil produces tender crumb in quick breads and muffins.",
+          "Marinades — distributes spices evenly across poultry and vegetables.",
+          "Homemade mayonnaise — lighter flavor profile than olive oil.",
+          "Vegetable roasting — promotes even browning at oven temperatures.",
+          "Smoothies — adds unsaturated fats and vitamin E.",
+          "Finishing oil — cold-pressed oil drizzled over warm soups or grain bowls."
         ]
       },
       {
         "heading": "How Do You Use Sunflower Seeds as a Salad Topping?",
         "image": {
-          "src": "/images/ai-salad-sunflower-seeds.jpg",
+          "src": "/images/ai-salad-sunflower-seeds.webp",
           "alt": "Toasted sunflower seeds sprinkled over a fresh green salad",
-          "caption": "Illustration: Toasting deepens the flavor of sunflower seeds before they go on a salad. AI-generated image, not a product photo."
+          "caption": "Illustration: Dry-toasting deepens nutty flavor before sprinkling sunflower kernels over salads. AI-generated image, not a product photo."
         },
         "body": [
-          "Toast seeds in a shallow pan at 300°F (149°C) for 10 to 15 minutes, stirring occasionally ([National Center for Home Food Preservation](https://nchfp.uga.edu/how/dry/recipes/sunflower-seeds/)), and start with 1-2 tablespoons per serving. A handful of sunflower seeds does more for a salad than most toppings, texture, nutrition, and flavor all in one addition.",
-          " A kale Caesar with toasted seeds, a Mediterranean quinoa salad, and a roasted beet salad are three easy places to start."
+          "Dry-toast kernels in a shallow pan at 300°F (149°C) for 10 to 15 minutes, stirring occasionally ([National Center for Home Food Preservation](https://nchfp.uga.edu/how/dry/recipes/sunflower-seeds/)). Start with 1 to 2 tablespoons per serving.",
+          "Three dependable pairings are a kale Caesar salad, a Mediterranean quinoa bowl, and a roasted beet salad with goat cheese."
         ]
       },
       {
         "heading": "How Do You Keep Sunflower Seeds Fresh Between Recipes?",
         "body": [
-          "None of these recipes work well with stale or improperly stored seeds. If you're working through a bulk order over several weeks, our guide on [drying and storing sunflower seeds](/blog/harvesting-sunflower-seeds-drying) covers the moisture and temperature basics that keep a batch tasting fresh from the first recipe to the last."
+          "Heat, moisture, and light accelerate oil oxidation and flatten flavor. Store kernels in airtight containers in a cool, dark pantry, or refrigerate them for longer shelf life.",
+          "If your business manages bulk inventory over several weeks, review our guide on [drying and storing sunflower seeds](/blog/harvesting-sunflower-seeds-drying) for commercial moisture and temperature controls."
         ]
       },
       {
-        "heading": "Do I need to toast the seeds before using them?",
+        "heading": "Do I Need to Toast the Seeds Before Using Them?",
         "body": [
-          "It depends on the dish. Raw or roasted kernels can be used in these recipes; roasting changes flavour, and cooking (blending, baking, pan-frying) develops it further. For anything eaten closer to raw, energy balls, salad toppings, brittle, a quick dry-toast at 300°F (149°C) for 10 to 15 minutes first makes a noticeable difference in flavor depth and texture."
+          "Both raw and roasted kernels work, depending on the dish. Dishes that bake or pan-fry already develop toasted notes during cooking.",
+          "For cold or no-bake uses—such as salads, energy balls, and brittle—a quick dry-toast at 300°F (149°C) for 10 to 15 minutes noticeably sharpens aroma and crunch."
         ]
       },
       {
-        "heading": "Can I substitute one series for another in these recipes?",
+        "heading": "Can I Substitute One Confectionery Series for Another?",
         "body": [
-          "In many recipes yes, but taste and appearance can differ between series, so test a small batch first. The main exception is a recipe where the seed itself is visible and part of the presentation, "
+          "In blended sauces or energy balls, different cultivars are usually interchangeable, though oil content and roast color can vary slightly. Always run a small test batch first.",
+          "When whole seeds serve as a visual centerpiece—such as a seeded bakery crust or premium snack pack—choosing a larger cultivar like [Tongqing No.6 (TQ6)](/products/tq6-series) creates a clearer visual distinction."
         ]
       },
       {
-        "heading": "Does sunflower oil need to be refrigerated?",
+        "heading": "Does Sunflower Oil Need to Be Refrigerated?",
         "body": [
-          "No, like most cooking oils, sunflower oil stores fine at room temperature in a cool, dark cabinet away from direct heat or sunlight, which both speed up oxidation. Refrigeration isn't necessary and can cause some oils to cloud or thicken, though that reverses once the oil returns to room temperature."
+          "No. Most refined sunflower oils store well at room temperature in a cool, dark cabinet away from stove heat and direct sunlight.",
+          "Refrigeration is optional and may cause clouding, which clears naturally once the bottle returns to room temperature."
         ]
       },
       {
         "heading": "How Do You Roast and Season Seeds for a Recipe?",
         "body": [
-          "Roast in a shallow pan at 300°F (149°C) for 10 to 15 minutes, stirring occasionally, as the University of Georgia's [National Center for Home Food Preservation](https://nchfp.uga.edu/how/dry/recipes/sunflower-seeds/) advises. Check early, because small seeds cook faster than large ones and hot seeds keep cooking after they leave the oven.",
-          "Season after roasting if you want to control sodium. USDA lists dry roasted kernels without salt at 1 mg of sodium per 28 g and the salted record at 183 mg ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients), scaled to 28 g). Since sodium is about 39% of the weight of table salt, that salted figure corresponds to roughly 0.5 g of salt per serving (calculated), a useful target if you season at home."
+          "Roast kernels in a single layer at 300°F (149°C) for 10 to 15 minutes, stirring halfway through ([National Center for Home Food Preservation](https://nchfp.uga.edu/how/dry/recipes/sunflower-seeds/)). Pull them early if they color fast, because residual heat continues cooking them off the pan.",
+          "Season after roasting to control sodium. [USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients) records dry-roasted unsalted kernels at 1 mg of sodium per 28 g versus 183 mg for salted kernels—roughly 0.5 g of table salt per 28 g serving (calculated)."
         ]
       },
       {
         "heading": "What Are the Limits of This Guide?",
         "body": [
-          "The recipes are general guidance and the roasting figure comes from one home-preservation source. The recipes use shelled kernels, while XingYi Trading supplies in-shell seed. Nutrient values are USDA reference records and not test results for any product, and allergy or dietary needs should be checked for every ingredient you add."
+          "These recipes provide general culinary guidance rather than validated commercial formulas. Kitchen recipes use shelled kernels, whereas XingYi Trading supplies whole in-shell confectionery seed only.",
+          "Nutrient values come from generic USDA reference records, not lot-specific lab tests. Food brands must verify allergen controls and nutrition labels independently."
         ]
       },
       {
         "heading": "Where Do These Numbers Come From?",
         "list": [
-          "[fdc.nal.usda.gov](https://fdc.nal.usda.gov/) - cited for: USDA FoodData Central. Checked 2026-10-24.",
-          "[nchfp.uga.edu](https://nchfp.uga.edu/how/dry/recipes/sunflower-seeds/) - cited for: National Center for Home Food Preservation. Checked 2026-10-24.",
-          "[fdc.nal.usda.gov](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients) - cited for: USDA FoodData Central. Checked 2026-10-24."
+          "[USDA FoodData Central (FDC ID 170562)](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients) — baseline energy, protein, vitamin E, and sodium data for sunflower seed kernels.",
+          "[National Center for Home Food Preservation (UGA)](https://nchfp.uga.edu/how/dry/recipes/sunflower-seeds/) — 300°F (149°C) for 10–15 minutes home roasting guidance.",
+          "[ISO 22000 Food Safety Management](https://www.iso.org/iso-22000-food-safety-management.html) — food safety management standard held by XingYi Trading."
         ]
       },
       {
-        "heading": "Where Can You Source Sunflower Seeds for Recipe Development or Retail?",
+        "heading": "Where Can Food Businesses Source Bulk Confectionery Sunflower Seeds?",
         "body": [
-          "Food brands and product developers testing recipes at scale, whether for a retail snack line, a food-service application, or a private-label product, can [request samples (the buyer pays shipping)](/contact#quote-form) across all three whole-seed series to find the right fit before committing to a bulk order. For a deeper dive into two specific recipes, see our guide to [sunflower seed pesto and seed butter](/blog/sunflower-seed-pesto-and-seed-butter). Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "Roasters, snack brands, and food manufacturers evaluating whole in-shell confectionery seed can [request samples (buyer pays shipping)](/contact#quote-form) across our 361, 363, and TQ6 series before booking a 20ft container.",
+          "For two dedicated spreads, read our guide to [sunflower seed pesto and seed butter](/blog/sunflower-seed-pesto-and-seed-butter), browse our [products page](/products), or review the [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
         ]
       }
     ],
@@ -9935,10 +9965,11 @@ export const blogPosts: BlogPost[] = [
     slug: "sunflower-seed-pesto-and-seed-butter",
     title: "Sunflower Seed Pesto and Seed Butter: Two Recipes Worth Making",
     seoTitle: "Sunflower Seed Pesto & Seed Butter Recipes",
-    seoDescription: "Two recipes worth making with sunflower seeds: a nutty, pesto and a nut-free seed butter spread, with ingredient ratios and storage tips.",
-    excerpt: "Our 363 Series turned into a nutty pesto and a nut-free seed butter — recipes, food-safety notes, and how each compares nutritionally to the traditional alternative.",
+    seoDescription: "Nut-free sunflower seed pesto and seed butter recipes with USDA nutrition comparison, garlic-in-oil food safety rules, and B2B commercial scaling notes.",
+    excerpt: "Two nut-free staples—sunflower seed pesto and roasted sunflower seed butter—with USDA nutrient comparisons, FDA garlic-in-oil safety rules, and commercial scaling notes.",
     category: "Recipes & Cooking",
     date: "2024-08-15",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/ai-pesto-sunflower-seed.webp",
     relatedSeries: [
@@ -9948,100 +9979,145 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         "body": [
-          "Beyond snacking and coatings, sunflower seeds turn into two kitchen staples in their own right: a pesto that substitutes for pine nuts, and a butter that substitutes for peanut or tree-nut spreads. Both start with shelled sunflower kernels, prepared two different ways."
-        ]
+          "**Sunflower seed pesto** is a nut-free basil sauce that replaces pine nuts with shelled sunflower kernels. **Sunflower seed butter** is a smooth, roasted spread made by grinding sunflower kernels as a peanut-free and tree-nut-free alternative.",
+          "Both recipes start with shelled kernels and deliver dense plant protein and vitamin E ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)). Note that [XingYi Trading](/about) supplies **in-shell confectionery sunflower seeds only** (361, 363, and TQ6) to B2B food businesses; brands producing pesto or seed butter dehull in-shell stock or source kernels from a shelling partner."
+        ],
+        "table": {
+          "headers": [
+            "Attribute",
+            "Sunflower Seed Butter (Unsalted)",
+            "Dried Sunflower Seed Kernels",
+            "Commercial Scaling Consideration"
+          ],
+          "rows": [
+            [
+              "Energy (per 100 g, USDA FDC)",
+              "617 kcal",
+              "584 kcal",
+              "Added oil or sweetener shifts finished label values"
+            ],
+            [
+              "Protein (per 100 g, USDA FDC)",
+              "17.3 g",
+              "20.8 g",
+              "Run lab nutrition analysis on final commercial formula"
+            ],
+            [
+              "Sodium (per 100 g, USDA FDC)",
+              "3 mg unsalted / 331 mg salted",
+              "9 mg dried / 1 mg dry-roasted unsalted",
+              "Control salt dosing separately from roasting"
+            ],
+            [
+              "Key Food-Safety Control",
+              "Roast validation & moisture/aflatoxin check",
+              "Cool, dry airtight storage to prevent rancidity",
+              "Garlic-in-oil pesto requires strict cold chain (FDA)"
+            ]
+          ]
+        }
       },
       {
         "heading": "How Do You Make Sunflower Seed Pesto?",
         "image": {
-          "src": "/images/ai-pesto-sunflower-seed.jpg",
+          "src": "/images/ai-pesto-sunflower-seed.webp",
           "alt": "Sunflower seed pesto sauce with fresh basil ingredients",
-          "caption": "Illustration: Sunflower kernels blended into a nutty, basil-forward pesto. AI-generated image, not a product photo."
+          "caption": "Illustration: Shelled sunflower kernels blended into a nutty, basil-forward pesto. AI-generated image, not a product photo."
         },
         "body": [
-          "Pine nuts have long been the traditional base for pesto, and sunflower kernels are an alternative many cooks use. Sunflower seed kernels can take their place as a mild, nutty base."
+          "Traditional Genoese pesto relies on pine nuts, which are costly and trigger tree-nut allergies for some diners. Shelled sunflower kernels provide a mild, creamy base at a fraction of the ingredient cost."
         ],
         "list": [
-          "1 cup shelled sunflower kernels",
-          "2 cups fresh basil leaves",
-          "3 garlic cloves",
+          "1 cup shelled sunflower kernels (raw or lightly toasted)",
+          "2 cups fresh basil leaves, washed and dried",
+          "3 fresh garlic cloves",
           "1/2 cup grated Parmesan cheese",
-          "1/4 cup sunflower seed oil",
-          "2 tablespoons lemon juice",
-          "Salt and pepper to taste"
+          "1/4 cup sunflower seed oil or olive oil",
+          "2 tablespoons fresh lemon juice",
+          "Salt and black pepper to taste"
         ]
       },
       {
         "body": [
-          "Blend all ingredients until smooth, adjusting oil for consistency. Sunflower kernels give the sauce a mild, nutty base that lets the basil lead."
+          "Pulse the kernels, garlic, and basil first, then stream in the oil until smooth. Fold in the Parmesan and lemon juice last to keep the sauce bright green."
         ]
       },
       {
         "heading": "What Food Safety Precautions Apply to Garlic-in-Oil Pesto?",
         "body": [
-          "Because this pesto combines raw garlic with oil in a low-acid mixture, it needs the same food-safety handling as any garlic-in-oil preparation. Garlic-in-oil mixtures are a known botulism risk at room temperature, because low-oxygen, low-acid conditions can support Clostridium botulinum, so keep pesto refrigerated and use it promptly.",
-          "Storage times for homemade pesto and seed butter vary with ingredients and temperature; keep both refrigerated and follow food-safety guidance from your extension service. Freezing in small batches is the safer option for longer storage, up to three months, with a layer of oil on top to help preserve freshness."
+          "Raw garlic submerged in oil creates a low-oxygen, low-acid environment that can support *Clostridium botulinum* growth at room temperature. According to [FDA food safety guidance](https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling) and university extension services, garlic-in-oil mixtures must be refrigerated immediately.",
+          "Use refrigerated homemade pesto within a few days rather than keeping it for weeks. For longer storage, freeze pesto in small portions for up to three months with a thin film of oil on top."
         ]
       },
       {
         "heading": "How Do You Make Sunflower Seed Butter?",
         "image": {
-          "src": "/images/ai-seed-butter-toast.jpg",
-          "alt": "Sunflower seed butter spread on toast",
-          "caption": "Illustration: Once blended smooth, seed butter works just like any other nut or seed spread. AI-generated image, not a product photo."
+          "src": "/images/kie-butter-1.webp",
+          "alt": "Smooth roasted sunflower seed butter spread prepared from sunflower kernels",
+          "caption": "Illustration: Roasted sunflower kernels ground into a smooth nut-free spread. AI-generated image, not a product photo."
         },
-        "body": [],
+        "body": [
+          "Roasting releases natural seed oils so the kernels break down into a pourable butter without needing excess added oil."
+        ],
         "list": [
-          "Select fresh, good-quality shelled kernels",
-          "Roast at 300-350°F for 10-25 minutes depending on desired flavor",
-          "Blend for 10-15 minutes until a smooth paste forms",
-          "Customize with salt, honey, cinnamon, or vanilla",
-          "Store refrigerated in an airtight container for up to a month, or frozen for up to six months"
+          "Start with fresh, sweet-smelling shelled sunflower kernels.",
+          "Roast at 300–350°F (149–177°C) for 10 to 25 minutes until lightly golden.",
+          "Blend in a food processor for 10 to 15 minutes, scraping the bowl periodically.",
+          "Season with salt, honey, cinnamon, or vanilla after the paste turns glossy.",
+          "Store refrigerated in an airtight jar for up to one month, or freeze up to six months."
         ]
       },
       {
         "heading": "Is Sunflower Seed Butter a Genuine Nut-Free Alternative?",
         "body": [
-          "Yes, sunflower seed butter contains no tree nuts or peanuts, which is why it is often used as a substitute where nuts are avoided, though cross-contact is possible, so check the label and the facility."
+          "Yes. Sunflower seeds are botanically seeds, not peanuts or tree nuts, which makes sunflower seed butter popular in nut-free schools and allergen-conscious households.",
+          "Cross-contact can still occur on shared processing lines. Always check retail packaging allergen statements, and consult a clinician for severe food allergies."
         ]
       },
       {
-        "heading": "Can I make either recipe nut-free for a food-allergy household?",
+        "heading": "Can Both Recipes Work for a Nut-Allergy Household?",
         "body": [
-          "Both recipes as written contain no tree nuts, since sunflower seeds are the only seed or nut ingredient in either, the pesto substitutes for pine nuts and the butter for peanut or tree-nut spreads. That can make both useful where nuts are avoided, but check labels for cross-contact and ask a clinician for allergy advice."
+          "As written, neither recipe contains peanuts or tree nuts. Sunflower kernels replace pine nuts in pesto and replace peanuts or almonds in seed butter.",
+          "Verify that every secondary ingredient—such as oil, cheese, or honey—comes from a facility that matches your household's allergen requirements."
         ]
       },
       {
-        "heading": "What Changes When You Scale Either Recipe Up for Retail or Food-Service Production?",
+        "heading": "What Changes When You Scale Either Recipe for Commercial Production?",
         "body": [
-          "A home-kitchen batch and a production run share the same ratios, but scaling introduces variables a single-batch recipe doesn't have to account for. Roast time and temperature that work in a small home oven don't translate directly to a commercial convection oven or industrial roaster, batch size, airflow, and load density all shift the actual time needed to hit the same internal color and flavor development, so a production kitchen typically runs small validation batches before committing to a full run.",
-          "Consistency of the raw kernel matters more at scale, too. A home cook can compensate for slight size variation in a one-cup batch by eye; a production line blending hundreds of kilograms needs a kernel that grades consistently batch to batch, which is one reason food brands developing a packaged pesto or seed-butter product typically specify a graded series rather than an ungraded raw seed."
-        ]
+          "Home oven times do not transfer directly to commercial roasters or colloid mills. Batch weight, airflow, and kernel moisture shift roast color and grind viscosity, so food plants run pilot validation batches first.",
+          "Kernel uniformity also matters far more at industrial scale. A commercial line processing hundreds of kilograms per shift needs consistent seed sizing and low defect levels—which is why processors start with multi-stage graded raw seed."
+        ],
+        "callout": {
+          "label": "Bayannur Processor Scope & B2B Sourcing Boundary",
+          "text": "At our Linhe First Farm plant in Bayannur (9 lines, up to 300 tons/day, **ISO 22000**, 16-stage grading including color sorting, gravity separation, and X-ray inspection), XingYi Trading exports **in-shell confectionery sunflower seeds only** (361, 363, and TQ6) with a **one 20ft container MOQ** on FOB metric-tonne terms. We do not supply hulled kernels; brands with in-house dehulling can test our [363 Series](/products/363-series) or [TQ6](/products/tq6-series) via paid-shipping samples."
+        }
       },
       {
-        "heading": "What Do the USDA Records Say About Seed Butter?",
+        "heading": "What Do USDA Records Show About Seed Butter Nutrition?",
         "body": [
-          "USDA lists sunflower seed butter without salt at 617 kcal and 17.3 g of protein per 100 g, against 584 kcal and 20.8 g for dried kernels, so the butter is a little denser in energy and lower in protein ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)). The salted record carries 331 mg of sodium per 100 g against 3 mg without salt.",
-          "That difference matters for a recipe. If you add salt to a homemade batch, measure it, and remember that a pesto with cheese adds sodium of its own. These are database records for generic products and not for any particular recipe, so a brand selling a packaged version has to test or calculate its own label values."
+          "[USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients) lists unsalted sunflower seed butter at 617 kcal and 17.3 g of protein per 100 g, compared with 584 kcal and 20.8 g of protein for dried kernels. Salted seed butter reaches 331 mg of sodium per 100 g versus 3 mg unsalted.",
+          "Measure added salt carefully, especially in pesto where Parmesan cheese already contributes sodium. Generic USDA entries are reference baselines, so packaged food brands must calculate or lab-test their own nutrition panels."
         ]
       },
       {
         "heading": "What Are the Limits of This Guide?",
         "body": [
-          "The recipes are for home use. A packaged pesto or seed butter needs its own shelf-life testing, allergen review and labeling, and USDA records are reference values for generic products."
+          "These formulas are written for home preparation and culinary reference. Commercial pesto or seed butter requires formal shelf-life validation, thermal/microbial controls, and destination-market allergen labeling."
         ]
       },
       {
         "heading": "Where Do These Numbers Come From?",
         "list": [
-          "[fdc.nal.usda.gov](https://fdc.nal.usda.gov/) - cited for: USDA nutrient data. Checked 2026-10-24.",
-          "[fdc.nal.usda.gov](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients) - cited for: USDA FoodData Central. Checked 2026-10-24."
+          "[USDA FoodData Central (FDC ID 170562)](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients) — energy, protein, and sodium values for sunflower kernels and seed butter.",
+          "[U.S. FDA Safe Food Handling](https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling) — refrigeration and cold-chain guidance for perishable garlic-in-oil mixtures.",
+          "[ISO 22000 Food Safety Management](https://www.iso.org/iso-22000-food-safety-management.html) — food safety management standard held by XingYi Trading."
         ]
       },
       {
-        "heading": "Where Can You Source 363 Series or Tongqing No.6 for Product Development?",
+        "heading": "Where Can Food Brands Source 363 Series or Tongqing No.6?",
         "body": [
-          "Food brands developing a packaged pesto, seed butter, or similar product for retail or nut-free school programs can see our [363 Series](/products/363-series) and [Tongqing No.6](/products/tq6-series) pages (we supply in-shell seed, which a brand would dehull itself), or [request samples (the buyer pays shipping)](/contact#quote-form) to test which kernel roasts and blends best for their formulation. For more ways to cook with whole seeds, see our [complete cooking guide](/blog/sunflower-seeds-recipes). Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "Food manufacturers with dehulling capability developing nut-free spreads or specialty snacks can review our [363 Series](/products/363-series) and [Tongqing No.6](/products/tq6-series) pages and [request samples (buyer pays shipping)](/contact#quote-form).",
+          "For more culinary ideas, see our [sunflower seed recipes guide](/blog/sunflower-seeds-recipes), explore our [products page](/products), or read the [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
         ]
       }
     ],
@@ -10196,10 +10272,11 @@ export const blogPosts: BlogPost[] = [
     slug: "sunflower-seed-festivals",
     title: "Sunflower Seed Festivals: Celebrating Nature's Golden Bounty",
     seoTitle: "Sunflower Festivals & Culture in Bayannur",
-    seoDescription: "Sunflower festivals and cultural celebrations in Bayannur, Inner Mongolia, from the Wuyuan sunflower park to bloom-season photography tourism.",
-    excerpt: "From the Wuyuan Sunflower Scenic Area to the International Sunflower Conference, sunflower seeds are a genuine cultural and economic celebration in Bayannur, Inner Mongolia.",
+    seoDescription: "Bayannur sunflower festivals, Wuyuan County's 1.2M mu crop scale, the 21st International Sunflower Conference, and how B2B buyers plan factory visits.",
+    excerpt: "From Wuyuan County's 1.2 million mu sunflower fields to the 21st International Sunflower Conference, explore Bayannur's harvest culture and how B2B buyers plan origin visits.",
     category: "Culture",
     date: "2024-08-23",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/ai-sunflower-field-thriving.webp",
     relatedSeries: [
@@ -10210,97 +10287,128 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         "body": [
-          "[Xinhua](https://english.news.cn/20250203/3c35e22a97aa4bc5a57bb93da9273bdd/c.html) describes Bayannur, Inner Mongolia, as China's largest base for edible sunflower production, and sunflower is a major crop in the region. This guide covers the main festivals, the Wuyuan sunflower scenic area, the 2024 International Sunflower Conference and a home roasting reference."
-        ]
+          "**Bayannur sunflower festivals** are seasonal agricultural and cultural celebrations held across Inner Mongolia's Hetao Irrigation Area during summer bloom and autumn harvest. **Wuyuan County** is China's largest single sunflower-planting county, accounting for roughly one-seventh of national sunflower acreage ([Inner Mongolia regional reporting](http://www.goinnermongolia.com.cn/2024-03/19/c_972386.htm)).",
+          "[Xinhua](https://english.news.cn/20250203/3c35e22a97aa4bc5a57bb93da9273bdd/c.html) describes Bayannur as China's largest edible sunflower production base, and [People's Daily Online](http://en.people.cn/n3/2024/0208/c90000-20132728.html) reports roughly 4.1 million mu of sunflower plantings with products exported to over 40 countries and regions. For B2B buyers, these seasonal milestones also mark the best windows to inspect crops and visit origin processors."
+        ],
+        "table": {
+          "headers": [
+            "Bayannur Milestone / Landmark",
+            "Verified Scale or Event Detail",
+            "Practical Value for B2B Seed Buyers"
+          ],
+          "rows": [
+            [
+              "Bayannur Edible Sunflower Base",
+              "~4.1 million mu planted; exports to 40+ countries ([People's Daily](http://en.people.cn/n3/2024/0208/c90000-20132728.html))",
+              "Deep regional crop pool and concentrated grading infrastructure"
+            ],
+            [
+              "Wuyuan County Sunflower Fields",
+              "~1.2 million mu (~1/7 of China's total acreage)",
+              "Direct look at confectionery crop density during summer bloom"
+            ],
+            [
+              "21st International Sunflower Conference",
+              "Hosted in Wuyuan County, Aug 20–24, 2024 ([ISA](https://www.isasunflower.org/news-events/news/article/20-24-august-2024-bayannur-china-21st-international-sunflower-conference))",
+              "Confirms global breeder and processor focus on Bayannur cultivars"
+            ],
+            [
+              "Factory Visits at Linhe First Farm",
+              "XingYi Trading operating since 2014 (9 lines, up to 300 tons/day)",
+              "Audit 16-stage grading & X-ray lines in person before container booking"
+            ]
+          ]
+        }
       },
       {
         "heading": "What Sunflower Events Take Place in Bayannur?",
         "image": {
-          "src": "/images/ai-sunflower-field-thriving.jpg",
-          "alt": "Sunflower fields in Bayannur, Inner Mongolia during harvest season",
+          "src": "/images/ai-sunflower-field-thriving.webp",
+          "alt": "Sunflower fields in Bayannur, Inner Mongolia during bloom season",
           "caption": "Illustration: Sunflower fields near Bayannur, Inner Mongolia, the region's defining crop. AI-generated image, not a product photo."
         },
         "body": [
-          "Bayannur's scale as a sunflower-growing region is a big part of why the festival culture exists at all. [People's Daily Online](http://en.people.cn/n3/2024/0208/c90000-20132728.html) put the city's sunflower planting area at about 4.1 million mu, with seed products sold to more than 40 countries and regions.",
-          "When a single crop underpins that much of a local economy, harvest-season festivals aren't just tourism events; they're a genuine community celebration of the year's work."
+          "Bayannur's festival calendar grows directly out of its agricultural scale. [People's Daily Online](http://en.people.cn/n3/2024/0208/c90000-20132728.html) places the city's sunflower planting area at roughly 4.1 million mu, serving more than 40 export markets.",
+          "When one crop anchors local farm income and processing jobs, bloom-season and harvest-season events act as genuine community celebrations rather than staged tourist shows."
         ]
       },
       {
         "heading": "What Is the Wuyuan Sunflower Scenic Area?",
         "image": {
-          "src": "/images/ai-inner-mongolia-farmland-landscape.jpg",
+          "src": "/images/ai-inner-mongolia-farmland-landscape.webp",
           "alt": "Wuyuan County farmland landscape in Inner Mongolia during sunflower season",
-          "caption": "Illustration: The Hetao Irrigation Area's farmland around Wuyuan County, the heart of Bayannur's sunflower region. AI-generated image, not a product photo."
+          "caption": "Illustration: Hetao Irrigation Area farmland around Wuyuan County, the core of Bayannur's sunflower belt. AI-generated image, not a product photo."
         },
         "body": [
-          "Wuyuan County, part of Bayannur, is known locally as the \"hometown of sunflowers\", and it earns the name: it is China's single largest sunflower-planting county, accounting for roughly one-seventh of the national sunflower acreage (about 1.2 million mu), [as regional reporting notes](http://www.goinnermongolia.com.cn/2024-03/19/c_972386.htm).",
-          "The scenic area exists because the crop does: a working farm landscape that also happens to be worth visiting, rather than a tourist attraction built around agriculture as a backdrop."
+          "Wuyuan County is known locally as the \"hometown of sunflowers.\" Regional reporting puts Wuyuan's acreage at roughly 1.2 million mu—about one-seventh of China's entire sunflower planting area ([goinnermongolia.com.cn](http://www.goinnermongolia.com.cn/2024-03/19/c_972386.htm)).",
+          "The scenic area showcases working farmland during peak bloom. Visitors see commercial confectionery fields alongside local harvest displays."
         ]
       },
       {
-        "heading": "What Other Cultural Traditions Surround the Sunflower Harvest in Bayannur?",
+        "heading": "What Other Local Traditions Surround the Sunflower Harvest?",
         "body": [
-          "Beyond the scenic area and the international conference, harvest season carries a set of smaller, more local traditions that don't make international news coverage but shape daily life during the season.",
-          "None of this is centrally organized the way the Wuyuan Scenic Area or the International Sunflower Conference are; it's closer to how harvest festivals function in any agricultural region deeply tied to a single crop; small, distributed, and genuinely part of daily life rather than staged for visitors."
+          "Beyond headline events, autumn harvest brings smaller village gatherings, local roasting demonstrations, and farm-market trade across the Hetao plain.",
+          "These traditions are decentralized and tied to actual weather and harvest timing rather than a single fixed municipal schedule."
         ]
       },
       {
-        "heading": "What Is the International Sunflower Conference?",
+        "heading": "What Was the 21st International Sunflower Conference?",
         "body": [
-          "Bayannur hosted the 21st International Sunflower Conference in Wuyuan County from August 20–24, 2024, organised by the [International Sunflower Association](https://www.isasunflower.org/news-events/news/article/20-24-august-2024-bayannur-china-21st-international-sunflower-conference).",
-          "Hosting an event like this isn't just a cultural footnote, it reflects Bayannur's standing in the global sunflower industry as a place worth gathering growers, breeders, and researchers from around the world, not only a high-volume growing region."
+          "Bayannur hosted the 21st International Sunflower Conference in Wuyuan County from August 20 to 24, 2024, organized by the [International Sunflower Association (ISA)](https://www.isasunflower.org/news-events/news/article/20-24-august-2024-bayannur-china-21st-international-sunflower-conference).",
+          "Bringing global breeders, agronomists, and processors to Wuyuan underscored Bayannur's international standing in confectionery sunflower cultivation and research."
         ]
       },
       {
-        "heading": "How Long Should You Roast Sunflower Seeds?",
+        "heading": "How Long Should You Roast Sunflower Seeds at Home?",
         "body": [
-          "For a home reference, the University of Georgia's [National Center for Home Food Preservation](https://nchfp.uga.edu/how/dry/recipes/sunflower-seeds/) gives 300°F (149°C) for 10 to 15 minutes in a shallow pan, with occasional stirring."
+          "For a verified kitchen benchmark, the University of Georgia's [National Center for Home Food Preservation](https://nchfp.uga.edu/how/dry/recipes/sunflower-seeds/) recommends roasting in a shallow pan at 300°F (149°C) for 10 to 15 minutes with occasional stirring."
         ]
       },
       {
-        "heading": "Is Bayannur the same region behind most sunflower seeds sold internationally?",
+        "heading": "Is Bayannur the Only Source Behind Internationally Traded Sunflower Seeds?",
         "body": [
-          "Bayannur is one of the largest single sources, given its share of China's total sunflower planting area, but it isn't the only one, other regions in China and countries including Russia, Ukraine, and Argentina are major sunflower producers as well. What sets Bayannur apart is the concentration of both growing and processing infrastructure in one area, and XingYi Trading is one of the exporters based there."
+          "No. Other Chinese provinces and major producing nations—including Russia, Ukraine, Bulgaria, and Argentina—supply large global volumes under HS 1206 ([UN Comtrade](https://comtradeplus.un.org/)).",
+          "What distinguishes Bayannur is the concentration of confectionery-seed farming and multi-stage grading plants within one irrigated basin. Read our [Bayannur sunflower capital guide](/blog/bayannur-inner-mongolia-sunflower-capital) for the industrial history."
         ]
       },
       {
-        "heading": "Can Buyers Visit the Region?",
+        "heading": "How Can B2B Buyers Combine a Regional Visit With a Factory Audit?",
         "body": [
-          "Customers are welcome to visit our factory in Bayannur in person. If you plan a visit around a festival or the bloom season, arrange it with us well ahead, because the region is busy at those times."
-        ]
+          "Importers traveling to Inner Mongolia during bloom or autumn harvest often pair regional crop viewing with an on-site supplier audit. Schedule visits well in advance, because local travel and processing floors are busiest around harvest.",
+          "Before traveling, verify that the supplier's product scope matches your business. For example, XingYi Trading exports **in-shell confectionery sunflower seeds only** (361, 363, and Tongqing No.6) to B2B food businesses and does not sell hulled kernels or retail consumer packs."
+        ],
+        "callout": {
+          "label": "Visit XingYi Trading in Bayannur",
+          "text": "XingYi Trading has operated at Linhe First Farm in Bayannur since 2014, running **9 production lines** (up to 300 tons/day) with **16-stage grading** (screening, stone removal, color sorting, gravity separation, and X-ray inspection) under **ISO 22000**. Factory visits are welcome, and physical samples are available (buyer pays shipping) ahead of a **1×20ft container** FOB order."
+        }
       },
       {
-        "heading": "Where Can You Verify These Events?",
+        "heading": "Where Can You Verify Current Festival Dates?",
         "body": [
-          "The one event documented above is the International Sunflower Association conference held in Bayannur on 20 to 24 August 2024. For other festivals, check the organiser's own page and the dates for the current year, since dates change and this article does not list a calendar."
-        ]
-      },
-      {
-        "heading": "Can Buyers Visit Bayannur?",
-        "body": [
-          "Buyers who travel to Bayannur for an event can also visit the source of the seed. XingYi Trading has operated from Linhe First Farm in Bayannur since 2014, and factory visits are welcome. Samples are available too, with the buyer paying shipping. Contact us with your dates through the [quote form](/contact#quote-form), and see the [bulk buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) for the full buying process."
+          "The International Sunflower Association conference cited above took place August 20–24, 2024. Local bloom-season festival dates shift each year with weather, so confirm current schedules directly with regional organizers before booking travel."
         ]
       },
       {
         "heading": "What Are the Limits of This Guide?",
         "body": [
-          "The article describes festivals and reporting that can change from year to year, and dates should be checked with local organisers. The regional figures come from news and government sources and are not our own measurements."
+          "Festival schedules change annually and must be verified with local organizers. Regional acreage and export-destination figures come from published news and government reports rather than XingYi Trading's own measurements."
         ]
       },
       {
         "heading": "Where Do These Numbers Come From?",
         "list": [
-          "[english.news.cn](https://english.news.cn/20250203/3c35e22a97aa4bc5a57bb93da9273bdd/c.html) - cited for: Xinhua. Checked 2026-10-24.",
-          "[en.people.cn](http://en.people.cn/n3/2024/0208/c90000-20132728.html) - cited for: People's Daily Online. Checked 2026-10-24.",
-          "[goinnermongolia.com.cn](http://www.goinnermongolia.com.cn/2024-03/19/c_972386.htm) - cited for: as regional reporting notes. Checked 2026-10-24.",
-          "[isasunflower.org](https://www.isasunflower.org/news-events/news/article/20-24-august-2024-bayannur-china-21st-international-sunflower-conference) - cited for: International Sunflower Association. Checked 2026-10-24.",
-          "[nchfp.uga.edu](https://nchfp.uga.edu/how/dry/recipes/sunflower-seeds/) - cited for: National Center for Home Food Preservation. Checked 2026-10-24."
+          "[Xinhua (2025)](https://english.news.cn/20250203/3c35e22a97aa4bc5a57bb93da9273bdd/c.html) — Bayannur as China's largest edible sunflower base.",
+          "[People's Daily Online (2024)](http://en.people.cn/n3/2024/0208/c90000-20132728.html) — ~4.1 million mu planting area and exports to 40+ countries and regions.",
+          "[Inner Mongolia Regional Reporting (2024)](http://www.goinnermongolia.com.cn/2024-03/19/c_972386.htm) — Wuyuan County's ~1.2 million mu (~1/7 of national acreage).",
+          "[International Sunflower Association (ISA)](https://www.isasunflower.org/news-events/news/article/20-24-august-2024-bayannur-china-21st-international-sunflower-conference) — 21st International Sunflower Conference dates (Aug 20–24, 2024).",
+          "[National Center for Home Food Preservation (UGA)](https://nchfp.uga.edu/how/dry/recipes/sunflower-seeds/) — home roasting time and temperature reference."
         ]
       },
       {
-        "heading": "From Local Festival to Global Export",
+        "heading": "From Bayannur Fields to Global Export Containers",
         "body": [
-          "The same seeds celebrated at these local festivals are the ones that end up in export containers bound for snack brands and distributors abroad. Our [361](/products/361-series), [363](/products/363-series), and [Tongqing No.6](/products/tq6-series) series pages cover the specific grades that come out of this region, and our [About](/about) page covers XingYi Trading's own history operating out of Bayannur since 2014. For sourcing inquiries, [request a quote](/contact#quote-form) directly, or browse [our blog](/blog) for more on how these seeds are grown, harvested, and used. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "The confectionery crops celebrated across Bayannur move from regional farms into export-graded containers for international snack brands and distributors. Explore our [361 Series](/products/361-series), [363 Series](/products/363-series), and [Tongqing No.6](/products/tq6-series) pages, or learn more on our [About](/about) page.",
+          "To schedule a factory visit or [request samples (buyer pays shipping)](/contact#quote-form), reach out through our quote form, and review our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) for container-ordering steps."
         ]
       }
     ],
@@ -12251,11 +12359,11 @@ export const blogPosts: BlogPost[] = [
     title: "Sourcing Sunflower Seeds for the Middle East Market: A Trader's Guide",
     seoTitle: "Sunflower Seeds for Middle East Importers",
     seoDescription:
-      "How traders supply in-shell sunflower seeds to the UAE and GCC: Dubai re-export hubs, routes, documents and checks before a first container.",
-    excerpt: "UAE redistribution hubs, GCC snack market growth, and what traders sourcing sunflower seeds for the Middle East should know about regional demand.",
+      "How traders import in-shell sunflower seeds into the UAE, Saudi Arabia, Iraq, and GCC: UN Comtrade volumes, GSO/MOCCAE checks, heat-safe bags, and 1x20ft FOB.",
+    excerpt: "UAE redistribution hubs, UN Comtrade volumes for Iraq, Saudi Arabia, and Türkiye, GCC packaging rules, and how traders book 1×20ft FOB containers from China.",
     category: "Regional Markets",
     date: "2026-08-06",
-    updatedDate: "2026-12-10",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/ai-middle-east-market.webp",
     relatedSeries: [
@@ -12267,115 +12375,135 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Middle East Importer Reference: Ports, Packaging & Pre-Order Checks",
         body: [
-          "**Middle East sunflower seed redistribution** relies on major maritime gateways such as Jebel Ali (UAE) and Mersin (Türkiye) to supply regional snack roasters and wholesale food markets across the GCC and Levant.",
-          "Importers preparing a first container under [HS code 1206](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/) and [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) FOB terms should align series selection (361, 363, or Tongqing No.6), bag format (25 kg woven bag or FIBC jumbo bag), and destination-specific certificate requirements with their customs broker before booking.",
+          "**Middle East sunflower seed sourcing** is the bulk import of striped in-shell confectionery sunflower seeds under [HS Heading 1206](https://www.flexport.com/data/hs-code/1206-sunflower-seeds-whether-or-not-broken/) for regional snack roasters and wholesale gateways such as Jebel Ali (UAE) and Mersin (Türkiye).",
+          "**GCC food import compliance** is the set of regional technical regulations overseen by the [GCC Standardization Organization (GSO)](https://www.gso.org.sa/en/) and national port authorities. Under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) **FOB** terms, align series (361, 363, or TQ6), export bag format (25 kg or FIBC), and destination certificates with your customs broker before booking.",
         ],
         table: {
           headers: ["Market / Hub", "Common Buyer Focus", "Key Pre-Order Alignment"],
           rows: [
-            ["UAE (Dubai / Jebel Ali)", "Regional re-export & snack roasters", "Confirm 25 kg woven bag count per 20ft container and FOB terms"],
-            ["Saudi Arabia & GCC", "Branded retail & food-service packs", "Verify destination customs certificates and Arabic label needs before ordering"],
-            ["Türkiye & Levant", "Large-kernel roasting & wholesale trade", "Evaluate Tongqing No.6 (TQ6) and 361/363 samples before full container"],
-            ["Inspection & Freight", "Quality verification before sailing", "Appoint your own third-party inspector and freight forwarder under FOB"],
+            ["UAE (Dubai / Jebel Ali)", "Regional re-export & snack roasters", "Verify UAE MOCCAE import permit & 25 kg bag count per 20ft container"],
+            ["Saudi Arabia & GCC", "Branded retail & food-service packs", "Confirm GSO / Arabic labeling and destination certificates upfront"],
+            ["Iraq & Levant", "High-volume in-shell roasting & wholesale", "Test 361, 363, and TQ6 samples before committing to container runs"],
+            ["Inspection & Freight", "Pre-shipment quality verification", "Appoint your own third-party inspector and freight forwarder under FOB"],
           ],
         },
       },
       {
         "body": [
-          "The Middle East is a significant market for sunflower seeds, driven partly by regional snacking demand and partly by the UAE's role as a redistribution hub for the wider Gulf region. Here's what traders sourcing for this market should know."
+          "The Middle East ranks among the world's largest destination regions for Chinese in-shell confectionery sunflower seeds. Demand reflects both strong domestic roasting traditions and the UAE's role as a maritime redistribution hub for neighboring Gulf and Levant markets."
         ]
       },
       {
         "heading": "Why Is the UAE Important for Middle East Sunflower Seed Trade?",
         "image": {
-          "src": "/images/ai-middle-east-market.jpg",
-          "alt": "A Middle Eastern wholesale market stall selling nuts, seeds, and dried goods",
-          "caption": "Illustration: market stall. AI-generated image, not a product photo."
+          "src": "/images/ai-middle-east-market.webp",
+          "alt": "A Middle Eastern wholesale market stall displaying roasted nuts, sunflower seeds, and dried goods",
+          "caption": "Illustration: Regional wholesale market stall in the Middle East. AI-generated image, not a product photo."
         },
         "body": [
-          "A report by GRAIN notes that traders in the UAE can [import and re-export products quickly](https://grain.org/en/article/7170-from-land-to-logistics-uae-s-growing-power-in-the-global-food-system) to other markets, which makes the UAE a possible entry point and not only an end destination."
+          "Analysis by [GRAIN](https://grain.org/en/article/7170-from-land-to-logistics-uae-s-growing-power-in-the-global-food-system) highlights how UAE port logistics enable food traders to import and re-export agricultural commodities rapidly across neighboring countries.",
+          "For sunflower seed traders, Jebel Ali therefore functions both as an end market and as a staging hub for onward Gulf and regional shipments."
         ]
       },
       {
         "heading": "How Big Is the GCC Snack Food Market?",
         "body": [
-          "One market research firm values the [GCC snacks market](https://www.marknteladvisors.com/research-library/gcc-snacks-market.html) at about USD 8.49 billion in 2024 and projects USD 12.87 billion by 2030."
+          "Market research by [MarkNtel Advisors](https://www.marknteladvisors.com/research-library/gcc-snacks-market.html) estimates the GCC snacks market at approximately USD 8.49 billion in 2024, projecting growth to USD 12.87 billion by 2030.",
+          "Because retail snacking drives a major share of demand, traders weigh retail-ready packaging plans alongside bulk 25 kg woven bag or FIBC imports."
         ]
       },
       {
-        "heading": "Why Does Snack Positioning Matter More in This Market Than Elsewhere?",
+        "heading": "Is Re-Export or Direct Import More Common in the Middle East?",
         "body": [
-          "That makes packaging and portioning decisions (retail-ready bags vs. bulk redistribution formats) worth thinking through early, since a meaningful share of demand in this region is retail-snacking driven rather than purely industrial/bulk redistribution."
-        ]
-      },
-      {
-        "heading": "Is Re-Export Common in This Market, or Is Direct Import More Typical?",
-        "body": [
-          "Both patterns exist, and the UAE's redistribution-hub role means a meaningful share of imports move onward to neighboring markets rather than staying in-country. If you're new to the region, it's worth clarifying with your own buyers or distribution partners whether they're importing directly for local sale or acting as a redistribution point themselves, that affects packaging, labeling, and documentation decisions on your end."
+          "Both channels operate side by side. Direct importers in Iraq, Saudi Arabia, and Türkiye buy full containers for local roasting plants, while Dubai-based traders consolidate and re-export cargo to smaller Gulf buyers.",
+          "Clarify early with your downstream distributor whether the cargo stays in-country or moves onward. Re-export affects palletization, outer bag markings, and destination certificates."
         ]
       },
       {
         "heading": "What Should a Trader Confirm Before Sourcing for This Market?",
         "image": {
-          "src": "/images/ai-processing-facility-aerial.jpg",
-          "alt": "Aerial view of a sunflower seed processing facility with storage silos",
-          "caption": "Illustration: Confirming supply-side documentation and capacity matters as much as confirming demand-side requirements. AI-generated image, not a product photo."
+          "src": "/images/ai-processing-facility-aerial.webp",
+          "alt": "Aerial view of a sunflower seed processing facility with grain storage silos",
+          "caption": "Illustration: Confirming supplier grading capacity and export documentation before booking. AI-generated image, not a product photo."
         },
         "body": [
-          "Destination-market food import requirements vary even within the region, so confirm phytosanitary and labeling requirements for your specific target country rather than assuming UAE requirements apply uniformly across the Gulf, the [UAE's own import permit service](https://www.moccae.gov.ae/en/services/import-permit) is a useful starting reference if the UAE is your first port of entry. See our [documentation checklist](/blog/phytosanitary-certificate-certificate-of-origin) for the certificates involved in any of these shipments."
-        ]
+          "Food import rules differ across GCC member states and neighboring Levant countries. Do not assume UAE entry rules match Saudi Arabia or Iraq.",
+          "If the UAE is your entry port, check the [UAE MOCCAE import permit service](https://www.moccae.gov.ae/en/services/import-permit) and verify regional standards via the [GCC Standardization Organization (GSO)](https://www.gso.org.sa/en/). Also review our [export documentation checklist](/blog/phytosanitary-certificate-certificate-of-origin) before finalizing a contract."
+        ],
+        "callout": {
+          "label": "Bayannur-to-Middle East Export Terms (XingYi Trading)",
+          "text": "From Linhe First Farm in Bayannur (operating since 2014; 9 lines, up to 300 tons/day, **ISO 22000**, 16-stage grading with color sorting, gravity separation, and X-ray inspection), XingYi Trading exports **in-shell confectionery sunflower seeds only** (361, 363, and TQ6). Minimum order is **one 20ft container**, quoted **FOB in metric tonnes** (stating bag weight and bags per container) in 25 kg woven bags, 50 lb bags, or FIBC jumbo bags. Payment is **T/T** for most orders (**L/C** discussable for larger orders); commercial invoice and packing list are standard, and we cooperate with your freight forwarder and third-party inspector."
+        }
       },
       {
         "heading": "Which Series Fits Middle East Snacking Demand?",
         "body": [
-          "The [361 Series](/products/361-series) is our general-purpose series and the [363 Series](/products/363-series) our premium raw grade; the right choice depends more on your specific product positioning in-market than on the region itself. See our [series comparison guide](/blog/361-vs-363-vs-tongqing-no6-comparison) for more detail."
+          "The [361 Series](/products/361-series) is XingYi Trading's general-purpose in-shell grade for snacking and baking, while the [363 Series](/products/363-series) is our premium raw grade for branded lines. [Tongqing No.6 (TQ6)](/products/tq6-series) is a named large-kernel cultivar favored where visual size stands out.",
+          "See our [361 vs. 363 vs. TQ6 comparison guide](/blog/361-vs-363-vs-tongqing-no6-comparison) and test physical samples (buyer pays shipping) on your own roasting line before ordering."
         ]
       },
       {
-        "heading": "What Packaging Considerations Matter for Middle East Climate?",
+        "heading": "What Packaging Considerations Matter for Middle East Climates?",
         "body": [
-          "High ambient temperatures across much of the region make moisture and oxidation control in packaging particularly relevant, see our [moisture content and purity standards guide](/blog/sunflower-seed-moisture-content-purity-standards) and [packaging options guide](/blog/sunflower-seed-packaging-options-bulk-export) for how packaging format affects shelf life under warmer storage and transit conditions."
+          "High ambient heat in Gulf ports and inland warehouses accelerates oil oxidation and moisture migration inside containers. Selecting the right bag format—25 kg woven bags or FIBC jumbo bags—and controlling initial seed moisture protects roasting flavor.",
+          "Review our [moisture content and purity standards guide](/blog/sunflower-seed-moisture-content-purity-standards) and [bulk export packaging options guide](/blog/sunflower-seed-packaging-options-bulk-export) before specifying bag materials."
         ]
       },
       {
-        "heading": "How Does Shipping Route and Transit Time Affect This Market?",
+        "heading": "How Do Shipping Routes and Ramadan Timing Affect Ordering?",
         "body": [
-          "Transit times to Gulf ports are generally shorter than to more distant destinations like North America, which can be a meaningful advantage for buyers managing shelf-life-sensitive product. Confirm current transit estimates with your freight forwarder for your specific origin and destination port pairing rather than assuming a fixed transit time."
+          "Ocean transit times from China to Gulf ports are typically shorter than voyages to North America, which helps preserve shelf life. Always confirm current sailing schedules with your own freight forwarder rather than relying on historical transit estimates.",
+          "Regional snack consumption also peaks around Ramadan and Eid. Because the Islamic calendar shifts roughly 10 to 11 days earlier each Gregorian year, check the upcoming year's dates early and book container slots well ahead of peak retail demand."
         ]
       },
       {
-        "heading": "Do Buying Patterns Shift During Ramadan or Other Regional Cultural Periods?",
+        "heading": "What Do China's HS 1206 Export Figures Show for the Middle East?",
         "body": [
-          "A trader planning inventory for the region benefits from building this seasonal demand curve into their ordering calendar rather than treating demand as flat year-round, since a supply gap right before a major cultural period is a worse outcome than the same gap at a quieter time of year.",
-          "Because the Islamic calendar shifts roughly 10-11 days earlier each Gregorian year, the exact timing of this demand bump moves annually, worth checking the current year's dates specifically rather than assuming last year's ordering calendar applies unchanged. Confirming the current year's dates with your distribution partner well in advance is a small step that avoids the more costly mistake of a supply gap right when regional demand peaks, and it's worth building into your standing annual planning calendar rather than re-deriving it from scratch each year."
-        ]
+          "China's HS 1206 sunflower seed exports to Iraq rose 47% from 41.3 thousand tonnes in 2019 to 60.7 thousand tonnes in 2024 ([UN Comtrade](https://comtradeplus.un.org/)).",
+          "Over the same period, China's HS 1206 shipments moved from 15.0 to 11.5 thousand tonnes to Saudi Arabia, from 44.3 to 16.4 thousand tonnes to the UAE, and from 125.3 to 21.9 thousand tonnes to Türkiye ([UN Comtrade](https://comtradeplus.un.org/))."
+        ],
+        "table": {
+          "headers": [
+            "Destination Country",
+            "China Exports 2019 (kt)",
+            "China Exports 2024 (kt)",
+            "Corridor Role (UN Comtrade HS 1206)"
+          ],
+          "rows": [
+            ["Iraq", "41.3", "60.7", "Largest 2024 Middle East destination by volume"],
+            ["Türkiye", "125.3", "21.9", "Major regional roasting & trading market"],
+            ["UAE", "44.3", "16.4", "Jebel Ali re-export & Gulf staging hub"],
+            ["Saudi Arabia", "15.0", "11.5", "Steady GCC retail snack import channel"]
+          ]
+        }
       },
       {
-        "heading": "What Do China's Export Figures Show for the Region?",
+        "heading": "How Should Importers Interpret These Trade Figures?",
         "body": [
-          "China-reported exports under HS 1206 to Iraq rose from 41.3 thousand tonnes in 2019 to 60.7 thousand tonnes in 2024, to Saudi Arabia they moved from 15.0 to 11.5, and to the UAE they fell from 44.3 to 16.4 ([UN Comtrade](https://comtradeplus.un.org/)). Exports to Türkiye fell from 125.3 to 21.9 thousand tonnes.",
-          "The data are customs records by partner country and do not show where seed is finally sold, and HS 1206 covers all sunflower seed. Use them to see where shipments went, and check import conditions, sanctions rules and documents for each destination before you ship."
+          "UN Comtrade data track customs declarations by first partner country under HS 1206, which covers all sunflower seed types and does not track final retail consumption after re-export.",
+          "Use these volumes to gauge corridor activity, then confirm country-specific import permits, customs duties, and document requirements with your local broker before shipping."
         ]
       },
       {
         "heading": "What Are the Limits of This Guide?",
         "body": [
-          "The regional figures are customs records and market research of different kinds and do not show final sales. Import conditions, sanctions rules and documents differ by country and must be checked for each destination."
+          "Customs statistics and market-research forecasts do not reflect individual contract prices or retail sell-through. Import permits, labeling rules, and banking or sanctions compliance vary by country and must be verified locally for every shipment."
         ]
       },
       {
         "heading": "Where Do These Numbers Come From?",
         "list": [
-          "[grain.org](https://grain.org/en/article/7170-from-land-to-logistics-uae-s-growing-power-in-the-global-food-system) - cited for: import and re-export products quickly. Checked 2026-10-24.",
-          "[marknteladvisors.com](https://www.marknteladvisors.com/research-library/gcc-snacks-market.html) - cited for: GCC snacks market. Checked 2026-10-24.",
-          "[moccae.gov.ae](https://www.moccae.gov.ae/en/services/import-permit) - cited for: UAE's own import permit service. Checked 2026-10-24.",
-          "[comtradeplus.un.org](https://comtradeplus.un.org/) - cited for: UN Comtrade. Checked 2026-10-24."
+          "[UN Comtrade Database](https://comtradeplus.un.org/) — China HS 1206 export volumes to Iraq, Türkiye, UAE, and Saudi Arabia (2019 vs. 2024).",
+          "[GRAIN (UAE Food Logistics Report)](https://grain.org/en/article/7170-from-land-to-logistics-uae-s-growing-power-in-the-global-food-system) — UAE import and re-export hub role.",
+          "[MarkNtel Advisors — GCC Snacks Market](https://www.marknteladvisors.com/research-library/gcc-snacks-market.html) — USD 8.49B (2024) to USD 12.87B (2030) GCC snack market estimates.",
+          "[UAE MOCCAE Import Permit Service](https://www.moccae.gov.ae/en/services/import-permit) & [GCC Standardization Organization (GSO)](https://www.gso.org.sa/en/) — regional food import references.",
+          "[ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) & [ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html) — FOB trade terms and food safety management standard."
         ]
       },
       {
         "heading": "Source Sunflower Seeds for Middle East Distribution",
         "body": [
-          "[Request a quote](/contact#quote-form) with your target market and volume, and we'll confirm pricing and documentation for shipment to your destination. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "[Request a quote](/contact#quote-form) with your destination port, target series (361, 363, or TQ6), and packaging preference (25 kg woven bag, 50 lb bag, or FIBC). Explore our [products page](/products) and [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) to prepare your next container order."
         ]
       }
     ],
@@ -13652,10 +13780,11 @@ export const blogPosts: BlogPost[] = [
     slug: "non-gmo-pesticide-residue-testing",
     title: "Non-GMO Status and Pesticide-Residue Testing: What Sunflower Seed Buyers Should Ask About",
     seoTitle: "Non-GMO & Pesticide Testing for Sunflower Seeds",
-    seoDescription: "What non-GMO verification and pesticide-residue testing involve for bulk sunflower seed buyers, which reports to request, and how to read the results.",
-    excerpt: "What non-GMO verification and pesticide-residue (MRL) testing actually involve, and why compliance in one market doesn't guarantee compliance in another.",
+    seoDescription: "How non-GMO PCR verification and MRL pesticide-residue testing work for bulk sunflower seed imports, ISO 17025 lab checks, and third-party pre-shipment testing.",
+    excerpt: "What non-GMO PCR verification and pesticide Maximum Residue Limit (MRL) testing involve, why destination rules differ, and how B2B buyers arrange third-party lab checks.",
     category: "Quality & Sourcing",
     date: "2026-09-10",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/ai-lab-testing-seeds.webp",
     relatedSeries: [
@@ -13666,97 +13795,147 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         "body": [
-          "Non-GMO status and pesticide-residue testing are separate questions. Non-GMO verification relies on DNA-based PCR testing at an accredited lab, while residue testing measures pesticides against the limits of each destination market. XingYi Trading's seed is not certified organic, and we make no non-GMO or pesticide-free claim."
-        ]
+          "**Non-GMO verification** is a laboratory and supply-chain check—typically using DNA-based PCR testing at an ISO/IEC 17025-accredited lab—to confirm whether genetic modification is present above a scheme's threshold. **Maximum Residue Limit (MRL) testing** is chemical analysis measuring trace pesticide residues against the legal ceilings enforced by the importing country.",
+          "The two checks answer completely different regulatory questions. State the supplier boundary clearly from the start: [XingYi Trading](/about)'s seed is **not certified organic**, and we make **no non-GMO and no pesticide-free claim**. Instead, we cooperate with each buyer's chosen third-party inspection company before shipment so buyers can draw lot samples for independent lab testing."
+        ],
+        "table": {
+          "headers": [
+            "Compliance Check",
+            "Primary Method / Standard",
+            "Governing Reference",
+            "How Bulk Importers Arrange It"
+          ],
+          "rows": [
+            [
+              "Non-GMO Verification",
+              "DNA-based PCR testing at an ISO/IEC 17025 lab",
+              "Scheme rules (e.g., Non-GMO Project / [FoodChain ID](https://www.foodchainid.com/resources/gmo-testing-for-non-gmo-project-verification-explained/))",
+              "Define target threshold and lab in writing before order"
+            ],
+            [
+              "Pesticide MRL Screening",
+              "Multi-residue LC-MS/MS & GC-MS/MS screening",
+              "[EU MRLs](https://food.ec.europa.eu/plants/pesticides/maximum-residue-levels/qas-pesticides_en), [Codex Alimentarius](https://www.fao.org/fao-who-codexalimentarius/codex-texts/dbs/pestres/en/), [US FDA](https://www.fda.gov/food/pesticides/pesticide-residue-monitoring-program-reports-and-data)",
+              "Specify destination MRL panel before sampling"
+            ],
+            [
+              "Lot-Level Sampling",
+              "Independent pre-shipment sampling from graded bags",
+              "[ISO/IEC 17025](https://www.iso.org/ISO-IEC-17025-testing-and-calibration-laboratories.html) lab chain of custody",
+              "Buyer appoints third-party inspector prior to container loading"
+            ],
+            [
+              "Supplier Food-Safety Scope",
+              "16-stage grading, color sorting, gravity separation & X-ray",
+              "[ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html) (XingYi Trading confirmed)",
+              "No default organic, non-GMO, or pesticide-free claim"
+            ]
+          ]
+        }
       },
       {
         "heading": "What Does Non-GMO Verification Actually Involve?",
         "image": {
-          "src": "/images/ai-lab-testing-seeds.jpg",
-          "alt": "A food safety lab technician testing a seed sample for pesticide residue and non-GMO verification",
-          "caption": "Illustration: Non-GMO verification and pesticide-residue testing are two separate checks buyers may ask about. AI-generated image, not a product photo."
+          "src": "/images/ai-lab-testing-seeds.webp",
+          "alt": "A food safety lab technician testing a sunflower seed sample for pesticide residue and non-GMO verification",
+          "caption": "Illustration: Non-GMO PCR testing and pesticide MRL screening are separate laboratory checks. AI-generated image, not a product photo."
         },
         "body": [
-          "Under the Non-GMO Project's verification, required testing for food products is done by DNA-based PCR (polymerase chain reaction) methods at an approved lab accredited to ISO 17025, with [more detail on the testing process](https://www.foodchainid.com/resources/gmo-testing-for-non-gmo-project-verification-explained/) available from accredited testing providers. It's worth being clear with buyers that non-GMO status alone doesn't address pesticide or fertilizer use, that's a separate question covered by residue testing, not the same certification."
+          "Under verification frameworks such as the Non-GMO Project, food-product testing uses DNA-based PCR (polymerase chain reaction) analysis at an approved laboratory accredited to [ISO/IEC 17025](https://www.iso.org/ISO-IEC-17025-testing-and-calibration-laboratories.html). Accredited testing providers explain the sampling and threshold rules in [PCR testing guides](https://www.foodchainid.com/resources/gmo-testing-for-non-gmo-project-verification-explained/).",
+          "Non-GMO status does not measure or restrict agricultural pesticide use. Buyers needing residue compliance must specify MRL testing separately."
         ]
       },
       {
         "heading": "What Is MRL (Maximum Residue Limit) Testing?",
         "body": [
-          "MRL is the highest legally tolerated pesticide residue level permitted in food or feed in a given jurisdiction, and this is both a regulatory and a commercial issue, because a shipment that's fully compliant with [one country's limits can be legally rejected](https://food.ec.europa.eu/plants/pesticides/maximum-residue-levels/qas-pesticides_en) in another market with stricter limits. Buyers in some regions request multi-residue screening covering hundreds of different pesticides as part of their own import compliance process."
+          "An MRL is the highest legally tolerated pesticide residue concentration allowed in a food commodity within a specific jurisdiction. A shipment compliant in one country can still be detained or rejected in another market with lower legal ceilings ([European Commission MRL Q&A](https://food.ec.europa.eu/plants/pesticides/maximum-residue-levels/qas-pesticides_en)).",
+          "International reference ceilings are published in the [Codex Alimentarius Pesticide Database](https://www.fao.org/fao-who-codexalimentarius/codex-texts/dbs/pestres/en/), while U.S. imports are monitored under the [FDA Pesticide Residue Monitoring Program](https://www.fda.gov/food/pesticides/pesticide-residue-monitoring-program-reports-and-data). Many European and North American importers therefore commission multi-residue lab panels covering hundreds of active substances."
         ]
       },
       {
         "heading": "Why Do MRL Requirements Differ by Destination Market?",
         "body": [
-          "Each importing country or trade bloc sets its own MRLs, and these can differ substantially, a residue level well within one market's legal limit may exceed another's. This is exactly why confirming your specific destination market's current MRL requirements (rather than assuming a single global standard) matters before finalizing a purchase agreement."
+          "Each country or trade bloc sets its own MRLs based on local dietary exposure models and registered agricultural chemicals. A default limit of quantification (often 0.01 mg/kg in the EU for unapproved substances) can be much stricter than another country's tolerance.",
+          "Confirm your destination market's active MRL list before finalizing a purchase contract rather than assuming a single global ceiling."
         ]
       },
       {
         "heading": "Why Do Some Markets Request Multi-Residue Screening?",
         "body": [
-          "This broader screening approach reflects those markets' generally stricter overall food-safety posture, and it's worth asking upfront whether a supplier's standard testing already covers this breadth or would need to be arranged specially for your order."
+          "Broad multi-residue screening catches unexpected trace compounds before a container sails, reducing the risk of port detention or recall.",
+          "Ask upfront whether your lab panel requires a standard multi-residue screen or targeted single-residue methods, as specialty assays add lab turnaround time and cost."
         ]
       },
       {
-        "heading": "Is GMO Testing Required for a Crop That Isn't Typically Genetically Modified?",
+        "heading": "Is GMO Testing Required for a Crop Not Widely Genetically Modified?",
         "body": [
-          "Even for crops not widely known for genetic modification, buyers targeting Non-GMO Project or similar verification still generally require testing on crops the standard lists as \"high-risk,\" since verification schemes are based on documented testing rather than assumptions about a given crop. If non-GMO verification specifically matters for your product's labeling claims, confirm what testing and documentation a supplier can provide rather than assuming it's unnecessary because of the crop type."
+          "Commercial confectionery sunflower is not widely grown as a GM crop, yet retail label schemes rely on documented evidence rather than assumptions.",
+          "If your retail packaging carries a third-party non-GMO claim, verify the scheme's current documentation and lab-testing rules with your certifying body before ordering."
         ]
       },
       {
         "heading": "How Often Should Residue Testing Be Conducted?",
         "body": [
-          "Testing frequency varies by buyer requirement and supplier practice, some buyers request per-batch testing, others accept periodic testing with documented consistency over time, similar to the sampling approach covered in our [quality defects inspection checklist](/blog/sunflower-seed-defects-quality-inspection). Confirm what testing frequency a supplier offers as standard versus what would need to be arranged specially, since per-batch testing generally adds cost and lead time compared to periodic testing."
+          "Testing cadence depends on buyer risk policy and destination border enforcement. Some importers test every container lot, while others test at harvest transition and periodically thereafter—similar to the sampling strategy in our [quality defects inspection checklist](/blog/sunflower-seed-defects-quality-inspection).",
+          "Because per-lot lab testing adds direct fees and waiting days before vessel booking, agree on sampling frequency and who pays lab costs in the initial quote."
         ]
       },
       {
-        "heading": "Should These Questions Be Raised Before or After Sample Approval?",
+        "heading": "Should Buyers Raise Testing Questions Before Sample Approval?",
         "body": [
-          "Raise them before, ideally as part of your initial supplier vetting rather than after you've already approved a sample and moved toward a purchase agreement. Testing and documentation expectations are easier to negotiate clearly at the start of a relationship than to renegotiate after terms are otherwise settled."
+          "Yes. Raise destination MRL panels, accredited lab choices, and sampling protocols during initial supplier vetting—before approving physical samples or locking a contract.",
+          "Clarifying scope early prevents costly delays after production is already scheduled."
         ]
       },
       {
         "heading": "What Lab Accreditation Should Buyers Look For?",
         "body": [
-          "ISO 17025 accreditation is the standard credential to look for in any lab conducting official contaminant or residue testing, it's referenced by both EU food-safety guidance and Non-GMO Project protocols as the recognized bar for testing reliability."
+          "Look for [ISO/IEC 17025](https://www.iso.org/ISO-IEC-17025-testing-and-calibration-laboratories.html) accreditation covering the specific pesticide or PCR test methods you require. Both EU import guidance and major verification programs treat ISO/IEC 17025 as the baseline standard for laboratory competence."
         ]
       },
       {
-        "heading": "Who Is Responsible for MRL Compliance in an Export Shipment?",
+        "heading": "Who Arranges Pre-Shipment Sampling and MRL Verification?",
         "image": {
-          "src": "/images/quality-inspection-founder.jpg",
-          "alt": "Quality inspection during sunflower seed processing",
-          "caption": "Quality inspection at the facility."
+          "src": "/images/quality-inspection-founder.webp",
+          "alt": "On-site quality inspection of graded in-shell sunflower seeds at XingYi Trading in Bayannur",
+          "caption": "On-site lot inspection at XingYi Trading in Bayannur; buyers may appoint independent third-party inspectors before shipment."
         },
         "body": [
-          "Responsibility for MRL compliance generally rests contractually with the exporter, and HACCP-based documentation demonstrating residue-control steps is commonly requested by buyers as part of their own due diligence, the same kind of documentation covered in our [third-party inspection guide](/blog/third-party-inspection-sunflower-seeds) for buyers who want independent verification rather than relying solely on supplier-provided results. Confirm current testing practices and available documentation directly with your supplier when discussing an order, we're glad to share what's available for a specific shipment when you request a quote."
-        ]
+          "Regulatory responsibility for imported food compliance rests with the importer of record under destination law, while contractual remedies depend on the signed purchase agreement. Buyers who want independent verification rather than relying on supplier statements typically book a third-party inspector—see our [third-party inspection guide](/blog/third-party-inspection-sunflower-seeds) for sampling workflows.",
+          "Confirm your exact laboratory scope, sampling method, and target MRL list in writing before production begins."
+        ],
+        "callout": {
+          "label": "XingYi Trading Policy on Organic, Non-GMO & Residue Claims",
+          "text": "XingYi Trading operates from Bayannur, Inner Mongolia under **ISO 22000** (9 lines, up to 300 tons/day, 16-stage grading including color sorting, gravity separation, and X-ray inspection) and supplies **in-shell confectionery sunflower seeds only** (361, 363, and TQ6). **Our seed is not certified organic, and we make no non-GMO or pesticide-free claim.** Standard export documents are a commercial invoice and packing list; we gladly cooperate with your chosen third-party inspection company to sample lots before shipment."
+        }
       },
       {
-        "heading": "Does a Non-GMO or Residue-Test Result Expire?",
+        "heading": "Does a Non-GMO or Residue Test Result Expire?",
         "body": [
-          "Yes, practically speaking, a test result reflects the specific batch and sampling date it was drawn from, not an ongoing guarantee for every future shipment from the same supplier. A non-GMO or residue test from a prior shipment doesn't automatically carry over to a new harvest or a new production run, even from the same, trusted supplier, since growing conditions, seed lots, and agricultural inputs can vary between harvests.",
-          "This is why buyers with strict ongoing compliance requirements typically build per-shipment or per-harvest-season testing into their standing purchase agreement rather than treating an initial test result as a one-time qualification that covers every future order indefinitely."
+          "Yes. A laboratory report covers only the specific lot and sampling date tested. It does not guarantee future harvests or different production runs, because field conditions and farm inputs change from season to season.",
+          "Importers with strict compliance programs therefore schedule per-lot or per-harvest-season third-party lab checks rather than relying on an older certificate."
         ]
       },
       {
-        "heading": "What Can XingYi Trading Say About These Claims?",
+        "heading": "What Are the Limits of This Guide?",
         "body": [
-          "XingYi Trading's seed is not certified organic, and we make no non-GMO or pesticide-free claim. If your market needs test results, such as residue tests against your destination's limits, say so in your quote request and agree in writing which tests, at which laboratory, on which lot."
+          "This guide provides general trade information, not legal or regulatory advice. Pesticide MRL ceilings and border enforcement rules change frequently, so confirm active limits with your customs broker or an ISO/IEC 17025 laboratory before shipping."
         ]
       },
       {
-        "heading": "Where Do These Numbers Come From?",
+        "heading": "Where Do These Numbers and Standards Come From?",
         "list": [
-          "[foodchainid.com](https://www.foodchainid.com/resources/gmo-testing-for-non-gmo-project-verification-explained/) - cited for: more detail on the testing process. Checked 2026-10-24.",
-          "[food.ec.europa.eu](https://food.ec.europa.eu/plants/pesticides/maximum-residue-levels/qas-pesticides_en) - cited for: one country's limits can be legally rejected. Checked 2026-10-24."
+          "[FoodChain ID — Non-GMO PCR Testing Explained](https://www.foodchainid.com/resources/gmo-testing-for-non-gmo-project-verification-explained/) — DNA-based PCR verification methodology.",
+          "[European Commission — Maximum Residue Levels Q&A](https://food.ec.europa.eu/plants/pesticides/maximum-residue-levels/qas-pesticides_en) — EU MRL framework and market-rejection rules.",
+          "[Codex Alimentarius Pesticide Database](https://www.fao.org/fao-who-codexalimentarius/codex-texts/dbs/pestres/en/) — international MRL reference ceilings.",
+          "[U.S. FDA Pesticide Residue Monitoring](https://www.fda.gov/food/pesticides/pesticide-residue-monitoring-program-reports-and-data) — US food-import pesticide monitoring overview.",
+          "[ISO/IEC 17025](https://www.iso.org/ISO-IEC-17025-testing-and-calibration-laboratories.html) and [ISO 22000](https://www.iso.org/iso-22000-food-safety-management.html) — laboratory competence and food safety management standards."
         ]
       },
       {
-        "heading": "Ask About Testing for Your Order",
+        "heading": "Align Testing and Sampling Before Booking Your Container",
         "body": [
-          "[Request a quote](/contact#quote-form) and raise your destination market's specific residue and non-GMO documentation requirements, we'll confirm what's available for your order. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "[Request a quote](/contact#quote-form) and specify your destination market, target series (361, 363, or TQ6), and whether your third-party inspector will draw pre-shipment samples. Review our [products page](/products) and [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) for full 1×20ft FOB container terms."
         ]
       }
     ],
