@@ -92,12 +92,41 @@ export default function SeriesTQ6Page() {
           priority
         />
         <div className="relative z-20 container mx-auto px-4 h-full flex flex-col justify-center items-center text-center">
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">Tongqing No.6 (TQ6) Series</h1>
-          <p className="text-xl text-white/90 max-w-2xl">
-            A large-kernel cultivar sourced from Inner Mongolia's sunflower belt.
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4">Tongqing No.6 (TQ6) Jumbo Series</h1>
+          <p className="text-lg md:text-xl text-white/90 max-w-2xl mb-7">
+            Flagship jumbo in-shell confectionery cultivar from Bayannur — ISO 22000, 16-stage optical &amp; X-ray QC, MOQ 1×20ft FCL.
           </p>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <Button asChild size="lg" className="bg-amber-500 hover:bg-amber-600 text-black font-semibold text-base px-6 py-3 h-auto">
+              <Link href="/contact?series=tq6#quote-form">
+                Request TQ6 FOB Quote
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
+            <a
+              href="https://wa.me/8618653369950?text=Hello%20XingYi%20Trading%2C%20I%27m%20interested%20in%20bulk%20TQ6%20(Tongqing%20No.6)%20in-shell%20sunflower%20seeds%20(FOB).%20Could%20you%20share%20current%20pricing%20and%202kg%20sample%20details%3F"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cta-pos="product_hero"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#25D366] hover:bg-[#1fb857] text-white font-semibold text-base px-6 py-3 transition-colors"
+            >
+              Chat on WhatsApp (TQ6)
+            </a>
+          </div>
         </div>
       </section>
+
+      {/* B2B Trust Strip */}
+      <div className="bg-gray-900 text-white border-b border-gray-800">
+        <div className="container mx-auto px-4 py-3.5">
+          <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-base text-gray-200">
+            <span>ISO 22000 Certified Plant</span>
+            <span>16-Stage Optical + X-Ray QA</span>
+            <span>MOQ: 1×20ft FCL (FOB)</span>
+            <span>25 kg · 50 lb · FIBC</span>
+          </div>
+        </div>
+      </div>
 
       {/* Overview */}
       <section className="py-20 bg-white dark:bg-gray-900">
@@ -118,12 +147,17 @@ export default function SeriesTQ6Page() {
                 </Link>{" "}
                 before packing.
               </p>
-              <Button asChild className="bg-amber-500 hover:bg-amber-600 text-black">
-                <Link href="/contact#quote-form">
-                  Request a Quote
-                  <ArrowRight className="ml-2 h-4 w-4" />
-                </Link>
-              </Button>
+              <div className="flex flex-wrap gap-3">
+                <Button asChild className="bg-amber-500 hover:bg-amber-600 text-black font-semibold text-base">
+                  <Link href="/contact?series=tq6#quote-form">
+                    Request TQ6 FOB Quote
+                    <ArrowRight className="ml-2 h-4 w-4" />
+                  </Link>
+                </Button>
+                <Button asChild variant="outline" className="text-base">
+                  <Link href="/spec-sheet">Export Spec Sheet</Link>
+                </Button>
+              </div>
             </div>
             <div className="relative h-[500px] rounded-2xl overflow-hidden shadow-xl">
               <Image
@@ -165,10 +199,9 @@ export default function SeriesTQ6Page() {
               <div className="bg-amber-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
                 <ChefHat className="h-8 w-8 text-amber-600" />
               </div>
-              <h3 className="text-2xl font-bold mb-4">Versatile Preparation</h3>
-              <p className="text-gray-700 mb-6">
-                Suited to raw or roasted snacking, salads, baked goods, smoothies, and yogurt or oatmeal
-                mix-ins.
+              <h3 className="text-2xl font-bold mb-4">Jumbo Snack Positioning</h3>
+              <p className="text-gray-700 dark:text-gray-300 mb-6 text-base">
+                Extra-jumbo in-shell confectionery cultivar built for premium specialty nut boutiques, Ramadan gift packs, and flagship stand-up pouches.
               </p>
             </div>
             <div className="bg-white dark:bg-gray-900 p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow">

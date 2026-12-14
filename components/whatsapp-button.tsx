@@ -16,6 +16,7 @@ export function WhatsAppButton() {
       href={WA_URL}
       target="_blank"
       rel="noopener noreferrer"
+      data-cta-pos="floating_wa"
       aria-label="Chat with XingYi Trading on WhatsApp"
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}

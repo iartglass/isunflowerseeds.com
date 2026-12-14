@@ -10,7 +10,7 @@ import { getPublishedBlogPosts } from "@/lib/blog-posts"
 import { SchemaWebPage, SchemaProduct, SchemaFAQ, SchemaBreadcrumb } from "@/components/schema"
 import { pageSocial } from "@/lib/seo"
 
-const pageTitle = "Striped Sunflower Seeds Bulk: 363 Series"
+const pageTitle = "363 Striped Sunflower Seeds Bulk — Direct FOB Factory"
 const pageDescription =
   "Striped sunflower seeds bulk (363 premium raw): in-shell Bayannur grade, ISO 22000, 16-stage QC. MOQ 1x20ft container, FOB quotes for branded lines."
 
@@ -88,12 +88,41 @@ export default function Series363Page() {
           priority
         />
         <div className="relative z-20 container mx-auto px-4 h-full flex flex-col justify-center items-center text-center">
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">363 Series Striped Sunflower Seeds Bulk</h1>
-          <p className="text-xl text-white/90 max-w-2xl">
-            Premium raw in-shell grade from Bayannur for branded and health-focused lines — ISO 22000, 16-stage QC, MOQ 1×20ft container, FOB quotes.
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4">363 Series Striped Sunflower Seeds Bulk</h1>
+          <p className="text-lg md:text-xl text-white/90 max-w-2xl mb-7">
+            Premium raw in-shell confectionery grade from Bayannur — ISO 22000, 16-stage optical &amp; X-ray QC, MOQ 1×20ft FCL.
           </p>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <Button asChild size="lg" className="bg-amber-500 hover:bg-amber-600 text-black font-semibold text-base px-6 py-3 h-auto">
+              <Link href="/contact?series=363#quote-form">
+                Request 363 FOB Quote
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
+            <a
+              href="https://wa.me/8618653369950?text=Hello%20XingYi%20Trading%2C%20I%27m%20interested%20in%20bulk%20363%20Series%20in-shell%20sunflower%20seeds%20(FOB).%20Could%20you%20share%20current%20pricing%20and%202kg%20sample%20details%3F"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cta-pos="product_hero"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#25D366] hover:bg-[#1fb857] text-white font-semibold text-base px-6 py-3 transition-colors"
+            >
+              Chat on WhatsApp (363)
+            </a>
+          </div>
         </div>
       </section>
+
+      {/* B2B Trust Strip */}
+      <div className="bg-gray-900 text-white border-b border-gray-800">
+        <div className="container mx-auto px-4 py-3.5">
+          <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-base text-gray-200">
+            <span>ISO 22000 Certified Plant</span>
+            <span>16-Stage Optical + X-Ray QA</span>
+            <span>MOQ: 1×20ft FCL (FOB)</span>
+            <span>25 kg · 50 lb · FIBC</span>
+          </div>
+        </div>
+      </div>
 
       {/* Overview */}
       <section className="py-20 bg-white dark:bg-gray-900">
@@ -123,8 +152,8 @@ export default function Series363Page() {
                 .
               </p>
               <div className="flex flex-wrap gap-3">
-                <Button asChild className="bg-amber-500 hover:bg-amber-600 text-black">
-                  <Link href="/contact#quote-form">
+                <Button asChild className="bg-amber-500 hover:bg-amber-600 text-black font-semibold text-base">
+                  <Link href="/contact?series=363#quote-form">
                     Request 363 FOB Quote
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
@@ -176,10 +205,9 @@ export default function Series363Page() {
               <div className="bg-amber-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
                 <Salad className="h-8 w-8 text-amber-600" />
               </div>
-              <h3 className="text-2xl font-bold mb-4">Kitchen-Ready</h3>
-              <p className="text-gray-700 mb-6">
-                Raw or roasted for snacking, salad toppings, baking applications, and smoothie or oatmeal
-                mix-ins.
+              <h3 className="text-2xl font-bold mb-4">Roaster-Ready In-Shell</h3>
+              <p className="text-gray-700 dark:text-gray-300 mb-6 text-base">
+                Uniformly graded raw in-shell confectionery seed built for commercial dry-roasting, brined salted lines, and seasoned retail pouches.
               </p>
             </div>
             <div className="bg-white dark:bg-gray-900 p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
@@ -222,10 +250,9 @@ export default function Series363Page() {
               </p>
             </div>
             <div className="p-6">
-              <h3 className="font-bold text-lg mb-2">Confectionery & Bakery Buyers</h3>
-              <p className="text-gray-700 text-sm">
-                Buyers incorporating seeds into baked goods or confections where flavor consistency matters
-                most.
+              <h3 className="font-bold text-lg mb-2">Commercial Snack Roasters</h3>
+              <p className="text-gray-700 dark:text-gray-300 text-base">
+                Roasteries producing national-brand equivalent salted, flavored, and no-salt in-shell snack packs where uniform length and clean striping matter most.
               </p>
             </div>
           </div>

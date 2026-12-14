@@ -28,9 +28,9 @@ export default function ContactPage() {
       <SchemaBreadcrumb crumbs={[{ name: "Home", url: "/" }, { name: "Contact Us", url: "/contact" }]} />
       <SchemaFAQ items={faqs.map((f) => ({ q: f.question, a: f.answer }))} />
     <div className="flex min-h-screen flex-col">
-      {/* Hero Section */}
-      <section className="relative h-[450px] w-full overflow-hidden">
-        <div className="absolute inset-0 bg-black/60 z-10" />
+      {/* Compact Hero Section — keeps Quote Form & WhatsApp above the fold */}
+      <section className="relative py-12 md:py-16 w-full overflow-hidden">
+        <div className="absolute inset-0 bg-black/70 z-10" />
         <Image
           src="/images/20210810160131p.jpg"
           alt="XingYi Trading facility, Bayannur, Inner Mongolia"
@@ -38,68 +38,91 @@ export default function ContactPage() {
           className="object-cover"
           priority
         />
-        <div className="relative z-20 container mx-auto px-4 h-full flex flex-col justify-center items-center text-center">
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">Contact Us</h1>
-          <p className="text-xl text-white/90 max-w-2xl">
-            Get in touch with our team to request pricing, samples, or a shipping quote.
+        <div className="relative z-20 container mx-auto px-4 flex flex-col justify-center items-center text-center">
+          <h1 className="text-3xl md:text-4xl font-bold text-white mb-3">
+            Request an FOB Quote or 2 kg Golden Sample
+          </h1>
+          <p className="text-base md:text-lg text-white/90 max-w-2xl">
+            Direct from our ISO 22000 Bayannur factory — raw in-shell 361, 363 &amp; TQ6 Series (MOQ 1×20ft FCL).
           </p>
         </div>
       </section>
 
-      {/* Contact Information */}
-      <section className="py-20 bg-white dark:bg-gray-900">
+      {/* Contact Information & Above-the-Fold Quote Form */}
+      <section className="py-10 md:py-14 bg-white dark:bg-gray-900">
         <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-2 gap-16 max-w-6xl mx-auto">
-            <div>
-              <div className="inline-block px-4 py-2 bg-amber-100 text-amber-700 rounded-full text-sm font-medium mb-4">
-                Get In Touch
-              </div>
-              <h2 className="text-4xl font-bold mb-6">How Can You Get in Touch With XingYi Trading?</h2>
-              <p className="text-gray-700 mb-10 text-lg">
-                Reach us directly using the details below, or send your order details through the form.
-              </p>
-              <div className="space-y-8">
-                <div className="flex items-start">
-                  <div className="bg-amber-100 p-3 rounded-full mr-4">
-                    <MapPin className="h-6 w-6 text-amber-600" />
+          <div className="grid md:grid-cols-12 gap-10 lg:gap-12 max-w-6xl mx-auto items-start">
+            <div className="md:col-span-5 space-y-6">
+              {/* Primary Fast-Reply WhatsApp Card */}
+              <div className="rounded-2xl border-2 border-[#25D366]/40 bg-[#25D366]/10 dark:bg-[#25D366]/15 p-6 space-y-4">
+                <div className="flex items-center gap-3">
+                  <div className="bg-[#25D366] text-white p-2.5 rounded-full">
+                    <MessageSquare className="h-5 w-5" />
                   </div>
                   <div>
-                    <h3 className="font-semibold text-lg">Our Location</h3>
-                    <p className="text-gray-700">
-                      Linhe First Farm, Linhe District, Bayannur City, Inner Mongolia, China
-                    </p>
+                    <h2 className="text-xl font-bold text-gray-900 dark:text-white">Fastest Reply: WhatsApp Direct</h2>
+                    <p className="text-base text-gray-700 dark:text-gray-200">+86 186 5336 9950 · Export Desk</p>
+                  </div>
+                </div>
+                <a
+                  href="https://wa.me/8618653369950?text=Hello%20XingYi%20Trading%2C%20I%27d%20like%20current%20FOB%20pricing%20and%202kg%20sample%20details%20for%20bulk%20in-shell%20sunflower%20seeds."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-cta-pos="contact_direct"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#25D366] hover:bg-[#1fb857] text-white font-semibold text-base px-5 py-3 transition-colors"
+                >
+                  Chat on WhatsApp Now
+                </a>
+              </div>
+
+              <div className="space-y-5 pt-2">
+                <div className="flex items-start">
+                  <div className="bg-amber-100 dark:bg-amber-900/40 p-3 rounded-full mr-4 shrink-0">
+                    <Mail className="h-5 w-5 text-amber-600 dark:text-amber-400" />
+                  </div>
+                  <div>
+                    <h3 className="font-semibold text-lg text-gray-900 dark:text-white">Direct Export Email</h3>
+                    <a
+                      href="mailto:james@isunflowerseeds.com"
+                      data-cta-pos="contact_direct"
+                      className="text-base text-gray-700 dark:text-gray-300 hover:text-amber-600 underline"
+                    >
+                      james@isunflowerseeds.com
+                    </a>
                   </div>
                 </div>
                 <div className="flex items-start">
-                  <div className="bg-amber-100 p-3 rounded-full mr-4">
-                    <Phone className="h-6 w-6 text-amber-600" />
+                  <div className="bg-amber-100 dark:bg-amber-900/40 p-3 rounded-full mr-4 shrink-0">
+                    <Phone className="h-5 w-5 text-amber-600 dark:text-amber-400" />
                   </div>
                   <div>
-                    <h3 className="font-semibold text-lg">Phone / WhatsApp</h3>
-                    <a href="https://wa.me/8618653369950" className="text-gray-700 hover:text-amber-600">
+                    <h3 className="font-semibold text-lg text-gray-900 dark:text-white">Phone / WhatsApp</h3>
+                    <a
+                      href="https://wa.me/8618653369950"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-cta-pos="contact_phone"
+                      className="text-base text-gray-700 dark:text-gray-300 hover:text-amber-600"
+                    >
                       +86 186 5336 9950
                     </a>
                   </div>
                 </div>
                 <div className="flex items-start">
-                  <div className="bg-amber-100 p-3 rounded-full mr-4">
-                    <Mail className="h-6 w-6 text-amber-600" />
+                  <div className="bg-amber-100 dark:bg-amber-900/40 p-3 rounded-full mr-4 shrink-0">
+                    <MapPin className="h-5 w-5 text-amber-600 dark:text-amber-400" />
                   </div>
                   <div>
-                    <h3 className="font-semibold text-lg">Email Address</h3>
-                    <a href="mailto:james@isunflowerseeds.com" className="text-gray-700 hover:text-amber-600">
-                      james@isunflowerseeds.com
-                    </a>
+                    <h3 className="font-semibold text-lg text-gray-900 dark:text-white">Bayannur Factory</h3>
+                    <p className="text-base text-gray-700 dark:text-gray-300">
+                      Linhe First Farm, Linhe District, Bayannur City, Inner Mongolia, China (9 lines · 300 T/day · ISO 22000)
+                    </p>
                   </div>
                 </div>
               </div>
             </div>
-            <div>
+            <div className="md:col-span-7">
               <div id="quote-form" className="scroll-mt-24">
-                <h3 className="text-2xl font-bold mb-4 text-gray-900 dark:text-white">Request a Quote</h3>
-                <p className="text-gray-700 dark:text-gray-300 mb-6">
-                  Tell us about your order and we'll follow up with pricing and specifications.
-                </p>
                 <ContactForm />
               </div>
             </div>

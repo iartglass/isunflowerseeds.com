@@ -10,7 +10,7 @@ import { getPublishedBlogPosts } from "@/lib/blog-posts"
 import { SchemaWebPage, SchemaProduct, SchemaFAQ, SchemaBreadcrumb } from "@/components/schema"
 import { pageSocial } from "@/lib/seo"
 
-const pageTitle = "Raw Sunflower Seeds Bulk: 361 In-Shell"
+const pageTitle = "361 In-Shell Sunflower Seeds Bulk — Direct FOB Factory"
 const pageDescription =
   "Raw sunflower seeds bulk (361 in-shell): general-purpose Bayannur grade, ISO 22000, 16-stage QC. MOQ 1x20ft container, FOB quotes, samples available."
 
@@ -27,7 +27,7 @@ const series361Faqs = [
   {
     question: "How is 361 different from 363 or TQ6?",
     answer:
-      "361 is our general-purpose grade for snacking, baking and garnishing. 363 is a premium raw grade for branded/health-focused lines, and Tongqing No.6 is a distinct large-kernel cultivar. See the comparison table above, or our full series comparison page, for a quick side-by-side.",
+      "361 is our general-purpose in-shell confectionery grade for value snack roasting, wholesale distribution, and private-label repackaging. 363 is a premium raw elongated grade for branded lines, and Tongqing No.6 is a flagship jumbo cultivar. See the comparison table above for a quick side-by-side.",
   },
   {
     question: "Is 361 Series suitable for private-label packaging?",
@@ -97,12 +97,41 @@ export default function Series361Page() {
           className="absolute inset-0 h-full w-full object-cover"
         />
         <div className="relative z-20 container mx-auto px-4 h-full flex flex-col justify-center items-center text-center">
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">361 Series Raw Sunflower Seeds Bulk</h1>
-          <p className="text-xl text-white/90 max-w-2xl">
-            General-purpose in-shell confectionery grade from Bayannur — ISO 22000, 16-stage QC, MOQ 1×20ft container, FOB quotes.
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4">361 Series Raw Sunflower Seeds Bulk</h1>
+          <p className="text-lg md:text-xl text-white/90 max-w-2xl mb-7">
+            General-purpose in-shell confectionery grade from Bayannur — ISO 22000, 16-stage optical &amp; X-ray QC, MOQ 1×20ft FCL.
           </p>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <Button asChild size="lg" className="bg-amber-500 hover:bg-amber-600 text-black font-semibold text-base px-6 py-3 h-auto">
+              <Link href="/contact?series=361#quote-form">
+                Request 361 FOB Quote
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
+            <a
+              href="https://wa.me/8618653369950?text=Hello%20XingYi%20Trading%2C%20I%27m%20interested%20in%20bulk%20361%20Series%20in-shell%20sunflower%20seeds%20(FOB).%20Could%20you%20share%20current%20pricing%20and%202kg%20sample%20details%3F"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cta-pos="product_hero"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#25D366] hover:bg-[#1fb857] text-white font-semibold text-base px-6 py-3 transition-colors"
+            >
+              Chat on WhatsApp (361)
+            </a>
+          </div>
         </div>
       </section>
+
+      {/* B2B Trust Strip */}
+      <div className="bg-gray-900 text-white border-b border-gray-800">
+        <div className="container mx-auto px-4 py-3.5">
+          <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-base text-gray-200">
+            <span>ISO 22000 Certified Plant</span>
+            <span>16-Stage Optical + X-Ray QA</span>
+            <span>MOQ: 1×20ft FCL (FOB)</span>
+            <span>25 kg · 50 lb · FIBC</span>
+          </div>
+        </div>
+      </div>
 
       {/* Overview */}
       <section className="py-20 bg-white dark:bg-gray-900">
@@ -114,7 +143,7 @@ export default function Series361Page() {
               </div>
               <h2 className="text-4xl font-bold mb-6">361 Series Raw Sunflower Seeds Bulk Overview</h2>
               <p className="text-gray-700 mb-6 text-lg">
-                Our 361 Series supplies <strong className="font-semibold text-gray-900">raw sunflower seeds bulk</strong> in the shell (confectionery type only — no hulled kernels), suited to everyday snacking, baking, garnishing, and private-label repackaging.
+                Our 361 Series supplies <strong className="font-semibold text-gray-900 dark:text-white">raw sunflower seeds bulk</strong> in the shell (confectionery type only — no hulled kernels), suited to commercial snack roasting, wholesale distribution, and private-label in-shell repackaging.
               </p>
               <p className="text-gray-700 mb-8">
                 Processed in Bayannur, Inner Mongolia across 9 production lines (up to 300 tons daily output) under an ISO 22000 food safety system and our full{" "}
@@ -175,9 +204,9 @@ export default function Series361Page() {
               <div className="bg-amber-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
                 <Utensils className="h-8 w-8 text-amber-600" />
               </div>
-              <h3 className="text-2xl font-bold mb-4">Multi-Use Kernel</h3>
-              <p className="text-gray-700 mb-6">
-                Suited to raw or roasted snacking, baking applications, and garnishing for salads and breads.
+              <h3 className="text-2xl font-bold mb-4">Commercial Roasting Grade</h3>
+              <p className="text-gray-700 dark:text-gray-300 mb-6 text-base">
+                Balanced striped in-shell confectionery seed built for high-volume salted, flavored, and unsalted snack roasting lines.
               </p>
             </div>
             <div className="bg-white dark:bg-gray-900 p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow">

@@ -341,6 +341,35 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                           </table>
                         </div>
                       )}
+                      {index === 1 && post.sections.length >= 4 && (
+                        <aside className="my-8 rounded-2xl border border-amber-200 dark:border-amber-800/60 bg-amber-50/70 dark:bg-amber-950/30 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                          <div>
+                            <p className="text-base font-bold text-gray-900 dark:text-white">
+                              Direct Bayannur ISO 22000 Supply (361 · 363 · TQ6 In-Shell)
+                            </p>
+                            <p className="text-base text-gray-700 dark:text-gray-300 mt-0.5">
+                              MOQ 1×20ft FCL FOB · 25 kg / 50 lb / FIBC · 2 kg golden samples available.
+                            </p>
+                          </div>
+                          <div className="flex flex-wrap gap-2.5 shrink-0">
+                            <Link
+                              href="/contact?intent=sample#quote-form"
+                              className="inline-flex items-center justify-center rounded-lg bg-amber-500 hover:bg-amber-600 text-black font-semibold text-base px-4 py-2.5 transition-colors"
+                            >
+                              Request Sample / FOB
+                            </Link>
+                            <a
+                              href="https://wa.me/8618653369950?text=Hello%20XingYi%20Trading%2C%20I%20was%20reading%20your%20guide%20and%20would%20like%20current%20FOB%20pricing%20and%202kg%20sample%20details."
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              data-cta-pos="blog_mid"
+                              className="inline-flex items-center justify-center rounded-lg bg-[#25D366] hover:bg-[#1fb857] text-white font-semibold text-base px-4 py-2.5 transition-colors"
+                            >
+                              WhatsApp Direct
+                            </a>
+                          </div>
+                        </aside>
+                      )}
                     </div>
                   ))}
                 </div>

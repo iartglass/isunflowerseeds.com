@@ -21,10 +21,11 @@ export function AnalyticsEvents() {
     function onClick(e: MouseEvent) {
       const link = (e.target as Element | null)?.closest?.("a")
       const href = link?.getAttribute("href") || ""
+      const ctaPos = link?.getAttribute("data-cta-pos") || "other"
       if (href.startsWith("mailto:")) {
-        trackEvent("email_click", { page_path: window.location.pathname })
+        trackEvent("email_click", { page_path: window.location.pathname, cta_position: ctaPos })
       } else if (href.includes("wa.me/")) {
-        trackEvent("whatsapp_click", { page_path: window.location.pathname })
+        trackEvent("whatsapp_click", { page_path: window.location.pathname, cta_position: ctaPos })
       }
     }
     document.addEventListener("click", onClick)
