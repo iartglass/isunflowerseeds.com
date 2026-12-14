@@ -10814,7 +10814,7 @@ export const blogPosts: BlogPost[] = [
     "sections": [
       {
         "body": [
-          "**Short answer:** **361**, **363**, and **Tongqing No.6 (TQ6)** are the three striped in-shell confectionery sunflower seed series graded at [XingYi Trading](/about) in Bayannur, Inner Mongolia. Choose **361 Series** for general-purpose volume snacking and value private-label lines, **363 Series** for premium branded or health-positioned retail snacks, and **TQ6 Series** when a named large-kernel cultivar is your visual selling point.",
+          "**Short answer:** **361**, **363**, and **Tongqing No.6 (TQ6)** are the three striped in-shell confectionery grades in [XingYi Trading's sunflower seeds wholesale catalog](/products) from Bayannur, Inner Mongolia. Choose [361 Series raw sunflower seeds bulk](/products/361-series) for general-purpose volume snacking and value private-label lines, [363 Series striped sunflower seeds bulk](/products/363-series) for premium branded or health-positioned retail snacks, and [TQ6 Series](/products/tq6-series) when a named large-kernel cultivar is your visual selling point.",
           "All three run through the same **16-stage grading line** under **ISO 22000**, with a **1×20ft container MOQ** quoted **FOB** in metric tonnes. Picking by model number alone risks mismatched roast yields or overpaying for visual traits your packaging hides."
         ],
         "table": {
@@ -10962,8 +10962,12 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "What Is the Minimum Order Quantity for 361, 363, or TQ6?",
         "body": [
-          "Our minimum order is **one 20ft container** quoted **FOB** in metric tonnes. Food businesses can compare grades on our [series comparison page](/compare), review our [export spec sheet](/spec-sheet), or [request pre-order samples](/contact#quote-form) (the buyer covers courier shipping) before booking a container."
-        ]
+          "Our minimum order is **one 20ft container** quoted **FOB** in metric tonnes. Food businesses can browse our full [sunflower seeds wholesale](/products) lineup, compare direct factory supply on our [comparison page](/compare), review our [export spec sheet](/spec-sheet), or [request pre-order samples](/contact#quote-form) (the buyer covers courier shipping) before booking a container."
+        ],
+        "callout": {
+          "label": "B2B Container Inquiry & Sample Request",
+          "text": "Ready to source from Bayannur under ISO 22000 and 16-stage grading? Compare [361 raw sunflower seeds bulk](/products/361-series), [363 striped sunflower seeds bulk](/products/363-series), or all [sunflower seeds wholesale](/products) grades (25 kg woven, 50 lb, or FIBC bags; MOQ 1×20ft container; FOB quotes in metric tonnes). [Request a container quote & samples](/contact#quote-form) or download the [export spec sheet](/spec-sheet)."
+        }
       },
       {
         "heading": "Scope, Methodology, and Primary Sources",
@@ -11371,8 +11375,12 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "What Documents Does XingYi Trading Provide?",
         "body": [
-          "Each XingYi Trading shipment comes with a commercial invoice and a packing list. Confirm with us before you order whether you need a phytosanitary certificate or a certificate of origin. [Request a quote](/contact#quote-form) with your destination country and documentation requirements. Product details are on our [products page](/products), confirmed export terms are summarized on our [export spec sheet](/spec-sheet), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
-        ]
+          "Each XingYi Trading shipment comes with a commercial invoice and a packing list. Confirm with us before you order whether you need a phytosanitary certificate or a certificate of origin. [Request a quote](/contact#quote-form) with your destination country and documentation requirements. Explore our [sunflower seeds wholesale](/products) grades — including [361 Series raw sunflower seeds bulk](/products/361-series) and [363 Series striped sunflower seeds bulk](/products/363-series) — review confirmed export terms on our [export spec sheet](/spec-sheet), compare direct sourcing on our [supplier comparison page](/compare), or read the full buying process in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+        ],
+        "callout": {
+          "label": "B2B Container Quote & Export Documentation Prep",
+          "text": "Sourcing in-shell confectionery [sunflower seeds wholesale](/products) from Bayannur (ISO 22000, 16-stage QC, MOQ 1×20ft container, FOB quotes in metric tonnes)? Check specifications for [raw sunflower seeds bulk (361 Series)](/products/361-series) and [striped sunflower seeds bulk (363 Series)](/products/363-series), then [request an FOB quote with your destination document list](/contact#quote-form)."
+        }
       }
     ],
   },
@@ -12901,7 +12909,7 @@ export const blogPosts: BlogPost[] = [
         body: [
           "Yes. **In-shell confectionery sunflower seeds** are non-oil-type striped sunflower seeds kept inside their natural protective hull until roasting or consumption. Because the intact striped hull physically shields the oil-rich kernel from direct air, light, and mechanical bruising, raw in-shell lots consistently outlast dehulled kernels under comparable warehouse conditions.",
           "Once a seed is mechanically dehulled, the exposed kernel surface loses its barrier and oxidizes much faster, especially if kernels are chipped during shelling. That durability gap is one reason many regional roasters and snack packers import raw in-shell seed and roast or pack closer to local retail demand.",
-          "At [XingYi Trading](/about) in Bayannur, Inner Mongolia, we focus exclusively on **in-shell confectionery sunflower seeds** across our [361 Series](/products/361-series), [363 Series](/products/363-series), and [Tongqing No.6 (TQ6) Series](/products/tq6-series). We do not supply hulled sunflower kernels or pumpkin seeds. Every export lot passes through our **16-stage grading line**, including **optical color sorting** and **X-ray inspection**, under an **ISO 22000** food safety system. Removing cracked or damaged hulls before packing slows early spoilage in storage."
+          "At [XingYi Trading](/about) in Bayannur, Inner Mongolia, we focus exclusively on [sunflower seeds wholesale](/products) (in-shell confectionery only) across our [361 Series raw sunflower seeds bulk](/products/361-series), [363 Series striped sunflower seeds bulk](/products/363-series), and [Tongqing No.6 (TQ6) Series](/products/tq6-series). We do not supply hulled sunflower kernels or pumpkin seeds. Every export lot passes through our **16-stage grading line**, including **optical color sorting** and **X-ray inspection**, under an **ISO 22000** food safety system. Removing cracked or damaged hulls before packing slows early spoilage in storage."
         ],
         callout: {
           label: "Bayannur Export QA Practice",
@@ -12967,11 +12975,15 @@ export const blogPosts: BlogPost[] = [
           "Confirm your **Phytosanitary Certificate**, **COA**, Commercial Invoice, and Packing List early so customs delays do not burn weeks of shelf life at port. See our [HS codes and export documentation guide](/blog/sunflower-seed-hs-codes-export-documentation), [FOB pricing breakdown](/blog/fob-pricing-sunflower-seeds), and [MOQ guide](/blog/sunflower-seed-moq-explained) for full contract prep."
         ],
         list: [
-          "**Product series & scope:** Specify in-shell [361 Series](/products/361-series), [363 Series](/products/363-series), or [TQ6 Series](/products/tq6-series), and confirm packaging (**25 kg**, **50 lb**, or **FIBC**).",
+          "**Product series & scope:** Specify in-shell [361 Series raw sunflower seeds bulk](/products/361-series), [363 Series striped sunflower seeds bulk](/products/363-series), or [TQ6 Series](/products/tq6-series) from our [sunflower seeds wholesale](/products) lineup, and confirm packaging (**25 kg**, **50 lb**, or **FIBC**).",
           "**Maximum moisture cap at packing:** State your required moisture ceiling on the pre-shipment COA based on your ocean lane and warehouse climate.",
           "**Packing-date freshness window:** Require freshly graded lots packed within an agreed number of days prior to vessel departure.",
           "**Container moisture protection:** Specify container floor dryness inspection and desiccant placement for long or humid sea routes."
-        ]
+        ],
+        callout: {
+          label: "B2B Bulk Inquiry — Fresh-Graded Bayannur Containers",
+          text: "Ordering [sunflower seeds wholesale](/products) directly from Bayannur? Compare [raw sunflower seeds bulk (361 Series)](/products/361-series) and [striped sunflower seeds bulk (363 Series)](/products/363-series) under ISO 22000 and 16-stage QC (MOQ 1×20ft container, FOB quotes in metric tonnes, 25 kg / 50 lb / FIBC bags). Review our [export spec sheet](/spec-sheet) or [request a quote & samples](/contact#quote-form)."
+        }
       },
       {
         heading: "How Long Do Raw In-Shell Sunflower Seeds Last in Bulk Storage?",

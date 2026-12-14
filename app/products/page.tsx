@@ -9,9 +9,9 @@ import { ConfirmedBuyingTerms } from "@/components/confirmed-buying-terms"
 import { SchemaWebPage, SchemaBreadcrumb, SchemaFAQ, SchemaItemList } from "@/components/schema"
 import { pageSocial } from "@/lib/seo"
 
-const pageTitle = "Confectionery In-Shell Sunflower Seeds"
+const pageTitle = "Sunflower Seeds Wholesale: 361, 363 & TQ6"
 const pageDescription =
-  "Confectionery in-shell sunflower seeds in three series: 361, 363 and Tongqing No.6 (TQ6). Graded in Bayannur, quoted FOB, minimum order one 20ft container."
+  "Sunflower seeds wholesale from Bayannur: ISO 22000, 16-stage QC in-shell 361, 363 & TQ6 grades. MOQ 1x20ft container, FOB quotes in metric tonnes."
 
 export const metadata = {
   title: pageTitle,
@@ -24,8 +24,8 @@ export default function ProductsPage() {
   return (
     <>
       <SchemaWebPage
-        name="Wholesale Sunflower Seed Products"
-        description="Wholesale sunflower seed series for bulk buyers — 361, 363, and Tongqing No.6 (TQ6)."
+        name="Sunflower Seeds Wholesale — 361, 363 & TQ6 In-Shell"
+        description={pageDescription}
         url="/products"
       />
       <SchemaBreadcrumb crumbs={[{ name: "Home", url: "/" }, { name: "Products", url: "/products" }]} />
@@ -50,10 +50,10 @@ export default function ProductsPage() {
         />
         <div className="relative z-20 container mx-auto px-4 h-full flex flex-col justify-center items-center text-center">
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-3 md:mb-4">
-            Confectionery In-Shell Sunflower Seeds
+            Sunflower Seeds Wholesale (In-Shell Confectionery)
           </h1>
           <p className="text-base sm:text-lg md:text-xl text-white/90 max-w-xl sm:max-w-2xl">
-            Striped in-shell confectionery sunflower seeds (361, 363, and TQ6), graded in Bayannur for bulk container export.
+            Direct from Bayannur, Inner Mongolia: ISO 22000 graded 361, 363, and TQ6 in-shell sunflower seeds with 16-stage QC, MOQ 1×20ft container, and FOB quotes.
           </p>
         </div>
       </section>
@@ -66,14 +66,24 @@ export default function ProductsPage() {
               What We Offer
             </div>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-3 md:mb-6">
-              What Sunflower Seed Series Does XingYi Offer?
+              Wholesale Sunflower Seed Grades for Bulk Export
             </h2>
             <p className="text-base md:text-lg text-gray-700">
-              Each series passes through the same{" "}
+              XingYi Trading supplies B2B{" "}
+              <strong className="font-semibold text-gray-900">sunflower seeds wholesale</strong>{" "}
+              (in-shell confectionery only — no hulled kernels or pumpkin seeds) across 9 production lines in Bayannur. Every container lot passes our ISO 22000{" "}
               <Link href="/about#capabilities" className="underline decoration-dotted hover:text-amber-600">
-                16-stage inspection and processing line
+                16-stage inspection and grading line
               </Link>{" "}
-              before it's approved for packing and export.
+              before packing. Need a downloadable overview? Review our{" "}
+              <Link href="/spec-sheet" className="underline decoration-dotted hover:text-amber-600">
+                export spec sheet
+              </Link>{" "}
+              or{" "}
+              <Link href="/compare" className="underline decoration-dotted hover:text-amber-600">
+                compare direct Bayannur supply vs. traders
+              </Link>
+              .
             </p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-10 max-w-6xl mx-auto">
@@ -96,7 +106,7 @@ export default function ProductsPage() {
                   <p className="text-gray-700 mb-5 md:mb-6 text-sm sm:text-base">{product.description}</p>
                   <Button asChild className="bg-amber-500 hover:bg-amber-600 text-black w-full">
                     <Link href={product.link}>
-                      Learn More
+                      {product.cta}
                       <ArrowRight className="ml-2 h-4 w-4" />
                     </Link>
                   </Button>
@@ -158,23 +168,36 @@ export default function ProductsPage() {
             </div>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-3 md:mb-6">Which Series Is Right for You?</h2>
             <p className="text-base md:text-lg text-gray-700">
-              A side-by-side look before you dive into the details on each{" "}
+              Compare our wholesale in-shell specs side by side before exploring{" "}
               <Link href="/products/361-series" className="underline decoration-dotted hover:text-amber-600">
-                361
+                361 raw sunflower seeds bulk
               </Link>
               ,{" "}
               <Link href="/products/363-series" className="underline decoration-dotted hover:text-amber-600">
-                363
+                363 striped sunflower seeds bulk
               </Link>
               , or{" "}
               <Link href="/products/tq6-series" className="underline decoration-dotted hover:text-amber-600">
-                TQ6
-              </Link>{" "}
-              series page.
+                Tongqing No.6 (TQ6)
+              </Link>
+              .
             </p>
           </div>
           <div className="max-w-5xl mx-auto">
             <SeriesComparisonTable />
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-4 text-base text-gray-700">
+              <Link href="/spec-sheet" className="font-semibold text-amber-700 underline hover:text-amber-600">
+                Download Export Spec Sheet
+              </Link>
+              <span className="text-gray-400">·</span>
+              <Link href="/compare" className="font-semibold text-amber-700 underline hover:text-amber-600">
+                Direct Factory vs. Trader Comparison
+              </Link>
+              <span className="text-gray-400">·</span>
+              <Link href="/contact#quote-form" className="font-semibold text-amber-700 underline hover:text-amber-600">
+                Request Wholesale FOB Quote
+              </Link>
+            </div>
           </div>
         </div>
       </section>
@@ -318,25 +341,28 @@ export default function ProductsPage() {
 // Sample data
 const products = [
   {
-    title: "361 Series Sunflower Seeds",
+    title: "361 Series — Raw Sunflower Seeds Bulk",
     description:
-      "A general-purpose grade for snacking, baking, and garnishing.",
+      "General-purpose in-shell confectionery grade for high-volume snacking, baking, garnishing, and private-label repackaging.",
     image: "/images/361-1-mobile.webp",
     link: "/products/361-series",
+    cta: "Explore 361 Bulk Supply",
   },
   {
-    title: "363 Series Premium Raw",
+    title: "363 Series — Striped Sunflower Seeds Bulk",
     description:
-      "A premium raw grade for branded or health-focused products.",
+      "Premium raw in-shell confectionery grade selected for branded retail snack bags and health-focused product lines.",
     image: "/images/363.jpg",
     link: "/products/363-series",
+    cta: "Explore 363 Striped Bulk",
   },
   {
     title: "Tongqing No.6 (TQ6) Series",
     description:
-      "A named large-kernel cultivar sourced from Inner Mongolia.",
+      "Named large-kernel in-shell cultivar from Inner Mongolia for specialty and differentiated snack lines.",
     image: "/images/product-seeds-closeup.webp",
     link: "/products/tq6-series",
+    cta: "Explore TQ6 Series",
   },
 ]
 

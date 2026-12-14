@@ -10,9 +10,9 @@ import { getPublishedBlogPosts } from "@/lib/blog-posts"
 import { SchemaWebPage, SchemaProduct, SchemaFAQ, SchemaBreadcrumb } from "@/components/schema"
 import { pageSocial } from "@/lib/seo"
 
-const pageTitle = "363 In-Shell Sunflower Seeds, Premium Raw"
+const pageTitle = "Striped Sunflower Seeds Bulk: 363 Series"
 const pageDescription =
-  "In-shell 363 Series premium raw confection sunflower seeds for branded and health-focused lines. 16-stage grading in Bayannur, MOQ one 20ft container."
+  "Striped sunflower seeds bulk (363 premium raw): in-shell Bayannur grade, ISO 22000, 16-stage QC. MOQ 1x20ft container, FOB quotes for branded lines."
 
 export const metadata = {
   title: pageTitle,
@@ -88,9 +88,9 @@ export default function Series363Page() {
           priority
         />
         <div className="relative z-20 container mx-auto px-4 h-full flex flex-col justify-center items-center text-center">
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">363 Series Premium Raw</h1>
+          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">363 Series Striped Sunflower Seeds Bulk</h1>
           <p className="text-xl text-white/90 max-w-2xl">
-            Premium raw grade for branded and health-focused products.
+            Premium raw in-shell grade from Bayannur for branded and health-focused lines — ISO 22000, 16-stage QC, MOQ 1×20ft container, FOB quotes.
           </p>
         </div>
       </section>
@@ -103,23 +103,38 @@ export default function Series363Page() {
               <div className="inline-block px-4 py-2 bg-amber-100 text-amber-700 rounded-full text-sm font-medium mb-4">
                 363 Series
               </div>
-              <h2 className="text-4xl font-bold mb-6">What Is the 363 Series?</h2>
+              <h2 className="text-4xl font-bold mb-6">363 Series Striped Sunflower Seeds Bulk Overview</h2>
               <p className="text-gray-700 mb-6 text-lg">
-                Our 363 Series is a premium raw grade of in-shell confection sunflower seed, intended for branded or health-focused products.
+                Our 363 Series supplies <strong className="font-semibold text-gray-900">striped sunflower seeds bulk</strong> as a premium raw in-shell confectionery grade, tailored for branded retail snack bags and health-focused food lines.
               </p>
               <p className="text-gray-700 mb-8">
-                Processed in Bayannur, Inner Mongolia, through our{" "}
+                Graded in Bayannur, Inner Mongolia under an ISO 22000 food safety system through our{" "}
                 <Link href="/about#capabilities" className="underline decoration-dotted hover:text-amber-600">
                   16-stage grading line
                 </Link>
+                {" "}(screening, stone removal, color sorting, gravity separation, and X-ray inspection), 363 Series is quoted FOB in metric tonnes with a minimum order of one 20ft container. Review our{" "}
+                <Link href="/spec-sheet" className="underline decoration-dotted hover:text-amber-600">
+                  export spec sheet
+                </Link>{" "}
+                or{" "}
+                <Link href="/compare" className="underline decoration-dotted hover:text-amber-600">
+                  compare direct factory supply vs. traders
+                </Link>
                 .
               </p>
-              <Button asChild className="bg-amber-500 hover:bg-amber-600 text-black">
-                <Link href="/contact#quote-form">
-                  Request a Quote
-                  <ArrowRight className="ml-2 h-4 w-4" />
-                </Link>
-              </Button>
+              <div className="flex flex-wrap gap-3">
+                <Button asChild className="bg-amber-500 hover:bg-amber-600 text-black">
+                  <Link href="/contact#quote-form">
+                    Request 363 FOB Quote
+                    <ArrowRight className="ml-2 h-4 w-4" />
+                  </Link>
+                </Button>
+                <Button asChild variant="outline">
+                  <Link href="/spec-sheet">
+                    Export Spec Sheet
+                  </Link>
+                </Button>
+              </div>
             </div>
             <div className="relative h-[500px] rounded-2xl overflow-hidden shadow-xl">
               <Image
@@ -223,19 +238,36 @@ export default function Series363Page() {
           <div className="text-center mb-12 max-w-3xl mx-auto">
             <h2 className="text-3xl font-bold mb-4">How Does 363 Series Compare to 361 and TQ6?</h2>
             <p className="text-gray-700">
-              A quick reference against our{" "}
+              Compare 363 across our{" "}
+              <Link href="/products" className="underline decoration-dotted hover:text-amber-600">
+                sunflower seeds wholesale catalog
+              </Link>
+              , including{" "}
               <Link href="/products/361-series" className="underline decoration-dotted hover:text-amber-600">
-                361 Series
+                361 raw sunflower seeds bulk
               </Link>{" "}
               and{" "}
               <Link href="/products/tq6-series" className="underline decoration-dotted hover:text-amber-600">
-                Tongqing No.6
+                Tongqing No.6 (TQ6)
               </Link>
               .
             </p>
           </div>
           <div className="max-w-5xl mx-auto">
             <SeriesComparisonTable />
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-4 text-base text-gray-700">
+              <Link href="/spec-sheet" className="font-semibold text-amber-700 underline hover:text-amber-600">
+                Export Spec Sheet (PDF)
+              </Link>
+              <span className="text-gray-400">·</span>
+              <Link href="/compare" className="font-semibold text-amber-700 underline hover:text-amber-600">
+                Compare Direct Supply vs. Traders
+              </Link>
+              <span className="text-gray-400">·</span>
+              <Link href="/contact#quote-form" className="font-semibold text-amber-700 underline hover:text-amber-600">
+                Request 363 Samples &amp; Quote
+              </Link>
+            </div>
           </div>
         </div>
       </section>
@@ -248,20 +280,28 @@ export default function Series363Page() {
             <p className="text-gray-700 text-lg mb-6">
               Size grading, moisture content, purity percentage, and packaging options vary by order — contact our team for current pricing and availability for the 363 Series.
             </p>
-            <ul className="space-y-3 text-left max-w-md mx-auto mb-8">
+            <ul className="space-y-3 text-left max-w-md mx-auto mb-6">
               <li className="flex items-start">
                 <CheckCircle className="h-5 w-5 text-amber-500 mr-3 mt-1 flex-shrink-0" />
-                <span className="text-gray-700">Premium raw grade</span>
+                <span className="text-gray-700">Premium raw striped in-shell confection sunflower seed (363 grade)</span>
               </li>
               <li className="flex items-start">
                 <CheckCircle className="h-5 w-5 text-amber-500 mr-3 mt-1 flex-shrink-0" />
-                <span className="text-gray-700">In-shell confection sunflower seed</span>
+                <span className="text-gray-700">ISO 22000 certified, 16-stage grading &amp; X-ray inspection</span>
               </li>
               <li className="flex items-start">
                 <CheckCircle className="h-5 w-5 text-amber-500 mr-3 mt-1 flex-shrink-0" />
-                <span className="text-gray-700">Bulk and custom packaging available on request</span>
+                <span className="text-gray-700">25 kg woven bag, 50 lb bag, FIBC jumbo bag, or custom private label</span>
               </li>
             </ul>
+            <div className="flex flex-wrap justify-center gap-3">
+              <Button asChild className="bg-amber-500 hover:bg-amber-600 text-black font-semibold">
+                <Link href="/contact#quote-form">Request 363 FOB Quote</Link>
+              </Button>
+              <Button asChild variant="outline">
+                <Link href="/spec-sheet">View Export Spec Sheet</Link>
+              </Button>
+            </div>
           </div>
         </div>
       </section>
@@ -354,8 +394,19 @@ export default function Series363Page() {
               variant="outline"
               className="bg-transparent text-white border-white hover:bg-white/10 font-medium px-8"
             >
+              <Link href="/spec-sheet">
+                Export Spec Sheet (PDF)
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
+            <Button
+              asChild
+              size="lg"
+              variant="outline"
+              className="bg-transparent text-white border-white hover:bg-white/10 font-medium px-8"
+            >
               <Link href="/products">
-                View All Products
+                All Wholesale Grades
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
             </Button>
