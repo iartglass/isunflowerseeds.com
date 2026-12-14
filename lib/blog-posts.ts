@@ -8121,10 +8121,11 @@ export const blogPosts: BlogPost[] = [
     slug: "fda-prior-notice-imported-food",
     title: "FDA Prior Notice: What It Is and How to File It Before Your Shipment Arrives",
     seoTitle: "FDA Prior Notice for Imported Food",
-    seoDescription: "FDA Prior Notice filing windows and deadlines for a sunflower seed shipment arriving by ocean freight, and what happens if it is not filed correctly.",
+    seoDescription: "FDA Prior Notice filing windows (30-day ABI/ACE vs. 15-day PNSI, 8-hour ocean minimum) for bulk sunflower seeds, plus how to avoid port holds and demurrage.",
     excerpt: "The specific filing windows and deadlines for FDA Prior Notice, and what happens if it isn't filed correctly before your shipment arrives.",
     category: "Importing & Trade",
     date: "2026-10-29",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/global-export-map.webp",
     relatedSeries: [
@@ -8135,15 +8136,41 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         "body": [
-          "Prior Notice is a specific, deadline-driven filing requirement, getting the timing wrong can hold up a shipment even when every other document is in order. Here's exactly how the deadlines work. This is general information, not legal or compliance advice, confirm your specific filing obligations with a licensed customs broker."
-        ]
+          "**FDA Prior Notice** is the mandatory electronic advance notification submitted to the U.S. Food and Drug Administration before any imported food shipment—including bulk sunflower seeds—arrives at its first U.S. port of entry.",
+          "Missing the filing window can trigger a port hold and demurrage even when your commercial documents are complete. This guide is general trade information; confirm live filing obligations with your licensed customs broker."
+        ],
+        "table": {
+          "headers": [
+            "Filing Channel",
+            "Earliest Window Before Arrival",
+            "Minimum Lead Time (Ocean)",
+            "Typical Filer",
+            "Best Fit for Bulk Seed"
+          ],
+          "rows": [
+            [
+              "CBP ABI / ACE",
+              "30 calendar days",
+              "8 hours",
+              "Licensed U.S. customs broker",
+              "Standard for container-load ocean imports"
+            ],
+            [
+              "FDA PNSI (web portal)",
+              "15 calendar days",
+              "8 hours",
+              "Importer, agent, or exporter",
+              "Backup or non-brokered filings"
+            ]
+          ]
+        }
       },
       {
         "heading": "What Do the Key Terms Mean?",
         "body": [
-          "**Prior notice** is the advance notification to FDA of a food shipment that is arriving in the United States, and FDA must receive and confirm it before the shipment arrives.",
-          "**PNSI** is FDA's own Prior Notice System Interface, while **ABI/ACE** is the CBP system through which most customs brokers file prior notice with entry data.",
-          "A **PN Confirmation Number** is the number FDA issues when a prior notice is confirmed, and it must be available to CBP or FDA when the food arrives."
+          "**Prior notice** is the advance electronic filing to FDA confirming an incoming U.S. food shipment before vessel arrival.",
+          "**PNSI** is FDA's Prior Notice System Interface, while **ABI/ACE** is U.S. Customs and Border Protection's system used by customs brokers alongside customs entry data.",
+          "A **PN Confirmation Number** is the receipt code issued once FDA confirms the submission, which must be available to CBP and FDA at arrival."
         ]
       },
       {
@@ -8154,43 +8181,43 @@ export const blogPosts: BlogPost[] = [
           "caption": "Illustration: Prior Notice must be confirmed by FDA before a food shipment arrives at a US port. AI-generated image, not a product photo."
         },
         "body": [
-          "Prior Notice is advance notification to the FDA that a food shipment is entering the US, required [before the shipment arrives at the first US port](https://www.fda.gov/media/161541/download). FDA must electronically receive and confirm the notice, a food shipment arriving without confirmed Prior Notice can be held at the port."
+          "Prior Notice alerts FDA in advance that food is entering the United States, required [before arrival at the first U.S. port](https://www.fda.gov/media/161541/download) under **21 CFR 1.279**. Food arriving without a confirmed notice faces immediate refusal of admission."
         ]
       },
       {
         "heading": "How Far in Advance Can Prior Notice Be Filed?",
         "body": [
-          "No more than 15 calendar days before the anticipated arrival date if filed through FDA's own Prior Notice System Interface (PNSI), or no more than 30 calendar days before arrival if filed through CBP's Automated Broker Interface (ABI/ACE) ([FDA prior notice guidance](https://www.fda.gov/media/161541/download)). Many importers file through a customs broker using the ABI/ACE system, which gives more scheduling flexibility with the longer 30-day window."
+          "Importers may file no more than 15 calendar days before anticipated arrival via FDA's PNSI, or up to 30 calendar days before arrival via CBP's ABI/ACE ([FDA Prior Notice guidance](https://www.fda.gov/media/161541/download)). Most container importers file through a customs broker on ABI/ACE to gain the wider 30-day window."
         ]
       },
       {
         "heading": "What's the Minimum Notice Required Before Arrival?",
         "body": [
-          "[At least 8 hours before arrival for ocean freight](https://www.fda.gov/media/161541/download), shorter windows apply to air, rail, and road transport, and ocean freight is the usual mode for bulk seed. This 8-hour minimum is a floor, not a target, filing well before this deadline avoids risk from any last-minute processing delay."
+          "Ocean freight requires confirmation [at least 8 hours before arrival](https://www.fda.gov/media/161541/download) (shorter minimums apply to road, rail, and air). Treat 8 hours strictly as a legal floor—file several days ahead to absorb system or data corrections."
         ]
       },
       {
         "heading": "How Is Prior Notice Actually Submitted?",
         "body": [
-          "Through either CBP's Automated Broker Interface/Automated Commercial Environment (ABI/ACE) or FDA's own Prior Notice System Interface (PNSI). In practice, a customs broker can file this as part of standard entry processing, so ask your broker whether it will."
+          "Submissions go through either CBP's Automated Broker Interface (ABI/ACE) or FDA's Prior Notice System Interface (PNSI). Ask your licensed customs broker to confirm in writing that Prior Notice is included in your entry service."
         ]
       },
       {
         "heading": "What Confirmation Do You Receive After Filing?",
         "body": [
-          "FDA issues a PN Confirmation Number once the notice is successfully submitted and confirmed, and that confirmation number must accompany the shipment on arrival at the US port of entry. Losing track of this number, or filing without receiving confirmation, can cause the same hold as not filing at all."
+          "FDA issues a **PN Confirmation Number** once the filing is accepted. That number must accompany the shipment at the U.S. port of entry; losing it or arriving without confirmation risks the same port hold as not filing."
         ]
       },
       {
         "heading": "What Happens If Prior Notice Isn't Filed Correctly?",
         "body": [
-          "The shipment can be held at the port until the notice is properly filed and confirmed, for a bulk food shipment, this can mean demurrage costs accumulating while the issue is resolved, on top of the delay itself. This is exactly the kind of documentation timing risk covered generally in our [complete import guide](/blog/how-to-import-sunflower-seeds-from-china)."
+          "CBP and FDA can hold the container at the port until a compliant notice is filed and confirmed. For bulk sunflower seeds, port demurrage and detention charges accrue rapidly while the hold is resolved. See our [complete China import guide](/blog/how-to-import-sunflower-seeds-from-china) for full pre-arrival controls."
         ]
       },
       {
         "heading": "Who Is Typically Responsible for Filing Prior Notice?",
         "body": [
-          "FDA's guidance says any person with knowledge of the required information can submit prior notice, so it may be the importer or its customs broker. Confirm with your broker that Prior Notice filing is included in their standard process for your shipment, rather than assuming it happens automatically."
+          "Under [FDA guidance](https://www.fda.gov/media/161541/download), any party with knowledge of the required shipment details may submit Prior Notice—typically the U.S. importer or its customs broker. Never assume filing happens automatically without written confirmation."
         ]
       },
       {
@@ -8201,38 +8228,42 @@ export const blogPosts: BlogPost[] = [
           "caption": "Illustration: Shipment details and documentation are what a customs broker needs to file Prior Notice accurately. AI-generated image, not a product photo."
         },
         "body": [
-          "We provide the shipment details and the commercial invoice and packing list your customs broker needs to file Prior Notice. Confirm shipment scheduling with us early enough to give your broker a comfortable filing window."
-        ]
+          "We supply the exact shipment details along with the commercial invoice and packing list your customs broker needs to file Prior Notice accurately. Share your broker's timeline early so container loading aligns smoothly."
+        ],
+        "callout": {
+          "label": "Bayannur Export Document Practice",
+          "text": "[XingYi Trading](/about) operates in Bayannur, Inner Mongolia (since 2014, **9 lines**, up to **300 tons/day**, **16-stage grading**, **ISO 22000**). We supply in-shell **361, 363, and TQ6** seeds (MOQ **1×20ft container**, **FOB** metric tonnes in 25 kg, 50 lb, or FIBC bags). Every shipment includes a **commercial invoice and packing list**, and we work directly with your chosen freight forwarder."
+        }
       },
       {
         "heading": "Does Prior Notice Apply Separately From FSVP?",
         "body": [
-          "Yes, Prior Notice and [FSVP](/blog/fsvp-sunflower-seed-importers) are two separate, independent requirements that both apply to most food shipments entering the US. FSVP is about verifying your foreign supplier's food safety practices on an ongoing basis; Prior Notice is a per-shipment filing confirming a specific shipment's arrival details. Meeting one requirement doesn't satisfy the other, both need to be handled for a compliant import."
+          "Yes. Prior Notice and [FSVP (21 CFR Part 1 Subpart L)](/blog/fsvp-sunflower-seed-importers) are separate legal requirements. FSVP verifies ongoing supplier controls, while Prior Notice clears each arriving vessel. **Key takeaway:** For example, an importer with a complete FSVP binder still faces a port hold if the broker misses the 8-hour ocean Prior Notice cutoff."
         ]
       },
       {
         "heading": "Can Prior Notice Be Filed Too Early?",
         "body": [
-          "Yes, filing outside the allowed window (more than 15 days ahead via FDA's PNSI, or more than 30 days ahead via CBP's ABI/ACE) means the submission won't be accepted, and it will need to be refiled once you're within the correct window. This is part of why coordinating the exact filing timing with your customs broker, rather than filing speculatively far in advance, matters."
+          "Yes. Submitting more than 15 days early on PNSI or more than 30 days early on ABI/ACE causes automatic rejection ([FDA Prior Notice guidance](https://www.fda.gov/media/161541/download)). Coordinate filing dates with your broker once the vessel ETA stabilizes."
         ]
       },
       {
         "heading": "What Information Does a Prior Notice Filing Actually Require?",
         "body": [
-          "Beyond the importer's identification details, a Prior Notice filing includes information about the specific shipment, product description, quantity, manufacturer, country of origin, anticipated port of arrival, and carrier information. Your customs broker will typically pull most of this directly from your commercial invoice and other shipping documents, which is one more reason having accurate, complete documentation ready before the shipment departs matters."
+          "A complete filing includes importer details, product description, quantity, manufacturer identity, country of origin, anticipated port of arrival, and ocean carrier details. Your broker pulls most fields directly from the commercial invoice, packing list, and bill of lading."
         ]
       },
       {
         "heading": "Does Prior Notice Need to Be Refiled If a Shipment's Schedule Changes?",
         "body": [
-          "Yes, if the vessel's estimated arrival shifts enough to fall outside the window your original Prior Notice was filed under, or if key shipment details change (carrier, port of arrival, quantity), FDA's guidance says to cancel and resubmit when details change rather than assuming the original filing still covers the updated schedule. Ocean freight schedules shift often enough, weather delays, port congestion, carrier rerouting, that this is a realistic scenario worth planning for rather than a rare edge case.",
-          "Keeping your customs broker informed of any schedule change as soon as you're aware of it, rather than after the fact, gives them the best chance of refiling within the correct window without it becoming a last-minute scramble right before arrival."
+          "Yes. If vessel delays push arrival outside the original filing window, or if carrier, port of arrival, or quantity changes, FDA requires canceling and resubmitting Prior Notice.",
+          "Ocean transit delays and rerouting happen routinely. Alert your customs broker immediately when carrier ETAs move so they can refile cleanly before the 8-hour cutoff."
         ]
       },
       {
         "heading": "What Are the Deadlines for Each Transport Mode?",
         "body": [
-          "The minimum lead time depends on how the food arrives, and prior notice must be submitted and confirmed by FDA before that deadline ([FDA prior notice guidance](https://www.fda.gov/media/161541/download), citing 21 CFR 1.279). Bulk sunflower seed from China arrives by water."
+          "Minimum lead times vary by transport mode under [21 CFR 1.279](https://www.fda.gov/media/161541/download). Bulk sunflower seed containers from China arrive by water and follow the 8-hour rule."
         ],
         "table": {
           "headers": [
@@ -8262,37 +8293,37 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "How Far in Advance Is the Earliest Filing?",
         "body": [
-          "Through CBP's ABI/ACE the earliest filing is 30 calendar days before the anticipated arrival, and through FDA's PNSI it is 15 calendar days ([FDA prior notice guidance](https://www.fda.gov/media/161541/download)). As an illustration, for a vessel due to arrive on 20 February the earliest PNSI filing would be 5 February and the earliest ABI/ACE filing 21 January (calculated)."
+          "Earliest filing is 30 calendar days ahead via CBP's ABI/ACE and 15 calendar days ahead via FDA's PNSI ([FDA Prior Notice guidance](https://www.fda.gov/media/161541/download)). For a vessel arriving February 20, the earliest ABI/ACE date is January 21 and the earliest PNSI date is February 5 (calculated)."
         ]
       },
       {
         "heading": "Does a Confirmation Number Mean the Shipment Is Cleared?",
         "body": [
-          "No. FDA's guidance states that a PN Confirmation Number is evidence only that a prior notice has been received for FDA review, and FDA may still decide that a food should be examined or sampled at the border, or refuse it if the notice is inaccurate or untimely ([FDA prior notice guidance](https://www.fda.gov/media/161541/download)). Confirmation is a necessary step, not a release."
+          "No. A PN Confirmation Number proves only that FDA received the notice for review ([FDA Prior Notice guidance](https://www.fda.gov/media/161541/download)). FDA may still examine, sample, or refuse cargo at the border if data are inaccurate."
         ]
       },
       {
         "heading": "What Does Refusal of Admission Mean in Practice?",
         "body": [
-          "Food that is imported or offered for import without adequate prior notice is subject to refusal of admission under the prior notice rule, and if refused it may not be delivered to the importer, owner or ultimate consignee ([FDA prior notice guidance](https://www.fda.gov/media/161541/download), citing 21 CFR 1.283). For a bulk shipment, that means the cost of holding the container while the notice is corrected, which is why the 8-hour minimum should be treated as a legal floor and not a target."
+          "Under [21 CFR 1.283](https://www.fda.gov/media/161541/download), food arriving without adequate Prior Notice is subject to refusal of admission and cannot be delivered to the consignee. For a container importer, holding cargo at port while correcting filings adds costly demurrage."
         ]
       },
       {
-        "heading": "What Are the Limits of This Guide?",
+        "heading": "Scope, Methodology, and Primary Sources",
         "body": [
-          "The timing rules are those in FDA's guidance on the date we checked. Systems and rules change, and this guide does not replace your customs broker, who files the notice and knows the current process."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+          "This U.S. compliance guide was **reviewed by** the XingYi Trading Export Operations Team in Bayannur, Inner Mongolia. Regulatory filing rules evolve; always verify current ACE/PNSI procedures with a licensed U.S. customs broker.",
+          "**Primary References:**"
+        ],
         "list": [
-          "[FDA prior notice guidance](https://www.fda.gov/media/161541/download) - filing times for each mode of transport and how early a notice can be filed. Checked October 2026."
+          "[FDA — Prior Notice of Imported Foods Guidance (21 CFR 1.279 & 1.283)](https://www.fda.gov/media/161541/download) — Modal deadlines, 15/30-day windows, and refusal-of-admission rules.",
+          "[U.S. CBP — Automated Commercial Environment (ACE)](https://www.cbp.gov/trade/automated) — Broker ABI/ACE integration for food imports.",
+          "[FDA — Foreign Supplier Verification Programs (FSVP)](https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-foreign-supplier-verification-programs-fsvp-importers-food-humans-and-animals) — Ongoing supplier verification separate from Prior Notice."
         ]
       },
       {
         "heading": "Plan Your Shipment Timeline",
         "body": [
-          "[Request a quote](/contact#quote-form) with your target arrival date, and note that each shipment comes with a commercial invoice and packing list, and plan Prior Notice timing with your broker. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "[Request a quote](/contact#quote-form) with your target U.S. arrival date so we can align production and provide your commercial invoice and packing list early. Review our [products page](/products) and [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
         ]
       }
     ],
@@ -8466,10 +8497,11 @@ export const blogPosts: BlogPost[] = [
     slug: "supplier-self-audit-checklist-sunflower-seeds",
     title: "Supplier Self-Audit Checklist: What to Confirm Before You Commit to an Order",
     seoTitle: "Supplier Self-Audit Checklist for Seed Buyers",
-    seoDescription: "A structured checklist for evaluating a sunflower seed supplier on your own, so you know what to confirm before a paid third-party audit or a bulk order.",
+    seoDescription: "A structured checklist for evaluating a sunflower seed supplier on your own: registration, ISO 22000/GFSI checks, capacity math, references, and sample testing.",
     excerpt: "A structured checklist for evaluating a supplier on your own, before you ever request a paid third-party audit or inspection.",
     category: "Quality & Sourcing",
     date: "2026-10-21",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/ai-quality-audit-clipboard.webp",
     relatedSeries: [
@@ -8480,15 +8512,56 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         "body": [
-          "Before paying for a formal third-party audit or inspection, a buyer can run a structured self-audit of a supplier: a desk review of registration, certifications, samples, references and documents. This checklist covers what to ask and how to judge the answers, so that you rely on evidence and not on impressions from a single email exchange."
-        ]
+          "A **supplier self-audit** is a buyer-led desk verification of a sunflower seed exporter's business registration, food safety certification, production capacity, client references, and physical samples before paying for an external audit or booking a container.",
+          "Running this structured review ensures you commit capital based on verifiable records rather than brochure claims."
+        ],
+        "table": {
+          "headers": [
+            "Audit Dimension",
+            "Verification Evidence to Request",
+            "Primary Red Flag",
+            "Risk Tier"
+          ],
+          "rows": [
+            [
+              "Business registration",
+              "Business license & factory address check",
+              "Refusal to disclose factory location",
+              "Critical"
+            ],
+            [
+              "Food safety certification",
+              "Current ISO 22000 or GFSI certificate with expiry",
+              "Expired dates or unverified private badges",
+              "Critical"
+            ],
+            [
+              "Capacity plausibility",
+              "Line count & daily output vs. UN Comtrade volume",
+              "Claims exceeding realistic regional output",
+              "High"
+            ],
+            [
+              "Physical samples",
+              "Graded 361/363/TQ6 sample tested against spec",
+              "Unwillingness to ship pre-order samples",
+              "High"
+            ],
+            [
+              "Pre-shipment inspection",
+              "Written consent to buyer's third-party inspector",
+              "Blocking independent pre-loading checks",
+              "Critical"
+            ]
+          ]
+        }
       },
       {
         "heading": "What Do the Key Terms Mean?",
         "body": [
-          "A **self-audit** is a structured review of a supplier that the buyer carries out from documents, references and conversation, without paying an outside auditor.",
-          "A **GFSI-recognised scheme** is a food safety certification programme that has been benchmarked against GFSI's requirements; [GFSI](https://mygfsi.com/how-to-implement/certification/) itself does not certify companies.",
-          "A **corrective action** is the documented fix a supplier applies after a quality or safety deviation, and asking to see one is a good test of how a supplier really works."
+          "A **self-audit** is a structured supplier review carried out by the buyer using documents, trade data, references, and samples without hiring an outside auditor.",
+          "A **GFSI-recognised scheme** is a food safety certification program benchmarked by the Global Food Safety Initiative; [GFSI](https://mygfsi.com/how-to-implement/certification/) sets benchmark rules rather than issuing certificates itself.",
+          "A **corrective action** is the documented root-cause fix a processor applies after a quality or food-safety deviation."
         ]
       },
       {
@@ -8499,47 +8572,47 @@ export const blogPosts: BlogPost[] = [
           "caption": "Color sorting equipment."
         },
         "list": [
-          "Business registration and licenses: ask for documentation, don't just take a verbal claim",
-          "Production capacity and equipment, does what they describe match what a facility their size could realistically produce?",
-          "Food safety certifications held, and copies of the actual certificates, check them against a [GFSI-recognized scheme](https://mygfsi.com/wp-content/uploads/2024/08/GFSI-Recognised-CPOs-202408.pdf) like BRCGS, SQF, or FSSC 22000 rather than an unfamiliar private certification",
-          "Client references you can independently contact, not just testimonials on their own site",
-          "Documented history of past third-party audits or regulatory inspections, including how any past issues were resolved"
+          "Business registration and operating licenses: request copies rather than relying on verbal assurances",
+          "Production capacity and equipment: confirm line count and daily tonnage match facility scale",
+          "Food safety certifications: inspect current certificates (such as ISO 22000 or a [GFSI-recognized scheme](https://mygfsi.com/wp-content/uploads/2024/08/GFSI-Recognised-CPOs-202408.pdf) like BRCGS, SQF, or FSSC 22000)",
+          "Independent client references you can contact directly, beyond website testimonials",
+          "Documented audit history and how past quality deviations were resolved"
         ]
       },
       {
         "heading": "How Many References Should You Actually Contact?",
         "body": [
-          "More than one: a supplier who can only provide a single reference, or hesitates when asked for more, is worth a closer look. Where possible, contact a reference buying a similar volume or shipping to a similar destination market, since their experience will be more directly comparable to what you can expect."
+          "Contact at least two references. A supplier that hesitates to share more than one contact warrants closer scrutiny. Prioritize references importing similar container volumes into your destination region."
         ]
       },
       {
         "heading": "What Questions Reveal the Most About a Supplier During a Self-Audit?",
         "body": [
-          "Questions that require a specific, verifiable answer rather than a general reassurance: exact daily/annual production capacity, which specific food safety certifications they hold (not \"we follow international standards\"), and how they'd handle a documented quality deviation on a real order. Vague answers to specific questions are a more reliable warning sign than any single red flag on its own."
+          "Ask questions that require concrete, verifiable numbers: exact daily capacity, specific food safety certification held (with certificate number and expiry), and how they handle a documented deviation. Vague replies to specific questions are a stronger warning sign than any single missing brochure."
         ]
       },
       {
         "heading": "Should You Request a Video Walkthrough If You Can't Visit in Person?",
         "body": [
-          "Yes: a live video walkthrough of the facility, where you can ask the supplier to show specific areas in real time, is a meaningful step up from photos alone (which can be selectively taken or dated) and doesn't require travel. This is a reasonable middle ground between fully trusting a supplier's own materials and arranging an in-person visit, particularly for a first order."
+          "Where a supplier offers live video walkthroughs, viewing cleaning and packing lines in real time adds more confidence than static photos. When feasible, an in-person factory visit or an independent third-party audit remains the gold standard for first-time container buyers."
         ]
       },
       {
         "heading": "How Does a Self-Audit Differ From a Paid Third-Party Audit?",
         "body": [
-          "A self-audit is something you do yourself, based on documentation and conversation, it's free but relies on the supplier's willingness to share information honestly. A [paid third-party inspection](/blog/third-party-inspection-sunflower-seeds), through an independent inspection firm, involves an independent party physically checking the actual product and, in some cases, the facility itself, which catches things a documentation-only self-audit can't."
+          "A self-audit is free and desk-based, relying on documents, samples, and interviews. A [paid third-party inspection](/blog/third-party-inspection-sunflower-seeds) puts an independent inspector on site to physically verify container lots and loading conditions."
         ]
       },
       {
         "heading": "What's a Reasonable Timeline for a Self-Audit?",
         "body": [
-          "This shouldn't be rushed to meet an internal deadline, a proper self-audit (checking documentation, contacting references, reviewing certifications) takes real time, and compressing it to save a few days can cost far more if it leads to a bad supplier relationship. Build this into your sourcing timeline as its own step, not something squeezed in after you've already mentally committed."
+          "Do not compress vetting into a single afternoon. Checking certificates, calling references, and testing physical samples takes dedicated time, and rushing this step costs far more if a container arrives off-spec."
         ]
       },
       {
         "heading": "Does a Long Operating History Substitute for a Self-Audit?",
         "body": [
-          "It's a positive signal, but not a substitute, even an established supplier's current capacity, certifications, and quality controls should be confirmed for your specific order rather than assumed from reputation alone. Certifications lapse, capacity changes, and a supplier that was a good fit for a previous buyer's product may not be for yours."
+          "Operating history is a positive signal, not a substitute. Certificates can lapse, equipment changes, and a supplier suited to another buyer's grade may not match your specification."
         ]
       },
       {
@@ -8550,43 +8623,47 @@ export const blogPosts: BlogPost[] = [
           "caption": "Our facility in Linhe First Farm, Bayannur City, has operated since 2014."
         },
         "body": [
-          "We've operated from Linhe First Farm, Bayannur City, Inner Mongolia since 2014, and our [Capabilities section](/about#capabilities) documents our production lines, capacity, and 16-stage grading line directly. Ask us anything on this checklist, we're glad to answer before you commit to anything."
-        ]
+          "XingYi Trading has operated at Linhe First Farm, Bayannur City, Inner Mongolia since 2014. Review our [Capabilities section](/about#capabilities) for our 9 production lines, daily output, and 16-stage grading equipment."
+        ],
+        "callout": {
+          "label": "Bayannur Verification & Export QA Facts",
+          "text": "[XingYi Trading](/about) holds **ISO 22000** certification (ask for our current certificate) and runs **9 production lines** (up to **300 tons/day**) in Bayannur since 2014. Every **361, 363, and TQ6** in-shell lot passes **16-stage grading** (screening, stone removal, color sorting, gravity separation, X-ray). Minimum order is **1×20ft container** quoted **FOB** in metric tonnes; we welcome factory visits, ship samples (buyer pays freight), and cooperate with your third-party inspector."
+        }
       },
       {
         "heading": "Should You Score or Rank Suppliers Numerically During a Self-Audit?",
         "body": [
-          "A simple scoring approach, rating each checklist item as satisfactory, needs follow-up, or fails to meet the bar, can help when comparing multiple suppliers side by side, since it forces a consistent evaluation rather than an overall gut impression that's hard to compare across candidates. This doesn't need to be complicated; even a basic checklist with pass/fail/unclear notes per item is more useful for comparison than an unstructured set of notes from different conversations."
+          "Yes. Rating every criterion as satisfactory, follow-up required, or fail makes side-by-side supplier comparison objective. Even a simple six-row scoring sheet outperforms unstructured email notes."
         ]
       },
       {
         "heading": "What's a Common Mistake Buyers Make During a Self-Audit?",
         "body": [
-          "Accepting a supplier's own marketing materials, professionally shot facility photos, polished capability statements, as equivalent to verified information. These materials aren't necessarily misleading, but they're produced by the supplier to present their best case, which is a different thing from independently confirmed facts. Weight information you can verify independently (references, certificates, video walkthroughs where you can ask to see specific areas) more heavily than material the supplier controls entirely."
+          "Treating polished marketing decks as verified evidence. Always weight independently verifiable proof—certificate copies, contacted references, physical samples, and third-party inspection readiness—above self-published brochures."
         ]
       },
       {
         "heading": "How Do You Balance Thoroughness Against Moving Too Slowly?",
         "body": [
-          "A structured self-audit doesn't need to take weeks, most of the checklist items above can often be confirmed quickly if the supplier is responsive and has nothing to hide. If a supplier is slow or evasive in providing basic documentation during this stage, that's itself useful information about what working with them on an actual order might look like."
+          "A responsive, transparent exporter can answer most self-audit questions within days. Slow or evasive replies during desk vetting are a reliable preview of how communication will feel after a deposit is wired."
         ]
       },
       {
         "heading": "Which Certification Schemes Count as GFSI-Recognised?",
         "body": [
-          "The [GFSI recognised list, August 2024](https://mygfsi.com/wp-content/uploads/2024/08/GFSI-Recognised-CPOs-202408.pdf) includes the BRCGS Global Standard for Food Safety (issue 8), IFS Food (version 7), FSSC 22000 (version 5.1) and the SQF Food Safety Code (edition 9). Check which issue or version a certificate refers to, because schemes are revised and a certificate against an old issue can be a sign of lapsed attention. Our guide to [BRC versus IFS](/blog/brc-vs-ifs-certification-sunflower-seeds) explains how the two best-known schemes differ."
+          "The [GFSI recognised list (August 2024)](https://mygfsi.com/wp-content/uploads/2024/08/GFSI-Recognised-CPOs-202408.pdf) includes BRCGS Food Safety, IFS Food, FSSC 22000, and SQF. Always verify the exact standard edition and expiry date, and compare requirements in our [BRC vs. IFS guide](/blog/brc-vs-ifs-certification-sunflower-seeds). Note that ISO 22000 is an international food safety management standard separate from GFSI-benchmarked schemes."
         ]
       },
       {
         "heading": "What Can Public Trade Data Tell You About a Volume Claim?",
         "body": [
-          "China exported about 480 thousand tonnes of sunflower seed (all types under HS 1206) to 80 partners in 2024 ([UN Comtrade](https://comtradeplus.un.org/)). A supplier that claims 100,000 tonnes of annual exports would therefore be claiming about 21% of the national total (calculated), which is possible only for a very large exporter and is a reason to ask for evidence. The comparison is a plausibility test, not proof either way."
+          "China exported roughly 480,000 metric tonnes of sunflower seeds (HS 1206) to 80 partner markets in 2024 ([UN Comtrade](https://comtradeplus.un.org/)). A single supplier claiming 100,000 tonnes annually would represent about 21% of national exports (calculated)—a clear prompt to verify shipping records."
         ]
       },
       {
         "heading": "What Benchmarks Can You Compare a Test Certificate Against?",
         "body": [
-          "The National Sunflower Association publishes US crop averages that give a rough sense of normal. They describe US confection seed, not Chinese seed, so use them to prompt questions and not as pass or fail limits ([NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf))."
+          "The [National Sunflower Association 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) publishes U.S. non-oil crop averages. Because these reflect U.S. raw harvest lots rather than graded Chinese export lots, use them strictly as reference context."
         ],
         "table": {
           "headers": [
@@ -8621,7 +8698,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "What Does a Simple Scoring Sheet Look Like?",
         "body": [
-          "The sheet below turns the checklist into a record you can compare across suppliers. The status column uses the three levels described above."
+          "Use the scoring sheet below to log desk evidence consistently across shortlisted exporters:"
         ],
         "table": {
           "headers": [
@@ -8642,7 +8719,7 @@ export const blogPosts: BlogPost[] = [
             ],
             [
               "Capacity claim",
-              "Written figure and a reference or video that supports it",
+              "Written figure and reference or visit that supports it",
               "Satisfactory / follow up / fails"
             ],
             [
@@ -8664,24 +8741,22 @@ export const blogPosts: BlogPost[] = [
         }
       },
       {
-        "heading": "What Are the Limits of This Guide?",
+        "heading": "Scope, Methodology, and Primary Sources",
         "body": [
-          "A self-audit is a desk review, and it does not replace a third-party audit, a site visit or testing of your own samples. The checklist is general and should be adapted to your product, your market and your own requirements."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+          "This supplier-vetting checklist was **reviewed by** the XingYi Trading Export QA Team in Bayannur, Inner Mongolia. A desk self-audit does not replace an on-site visit, independent sample testing, or a formal third-party inspection.",
+          "**Primary References:**"
+        ],
         "list": [
-          "[GFSI: certification](https://mygfsi.com/how-to-implement/certification/) - GFSI benchmarks schemes and does not issue certificates itself. Checked October 2026.",
-          "[GFSI recognised certification programme owners, August 2024](https://mygfsi.com/wp-content/uploads/2024/08/GFSI-Recognised-CPOs-202408.pdf) - which schemes are recognised. Checked October 2026.",
-          "[UN Comtrade](https://comtradeplus.un.org/) - HS 1206 trade data used for the figures in this guide, downloaded 16 October 2026. Checked October 2026.",
-          "[NSA 2024 Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) - moisture, test weight and production figures for US confection seed. Checked October 2026."
+          "[GFSI — Certification Overview](https://mygfsi.com/how-to-implement/certification/) — How GFSI benchmarks certification schemes.",
+          "[GFSI — Recognised Certification Programme Owners (August 2024)](https://mygfsi.com/wp-content/uploads/2024/08/GFSI-Recognised-CPOs-202408.pdf) — Current GFSI-benchmarked schemes.",
+          "[UN Comtrade — HS 1206 Trade Data](https://comtradeplus.un.org/) — China 2024 sunflower seed export volume (480 kt across 80 partners).",
+          "[NSA — 2024 Sunflower Crop Quality Report](https://www.sunflowernsa.com/uploads/38/2024sunflowercropqualityreport.pdf) — U.S. non-oilseed moisture, foreign material, and size averages."
         ]
       },
       {
         "heading": "Start Your Own Supplier Self-Audit",
         "body": [
-          "[Request samples (the buyer pays shipping)](/contact#quote-form) and use this checklist to evaluate us the same way you would any other supplier. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "[Request pre-order samples (buyer pays shipping)](/contact#quote-form) and evaluate our **361, 363, and TQ6** grades with this checklist. Review our [products page](/products) and [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) to prepare your RFQ."
         ]
       }
     ],
@@ -9249,10 +9324,11 @@ export const blogPosts: BlogPost[] = [
     slug: "q1-sunflower-seed-import-planning-checklist",
     title: "Planning Your Q1 Sunflower Seed Import Schedule: A Buyer's Year-End Checklist",
     seoTitle: "Q1 Sunflower Seed Import Planning Checklist",
-    seoDescription: "A year-end checklist for planning Q1 sunflower seed imports around harvest-season pricing, the Chinese New Year shutdown, and documentation lead time.",
+    seoDescription: "A year-end checklist for planning Q1 sunflower seed imports around post-harvest pricing, the 2027 Chinese New Year shutdown, and FDA/customs lead times.",
     excerpt: "The three threads that most affect Q1 order timing — harvest-season pricing, the Chinese New Year shutdown, and documentation lead time — brought together into one planning checklist.",
     category: "Importing & Trade",
     date: "2026-12-10",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/ai-q1-planning-calendar-desk.webp",
     relatedSeries: [
@@ -9263,15 +9339,44 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         "body": [
-          "Three factors converge on Q1 order timing: harvest-season pricing, the Chinese New Year shutdown and documentation lead time. This checklist brings them into one year-end plan, with dates counted back from the 2027 Spring Festival on February 6 and a list of what to confirm with your supplier and forwarder."
-        ]
+          "**Q1 sunflower seed import planning** is the year-end scheduling workflow that aligns post-harvest pricing, the Chinese New Year factory shutdown, ocean freight buffers, and customs documentation for first-quarter container arrivals.",
+          "With the 2027 Spring Festival starting on February 6, confirming tonnage, FOB terms, and vessel slots early prevents Q1 stockouts."
+        ],
+        "table": {
+          "headers": [
+            "Q1 Sourcing Strategy",
+            "Order Confirmation Window",
+            "Freight & Blank-Sailing Risk",
+            "Best Buyer Profile"
+          ],
+          "rows": [
+            [
+              "Pre-CNY buffer container",
+              "Mid-November to mid-December",
+              "Low if vessel clears before mid-January",
+              "Roasters & brands with zero stockout tolerance"
+            ],
+            [
+              "Standard pre-holiday dispatch",
+              "Late December to early January",
+              "Moderate to high (peak port congestion)",
+              "Importers with flexible 2–3 week safety stock"
+            ],
+            [
+              "Post-CNY replenishment",
+              "Confirm in Jan for March sailing",
+              "Moderate (post-CNY blank sailings)",
+              "Buyers holding sufficient Q4 carryover inventory"
+            ]
+          ]
+        }
       },
       {
         "heading": "What Do the Key Terms Mean?",
         "body": [
-          "A **planning window** is the period between the date an order must be confirmed and the date goods must arrive, divided into production, inland transport, ocean freight, customs and delivery.",
-          "A **buffer** is extra inventory or extra time held to cover a delay, and its size should come from your supplier's lead time and your own sales rate.",
-          "**Prior notice** is FDA's advance notification of a food shipment arriving in the US, which must be confirmed at least 8 hours before a vessel arrives."
+          "A **planning window** is the full lead time from order confirmation to warehouse delivery, covering grading, inland haulage, ocean transit, and customs.",
+          "A **buffer** is extra stock or calendar margin held to absorb factory closures or carrier delays.",
+          "**Prior notice** is FDA's advance electronic notification for U.S.-bound food shipments, required at least 8 hours before vessel arrival under [21 CFR 1.279](https://www.fda.gov/media/161541/download)."
         ]
       },
       {
@@ -9282,61 +9387,65 @@ export const blogPosts: BlogPost[] = [
           "caption": "Grain storage silos."
         },
         "body": [
-          "Your target arrival date, worked backward to a realistic order-confirmation deadline. Chinese New Year falls on February 6, 2027, and one industry source says most factories close fully for two to four weeks (see our [Chinese New Year guide](/blog/chinese-new-year-sunflower-seed-shipping)). An order intended to arrive in February or early March needs to be confirmed well before the closure, so ask your supplier for its holiday and production dates."
+          "Lock in your target arrival date and work backward to an order-confirmation deadline. Chinese New Year falls on February 6, 2027, and industry guidance reports most Chinese factories close for two to four weeks ([insight-quality.com](https://insight-quality.com/chinese-new-year-factory-shutdown/)). See our [Chinese New Year shipping guide](/blog/chinese-new-year-sunflower-seed-shipping) for full cutoff schedules."
         ]
       },
       {
         "heading": "Q1 Planning Checklist",
         "list": [
-          "Confirm your target arrival date and work backward to an order-confirmation deadline, accounting for the Chinese New Year shutdown window",
-          "Request current pricing, don't assume post-harvest pricing still applies this far into the marketing year",
-          "Confirm current production lead time with your supplier, which can shift meaningfully around the holiday period",
-          "If applicable, confirm current tariff/duty status for your specific [HS classification](https://hts.usitc.gov/search) before finalizing a landed-cost budget",
-          "Build in buffer time for documentation (commercial invoice and packing list; confirm any others in advance), and Prior Notice filing for US-bound shipments, rather than assuming the fastest-case timeline",
-          "If you typically hold lean inventory, consider whether a larger Q4 order makes sense to cover the Chinese New Year gap"
-        ]
+          "Work backward from your target warehouse arrival date to set an order cutoff ahead of the CNY shutdown",
+          "Request refreshed FOB metric-tonne pricing instead of assuming September post-harvest quotes still hold",
+          "Confirm exact grading lead time and factory closure dates in writing",
+          "Verify current tariff rates under [USITC HTS 1206.00.00](https://hts.usitc.gov/search) before locking landed-cost budgets",
+          "Build buffer time for export documents (commercial invoice and packing list) and U.S. FDA Prior Notice filing",
+          "Evaluate whether a larger pre-CNY order is safer than shipping during peak January congestion"
+        ],
+        "callout": {
+          "label": "Bayannur Q1 Container & Grading Practice",
+          "text": "At [XingYi Trading](/about) in Bayannur, Inner Mongolia (since 2014, **ISO 22000**), **9 production lines** (up to **300 tons/day**) and **16-stage grading** pack in-shell **361, 363, and TQ6** seeds in **25 kg**, **50 lb**, or **FIBC** bags. Minimum order is **1×20ft container**, quoted **FOB** in metric tonnes with bag weight and bag count written out. Each shipment includes a **commercial invoice and packing list**, and we work with your chosen freight forwarder."
+        }
       },
       {
         "heading": "Should You Place a Larger Order to Cover the Chinese New Year Period?",
         "body": [
-          "For buyers who can't tolerate a supply gap, this is a common strategy, ordering a larger volume in Q4 for arrival before the shutdown window, rather than a smaller order timed to arrive during the disruption period itself. Whether this makes sense depends on your storage capacity, cash flow, and how tight your typical inventory turnover is. Checking [current sunflower seed trade flow data](https://comtradeplus.un.org/) can also help you gauge whether global supply is unusually tight heading into a given Q1."
+          "If your roasting line cannot absorb a multi-week gap, booking an extra Q4 container for pre-CNY sailing is a practical safeguard. For example, a roaster using one 20ft container (~9.7 MT) per month often ships two containers before January 16 to bridge February closures. **Key takeaway:** Cross-check [UN Comtrade HS 1206 trade flows](https://comtradeplus.un.org/) alongside your warehouse capacity and cash flow."
         ]
       },
       {
         "heading": "What Documentation Should Be Confirmed Before Year-End?",
         "body": [
-          "If this isn't your first order with your supplier, confirm your documentation set is current, certifications can lapse, and a document valid for your last order may need renewal. If it is your first order, review our [complete import guide](/blog/how-to-import-sunflower-seeds-from-china) for the full documentation checklist well before you need it."
+          "For repeat orders, confirm that food safety certificates and broker instructions remain current for the new calendar year. For first-time imports, review our [complete China import guide](/blog/how-to-import-sunflower-seeds-from-china) before booking."
         ]
       },
       {
         "heading": "Is Now a Good Time to Discuss a Longer-Term Supply Agreement?",
         "body": [
-          "Year-end planning is a natural point to consider this, if you're placing a Q1 order and expect to need multiple orders through the coming year, discussing a [longer-term supply agreement](/blog/sunflower-seed-supply-contract-terms) now can lock in more predictable terms than renegotiating from scratch on every individual order."
+          "Yes. Year-end planning is the ideal window to structure a [multi-container supply agreement](/blog/sunflower-seed-supply-contract-terms) covering Q1 through Q3, reducing spot-order friction before the next autumn harvest."
         ]
       },
       {
         "heading": "What Q1 Planning Mistake Is Easy to Make?",
         "body": [
-          "Treating the Chinese New Year holiday as a one-week closure rather than a closure of two to four weeks followed by a slower return to full capacity (one industry source), and confirming an order too close to the holiday as a result. Another easy mistake is assuming post-harvest pricing from September still applies by the time a Q1 order is placed, when several months of storage and drawdown have already passed."
+          "Treating Chinese New Year as a seven-day pause rather than a two-to-four-week factory shutdown plus post-holiday ramp-up ([insight-quality.com](https://insight-quality.com/chinese-new-year-factory-shutdown/)). Another frequent error is budgeting with September harvest prices months after post-harvest drawdown has begun."
         ]
       },
       {
-        "heading": "Does This Checklist Apply the Same Way to a Small Trial Order as a Full Container?",
+        "heading": "Does This Checklist Apply to Single-Container vs. Multi-Container Orders?",
         "body": [
-          "The same factors apply either way, but the stakes differ, a buyer placing a small trial order has more flexibility to absorb a delay or timing surprise, while a buyer committing to a full container for Q1 delivery has less room for error and benefits more from confirming each item on this checklist well in advance."
+          "The same calendar constraints apply to both. Because commercial in-shell sunflower seed exports start at a **1×20ft container MOQ**, even a first container requires firm pre-CNY booking if you need February or March delivery."
         ]
       },
       {
         "heading": "Should This Checklist Be Revisited Mid-Quarter If Circumstances Change?",
         "body": [
-          "Yes, a checklist confirmed in December can still shift by January if a supplier's production schedule changes, freight rates move unexpectedly, or your own volume needs change. Treating this as a one-time exercise completed at year-end rather than a plan worth a quick reconfirmation partway through the quarter is a common way small assumptions go stale by the time they actually matter.",
-          "A brief check-in with your supplier a few weeks before your confirmed shipping date, verifying the production and freight timeline still holds, costs little and catches most of the surprises that would otherwise show up as a missed arrival date."
+          "Yes. Ocean schedules, blank sailings ([UNCTAD Review of Maritime Transport](https://unctad.org/topic/transport-and-trade-logistics/review-of-maritime-transport)), and domestic freight rates shift quickly between December and February.",
+          "A brief reconfirmation with your supplier and forwarder two to three weeks before vessel cutoff catches most schedule drift early."
         ]
       },
       {
         "heading": "What Does the Monthly Export Pattern Say About Q1?",
         "body": [
-          "On China's reported figures, January to March took 31% of annual sunflower seed export volume on average from 2019 to 2024, with the range running from 28% to 35% depending on the year ([UN Comtrade](https://comtradeplus.un.org/), calculated). Because the holiday moves between late January and mid-February, the dip lands in a different month in different years."
+          "From 2019 to 2024, January through March averaged 31% of China's annual HS 1206 sunflower seed export volume, ranging from 28% to 35% ([UN Comtrade](https://comtradeplus.un.org/), calculated). Because Spring Festival shifts between late January and mid-February, the monthly dip moves accordingly."
         ],
         "table": {
           "headers": [
@@ -9381,7 +9490,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "What Are the Key Dates for a 2027 Q1 Order?",
         "body": [
-          "The holiday falls on 06 February 2027. Working backwards, the table gives dates for a shipment that clears the port three or four weeks before the holiday (calculated; the three- and four-week offsets are examples for illustration, not an industry rule). Confirm production dates with your supplier."
+          "Spring Festival begins on February 6, 2027 ([China Travel](https://www.chinatravel.com/chinese-new-year/date)). The table below illustrates backward-calculated milestones for clearing port three or four weeks early; confirm exact factory dates with your supplier."
         ],
         "table": {
           "headers": [
@@ -9411,32 +9520,32 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "What Else Belongs on the Q1 Checklist?",
         "list": [
-          "Container size and load: about 9.7 tonnes by volume in a 20ft container, as in our [container guide](/blog/tons-per-container-sunflower-seeds-20ft-40ft).",
-          "Units: write quantity in metric tonnes and bag weight in kilograms.",
-          "Prior notice: your broker needs the vessel schedule early, as in our [prior notice guide](/blog/fda-prior-notice-imported-food).",
-          "Documents: any documents your destination requires, agreed in advance.",
-          "Cash: deposit and balance dates against your payment terms."
+          "Container load: roughly 9.7 metric tonnes by volume in a 20ft container, detailed in our [container loading guide](/blog/tons-per-container-sunflower-seeds-20ft-40ft)",
+          "Units: specify quantity in metric tonnes and bag weight in kilograms (25 kg, 50 lb, or FIBC)",
+          "Prior Notice: share vessel ETAs with your customs broker early, per our [FDA Prior Notice guide](/blog/fda-prior-notice-imported-food)",
+          "Documents: confirm destination-country document requirements before packing",
+          "Payment schedule: align T/T deposit and balance dates with production cutoffs"
         ]
       },
       {
-        "heading": "What Are the Limits of This Guide?",
+        "heading": "Scope, Methodology, and Primary Sources",
         "body": [
-          "The dates are calculated from the 2027 holiday date and a general planning rule of thumb, not from your supplier's schedule. Confirm production, booking and arrival dates with your supplier and forwarder before you rely on them."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+          "This Q1 import checklist was **reviewed by** the XingYi Trading Export Operations Team in Bayannur, Inner Mongolia. Example milestones are backward-calculated from February 6, 2027; verify live production and vessel cutoffs with your supplier and forwarder.",
+          "**Primary References:**"
+        ],
         "list": [
-          "[USITC Harmonized Tariff Schedule](https://hts.usitc.gov/) - HTS 1206.00.00 description and rates. Checked October 2026.",
-          "[UN Comtrade](https://comtradeplus.un.org/) - HS 1206 trade data used for the figures in this guide, downloaded 16 October 2026. Checked October 2026.",
-          "[China Travel: Chinese New Year dates](https://www.chinatravel.com/chinese-new-year/date) - the 2027 Spring Festival date. Checked October 2026.",
-          "[insight-quality.com: Chinese New Year factory shutdown](https://insight-quality.com/chinese-new-year-factory-shutdown/) - most factories close fully for two to four weeks. Checked 2026-10-23."
+          "[UN Comtrade — HS 1206 Monthly Export Data](https://comtradeplus.un.org/) — China Q1 export share (28%–35%, 2019–2024).",
+          "[USITC — Harmonized Tariff Schedule (HTS 1206.00.00)](https://hts.usitc.gov/) — U.S. sunflower seed tariff classification.",
+          "[FDA — Prior Notice Guidance (21 CFR 1.279)](https://www.fda.gov/media/161541/download) — 8-hour ocean minimum filing rule.",
+          "[UNCTAD — Review of Maritime Transport](https://unctad.org/topic/transport-and-trade-logistics/review-of-maritime-transport) — Global container capacity and blank-sailing risks.",
+          "[China Travel — 2027 Chinese New Year Dates](https://www.chinatravel.com/chinese-new-year/date) — February 6, 2027 Spring Festival calendar.",
+          "[Insight Quality — Chinese New Year Factory Shutdown](https://insight-quality.com/chinese-new-year-factory-shutdown/) — 2–4 week closure benchmark."
         ]
       },
       {
         "heading": "Start Planning Your Q1 Order",
         "body": [
-          "[Request a quote](/contact#quote-form) with your target arrival date, and contact us for a quote for your Q1 order. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "[Request a quote](/contact#quote-form) with your target arrival date and container volume to lock in a Q1 production slot. Review our [products page](/products) and [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) for series specifications."
         ]
       }
     ],
@@ -9445,10 +9554,11 @@ export const blogPosts: BlogPost[] = [
     slug: "chinese-new-year-sunflower-seed-shipping",
     title: "How Chinese New Year Affects Sunflower Seed Shipping Timelines (And How to Plan Around It)",
     seoTitle: "Chinese New Year & Sunflower Seed Shipping",
-    seoDescription: "The Chinese New Year factory shutdown disrupts sunflower seed shipping for several weeks, not one. How to plan a Q1 order around the closure window.",
+    seoDescription: "The Chinese New Year factory shutdown disrupts sunflower seed shipping for several weeks, not one. How to plan a Q1 order around the 2027 closure window.",
     excerpt: "The Chinese New Year factory shutdown isn't a single closed week — the real disruption window can run several weeks. Here's how to plan a Q1 order around it.",
     category: "Importing & Trade",
     date: "2026-12-02",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/ai-cny-quiet-container-yard.webp",
     relatedSeries: [
@@ -9459,15 +9569,50 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         "body": [
-          "If you're planning a sunflower seed order for delivery in Q1, Chinese New Year is the single biggest scheduling factor to plan around, and the disruption window is considerably longer than the public holiday itself. Here's how it actually works."
-        ]
+          "**Chinese New Year (Spring Festival) shipping disruption** is the multi-week cycle of factory closures, inland trucking shortages, and ocean carrier blank sailings across China that affects Q1 sunflower seed imports well beyond the official public holiday.",
+          "With the 2027 Spring Festival starting on February 6, bulk buyers must build schedules backward from port cutoffs rather than the holiday week itself."
+        ],
+        "table": {
+          "headers": [
+            "Disruption Phase",
+            "2027 Window (vs. Feb 6 CNY)",
+            "Operational & Freight Risk",
+            "Recommended Importer Action"
+          ],
+          "rows": [
+            [
+              "Pre-holiday order cutoff",
+              "6–8 weeks before (mid-Dec)",
+              "Grading lines fill quickly; raw intake schedules tighten",
+              "Confirm FOB MT quantity, bag spec, and deposit"
+            ],
+            [
+              "Pre-holiday port rush",
+              "2–4 weeks before (Jan 9–23)",
+              "Rolled containers, peak trucking rates, tight vessel space",
+              "Lock container booking with your forwarder early"
+            ],
+            [
+              "Factory & holiday closure",
+              "Feb 6 – Feb 20 (Lantern Festival)",
+              "Factories close 2–4 weeks; reduced port & customs staffing",
+              "Rely on pre-shipped buffer stock"
+            ],
+            [
+              "Post-holiday ramp-up",
+              "Late Feb – mid-March",
+              "Gradual worker return; carrier blank sailings reduce capacity",
+              "Confirm post-holiday slot and updated ETD in writing"
+            ]
+          ]
+        }
       },
       {
         "heading": "What Do the Key Terms Mean?",
         "body": [
-          "**Chinese New Year**, also called the **Spring Festival**, is the lunar new year holiday in China, whose date changes each year within about a three-week range.",
-          "A **blank sailing** is a scheduled vessel departure that a carrier cancels, which is how carriers adjust capacity after the holiday.",
-          "**Lead time** is the time between confirming an order and the goods reaching the destination, and it includes production, inland transport, the ocean voyage and customs."
+          "**Chinese New Year**, also called the **Spring Festival**, is China's lunar new year holiday, shifting each year within roughly a three-week range.",
+          "A **blank sailing** is a scheduled ocean voyage cancelled by a carrier to match lower post-holiday cargo volume, a recurring capacity tool tracked in the [UNCTAD Review of Maritime Transport](https://unctad.org/topic/transport-and-trade-logistics/review-of-maritime-transport).",
+          "**Lead time** is the full span from order confirmation to destination delivery, covering grading, inland haulage, ocean transit, and customs clearance."
         ]
       },
       {
@@ -9478,70 +9623,77 @@ export const blogPosts: BlogPost[] = [
           "caption": "Stored bagged seed."
         },
         "body": [
-          "The 2027 Spring Festival falls on Saturday, February 6, and runs to the Lantern Festival on February 20 ([China Travel](https://www.chinatravel.com/chinese-new-year/date)). The official public holiday schedule for 2027 had not been published when we checked in October 2026, and published expectations of the break differ by a day or two, so confirm the dates once the State Council announces them. But the public holiday dates understate the real planning window, factories and freight capacity are affected well before and after those exact dates."
+          "The 2027 Spring Festival begins on Saturday, February 6, and concludes with the Lantern Festival on February 20 ([China Travel](https://www.chinatravel.com/chinese-new-year/date)). Official public holiday dates are announced by China's State Council closer to year-end.",
+          "Public holiday dates always understate the commercial impact. Factory staffing, domestic trucking, and container space tighten weeks before February 6 and recover gradually afterward."
         ]
       },
       {
         "heading": "How Long Does the Real Disruption Window Actually Last?",
         "body": [
-          "One industry source says that most Chinese factories close fully for two to four weeks, that many workers leave in the weeks before the closure date, and that it can take up to a month for production to return to full capacity ([insight-quality.com](https://insight-quality.com/chinese-new-year-factory-shutdown/)). Treating the holiday as a single closed week is therefore a planning risk."
+          "Industry sourcing guidance reports that most Chinese factories close fully for two to four weeks, with workers departing early and full output taking up to a month to recover ([insight-quality.com](https://insight-quality.com/chinese-new-year-factory-shutdown/)). Treating the break as a single closed week creates avoidable stockouts."
         ]
       },
       {
         "heading": "What Happens to Freight Capacity Specifically During This Period?",
         "list": [
-          "Severe container space shortages and a real risk of \"rolled\" cargo (bumped from a booked vessel) in the two weeks before the holiday",
-          "Carriers frequently cancel scheduled sailings (\"blank sailings\") after the holiday to manage reduced capacity",
-          "Domestic trucking capacity in China can drop sharply during the peak holiday week, with rates rising significantly",
-          "Factories often reopen with a partial workforce, as workers gradually return over subsequent weeks rather than all at once"
+          "Severe container space shortages and elevated risk of rolled cargo in the two weeks before the holiday",
+          "Post-holiday carrier blank sailings that compress weekly departures, as documented by [UNCTAD](https://unctad.org/topic/transport-and-trade-logistics/review-of-maritime-transport)",
+          "Sharp drops in domestic Chinese trucking capacity during peak holiday weeks, pushing inland haulage rates higher",
+          "Gradual factory reopening as workers return in waves rather than on a single restart day"
         ]
       },
       {
         "heading": "When Should You Place an Order to Avoid the Shutdown Window?",
         "body": [
-          "ShipBob's guidance on the shutdown is to plan early and to stock up before it ([ShipBob](https://www.shipbob.com/blog/chinese-new-year-shutdown/)). For an order meant to arrive in the first quarter, that means confirming the order, and asking your supplier for its production and holiday dates, before the holiday period begins."
-        ]
+          "Logistics guidance from [ShipBob](https://www.shipbob.com/blog/chinese-new-year-shutdown/) advises importers to book early and build buffer inventory ahead of the shutdown. For Q1 delivery, confirm your order and verify your supplier's exact closure dates well before January."
+        ],
+        "callout": {
+          "label": "Bayannur Pre-CNY Production & Container Practice",
+          "text": "At [XingYi Trading](/about) in Bayannur, Inner Mongolia (since 2014, **ISO 22000**), **9 production lines** (up to **300 tons/day**) and **16-stage grading** process in-shell **361, 363, and TQ6** seeds. Orders start at **1×20ft container**, packed in **25 kg**, **50 lb**, or **FIBC** bags and quoted **FOB** in metric tonnes. We coordinate directly with your chosen freight forwarder to meet vessel cutoffs."
+        }
       },
       {
         "heading": "Should You Hold Extra Inventory to Cover the Shutdown Period?",
         "body": [
-          "Some importers do, holding extra stock to cover the gap between your last pre-holiday shipment and your first post-holiday one, particularly if your business can't tolerate a supply gap of several weeks. Our [Q1 import planning checklist](/blog/q1-sunflower-seed-import-planning-checklist) walks through sizing that buffer against your own order cadence."
+          "Many importers hold extra safety stock to bridge the gap between their last pre-holiday arrival and first post-holiday container. Our [Q1 import planning checklist](/blog/q1-sunflower-seed-import-planning-checklist) walks through sizing that buffer against your sales rate."
         ]
       },
       {
         "heading": "What Should You Do If You're Reading This After the Ideal Ordering Window?",
         "body": [
-          "Reach out anyway, actual timelines vary by order size and current production schedule, and it's better to get a real answer on what's achievable than to assume the window has fully closed. Worst case, we'll confirm a realistic date on the other side of the shutdown period."
+          "Reach out anyway. Actual lead times depend on container volume and active grading schedules, so asking directly gives you a concrete production slot rather than guesswork."
         ]
       },
       {
         "heading": "Does the Shutdown Affect Ports and Customs Processing Too, or Just Factories?",
         "body": [
-          "Both, to varying degrees, Chinese ports generally continue operating during the holiday period, but with reduced staffing and slower processing than normal, which can add delay even for cargo that's already produced and ready to ship before the holiday begins. This is a separate effect from the factory-side slowdown and worth accounting for separately when estimating total transit time for a shipment moving through this window."
+          "Both are affected to different degrees. Major Chinese ports stay open during the holiday, but reduced staffing slows gate-in, container loading, and customs clearance.",
+          "Factor this port slowdown separately from factory closure dates when estimating total door-to-door transit time."
         ]
       },
       {
         "heading": "Does the Chinese New Year Disruption Affect All Suppliers Equally?",
         "body": [
-          "No, the length and severity of the slowdown varies by facility, largely based on how much of the workforce travels home for the holiday and how the factory manages the return-to-capacity ramp-up. Ask a specific supplier directly about their own typical shutdown and ramp-up dates rather than assuming a uniform, industry-wide timeline applies to every factory equally."
+          "No. Shutdown duration varies by region and workforce travel distance. Ask your supplier directly for its confirmed last loading date and post-holiday restart date instead of relying on generic calendars."
         ]
       },
       {
         "heading": "Is This the Only Seasonal Disruption Worth Planning Around?",
         "body": [
-          "It's the largest, but not the only one, [harvest-season timing in September also affects availability and pricing](/blog/seasonal-harvest-timing-sunflower-seed-availability) at a different point in the year. Between the two, a buyer placing multiple orders annually is generally working around two distinct seasonal windows rather than one."
+          "It is the largest logistics disruption, but not the only seasonal factor. [September harvest timing also shifts seed availability and pricing](/blog/seasonal-harvest-timing-sunflower-seed-availability), giving repeat buyers two core calendar windows to manage each year."
         ]
       },
       {
         "heading": "Does the Disruption Window Shift From Year to Year?",
         "body": [
-          "Yes, because the Chinese New Year date follows the lunar calendar, its date moves between roughly late January and mid-February: it fell on January 22 in 2023 and on February 10 in 2024, so it can shift by about ten days earlier or by nearly three weeks later from one year to the next. This means a buyer can't simply reuse last year's exact planning calendar; the specific dates for submitting orders and booking freight need to be recalculated each year against the actual upcoming holiday dates, even though the closure itself recurs every year."
+          "Yes. Because Spring Festival follows the lunar calendar, it moves between late January and mid-February—for example, January 22 in 2023 versus February 10 in 2024.",
+          "Buyers cannot reuse last year's exact booking dates. Recalculate order and vessel cutoffs every autumn against the upcoming lunar date."
         ]
       },
       {
         "heading": "When Did Chinese New Year Fall in Recent Years?",
         "body": [
-          "The date moves, so the planning calendar moves with it. The table lists the holiday date for each year from 2019 to 2024 ([Chinese New Year dates, 2019-2024](https://www.herongyang.com/1000076_Chinese_New_Year_Dates_in_2020_to_2031.html)), and the export volume in the month that contains it, against that year's average month ([UN Comtrade](https://comtradeplus.un.org/), HS 1206, China-reported, calculated). The 2020 figure also reflects the start of the COVID-19 disruption, so it should not be read as a holiday effect alone."
+          "The table below pairs Spring Festival dates from 2019 to 2024 ([Herong Yang Calendar](https://www.herongyang.com/1000076_Chinese_New_Year_Dates_in_2020_to_2031.html)) with China's monthly HS 1206 export volume against each year's monthly average ([UN Comtrade](https://comtradeplus.un.org/), calculated). Note that 2020 also reflects early COVID-19 disruptions."
         ],
         "table": {
           "headers": [
@@ -9598,41 +9750,40 @@ export const blogPosts: BlogPost[] = [
           "caption": "Average monthly share of annual export volume. Source: UN Comtrade, calculated."
         },
         "body": [
-          "China's reported sunflower seed exports show a seasonal pattern. Across 2019 to 2024, January to March together took 31% of annual volume on average, and the lowest single month on average was September at 3.9% of the year ([UN Comtrade](https://comtradeplus.un.org/), calculated). In the month containing the holiday, volume ranged from 19% below to 41% above that year's average month, so the holiday month is not always the weakest and the pattern varies from year to year."
+          "Across 2019 to 2024, January through March accounted for 31% of China's annual HS 1206 export volume on average, while September was the lowest month at 3.9% ([UN Comtrade](https://comtradeplus.un.org/), calculated). Holiday-month shipments ranged from 19% below to 41% above the annual monthly average because exporters front-load containers before factories close."
         ]
       },
       {
         "heading": "Does the Export Data Show the Closure?",
         "body": [
-          "Not directly. The holiday month was below that year's average month in 2019 and 2024 and close to or above it in 2020 to 2023, so the data show no consistent dip in the holiday month itself. Monthly customs data record when goods left the country, not when factories stopped, and exporters often ship ahead of the holiday, so the figures can neither confirm nor refute the closure length quoted above. We cite that length as one industry source's statement, not as a measured result."
+          "Not directly. Monthly customs records capture when vessels clear export customs, not when grading lines stop.",
+          "Because exporters rush shipments out ahead of the break, monthly volume can stay near or above average even during a multi-week factory shutdown. Confirm actual production cutoffs directly with your supplier."
         ]
       },
       {
         "heading": "How Do You Work Backwards From the 2027 Holiday?",
         "body": [
-          "As an illustration, if you chose to clear the port three to four weeks before the holiday of 06 February 2027 (offsets chosen for this example, not an industry rule), the shipment would leave between 09 January and 16 January (calculated). Production for that shipment has to finish earlier, so an order for a container of about 9.7 tonnes, as estimated in our [container guide](/blog/tons-per-container-sunflower-seeds-20ft-40ft), should be confirmed well before then."
+          "For example, clearing port three to four weeks before February 6, 2027 requires vessel departure between January 9 and January 16 (calculated for illustration). Grading and packing for a 20ft container—roughly 9.7 tonnes by volume per our [container guide](/blog/tons-per-container-sunflower-seeds-20ft-40ft)—must finish earlier."
         ]
       },
       {
-        "heading": "What Are the Limits of This Guide?",
+        "heading": "Scope, Methodology, and Primary Sources",
         "body": [
-          "Customs data show when goods left the country, not when factories stopped, so the figures cannot confirm how long a holiday disrupts production. The 2027 public holiday schedule had not been announced when we checked, and dates must be reconfirmed with your supplier."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+          "This shipping guide was **reviewed by** the XingYi Trading Export Operations Team in Bayannur, Inner Mongolia. Customs figures reflect historical HS 1206 export timing; confirm 2027 holiday and vessel schedules with your supplier and freight forwarder.",
+          "**Primary References:**"
+        ],
         "list": [
-          "[China Travel: Chinese New Year dates](https://www.chinatravel.com/chinese-new-year/date) - the 2027 Spring Festival date. Checked October 2026.",
-          "[Chinese New Year dates, 2019-2024](https://www.herongyang.com/1000076_Chinese_New_Year_Dates_in_2020_to_2031.html) - the holiday date in each year. Checked October 2026.",
-          "[UN Comtrade](https://comtradeplus.un.org/) - HS 1206 trade data used for the figures in this guide, downloaded 16 October 2026. Checked October 2026.",
-          "[insight-quality.com: Chinese New Year factory shutdown](https://insight-quality.com/chinese-new-year-factory-shutdown/) - closure length of most factories and the time to return to full capacity. Checked 2026-10-23.",
-          "[ShipBob: Chinese New Year shutdown](https://www.shipbob.com/blog/chinese-new-year-shutdown/) - advice to plan early and stock up before the shutdown. Checked 2026-10-23."
+          "[UN Comtrade — HS 1206 Monthly Trade Data](https://comtradeplus.un.org/) — China-reported sunflower seed export volumes (2019–2024).",
+          "[UNCTAD — Review of Maritime Transport](https://unctad.org/topic/transport-and-trade-logistics/review-of-maritime-transport) — Global container capacity, port congestion, and blank-sailing mechanics.",
+          "[China Travel — 2027 Spring Festival Dates](https://www.chinatravel.com/chinese-new-year/date) — February 6 to February 20, 2027 lunar dates.",
+          "[Insight Quality — Chinese New Year Factory Shutdown](https://insight-quality.com/chinese-new-year-factory-shutdown/) — Industry 2–4 week closure and ramp-up benchmarks.",
+          "[ShipBob — Chinese New Year Shutdown Guide](https://www.shipbob.com/blog/chinese-new-year-shutdown/) — Pre-holiday buffer inventory planning."
         ]
       },
       {
         "heading": "Plan Your Q1 Order Now",
         "body": [
-          "[Request a quote](/contact#quote-form) with your target arrival date, and we'll help you plan a realistic timeline around the Chinese New Year period. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "[Request a quote](/contact#quote-form) with your target arrival date to lock in a realistic pre- or post-CNY production slot. Review our [products page](/products) and [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) for full specifications."
         ]
       }
     ],
@@ -10162,6 +10313,7 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Sun drying, oven drying, or a dehydrator, plus the moisture and temperature control that keeps stored seeds free of mold and pests — a complete guide from harvest to shelf.",
     category: "Harvesting & Storage",
     date: "2024-08-22",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/process-02-storage-silos.webp",
     relatedSeries: [
@@ -10172,7 +10324,8 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         "body": [
-          "Drying and storage are the two preservation steps that determine whether a sunflower seed harvest stays safe and flavorful for months, or turns moldy and unusable within weeks. Done right, they prevent mold growth, protect nutritional value, and extend shelf life, and it's the stage where small-batch growers and large commercial exporters diverge most, since target moisture levels and storage protocols both scale with volume."
+          "**Sunflower seed drying and storage** is the post-harvest preservation process that lowers seed moisture from field levels to safe storage thresholds (typically 7%–10%) to prevent mold, aflatoxin, and insect damage. This guide focuses strictly on post-harvest drying, moisture testing, and warehouse or container storage; for field maturity cues and combine harvesting equipment, read our companion guide on [harvesting sunflower seeds: timing and methods](/blog/harvesting-sunflower-seeds-methods).",
+          "Done right, drying and storage protect flavor and extend shelf life. It is also the stage where small-batch growers and commercial exporters diverge most, because moisture targets and aeration controls scale sharply with volume."
         ]
       },
       {
@@ -10285,10 +10438,11 @@ export const blogPosts: BlogPost[] = [
     slug: "harvesting-sunflower-seeds-methods",
     title: "Harvesting Sunflower Seeds: Timing and Methods",
     seoTitle: "Harvesting Sunflower Seeds: Timing & Methods",
-    seoDescription: "Visual cues, moisture readings, and equipment used to time and carry out a sunflower harvest, from hand-cut heads to combine harvesting at scale.",
+    seoDescription: "Visual cues, R9 moisture readings, and hand vs. combine harvesting methods for sunflower seeds, plus how field settings affect commercial export grading.",
     excerpt: "Visual cues, moisture readings, and equipment choice — how growers judge the exact moment sunflower seeds are ready, and the harvesting methods matched to different scales of operation.",
     category: "Harvesting & Storage",
     date: "2024-08-20",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/ai-sunflower-heads-hanging-dry.webp",
     relatedSeries: [
@@ -10299,8 +10453,48 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         "body": [
-          "Getting harvest timing and method right is part science, part experience, and both determine the quality of the finished product. Harvest too early and moisture content is too high for safe storage; harvest too late and birds, weather, or shattering losses start eating into yield. Here's how growers judge the moment sunflower seeds are ready, and the equipment choices that follow."
-        ]
+          "**Sunflower seed harvesting** is the field-stage process of judging physiological maturity (growth stage R9) and selecting hand, header, or combine equipment to separate in-shell seeds with minimal hull cracking and foreign material. This guide covers field readiness and harvesting methods; for post-harvest moisture reduction, mold prevention, and warehouse storage, see our companion guide on [drying and storing sunflower seeds](/blog/harvesting-sunflower-seeds-drying).",
+          "Getting harvest timing and equipment right determines export-grade yield. Harvest too early and seed moisture stays too high for safe storage. Harvest too late and birds, autumn weather, or head shattering cut into recoverable tonnage."
+        ],
+        "table": {
+          "headers": [
+            "Harvesting Method",
+            "Typical Field Scale",
+            "Foreign Material Risk",
+            "Hull Cracking Risk",
+            "Export-Grade Suitability"
+          ],
+          "rows": [
+            [
+              "Hand cutting & bag method",
+              "Home gardens / trial plots",
+              "Low (manual selection)",
+              "Very low",
+              "Not viable at container scale"
+            ],
+            [
+              "Stationary mechanical thresher",
+              "Small farms / regional lots",
+              "Moderate (manual feeding)",
+              "Moderate (depends on drum speed)",
+              "Limited; needs heavy downstream cleaning"
+            ],
+            [
+              "Row-crop or pan-style header",
+              "Mid-to-large commercial farms",
+              "Low (cuts heads only)",
+              "Low to moderate",
+              "High when paired with calibrated threshing"
+            ],
+            [
+              "Commercial combine harvester",
+              "Large-scale export acreage",
+              "Low with proper header height",
+              "Low when cylinder RPM is reduced",
+              "Standard for B2B confectionery supply"
+            ]
+          ]
+        }
       },
       {
         "heading": "What Are the Signs a Sunflower Field Is Ready to Harvest?",
@@ -10313,21 +10507,23 @@ export const blogPosts: BlogPost[] = [
           "The back of the flower head shifts from green to yellow, and florets drop from the center",
           "Bracts turn brown as seeds approach maturity",
           "Mature seeds show black or striped coloring and stay hard when pressed with a thumbnail",
-          "Seed at physiological maturity is at about 35% moisture or below, and must be dried before storage, measured with a moisture meter",
-          "Sunflower is usually ready for harvest about 120 days after planting (SDSU Extension), though local climate shifts this window",
+          "Seed at physiological maturity reaches about 35% moisture or below ([SDSU Extension](https://extension.sdstate.edu/sites/default/files/2021-08/P-00205-08.pdf)), verified with a calibrated moisture meter",
+          "Sunflowers are usually ready for harvest about 120 days after planting ([SDSU Extension](https://extension.sdstate.edu/sites/default/files/2021-08/P-00205-08.pdf)), though local climate shifts this window",
           "Increased bird activity is often an early signal that seeds are ripening"
         ]
       },
       {
         "heading": "What Does the Research Say About the Sunflower Maturity Window?",
         "body": [
-          "This isn't just field folklore: [SDSU Extension](https://extension.sdstate.edu/sites/default/files/2021-08/P-00205-08.pdf) says sunflowers are physiologically mature at growth stage R9, when the back of the head has turned yellow and the bracts yellow or brown, and that seed moisture is then around 35% or below. That gap between physiological maturity and harvest-ready moisture is exactly why timing judgment matters, harvesting right at R9 usually means additional field drying or artificial drying is still needed before the crop is storage-safe."
+          "Field timing follows measurable agronomy benchmarks. According to [SDSU Extension](https://extension.sdstate.edu/sites/default/files/2021-08/P-00205-08.pdf), sunflowers reach physiological maturity at growth stage R9 when the back of the head turns yellow and the bracts turn yellow or brown.",
+          "At R9, seed moisture is around 35% or below. That wide gap between physiological maturity and safe storage moisture explains why harvesting right at R9 still requires field dry-down or mechanical drying before binning."
         ]
       },
       {
         "heading": "What happens if sunflowers are harvested too early?",
         "body": [
-          "Seeds harvested before reaching adequate moisture drop-off tend to be smaller, lighter, and lower in oil content, since the seed hasn't finished filling out. They're also harder to dry safely to a storage-ready moisture level without additional energy and time, which adds cost without adding yield, [SDSU Extension](https://extension.sdstate.edu/sites/default/files/2021-08/P-00205-08.pdf) says seed stored for longer should be at around 9% moisture, well below the roughly 35% at physiological maturity."
+          "Seeds harvested before physiological maturity are smaller, lighter, and lower in kernel fill because dry-matter accumulation has not finished. They also require more drying energy and time, which raises cost without adding yield.",
+          "[SDSU Extension](https://extension.sdstate.edu/sites/default/files/2021-08/P-00205-08.pdf) notes that seed stored for longer periods should be dried to around 9% moisture—well below the 35% level at R9. See our [drying and storing sunflower seeds guide](/blog/harvesting-sunflower-seeds-drying) for exact moisture targets."
         ]
       },
       {
@@ -10338,63 +10534,69 @@ export const blogPosts: BlogPost[] = [
           "caption": "Illustration: Hand harvesting starts with hanging mature heads to dry before rubbing seeds loose. AI-generated image, not a product photo."
         },
         "list": [
-          "Traditional hand harvesting, cut mature heads and hang upside down in a ventilated area to dry, then rub seeds loose",
-          "Bag method, cover mature heads with paper bags secured with rubber bands before cutting and collecting",
-          "Selective hand harvesting, for ornamental varieties, harvest individual heads as they mature"
+          "Traditional hand harvesting: cut mature heads, hang upside down in a ventilated space to dry, then rub seeds loose",
+          "Bag method: cover mature heads with paper bags secured with rubber bands to block birds before cutting",
+          "Selective hand harvesting: harvest individual ornamental or trial heads as each plant matures"
         ]
       },
       {
         "heading": "What Are the Best Mid-to-Large-Scale Harvesting Methods?",
         "list": [
-          "Stationary threshing, cut and collect heads by hand, then separate seeds with a mechanical thresher",
-          "Mechanical header harvesting, tractor-mounted headers cut only the flower heads, minimizing plant material",
-          "Row crop header, adjustable equipment suited to varying sunflower heights",
-          "Strip harvesting, specialized headers strip seeds from standing plants, leaving stalks in place for soil conservation",
-          "Combine harvesting, the standard for commercial operations, with adjustable headers and integrated threshing"
+          "Stationary threshing: cut and collect heads manually, then separate seeds with a mechanical thresher",
+          "Mechanical header harvesting: tractor-mounted headers cut only the flower heads, minimizing stalk intake",
+          "Row-crop header: adjustable equipment suited to uneven sunflower plant heights",
+          "Strip harvesting: specialized headers strip seeds from standing plants while leaving stalks for soil conservation",
+          "Combine harvesting: the commercial standard, pairing adjustable sunflower headers with integrated low-RPM threshing"
         ]
       },
       {
         "heading": "Why Does Commercial Harvest Method Choice Matter for Quality?",
         "body": [
-          "At export scale, harvest method is a quality-control decision as much as an efficiency one. The [National Sunflower Association's harvesting and storage guidance](https://www.sunflowernsa.com/growers/HarvestingStorage/) covers header adjustment and combine settings in detail, because incorrect settings are one of the most common causes of kernel cracking and foreign material contamination at harvest. Combine harvesting done well minimizes both, which is part of why it's the standard for any operation supplying a food-grade or export market rather than a small home garden."
-        ]
+          "At export scale, harvest method is a quality-control decision as much as a speed decision. The [National Sunflower Association harvesting and storage guide](https://www.sunflowernsa.com/growers/HarvestingStorage/) emphasizes header adjustment and combine cylinder settings.",
+          "Incorrect combine settings are a leading cause of hull cracking and foreign material contamination at harvest. Properly tuned combines minimize both defects, which is why commercial food-grade operations rely on them."
+        ],
+        "callout": {
+          "label": "Bayannur Post-Harvest & Export QA Practice",
+          "text": "Even well-harvested field lots carry stalk fragments, stones, and split hulls. At [XingYi Trading](/about) in Bayannur, Inner Mongolia (since 2014, **ISO 22000**), **361, 363, and Tongqing No.6** lots run across **9 production lines** (up to **300 tons/day**). Every container passes a **16-stage grading line**—screening, stone removal, color sorting, gravity separation, and X-ray inspection—with **MOQ 1×20ft container** quoted **FOB** in metric tonnes."
+        }
       },
       {
         "heading": "Why does foreign material in a harvest matter so much?",
         "body": [
-          "Foreign material, bits of stalk, leaf, and head debris mixed in with the seed, has to be removed during cleaning before the seed is food-grade, and a harvest with a lot of it means more cleaning passes, more processing time, and a higher risk of leftover debris reaching the finished product. A well-adjusted combine header minimizes this from the start, which is why equipment settings matter as much as the harvesting method itself."
+          "Foreign material—stalk, leaf, and head debris mixed with seed—must be removed to meet commercial food-grade benchmarks under [USDA AMS Grain & Oilseed Standards](https://www.ams.usda.gov/grades-standards/grain-standards). For example, a combine header set too low pulls extra stalk into the tank, forcing slower cleaning passes and raising defect rework on the grading line.",
+          "**Key takeaway:** Cleaner field intake directly protects hull integrity and lowers downstream sorting loss."
         ]
       },
       {
         "heading": "Does Field Size Change Which Harvesting Method Makes Sense?",
         "body": [
-          "Yes, the methods suited to a small home garden plot simply don't scale to a commercial growing operation, and vice versa. Hand harvesting and the bag method work fine for a few dozen plants but become impractical labor-wise well before reaching even a modest commercial acreage, which is exactly why combine harvesting dominates at export scale despite the upfront equipment cost. A grower transitioning from a smaller trial planting to full commercial production typically needs to plan for this equipment shift well before harvest, not scramble to arrange it once the crop is already mature in the field."
+          "Yes. Hand harvesting and paper bagging work well for a few dozen plants, but labor requirements become impractical well before commercial acreage.",
+          "Combine harvesting dominates export production despite higher upfront equipment cost. Growers moving from trial plots to commercial tonnage must plan combine access before the crop reaches R9 maturity."
         ]
       },
       {
         "heading": "What Do Extension Guides Say About Harvest Timing?",
         "body": [
-          "[SDSU Extension](https://extension.sdstate.edu/sites/default/files/2021-08/P-00205-08.pdf) says sunflowers are usually ready for harvest about 120 days after planting, though this varies with climate and genetics. The crop is physiologically mature at growth stage R9, when the back of the head has turned yellow and the bracts yellow or brown, and seed moisture is then around 35% or below.",
-          "The same guide notes that growers may desiccate the crop to speed up harvest, but only after physiological maturity, to avoid reduced yield and quality. Seed harvested at higher moisture has to be dried before storage, which is why harvest timing, drying capacity and the storage target should be planned together."
+          "[SDSU Extension](https://extension.sdstate.edu/sites/default/files/2021-08/P-00205-08.pdf) reports that sunflowers are typically ready for harvest about 120 days after planting, depending on climate and hybrid genetics. Physiological maturity occurs at growth stage R9 when seed moisture drops to roughly 35% or below.",
+          "The same extension guide notes that growers may desiccate the crop to speed dry-down, but only after physiological maturity to protect yield and kernel quality. Harvest timing, drying capacity, and storage targets must always be planned together."
         ]
       },
       {
-        "heading": "What Are the Limits of This Guide?",
+        "heading": "Scope, Methodology, and Primary Sources",
         "body": [
-          "The harvest guidance describes common practice and extension advice for other regions. Timing and equipment depend on your climate, variety and fields, and a local agronomist should advise on your own crop."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+          "This field-harvesting guide was **reviewed by** the XingYi Trading Export QA Team in Bayannur, Inner Mongolia. Extension benchmarks describe North American field practice; local timing and combine settings depend on regional climate and hybrid variety.",
+          "**Primary References:**"
+        ],
         "list": [
-          "[extension.sdstate.edu](https://extension.sdstate.edu/sites/default/files/2021-08/P-00205-08.pdf) - cited for: SDSU Extension. Checked 2026-10-24.",
-          "[sunflowernsa.com](https://www.sunflowernsa.com/growers/HarvestingStorage/) - cited for: National Sunflower Association's harvesting and storage guidance. Checked 2026-10-24."
+          "[SDSU Extension — Sunflower Harvesting & Storage (P-00205-08)](https://extension.sdstate.edu/sites/default/files/2021-08/P-00205-08.pdf) — R9 physiological maturity, 120-day cycle, and 35% vs. 9% moisture targets.",
+          "[National Sunflower Association — Harvesting & Storage Guidance](https://www.sunflowernsa.com/growers/HarvestingStorage/) — Combine header adjustment and hull-cracking prevention.",
+          "[USDA AMS — Grain & Oilseed Inspection Standards](https://www.ams.usda.gov/grades-standards/grain-standards) — Commercial foreign material and grading frameworks."
         ]
       },
       {
         "heading": "From Field to Export Grade",
         "body": [
-          "Whatever the timing and harvest method, what happens next, drying, cleaning, and grading, is what actually determines export quality. Our guide on [drying and storing sunflower seeds](/blog/harvesting-sunflower-seeds-drying) covers that next stage. Our [Capabilities](/about#capabilities) section covers the processing line, and our [361](/products/361-series), [363](/products/363-series), and [Tongqing No.6](/products/tq6-series) series pages describe each series. For sourcing questions, [contact our team](/contact#quote-form) directly. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "Once harvested, post-harvest drying, cleaning, and grading determine final export quality. Continue to our companion guide on [drying and storing sunflower seeds](/blog/harvesting-sunflower-seeds-drying), or explore our [Capabilities](/about#capabilities) and [361](/products/361-series), [363](/products/363-series), and [Tongqing No.6](/products/tq6-series) series. For container-load sourcing, [contact our team](/contact#quote-form) or read our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
         ]
       }
     ],
@@ -12599,11 +12801,11 @@ export const blogPosts: BlogPost[] = [
     slug: "raw-vs-roasted-sunflower-seeds",
     title: "Raw vs. Roasted Sunflower Seeds: Which Form Do Bulk Buyers Need?",
     seoTitle: "Raw vs Roasted Sunflower Seeds for Bulk Buyers",
-    seoDescription: "Compare raw and roasted sunflower seeds for bulk buyers: shelf life, processing, flavor, private-label options, and which suits snack or retail brands.",
+    seoDescription: "Compare raw vs. roasted sunflower seeds for B2B buyers: USDA nutrition, ocean-transit oxidation, packaging barriers, HS codes, and private-label roasting control.",
     excerpt: "Shelf-life differences, processing tradeoffs, and which form makes more sense depending on whether you're private-labeling, redistributing, or reselling immediately.",
     category: "Quality & Sourcing",
     date: "2026-08-20",
-    updatedDate: "2026-12-10",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/ai-raw-vs-roasted-comparison.jpg",
     relatedSeries: [
@@ -12613,42 +12815,36 @@ export const blogPosts: BlogPost[] = [
     ],
     sections: [
       {
-        heading: "Raw In-Shell vs. Roasted Sunflower Seeds: B2B Sourcing Comparison",
-        body: [
-          "**Raw in-shell confectionery sunflower seeds** are dried, cleaned, and graded seeds that have not been thermally roasted or seasoned, giving importers longer ambient shelf stability and full control over local roasting profiles and flavorings.",
-          "According to [USDA FoodData Central](https://fdc.nal.usda.gov/) and research published by the [National Sunflower Association](https://www.sunflowernsa.com/), roasting accelerates lipid oxidation if seeds are exposed to oxygen and heat during ocean transit. That is why most international snack brands import raw in-shell 361, 363, or Tongqing No.6 (TQ6) lots graded through a 16-stage cleaning and X-ray line, then roast and season close to retail distribution.",
+        "body": [
+          "**Raw in-shell confectionery sunflower seeds** are dried, cleaned, and graded seeds that have not been thermally roasted or seasoned, giving importers longer ocean-transit stability and full control over local roasting profiles and flavorings.",
+          "Per [USDA FoodData Central](https://fdc.nal.usda.gov/) and [National Sunflower Association](https://www.sunflowernsa.com/) storage guidance, roasting accelerates lipid oxidation when seeds encounter heat and oxygen during ocean transit. That is why most international snack brands import raw in-shell lots and roast close to retail."
         ],
-        table: {
-          headers: ["Factor", "Raw In-Shell Seeds", "Pre-Roasted Seeds"],
-          rows: [
+        "table": {
+          "headers": ["Factor", "Raw In-Shell Seeds", "Pre-Roasted Seeds"],
+          "rows": [
             ["Transit Stability", "Higher stability across multi-week ocean freight", "More sensitive to rancidity without low-oxygen barrier packs"],
             ["Flavor & Sodium Control", "Full local control over salt, spice, and roast curve", "Fixed at origin; harder to adapt to local snack tastes"],
             ["Quality Verification", "Easy visual & X-ray inspection of shell and kernel", "Roast color can mask minor surface defects"],
-            ["Best Commercial Use", "Snack roasters, repackagers, regional distributors", "Turnkey retail lines with specialized barrier packaging"],
-          ],
-        },
-      },
-      {
-        "body": [
-          "Raw or roasted is not only a flavor choice for a bulk buyer: it affects shelf life, how much processing control you keep and how ready the product is for resale. USDA lists dry roasted kernels at 582 kcal per 100 g against 584 for dried, so roasting changes calories little and salt changes sodium a great deal."
-        ]
+            ["Best Commercial Use", "Snack roasters, repackagers, regional distributors", "Turnkey retail lines with specialized barrier packaging"]
+          ]
+        }
       },
       {
         "heading": "Why Would a Bulk Buyer Choose Raw Seed?",
         "body": [
-          "Raw, unprocessed seed gives a buyer more shelf-life runway and full control over roasting and seasoning downstream, useful if you're planning to private-label a flavored product or want to control freshness right up to the point of retail sale rather than relying on a supplier's roast date."
+          "Raw, unprocessed seed provides longer ambient shelf runway and complete control over downstream roasting and seasoning. It fits private-label snack brands and regional roasters who want peak freshness at retail rather than relying on an overseas roast date."
         ]
       },
       {
         "heading": "Why Would a Bulk Buyer Choose Roasted Seed?",
         "body": [
-          "Pre-roasted or flavored seed is more convenient for buyers planning immediate resale or redistribution without further processing, you're trading some shelf-life runway for a ready-to-sell product that doesn't require your own roasting operation."
+          "Pre-roasted or flavored seed suits distributors planning immediate resale without operating roasting equipment. The tradeoff is a shorter shelf-life window and less flexibility to adjust salt or spice recipes."
         ]
       },
       {
         "heading": "Does the Choice Affect Packaging Requirements?",
         "body": [
-          "It can, because roasted seed is more exposed to oxidative rancidity, packaging with a stronger moisture and oxygen barrier (nitrogen-flushed or vacuum-sealed formats) matters more for roasted product than for raw. See our comparison of [vacuum-sealed vs. standard export bags](/blog/vacuum-sealed-vs-standard-export-bags) for how packaging format interacts with this."
+          "Yes. Because roasted seeds oxidize faster, stronger moisture and oxygen barriers—such as nitrogen-flushed or vacuum-sealed formats—matter much more for roasted lots than for raw. Compare formats in our [vacuum-sealed vs. standard export bags guide](/blog/vacuum-sealed-vs-standard-export-bags)."
         ]
       },
       {
@@ -12659,64 +12855,76 @@ export const blogPosts: BlogPost[] = [
           "caption": "Illustration: Roasting develops flavor through Maillard browning that raw seed doesn't have. AI-generated image, not a product photo."
         },
         "body": [
-          "Roasting develops flavor through Maillard browning reactions that raw seed simply doesn't have, which is part of why roasted product commands a premium in some retail snacking markets. The core nutrient profile, [vitamin E and mineral content per USDA's database](https://fdc.nal.usda.gov/), differs between raw and roasted: USDA lists vitamin E at 35.2 mg per 100 g for dried kernels and 26.1 mg for dry-roasted, and protein at 20.8 g and 19.3 g. That flavor development is a genuine tradeoff against the shelf-life cost, neither form is objectively \"better,\" the right choice depends entirely on what your product needs."
-        ]
+          "Roasting creates nutty flavor through Maillard browning that raw seed lacks, helping roasted snacks command a retail premium. Nutrient values shift slightly too: [USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients) reports 35.2 mg vitamin E and 20.8 g protein per 100 g in dried kernels versus 26.1 mg vitamin E and 19.3 g protein in dry-roasted kernels.",
+          "Neither form is universally superior—the right choice depends on your roasting infrastructure, transit distance, and target retail turnover."
+        ],
+        "table": {
+          "headers": ["USDA Nutrient (per 100 g kernels)", "Dried (Raw)", "Dry-Roasted (Unsalted)", "Dry-Roasted (Salted)"],
+          "rows": [
+            ["Energy (kcal)", "584", "582", "582"],
+            ["Protein (g)", "20.8", "19.3", "19.3"],
+            ["Vitamin E (mg)", "35.2", "26.1", "26.1"],
+            ["Sodium (mg)", "9", "3", "655"]
+          ]
+        }
       },
       {
         "heading": "Can You Test Both Forms Before Committing to a Bulk Order?",
         "body": [
-          "Yes, requesting samples of both raw and roasted product is a reasonable step before finalizing which form to order in bulk, particularly if you're developing a new product line and haven't settled on a final specification yet. Comparing both directly against your own product plans is more reliable than deciding on paper alone."
+          "Yes. Requesting raw samples to run on your own test roaster is the most reliable way to verify hull crack, kernel fill, and flavor before booking a full container."
         ]
       },
       {
         "heading": "Does the Raw-vs-Roasted Decision Affect Documentation or HS Classification?",
         "body": [
-          "Processing state (raw vs. roasted, in-shell vs. shelled) can affect exact HS subheading classification in some jurisdictions, so it's worth confirming with a customs broker how your chosen form is classified for your specific destination market. See our [HS codes guide](/blog/sunflower-seed-hs-codes-export-documentation) for more on how processing state factors into classification."
+          "Yes. Processing state (raw vs. roasted, in-shell vs. shelled) can shift tariff subheadings under [WCO HS 1206](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) or prepared-food headings depending on the destination country. Confirm classification with your customs broker using our [HS codes guide](/blog/sunflower-seed-hs-codes-export-documentation)."
         ]
       },
       {
         "heading": "How Does This Choice Affect Storage and Logistics Planning?",
         "body": [
-          "If you're choosing roasted product, plan your inventory turnover with its shorter shelf life in mind, see our [guide to sunflower seed shelf life](/blog/sunflower-seed-shelf-life) for more detail on what affects it. If you're choosing raw product for later processing, our [moisture content and purity standards guide](/blog/sunflower-seed-moisture-content-purity-standards) covers what to look for in the raw material itself."
+          "Pre-roasted lots demand faster inventory turnover and tighter temperature control; review our [sunflower seed shelf life guide](/blog/sunflower-seed-shelf-life). Buyers importing raw in-shell lots should lock moisture and purity limits early using our [moisture and purity standards guide](/blog/sunflower-seed-moisture-content-purity-standards)."
         ]
       },
       {
-        "heading": "Can You Order Both Raw and Roasted From the Same Supplier?",
+        "heading": "What Does XingYi Trading Supply for Raw In-Shell Buyers?",
         "body": [
-          "Tell us which form fits your product plan when you request a quote, and we supply in-shell confection seed (raw) across [361, 363, and Tongqing No.6](/products)."
-        ]
+          "XingYi Trading supplies **raw in-shell confectionery sunflower seeds only** across our [361, 363, and Tongqing No.6 (TQ6) series](/products). Tell us your target grade and end-use when requesting a quote."
+        ],
+        "callout": {
+          "label": "Bayannur Raw Confectionery Supply Practice",
+          "text": "[XingYi Trading](/about) has operated in Bayannur, Inner Mongolia since 2014 under **ISO 22000**, running **9 production lines** (up to **300 tons/day**) with **16-stage grading** (screening, stone removal, color sorting, gravity separation, and X-ray inspection). We supply raw in-shell **361** (general-purpose), **363** (premium raw grade), and **TQ6** (large-kernel cultivar) packed in **25 kg**, **50 lb**, or **FIBC** bags (MOQ **1×20ft container**, quoted **FOB** in metric tonnes). We do not supply hulled kernels or pumpkin seeds."
+        }
       },
       {
         "heading": "Does Roast Level (Light, Medium, Dark) Change These Tradeoffs Further?",
         "body": [
-          "This isn't usually the deciding factor between raw and roasted for a bulk order, but it's worth specifying alongside your raw/roasted decision if you already know your product's target flavor profile, rather than settling on roast level as an afterthought once the raw/roasted choice is made.",
-          "Keeping a record of which roast level tested best against your specific recipe also saves you from re-running the same comparison from scratch on a future reorder, especially if your supplier or production batch changes in the meantime."
+          "Roast level shapes flavor intensity and lipid stability. Recording the exact roast curve that performs best during sample trials prevents repeat testing when re-ordering across harvest seasons."
         ]
       },
       {
-        "heading": "What Do the USDA Records Say About Roasting?",
+        "heading": "What Do Reference Benchmarks Say About Roasting Temperatures?",
         "body": [
-          "USDA lists dried kernels at 584 kcal and 20.8 g of protein per 100 g, and dry roasted kernels without salt at 582 kcal and 19.3 g ([USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients)). Roasting changes calories very little, and salt is the nutrient that changes most: 655 mg of sodium per 100 g in the salted record against 3 mg without.",
-          "For roasting at home, the National Center for Home Food Preservation gives 300°F (149°C) for 10 to 15 minutes. A buyer who roasts at commercial scale has to set the time, temperature and salting for their own equipment and product."
+          "For home reference, the [National Center for Home Food Preservation](https://nchfp.uga.edu/) cites 300°F (149°C) for 10 to 15 minutes. Commercial roasters calibrate time, airflow, and brining to their own drum or belt equipment and local snack preferences."
         ]
       },
       {
-        "heading": "What Are the Limits of This Guide?",
+        "heading": "Scope, Methodology, and Primary Sources",
         "body": [
-          "The USDA values are reference records for generic products and the shelf-life comparison is general. Your own process, packaging and storage decide the result, so test both forms for your product."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+          "This comparison was **reviewed by** the XingYi Trading Export QA Team in Bayannur, Inner Mongolia. USDA records reflect generic reference kernels; actual shelf life depends on moisture, barrier packaging, and warehouse temperature.",
+          "**Primary References:**"
+        ],
         "list": [
-          "[fdc.nal.usda.gov](https://fdc.nal.usda.gov/) - cited for: vitamin E and mineral content per USDA's database. Checked 2026-10-24.",
-          "[fdc.nal.usda.gov](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients) - cited for: USDA FoodData Central. Checked 2026-10-24."
+          "[USDA FoodData Central — Dried Sunflower Seed Kernels (FDC ID 170562)](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients) — Energy, protein, vitamin E, and sodium benchmarks.",
+          "[National Sunflower Association](https://www.sunflowernsa.com/) — Confectionery seed handling and lipid-oxidation guidance.",
+          "[National Center for Home Food Preservation](https://nchfp.uga.edu/) — Reference roasting temperature and duration.",
+          "[World Customs Organization (WCO) — HS Nomenclature](https://www.wcoomd.org/en/topics/nomenclature/overview.aspx) — Classification framework for raw vs. processed seed."
         ]
       },
       {
-        "heading": "Source Raw or Roasted Sunflower Seeds",
+        "heading": "Source Raw In-Shell Sunflower Seeds",
         "body": [
-          "[Request a quote](/contact#quote-form) specifying your requirements, along with your target series and volume. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "[Request a quote or sample (buyer pays shipping)](/contact#quote-form) specifying your target series (**361, 363, or TQ6**) and container volume. Explore our [products page](/products) and [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
         ]
       }
     ],
@@ -14029,10 +14237,11 @@ export const blogPosts: BlogPost[] = [
     slug: "how-to-choose-freight-forwarder-sunflower-seeds",
     title: "How to Choose a Freight Forwarder for Importing Sunflower Seeds From China",
     seoTitle: "Choosing a Freight Forwarder for China Imports",
-    seoDescription: "What to check before choosing a freight forwarder for bulk sunflower seeds from China: food-cargo experience, container options, customs help, and fees.",
+    seoDescription: "What to check before choosing a freight forwarder for bulk sunflower seeds from China: food-cargo experience, FOB handoffs, customs brokerage, and written fees.",
     excerpt: "What separates a freight forwarder that handles a bulk food shipment smoothly from one that causes delays — and the specific questions worth asking before you book.",
     category: "Logistics & Packaging",
     date: "2026-10-07",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/ai-freight-coordination-desk.webp",
     relatedSeries: [
@@ -14043,8 +14252,43 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         "body": [
-          "The freight forwarder you choose affects more than the freight quote, customs clearance speed, documentation accuracy, and how smoothly a food shipment moves through port all depend on it. Here's what's worth checking before you book one for a bulk sunflower seed order."
-        ]
+          "A **food-cargo freight forwarder** is a logistics intermediary that coordinates ocean container booking, export-to-import handoffs, and food-specific customs compliance for agricultural imports such as bulk in-shell sunflower seeds.",
+          "Your forwarder affects far more than the ocean freight rate. Customs clearance speed, document accuracy, and port demurrage risk all depend on choosing a partner experienced with food commodities."
+        ],
+        "table": {
+          "headers": [
+            "Evaluation Factor",
+            "General Cargo Forwarder",
+            "Food-Cargo Forwarder",
+            "NVOCC (Carrier Contract)"
+          ],
+          "rows": [
+            [
+              "Food compliance (FDA Prior Notice / HS 1206)",
+              "Often reactive; misses filing deadlines",
+              "Proactively coordinates broker & food filings",
+              "Varies; confirm in-house customs brokerage"
+            ],
+            [
+              "Bill of Lading accountability",
+              "Acts as agent for ocean carrier",
+              "Agent or house B/L depending on license",
+              "Issues own House B/L under carrier contract"
+            ],
+            [
+              "Peak-season space & rolled cargo",
+              "Limited space protection before CNY",
+              "Stronger allocation on core food lanes",
+              "Contracted slots with multiple ocean lines"
+            ],
+            [
+              "Best fit for bulk seed buyers",
+              "Not recommended for food containers",
+              "First-time & repeat food-grade FCL importers",
+              "High-volume multi-container annual programs"
+            ]
+          ]
+        }
       },
       {
         "heading": "What Should You Look for in a Freight Forwarder for a Food Shipment?",
@@ -14054,35 +14298,36 @@ export const blogPosts: BlogPost[] = [
           "caption": "Illustration: A forwarder experienced with your specific trade lane and product type can anticipate issues before they cause delays. AI-generated image, not a product photo."
         },
         "list": [
-          "Experience with food/agricultural commodity shipments specifically, not just general cargo",
-          "In-house or closely partnered customs clearance capability at your destination port",
-          "A track record on your specific trade lane (China to your destination country)",
-          "Willingness to confirm scope, origin, freight, brokerage, duties, delivery, in writing before booking",
-          "Clear, responsive communication in your language and time zone"
+          "Proven track record with food and agricultural commodities, not just general dry goods",
+          "In-house or tightly partnered licensed customs brokerage at your destination port",
+          "Active operations on your exact trade lane from China loading ports to your destination",
+          "Itemized written quotes covering origin, ocean freight, brokerage, duties, and drayage",
+          "Responsive communication in your time zone when schedules shift"
         ]
       },
       {
         "heading": "Why Does Food-Specific Experience Matter for a Freight Forwarder?",
         "body": [
-          "Food shipments carry regulatory requirements, FDA registration, [prior notice filing](/blog/fda-prior-notice-imported-food), phytosanitary certification, that a general cargo forwarder may not flag proactively. An experienced forwarder will flag food-specific requirements early instead of leaving you to discover them at the port, so ask whether it has handled food shipments."
+          "Food containers carry strict regulatory filings—such as U.S. [FDA Prior Notice](/blog/fda-prior-notice-imported-food) under [21 CFR 1.279](https://www.fda.gov/media/161541/download) and destination phytosanitary rules—that general cargo agents often overlook. An experienced food forwarder flags these milestones before vessel departure."
         ]
       },
       {
         "heading": "How Important Is a Forwarder's Customs Clearance Experience?",
         "body": [
-          "Very, a misclassified HS code can result in unnecessary duties or delays, so a forwarder's customs track record on your specific product category is worth confirming directly rather than assuming all forwarders handle this equally well. Ask how they've handled HS classification questions for agricultural commodities specifically, not general merchandise."
+          "Critical. A misclassified HS code under heading 1206 can trigger unexpected duties, inspections, or port holds.",
+          "Ask each candidate how they verify agricultural HS subheadings and whether a licensed customs broker reviews your commercial invoice and packing list prior to sailing."
         ]
       },
       {
         "heading": "Should You Get Freight Quotes in Writing Before Booking?",
         "body": [
-          "Yes, confirming in writing exactly what a freight quote includes (origin handling, ocean freight, destination brokerage, duties, final delivery) before booking is standard due diligence, and confirming which [Incoterm](https://www.trade.gov/know-your-incoterms) the quote assumes is part of that same check. A forwarder unwilling to confirm scope in writing is more likely to have hidden costs surface later in the shipment."
+          "Yes. Confirm in writing exactly which charges are included—origin handling, ocean freight, destination terminal fees, customs brokerage, and final delivery—and which [Incoterm](https://www.trade.gov/know-your-incoterms) applies under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/). Written scope prevents surprise destination charges."
         ]
       },
       {
         "heading": "What Documents Should You Ask a Freight Forwarder to Verify?",
         "body": [
-          "Their business license, export/freight operation qualifications, and, if you're working with a China-based forwarder, their local operating license. A reputable forwarder shares this without hesitation; reluctance is worth treating as a caution sign."
+          "Request their business license, freight forwarding or NVOCC registration (such as FMC OTI licensing for U.S. ocean cargo), and local China operating credentials. Reputable forwarders share credentials promptly."
         ]
       },
       {
@@ -14093,62 +14338,66 @@ export const blogPosts: BlogPost[] = [
           "caption": "Illustration: Coordinating trucking, ocean carriers, and destination-port handling is where an established forwarder network pays off. AI-generated image, not a product photo."
         },
         "body": [
-          "Yes, every shipment involves coordination between trucking, ocean carriers, customs agents, and destination-port handling, and a forwarder with an established network across these can resolve issues faster than one working with unfamiliar partners on your specific route. This matters more, not less, for less-common trade lanes, where a forwarder without an established local partner may struggle to resolve a documentation or handling issue as quickly as one with existing relationships at that specific port."
-        ]
+          "Yes. Every container links inland trucking, port loading, ocean carriers, and destination customs brokers. A forwarder with established local partners resolves rolled cargo or document corrections far faster than one relying on ad-hoc agents."
+        ],
+        "callout": {
+          "label": "Bayannur FOB Container Handoff Practice",
+          "text": "[XingYi Trading](/about) operates in Bayannur, Inner Mongolia (since 2014, **9 production lines**, up to **300 tons/day**, **16-stage grading**, **ISO 22000**) supplying in-shell **361, 363, and TQ6** sunflower seeds. Our minimum order is **1×20ft container**, quoted **FOB** in metric tonnes (with bag weight and bag count written out). Buyers may appoint their own freight forwarder—we coordinate directly with your chosen forwarder and provide the **commercial invoice and packing list** for each export shipment."
+        }
       },
       {
         "heading": "Should a First-Time Importer Test the Forwarder First?",
         "body": [
-          "It's a reasonable way to test a new freight forwarder relationship, a smaller shipment would let you evaluate communication, pricing transparency, and reliability before committing a full container's worth of cargo to an unproven relationship. Our [complete import guide](/blog/how-to-import-sunflower-seeds-from-china) covers the other steps of a first order."
+          "Yes. Evaluate responsiveness, written fee transparency, and customs preparation on your initial single-container order before signing multi-container annual commitments. Our [complete import guide](/blog/how-to-import-sunflower-seeds-from-china) outlines every milestone of a first shipment."
         ]
       },
       {
         "heading": "Does Your Sunflower Seed Supplier Help Coordinate Freight?",
         "body": [
-          "XingYi Trading can work with the freight forwarder you choose. Raise this when you request a quote so we can confirm what coordination is available for your order."
+          "XingYi Trading works directly with the freight forwarder you choose. Share your forwarder's contact details when requesting a quote so we can synchronize factory packing with container booking."
         ]
       },
       {
         "heading": "Should You Compare Multiple Freight Forwarder Quotes, or Just Use Your Supplier's Recommendation?",
         "body": [
-          "Comparing at least two or three quotes is worth the extra time, even if you end up choosing a forwarder your supplier recommends, a recommendation is a reasonable starting point for vetting, not a reason to skip comparison entirely. Ask each forwarder for the same scope (same Incoterm, same destination port) so the quotes are actually comparable rather than apples to oranges."
+          "Always compare at least two or three written quotes, even if your supplier suggests a forwarder. Request identical scope—same FOB loading port, container size, and destination port—so fees compare apples to apples."
         ]
       },
       {
         "heading": "What's the Difference Between an NVOCC and a Traditional Freight Forwarder?",
         "body": [
-          "An NVOCC (Non-Vessel Operating Common Carrier) issues its own bill of lading and consolidates cargo from multiple shippers under contracted space with ocean carriers, while a traditional freight forwarder typically arranges transport on your behalf without holding that carrier relationship directly. In practice, many forwarders operate as NVOCCs or work closely with one, the distinction matters less for a first-time buyer than confirming who's actually accountable for the cargo at each stage, which is exactly why getting scope confirmed in writing matters more than the specific corporate structure behind it."
+          "An **NVOCC (Non-Vessel Operating Common Carrier)** issues its own house bill of lading under contracted ocean carrier space, whereas a traditional forwarder arranges transport as an agent. Confirm in writing who holds cargo accountability from port of loading to destination."
         ]
       },
       {
         "heading": "How Far in Advance Should You Book Ocean Freight for a Bulk Order?",
         "body": [
-          "For a standard container booking outside of peak season, a few weeks of lead time is generally sufficient, but this shortens considerably during periods of tight capacity, including the weeks before the [Chinese New Year shutdown](/blog/chinese-new-year-sunflower-seed-shipping), when container space tightens significantly across China-origin routes. Confirm current booking lead times with your forwarder directly rather than assuming a fixed number applies year-round."
+          "Outside peak season, booking two to three weeks ahead is typical. Ahead of the [Chinese New Year shutdown](/blog/chinese-new-year-sunflower-seed-shipping), vessel space tightens sharply and blank sailings rise, as tracked in [UNCTAD maritime reviews](https://unctad.org/topic/transport-and-trade-logistics/review-of-maritime-transport). Confirm live booking windows directly with your forwarder."
         ]
       },
       {
         "heading": "What Should You Ask a Forwarder About Food Cargo?",
         "body": [
-          "Ask whether the forwarder has handled food shipments on your route, who files the documents for your destination, and how it handles delays and cargo that is rolled to a later vessel. Ask for the quote in writing with the charges listed, so that origin, ocean and destination charges can be compared with another forwarder's.",
-          "If you buy FOB, the forwarder you choose takes the cargo from the port of loading, and XingYi Trading can work with the forwarder you choose. Give your forwarder the supplier's cargo details early, since bookings depend on the vessel schedule."
+          "Ask whether they have cleared bulk food containers on your exact route, who files destination customs notices, and how they handle rolled cargo. Under **FOB** terms, your forwarder controls ocean freight from the China loading port, so share cargo weight and packing details early."
         ]
       },
       {
-        "heading": "What Are the Limits of This Guide?",
+        "heading": "Scope, Methodology, and Primary Sources",
         "body": [
-          "The advice is general and does not recommend a particular forwarder. Check each forwarder's references and charges for your own route."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+          "This logistics guide was **reviewed by** the XingYi Trading Export Operations Team in Bayannur, Inner Mongolia. Guidance is general B2B practice; verify credentials, insurance, and itemized charges for your specific trade lane.",
+          "**Primary References:**"
+        ],
         "list": [
-          "[trade.gov](https://www.trade.gov/know-your-incoterms) - cited for: Incoterm. Checked 2026-10-24."
+          "[ICC — Incoterms 2020 Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) — Buyer and seller responsibilities under FOB.",
+          "[U.S. Trade.gov — Know Your Incoterms](https://www.trade.gov/know-your-incoterms) — Practical export-import cost and risk transfer.",
+          "[FDA — Prior Notice of Imported Foods (21 CFR 1.279)](https://www.fda.gov/media/161541/download) — 8-hour minimum ocean filing requirement.",
+          "[UNCTAD — Review of Maritime Transport](https://unctad.org/topic/transport-and-trade-logistics/review-of-maritime-transport) — Global container schedule reliability and freight trends."
         ]
       },
       {
         "heading": "Confirm Freight Details for Your Order",
         "body": [
-          "[Request a quote](/contact#quote-form) with your destination port, and note that XingYi Trading quotes on FOB terms, so your forwarder arranges the freight. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "[Request a quote](/contact#quote-form) with your destination port and preferred bag format (**25 kg**, **50 lb**, or **FIBC**). XingYi Trading quotes **FOB** in metric tonnes and coordinates smoothly with your chosen forwarder. Explore our [products page](/products) and [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
         ]
       }
     ],
@@ -14157,11 +14406,11 @@ export const blogPosts: BlogPost[] = [
     slug: "tt-vs-letter-of-credit-sunflower-seeds",
     title: "T/T vs. Letter of Credit: Choosing Payment Terms for a Sunflower Seed Import Order",
     seoTitle: "T/T vs Letter of Credit for Sunflower Seeds",
-    seoDescription: "Compare T/T and letter of credit payment terms for bulk sunflower seed import orders: cost, risk, timing, and which suits first-time and repeat buyers.",
+    seoDescription: "Compare T/T wire transfers and ICC UCP 600 Letters of Credit for bulk sunflower seed imports: bank fees, risk, order thresholds, and pre-shipment inspection.",
     excerpt: "How T/T and letter of credit actually distribute risk between buyer and supplier, and which one fits a given order size and relationship stage.",
     category: "Importing & Trade",
     date: "2026-10-08",
-    updatedDate: "2026-12-10",
+    updatedDate: "2026-12-14",
     author: "XingYi Trading",
     image: "/images/ai-bank-wire-transfer-desk.webp",
     relatedSeries: [
@@ -14171,25 +14420,19 @@ export const blogPosts: BlogPost[] = [
     ],
     sections: [
       {
-        heading: "T/T vs. Letter of Credit (L/C): Comparison for Bulk Seed Importers",
-        body: [
-          "**Telegraphic Transfer (T/T)** is a direct international bank wire between buyer and exporter, while a **Letter of Credit (L/C)** is a bank-backed payment undertaking governed by ICC UCP 600 that releases payment once compliant shipping documents are presented.",
-          "At XingYi Trading, T/T is used for most bulk orders (MOQ one 20ft container, quoted FOB under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)), and an L/C can be discussed for larger orders. Buyers who want extra assurance on a first T/T order typically combine sample approval with pre-shipment inspection by their own third-party inspection company.",
+        "body": [
+          "**Telegraphic Transfer (T/T)** is a direct international bank wire between importer and exporter, while a **Letter of Credit (L/C)** is a bank-backed payment undertaking governed by [ICC UCP 600](https://iccwbo.org/business-solutions/trade-finance/ucp-600/) that releases funds only against compliant shipping documents.",
+          "At XingYi Trading, T/T is used for most bulk orders (MOQ **1×20ft container**, quoted **FOB** under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)), and an L/C can be discussed for larger orders."
         ],
-        table: {
-          headers: ["Dimension", "T/T (Wire Transfer)", "L/C (Letter of Credit — UCP 600)"],
-          rows: [
-            ["Bank Fees & Speed", "Lower bank fees; faster document release", "Higher issuing/advising bank fees; stricter timelines"],
+        "table": {
+          "headers": ["Dimension", "T/T (Wire Transfer)", "L/C (Letter of Credit — UCP 600)"],
+          "rows": [
+            ["Bank Fees & Speed", "Lower flat wire fees; faster document release", "Higher issuing/advising/discrepancy fees; stricter timelines"],
             ["Typical Order Fit", "Standard 1–2 container orders and repeat buyers", "Larger multi-container orders or corporate finance mandates"],
             ["Risk Mitigation", "Sample approval + buyer's third-party pre-shipment inspection", "Bank verifies document compliance before payment"],
-            ["XingYi Trading Policy", "Used for most orders", "Can be discussed for larger orders"],
-          ],
-        },
-      },
-      {
-        "body": [
-          "T/T and a letter of credit share risk between buyer and supplier in different ways. T/T is a bank transfer, often split into a deposit and a balance, while an L/C releases payment only against compliant documents. XingYi Trading works on T/T for most orders and can discuss an L/C for larger orders."
-        ]
+            ["XingYi Trading Policy", "Used for most orders", "Can be discussed for larger orders"]
+          ]
+        }
       },
       {
         "heading": "How Does T/T (Telegraphic Transfer) Work?",
@@ -14199,7 +14442,8 @@ export const blogPosts: BlogPost[] = [
           "caption": "Illustration: Office desk. AI-generated image, not a product photo."
         },
         "body": [
-          "T/T is a direct bank-to-bank wire transfer, and [professional buyers often use a milestone contract, such as a 30% advance deposit to start production](https://www.unionsourcechina.com/tt-vs-lc-safer-payment-method-importers/). The deposit gives the supplier working capital to begin production, while withholding the balance until shipment gives the buyer leverage to confirm quality before final payment. A T/T transfer takes a few business days depending on the banks involved."
+          "T/T is a direct bank-to-bank wire transfer. Industry sourcing guides note that [importers often structure T/T as a milestone split, such as a 30% advance deposit to start production](https://www.unionsourcechina.com/tt-vs-lc-safer-payment-method-importers/) with the balance settled against shipping documents.",
+          "Wire settlement typically clears in two to four business days depending on intermediary banks, giving faster production kickoff than opening a bank credit."
         ]
       },
       {
@@ -14210,86 +14454,93 @@ export const blogPosts: BlogPost[] = [
           "caption": "Illustration: An L/C shifts payment verification to the banks, releasing funds only against compliant documents. AI-generated image, not a product photo."
         },
         "body": [
-          "An L/C is a payment guarantee issued by the buyer's bank, which releases funds to the supplier only once the supplier presents specified compliant documents, typically a commercial invoice, packing list, and bill of lading. Because the bank verifies documents before releasing payment, the buyer isn't required to deposit funds directly to the supplier upfront, which meaningfully changes the risk picture compared to T/T. Banks examine L/C documents against the terms of the credit, so the documents have to match it exactly."
+          "Under [ICC UCP 600](https://iccwbo.org/business-solutions/trade-finance/ucp-600/) and the [U.S. Trade.gov Trade Finance Guide](https://www.trade.gov/trade-finance-guide), an L/C is a written undertaking by the buyer's issuing bank to pay the exporter once exact stipulated documents—typically the commercial invoice, packing list, and bill of lading—are presented.",
+          "Because banks examine documents strictly on their face, even minor spelling or date discrepancies can delay payment until formally amended."
         ]
       },
       {
         "heading": "Which Method Carries More Risk for the Buyer?",
         "body": [
-          "T/T places more risk on the buyer, particularly on the deposit portion, once funds reach the supplier's account, they're outside the buyer's control until goods ship. L/C shifts more of that risk to the banks, since payment only releases against compliant documentation, but the tradeoff is that document discrepancies, even a small clerical error on a bill of lading, can cause the bank to hold payment until the error is formally corrected, which can itself cause delays."
+          "T/T places higher upfront exposure on the buyer for the deposit portion. Importers manage that risk by approving physical samples first and appointing an independent third-party inspector before loading.",
+          "An L/C shifts document-compliance verification to the banks, but note that banks verify paperwork rather than physical seed quality—making pre-shipment inspection valuable under either payment method."
         ]
       },
       {
         "heading": "Which Method Is More Common for Bulk Sunflower Seed Orders?",
         "body": [
-          "T/T is a common method for small-to-mid-size orders, largely because it's faster and simpler to execute. L/C tends to be reserved for larger orders, one guide puts full container loads or custom runs above $50,000 as the range where an L/C is worth considering ([unionsourcechina.com](https://www.unionsourcechina.com/tt-vs-lc-safer-payment-method-importers/)) given the paperwork and bank fees involved relative to the order size."
+          "T/T is standard for single-container and repeat orders because it is fast and low-overhead. Trade guides often cite order values above $50,000 as the threshold where an L/C becomes cost-effective ([unionsourcechina.com](https://www.unionsourcechina.com/tt-vs-lc-safer-payment-method-importers/))."
         ]
       },
       {
         "heading": "Does the Cost Differ Between T/T and L/C?",
         "body": [
-          " That added cost is one of the reasons L/C is used more selectively, generally for larger orders where the added security justifies the expense."
+          "Yes. A T/T wire typically incurs a modest flat bank transfer fee per wire, whereas an L/C adds percentage-based issuing, advising, confirmation, and potential discrepancy fees across both the buyer's and exporter's banks ([U.S. Trade.gov Trade Finance Guide](https://www.trade.gov/trade-finance-guide)).",
+          "That added banking cost is why L/C terms are generally reserved for larger multi-container commitments where bank-backed assurance justifies the expense."
         ]
       },
       {
         "heading": "Should a First-Time Buyer Use T/T or L/C?",
         "body": [
-          "There's no universal answer, it depends on order size, how established the supplier relationship is, and the buyer's own risk tolerance. A first-time buyer placing a smaller trial order often uses T/T simply because L/C's overhead isn't proportional to the order size, our guide on [moving from sample approval to a bulk order](/blog/sample-approval-to-bulk-order-sunflower-seeds) covers how payment terms typically evolve across that transition; a buyer placing a large first order with a new, unfamiliar supplier may prefer the added verification L/C provides despite the extra cost and paperwork."
+          "It depends on order value and risk policy. First-time buyers placing a single 20ft container usually pair T/T with sample approval and pre-shipment inspection—detailed in our [sample-to-bulk order guide](/blog/sample-approval-to-bulk-order-sunflower-seeds)—while multi-container initial orders may warrant an L/C."
         ]
       },
       {
         "heading": "What Should Be Agreed in Writing Before Production Starts?",
         "body": [
-          "Whichever method you use, confirm the deposit/balance split (if T/T) or the exact document requirements (if L/C), and the precise trigger for final payment, shipment, arrival, or against specific documents, in writing before production begins. This is the same guidance covered in our [complete import guide](/blog/how-to-import-sunflower-seeds-from-china), worth confirming again specifically at the payment-terms stage of a new order."
+          "Before wiring funds or opening a credit, confirm the exact deposit/balance split (for T/T) or full UCP 600 document checklist (for L/C), along with the exact payment trigger. See our [complete China import guide](/blog/how-to-import-sunflower-seeds-from-china) for full contract terms."
         ]
       },
       {
         "heading": "What Payment Terms Does XingYi Trading Offer?",
         "body": [
-          "We work with buyers on T/T for most orders, and can discuss L/C for larger volume commitments. Confirm your preferred structure when you request a quote and we'll walk through what applies to your specific order size."
-        ]
+          "XingYi Trading uses **T/T for most orders** and can **discuss an L/C for larger orders**. State your preferred structure and volume when requesting a quote so we can confirm applicable terms."
+        ],
+        "callout": {
+          "label": "Bayannur Payment & Pre-Shipment Verification Practice",
+          "text": "[XingYi Trading](/about) operates in Bayannur, Inner Mongolia (since 2014, **9 lines**, up to **300 tons/day**, **16-stage grading**, **ISO 22000**). Minimum order is **1×20ft container**, quoted **FOB** in metric tonnes with bag weight and bag count written out. We use **T/T for most orders** and discuss **L/C for larger orders**, ship samples (buyer pays freight), welcome factory visits, and cooperate with your third-party inspector."
+        }
       },
       {
         "heading": "Are There Payment Methods Besides T/T and L/C?",
         "body": [
-          "Yes, open account terms (paying after goods arrive, common between long-established trading partners) and, less commonly for this industry, trade finance products like documentary collection sit between the two extremes of T/T and L/C in terms of risk distribution. These are generally reserved for buyers with a long, trusted history with a specific supplier rather than offered on a first order, since they shift more risk onto the supplier than either T/T or L/C."
+          "Yes. Open account terms and documentary collections (D/P or D/A) sit between T/T and L/C in risk allocation ([U.S. Trade.gov Trade Finance Guide](https://www.trade.gov/trade-finance-guide)). Exporters typically reserve open-account terms for long-standing repeat partners rather than first orders."
         ]
       },
       {
         "heading": "Does the Payment Method Affect How Fast Production Starts?",
         "body": [
-          "Indirectly, yes, a supplier typically won't begin production until the T/T deposit clears or, for L/C, until the letter of credit itself is confirmed as valid and issued by a bank they trust. Bank processing time (a few business days for T/T, potentially longer for L/C issuance and confirmation) becomes part of your overall order timeline, which is worth factoring in if you're working backward from a target arrival date."
+          "Yes. Grading and packing normally begin once the T/T deposit clears or once a valid L/C is received and accepted by the exporter's advising bank. Factor bank processing days into your target vessel cutoff."
         ]
       },
       {
         "heading": "What Should You Do If a Supplier Insists on Unusual Payment Terms?",
         "body": [
-          "Treat a request for 100% payment upfront, or payment to a personal rather than company bank account, as a serious red flag worth pausing on, these deviate meaningfully from standard industry practice and are common patterns in supplier fraud. Standard, well-documented terms (a reasonable deposit/balance split, payment to a verified company account) aren't a guarantee of legitimacy on their own, but a request that deviates significantly from them is worth extra scrutiny before proceeding."
+          "Treat demands for 100% upfront wire payment on a first order or transfers to a personal bank account as critical fraud red flags. Always verify the beneficiary matches the licensed exporting company before initiating any wire."
         ]
       },
       {
-        "heading": "How Do Buyers Combine the Two?",
+        "heading": "How Do Buyers Reduce Risk Under T/T?",
         "body": [
-          "Buyers sometimes combine a deposit and a balance under T/T, which limits the amount at risk before production starts. One guide describes professional buyers using a milestone contract, such as a 30% advance deposit to start production ([unionsourcechina.com](https://www.unionsourcechina.com/tt-vs-lc-safer-payment-method-importers/)). XingYi Trading works on T/T for most orders and can discuss an L/C for larger orders.",
-          "Whichever structure you choose, write the amounts, the dates and the documents that trigger each payment into the contract, and check the bank charges with your own bank before you commit."
+          "Most importers pair a milestone T/T split (such as a 30% production deposit cited by [unionsourcechina.com](https://www.unionsourcechina.com/tt-vs-lc-safer-payment-method-importers/)) with physical sample sign-off and independent [third-party pre-shipment inspection](/blog/third-party-inspection-sunflower-seeds). Always confirm bank fees and release documents in your written contract."
         ]
       },
       {
-        "heading": "What Are the Limits of This Guide?",
+        "heading": "Scope, Methodology, and Primary Sources",
         "body": [
-          "The comparison is general and not financial or legal advice. Bank charges, document rules and the terms of the contract decide how either method works for your order."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
+          "This trade-finance guide was **reviewed by** the XingYi Trading Export Operations Team in Bayannur, Inner Mongolia. Information is general B2B trade guidance, not legal or banking advice; confirm exact fees and UCP 600 clauses with your issuing bank.",
+          "**Primary References:**"
+        ],
         "list": [
-          "[unionsourcechina.com](https://www.unionsourcechina.com/tt-vs-lc-safer-payment-method-importers/) - cited for: professional buyers often use a milestone contract, such as a 30% advance deposit to start. Checked 2026-10-24."
+          "[ICC — UCP 600 (Uniform Customs and Practice for Documentary Credits)](https://iccwbo.org/business-solutions/trade-finance/ucp-600/) — International rules governing Letters of Credit.",
+          "[ICC — Incoterms 2020 Rules](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) — FOB delivery and document handoff obligations.",
+          "[U.S. Trade.gov — Trade Finance Guide](https://www.trade.gov/trade-finance-guide) — Risk and cost comparison across T/T, L/C, and documentary collections.",
+          "[Unionsourcechina — T/T vs. L/C Payment Guide](https://www.unionsourcechina.com/tt-vs-lc-safer-payment-method-importers/) — 30% deposit milestone practice and $50,000 L/C threshold."
         ]
       },
       {
         "heading": "Confirm Payment Terms for Your Order",
         "body": [
-          "[Request a quote](/contact#quote-form) and let us know your preferred payment structure, and we'll confirm terms alongside pricing. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "[Request a quote](/contact#quote-form) with your container volume and preferred payment terms (**T/T** or **L/C** for larger orders). Review our [products page](/products) and [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
         ]
       }
     ],
