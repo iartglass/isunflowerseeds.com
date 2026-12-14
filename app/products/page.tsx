@@ -9,7 +9,7 @@ import { ConfirmedBuyingTerms } from "@/components/confirmed-buying-terms"
 import { SchemaWebPage, SchemaBreadcrumb, SchemaFAQ, SchemaItemList } from "@/components/schema"
 import { pageSocial } from "@/lib/seo"
 
-const pageTitle = "Sunflower Seeds Wholesale: 361, 363 & TQ6"
+const pageTitle = "Striped Sunflower Seeds Bulk & Wholesale — 361, 363, TQ6"
 const pageDescription =
   "Sunflower seeds wholesale from Bayannur: ISO 22000, 16-stage QC in-shell 361, 363 & TQ6 grades. MOQ 1x20ft container, FOB quotes in metric tonnes."
 
@@ -50,13 +50,42 @@ export default function ProductsPage() {
         />
         <div className="relative z-20 container mx-auto px-4 h-full flex flex-col justify-center items-center text-center">
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-3 md:mb-4">
-            Sunflower Seeds Wholesale (In-Shell Confectionery)
+            Striped Sunflower Seeds Bulk &amp; Wholesale (In-Shell)
           </h1>
-          <p className="text-base sm:text-lg md:text-xl text-white/90 max-w-xl sm:max-w-2xl">
-            Direct from Bayannur, Inner Mongolia: ISO 22000 graded 361, 363, and TQ6 in-shell sunflower seeds with 16-stage QC, MOQ 1×20ft container, and FOB quotes.
+          <p className="text-base sm:text-lg md:text-xl text-white/90 max-w-xl sm:max-w-2xl mb-7">
+            Direct from Bayannur, Inner Mongolia: ISO 22000 graded 361, 363, and TQ6 in-shell confectionery seeds — 16-stage optical &amp; X-ray QC, MOQ 1×20ft FCL.
           </p>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <Button asChild size="lg" className="bg-amber-500 hover:bg-amber-600 text-black font-semibold text-base px-6 py-3 h-auto">
+              <Link href="/contact#quote-form">
+                Request FOB Container Quote
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
+            <a
+              href="https://wa.me/8618653369950?text=Hello%20XingYi%20Trading%2C%20I%27d%20like%20to%20compare%20FOB%20pricing%20for%20361%2C%20363%2C%20and%20TQ6%20in-shell%20sunflower%20seeds."
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cta-pos="products_hero"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#25D366] hover:bg-[#1fb857] text-white font-semibold text-base px-6 py-3 transition-colors"
+            >
+              Chat on WhatsApp
+            </a>
+          </div>
         </div>
       </section>
+
+      {/* B2B Trust Strip */}
+      <div className="bg-gray-900 text-white border-b border-gray-800">
+        <div className="container mx-auto px-4 py-3.5">
+          <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-base text-gray-200">
+            <span>ISO 22000 Certified Plant</span>
+            <span>9 Lines · 300 Tons/Day</span>
+            <span>MOQ: 1×20ft FCL (FOB)</span>
+            <span>25 kg · 50 lb · FIBC</span>
+          </div>
+        </div>
+      </div>
 
       {/* Products Overview */}
       <section className="py-12 md:py-20 bg-white dark:bg-gray-900">

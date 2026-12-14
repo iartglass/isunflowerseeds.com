@@ -17,7 +17,7 @@ import { Button } from "@/components/ui/button"
 import { SchemaWebPage, SchemaBreadcrumb } from "@/components/schema"
 import { pageSocial } from "@/lib/seo"
 
-const pageTitle = "About XingYi Trading, Bayannur Since 2014"
+const pageTitle = "Inner Mongolia XingYi Trading Co., Ltd — Bayannur Exporter"
 const pageDescription =
   "Inner Mongolia XingYi Trading Co., Ltd, operating in Bayannur since 2014: in-shell confection sunflower seeds, 9 lines, 300 t/day, ISO 22000."
 
@@ -50,11 +50,29 @@ export default function AboutPage() {
           priority
         />
         <div className="relative z-20 container mx-auto px-4 h-full flex flex-col justify-center items-center text-center">
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">About XingYi Trading</h1>
-          <p className="text-xl text-white/90 max-w-2xl">
-            Premium sunflower seeds, cultivated and processed in Bayannur, Inner Mongolia — China's sunflower
-            capital — since 2014.
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4">
+            Inner Mongolia XingYi Trading Co., Ltd
+          </h1>
+          <p className="text-lg md:text-xl text-white/90 max-w-2xl mb-7">
+            ISO 22000-certified in-shell confectionery sunflower seed processor in Bayannur, Inner Mongolia — operating since 2014 across 9 lines (300 tons/day).
           </p>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <Button asChild size="lg" className="bg-amber-500 hover:bg-amber-600 text-black font-semibold text-base px-6 py-3 h-auto">
+              <Link href="/contact#quote-form">
+                Request FOB Quote / Sample
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
+            <a
+              href="https://wa.me/8618653369950?text=Hello%20XingYi%20Trading%2C%20I%27d%20like%20to%20connect%20with%20your%20Bayannur%20export%20team%20about%20bulk%20in-shell%20sunflower%20seeds."
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cta-pos="about_hero"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#25D366] hover:bg-[#1fb857] text-white font-semibold text-base px-6 py-3 transition-colors"
+            >
+              Chat on WhatsApp
+            </a>
+          </div>
         </div>
       </section>
 
