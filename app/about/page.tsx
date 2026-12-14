@@ -45,6 +45,7 @@ export default function AboutPage() {
           src="/images/20210810160139o.jpg"
           alt="Inner Mongolia XingYi Trading Co., Ltd facility entrance sign, Linhe District, Bayannur"
           fill
+          sizes="100vw"
           className="object-cover"
           priority
         />
@@ -200,6 +201,7 @@ export default function AboutPage() {
                 src="/images/global-export-map.jpg"
                 alt="XingYi Trading facility gate with global export markets"
                 fill
+                sizes="(max-width: 768px) 100vw, 50vw"
                 className="object-cover"
               />
             </div>
@@ -223,7 +225,7 @@ export default function AboutPage() {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto mb-16">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto mb-10">
             {capabilityStats.map((stat, index) => (
               <div
                 key={index}
@@ -238,6 +240,32 @@ export default function AboutPage() {
             ))}
           </div>
 
+          <div className="max-w-6xl mx-auto mb-12 rounded-2xl border border-amber-200 dark:border-amber-900/50 bg-amber-50/70 dark:bg-amber-900/15 p-6 sm:p-8">
+            <div className="grid md:grid-cols-3 gap-6 text-base">
+              <div>
+                <h3 className="font-bold text-gray-900 dark:text-white mb-2">ISO 22000 Food Safety System</h3>
+                <p className="text-gray-700 dark:text-gray-300">
+                  Our Bayannur processing facility operates under ISO 22000 food safety management across all 9 production lines (not certified organic; no non-GMO or pesticide-free claims).
+                </p>
+              </div>
+              <div>
+                <h3 className="font-bold text-gray-900 dark:text-white mb-2">16-Stage Grading &amp; Inspection</h3>
+                <p className="text-gray-700 dark:text-gray-300">
+                  Every lot of 361, 363, and TQ6 in-shell seeds passes through screening, destoning, optical color sorting, gravity separation, and inline X-ray inspection.
+                </p>
+              </div>
+              <div>
+                <h3 className="font-bold text-gray-900 dark:text-white mb-2">Third-Party &amp; Factory Verification</h3>
+                <p className="text-gray-700 dark:text-gray-300">
+                  Buyers are welcome to inspect the Linhe District plant in person or appoint an independent pre-shipment inspector before container dispatch.{" "}
+                  <Link href="/spec-sheet" className="underline decoration-dotted font-semibold text-amber-800 dark:text-amber-300 hover:text-amber-600">
+                    View Export Spec Sheet
+                  </Link>
+                </p>
+              </div>
+            </div>
+          </div>
+
           <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-6 max-w-6xl mx-auto">
             {processSteps.map((step, index) => (
               <div
@@ -245,7 +273,13 @@ export default function AboutPage() {
                 className="bg-gray-50 dark:bg-gray-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow"
               >
                 <div className="relative h-40">
-                  <Image src={step.image} alt={step.title} fill className="object-cover" />
+                  <Image
+                    src={step.image}
+                    alt={step.title}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, 25vw"
+                    className="object-cover"
+                  />
                   <div className="absolute top-2 left-2 bg-amber-500 text-white text-xs font-bold w-7 h-7 rounded-full flex items-center justify-center">
                     {index + 1}
                   </div>
@@ -322,6 +356,7 @@ export default function AboutPage() {
                 src="/images/quality-inspection-founder.jpg"
                 alt="XingYi Trading team inspecting sunflower seeds on the processing line"
                 fill
+                sizes="(max-width: 768px) 100vw, 50vw"
                 className="object-cover"
               />
             </div>
@@ -358,7 +393,13 @@ export default function AboutPage() {
                 className="bg-white dark:bg-gray-900 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow"
               >
                 <div className="relative h-56">
-                  <Image src={photo.image} alt={photo.caption} fill className="object-cover" />
+                  <Image
+                    src={photo.image}
+                    alt={photo.caption}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-cover"
+                  />
                 </div>
                 <div className="p-4">
                   <p className="text-gray-700 dark:text-gray-300 text-sm">{photo.caption}</p>

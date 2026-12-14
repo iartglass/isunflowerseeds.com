@@ -10,7 +10,7 @@ import { getPublishedBlogPosts } from "@/lib/blog-posts"
 import { SchemaWebPage, SchemaProduct, SchemaFAQ, SchemaBreadcrumb } from "@/components/schema"
 import { pageSocial } from "@/lib/seo"
 
-const pageTitle = "Tongqing No.6 (TQ6) Sunflower Seeds"
+const pageTitle = "Tongqing No.6 (TQ6) Sunflower Seeds Bulk"
 const pageDescription =
   "Tongqing No.6 (TQ6) large-kernel in-shell sunflower seeds from Bayannur, Inner Mongolia. 16-stage grading, ISO 22000, MOQ one 20ft container, FOB quotes."
 
@@ -87,6 +87,7 @@ export default function SeriesTQ6Page() {
           src="/images/tq6-seeds-closeup.jpg"
           alt="Tongqing No.6 (TQ6) large-kernel sunflower seeds, close-up"
           fill
+          sizes="100vw"
           className="object-cover"
           priority
         />
@@ -129,6 +130,7 @@ export default function SeriesTQ6Page() {
                 src="/images/process-06-color-sorting.webp"
                 alt="Color sorting equipment on the sunflower seed processing line"
                 fill
+                sizes="(max-width: 768px) 100vw, 50vw"
                 className="object-cover"
               />
             </div>

@@ -90,7 +90,9 @@ export default function Series361Page() {
           src="/images/361-1.webp"
           srcSet="/images/361-1-mobile.webp 800w, /images/361-1.webp 2000w"
           sizes="100vw"
-          alt="361 Series sunflower seeds"
+          width={2000}
+          height={1153}
+          alt="361 Series striped in-shell confectionery sunflower seeds from XingYi Trading"
           fetchPriority="high"
           className="absolute inset-0 h-full w-full object-cover"
         />
@@ -133,6 +135,7 @@ export default function Series361Page() {
                 src="/images/product-grading-caliper.jpg"
                 alt="361 Series kernel size being measured with a caliper for grading consistency"
                 fill
+                sizes="(max-width: 768px) 100vw, 50vw"
                 className="object-cover"
               />
             </div>

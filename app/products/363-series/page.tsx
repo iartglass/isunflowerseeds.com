@@ -83,6 +83,7 @@ export default function Series363Page() {
           src="/images/363.jpg"
           alt="363 Series premium raw sunflower seeds"
           fill
+          sizes="100vw"
           className="object-cover"
           priority
         />
@@ -125,6 +126,7 @@ export default function Series363Page() {
                 src="/images/packaging-worker.jpg"
                 alt="363 Series premium raw sunflower seeds being packed for retail and branded orders"
                 fill
+                sizes="(max-width: 768px) 100vw, 50vw"
                 className="object-cover"
               />
             </div>

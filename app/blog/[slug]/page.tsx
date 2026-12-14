@@ -252,7 +252,13 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                       {section.image && (
                         <figure className="my-6">
                           <div className="relative h-64 sm:h-80 rounded-2xl overflow-hidden">
-                            <Image src={section.image.src} alt={section.image.alt} fill className="object-cover" />
+                            <Image
+                              src={section.image.src}
+                              alt={section.image.alt}
+                              fill
+                              sizes="(max-width: 1024px) 100vw, 760px"
+                              className="object-cover"
+                            />
                           </div>
                           {section.image.caption && (
                             <figcaption className="text-base text-gray-600 dark:text-gray-400 mt-2 text-center">
@@ -268,6 +274,8 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                             <img
                               src={section.diagram.src}
                               alt={section.diagram.alt}
+                              width={920}
+                              height={420}
                               loading="lazy"
                               style={{ objectFit: "contain" }}
                               className="w-full h-auto block"
@@ -404,10 +412,11 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                 <div className="mt-10 flex items-center gap-4 p-6 rounded-2xl border border-gray-100 dark:border-gray-800">
                   <span className="relative h-14 w-14 rounded-full overflow-hidden flex-shrink-0 border border-gray-200 dark:border-gray-700">
                     <Image
-                      src={post.author === "XingYi Trading" ? "/images/logo.png" : "/images/james-feng.jpg"}
+                      src={post.author === "XingYi Trading" || post.author.includes("XingYi") ? "/images/logo.png" : "/images/james-feng.jpg"}
                       alt={post.author}
                       fill
-                      className={post.author === "XingYi Trading" ? "object-contain p-1" : "object-cover"}
+                      sizes="56px"
+                      className={post.author === "XingYi Trading" || post.author.includes("XingYi") ? "object-contain p-1" : "object-cover"}
                     />
                   </span>
                   <div>
@@ -469,6 +478,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                         src={relatedPost.image}
                         alt={relatedPost.title}
                         fill
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                         className="object-cover transition-transform duration-500 group-hover:scale-110"
                       />
                       <span className="absolute top-3 left-3 bg-amber-500 text-white text-xs font-semibold px-3 py-1 rounded-full">

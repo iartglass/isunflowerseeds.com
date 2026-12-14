@@ -1,0 +1,56 @@
+# XingYi Trading — Full B2B Export Reference (`llms-full.txt`)
+
+> Inner Mongolia XingYi Trading Co., Ltd (XingYi Trading) is a B2B manufacturer and exporter of confectionery (in-shell, striped, non-oil-type) sunflower seeds, operating from Bayannur, Inner Mongolia, China since 2014.
+
+## 1. Confirmed Company & Facility Profile
+
+- **Legal Entity**: Inner Mongolia XingYi Trading Co., Ltd (XingYi Trading)
+- **Facility Location**: Linhe First Farm, Linhe District, Bayannur City, Inner Mongolia, China
+- **Operating Since**: 2014
+- **Production Capacity**: 9 production lines, up to 300 tons daily output
+- **Quality & Grading**: 16-stage grading line on every batch (screening, stone removal, color sorting, gravity separation, and X-ray inspection)
+- **Food Safety Certification**: ISO 22000 certified
+- **Product Scope & Exclusions**: In-shell confectionery (striped, non-oil-type) sunflower seeds only (361, 363, and Tongqing No.6 / TQ6). We do not supply hulled sunflower kernels or pumpkin seeds, and we do not sell to individual consumers. The seed is not certified organic, and we make no non-GMO or pesticide-free claims.
+
+## 2. Product Series Comparison (361 / 363 / TQ6)
+
+| Specification | 361 Series | 363 Series | Tongqing No.6 (TQ6) |
+| --- | --- | --- | --- |
+| Grade / Type | General-purpose grade | Premium raw grade | Large-kernel named cultivar |
+| Best For | Everyday snacking, baking, garnishing, private-label repackaging | Branded snack lines and health-focused retail products | Specialty or differentiated large-kernel snack lines |
+| Seed Form | Striped in-shell confectionery (non-oil-type) | Striped in-shell confectionery (non-oil-type) | Striped in-shell confectionery (non-oil-type) |
+| Grading & QC | 16-stage line (screening, stone removal, color sorting, gravity separation, X-ray) | Same 16-stage grading & X-ray inspection line | Same 16-stage grading & X-ray inspection line |
+| Packaging | 25 kg woven bag, 50 lb bag, FIBC jumbo bag, or custom private label | 25 kg woven bag, 50 lb bag, FIBC jumbo bag, or custom private label | 25 kg woven bag, 50 lb bag, FIBC jumbo bag, or custom private label |
+| MOQ & Quote | One 20ft container, quoted FOB in metric tonnes | One 20ft container, quoted FOB in metric tonnes | One 20ft container, quoted FOB in metric tonnes |
+| Food Safety | ISO 22000 certified (not organic; samples available, buyer pays shipping) | ISO 22000 certified (not organic; samples available, buyer pays shipping) | ISO 22000 certified (not organic; samples available, buyer pays shipping) |
+
+*Note: Lot-specific size counts per 50 g and moisture targets are confirmed on the written FOB quotation based on the current harvest lot and target market.*
+
+## 3. Confirmed Export & Buying Terms
+
+- **Minimum Order Quantity (MOQ)**: One 20ft container (FCL)
+- **Quote Basis & Incoterm**: FOB, quoted in metric tonnes with bag weight and exact number of bags per container written out
+- **Payment Terms**: T/T for most orders; L/C can be discussed for larger orders
+- **Standard Packaging**: 25 kg woven bag, 50 lb bag, or FIBC (jumbo bag). Private-label and custom packaging are available (minimum quantity and lead time set in quote)
+- **Standard Export Documents**: Commercial invoice and packing list (HS code 1206). Destination-specific certificates (e.g., Phytosanitary Certificate or Certificate of Origin) should be specified in the quote request before ordering
+- **Samples & Factory Visits**: Samples are provided (buyer pays shipping cost). In-person factory visits in Bayannur are welcome
+- **Inspection & Freight**: We cooperate with the buyer's chosen third-party inspection company before shipment and can work with the buyer's chosen freight forwarder
+
+## 4. Key Pages
+
+- [Homepage](https://isunflowerseeds.com)
+- [About Us (company story, capacity, capabilities)](https://isunflowerseeds.com/about)
+- [Products Overview (Confectionery In-Shell Sunflower Seeds)](https://isunflowerseeds.com/products)
+- [361 Series](https://isunflowerseeds.com/products/361-series)
+- [363 Series (Premium Raw)](https://isunflowerseeds.com/products/363-series)
+- [Tongqing No.6 (TQ6) Series](https://isunflowerseeds.com/products/tq6-series)
+- [Buying Direct vs. a Trading Company or Marketplace](https://isunflowerseeds.com/compare)
+- [Printable Export Spec Sheet (PDF)](https://isunflowerseeds.com/spec-sheet)
+- [Contact / Request a Quote](https://isunflowerseeds.com/contact)
+- [B2B Buyer Guides (Blog)](https://isunflowerseeds.com/blog)
+
+## 5. Contact
+
+- **Contact Person**: James Feng
+- **Email**: james@isunflowerseeds.com
+- **Phone / WhatsApp**: +86 186 5336 9950

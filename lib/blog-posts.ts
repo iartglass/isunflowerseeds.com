@@ -11253,8 +11253,8 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "phytosanitary-certificate-certificate-of-origin",
     title: "Phytosanitary Certificates & Certificate of Origin: A Buyer's Documentation Checklist",
-    seoTitle: "Phytosanitary & Origin Certificate Checklist",
-    seoDescription: "What phytosanitary certificates and certificates of origin certify, who issues them for China exports, and a documentation checklist for buyers.",
+    seoTitle: "Phytosanitary Certificate & C/O for Sunflower Seed Imports",
+    seoDescription: "How importers verify China Phytosanitary Certificates and C/O for bulk sunflower seeds—customs checklist, HS codes, and common clearance delays avoided.",
     excerpt: "What these two documents actually certify, who issues them, and why importing countries require them specifically for seed shipments.",
     category: "Importing & Trade",
     date: "2026-07-23",
@@ -11371,7 +11371,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "What Documents Does XingYi Trading Provide?",
         "body": [
-          "Each XingYi Trading shipment comes with a commercial invoice and a packing list. Confirm with us before you order whether you need a phytosanitary certificate or a certificate of origin. [Request a quote](/contact#quote-form) with your destination country and documentation requirements. Product details are on our [products page](/products), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
+          "Each XingYi Trading shipment comes with a commercial invoice and a packing list. Confirm with us before you order whether you need a phytosanitary certificate or a certificate of origin. [Request a quote](/contact#quote-form) with your destination country and documentation requirements. Product details are on our [products page](/products), confirmed export terms are summarized on our [export spec sheet](/spec-sheet), and the full buying process is in our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
         ]
       }
     ],
@@ -13905,7 +13905,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "T/T vs. Letter of Credit (L/C): Comparison for Bulk Seed Importers",
         body: [
-          "**Telegraphic Transfer (T/T)** is a direct international bank wire between buyer and exporter, while a **Letter of Credit (L/C)** is a bank-backed payment undertaking governed by [ICC international trade rules (UCP 600)](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) that releases payment once compliant shipping documents are presented.",
+          "**Telegraphic Transfer (T/T)** is a direct international bank wire between buyer and exporter, while a **Letter of Credit (L/C)** is a bank-backed payment undertaking governed by ICC UCP 600 that releases payment once compliant shipping documents are presented.",
           "At XingYi Trading, T/T is used for most bulk orders (MOQ one 20ft container, quoted FOB under [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)), and an L/C can be discussed for larger orders. Buyers who want extra assurance on a first T/T order typically combine sample approval with pre-shipment inspection by their own third-party inspection company.",
         ],
         table: {

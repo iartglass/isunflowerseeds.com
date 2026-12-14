@@ -10,6 +10,12 @@ const orgRef = {
   "@id": `${BASE_URL}/#organization`,
   name: COMPANY_NAME,
   url: BASE_URL,
+  logo: {
+    "@type": "ImageObject",
+    url: `${BASE_URL}/icon.png`,
+    width: 500,
+    height: 500,
+  },
 }
 
 // Shared terms applied to every catalog Offer. Wholesale is quote-based, so
@@ -69,14 +75,22 @@ export function SchemaOrganization() {
     ],
     sameAs: [],
     areaServed: "Worldwide",
+    hasCredential: {
+      "@type": "EducationalOccupationalCredential",
+      credentialCategory: "Food Safety Management System Certification",
+      name: "ISO 22000",
+      description:
+        "ISO 22000 food safety management system certification for in-shell confectionery sunflower seed processing in Bayannur, Inner Mongolia.",
+    },
     knowsAbout: [
       "Sunflower Seeds",
       "361 Series Sunflower Seeds",
       "363 Series Sunflower Seeds",
       "Tongqing No.6 (TQ6) Sunflower Seeds",
+      "361/363/TQ6 Export Processing",
       "Confectionery Sunflower Seeds",
-      "Sunflower Seed Export",
-      "Food Grade Quality Control",
+      "16-Stage Quality Control Process",
+      "ISO 22000 Food Safety Management",
       "Bulk Agricultural Export",
     ],
     hasOfferCatalog: {
@@ -214,23 +228,41 @@ export function SchemaBlogPosting({
   tags: string[]
 }) {
   const url = `${BASE_URL}/blog/${slug}`
+  const isOrgAuthor =
+    author === COMPANY_NAME ||
+    author.includes("XingYi") ||
+    author.toLowerCase().includes("team")
   const schema = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": url,
+    },
     headline: title,
     description: excerpt,
     url,
     image: coverImage.startsWith("http") ? coverImage : `${BASE_URL}${coverImage}`,
     datePublished: date,
     dateModified: dateModified ?? date,
-    // A company byline is an Organization; a personal byline stays a Person.
-    author: author === COMPANY_NAME
-      ? orgRef
-      : {
-          "@type": "Person",
-          name: author,
-          worksFor: orgRef,
-        },
+    // A company or team byline is an Organization; a personal byline stays a Person.
+    author:
+      author === COMPANY_NAME
+        ? orgRef
+        : isOrgAuthor
+          ? {
+              "@type": "Organization",
+              "@id": `${BASE_URL}/#organization`,
+              name: author,
+              url: `${BASE_URL}/about`,
+              parentOrganization: orgRef,
+            }
+          : {
+              "@type": "Person",
+              name: author,
+              url: `${BASE_URL}/about`,
+              worksFor: orgRef,
+            },
     publisher: orgRef,
     keywords: tags.join(", "),
     inLanguage: "en",

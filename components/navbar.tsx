@@ -131,9 +131,10 @@ export function Navbar() {
                   <Image
                     src="/images/logo.png"
                     alt="XingYi Trading"
-                    fill
+                    width={340}
+                    height={85}
                     sizes="176px"
-                    className="object-contain object-left"
+                    className="h-full w-full object-contain object-left"
                   />
                 </motion.div>
               </Link>

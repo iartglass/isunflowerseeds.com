@@ -13,7 +13,7 @@ export function Footer() {
           <div className="text-center sm:text-left">
             <Link href="/" className="flex items-center gap-2 mb-4 sm:mb-6 justify-center sm:justify-start">
               <div className="relative h-9 w-[140px]">
-                <Image src="/images/logo.png" alt="XingYi Trading" fill sizes="140px" className="object-contain object-left" />
+                <Image src="/images/logo.png" alt="XingYi Trading" width={340} height={85} sizes="140px" className="h-full w-full object-contain object-left" />
               </div>
             </Link>
             <p className="text-gray-300 mb-6 text-base">

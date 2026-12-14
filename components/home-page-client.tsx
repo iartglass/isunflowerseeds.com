@@ -37,6 +37,8 @@ const homeProducts = [
     description:
       "Packed with nutrients and perfect for snacking, baking, or garnishing — a versatile, high-quality kernel.",
     image: "/images/product-361-detail.webp",
+    width: 700,
+    height: 403,
     link: "/products/361-series",
   },
   {
@@ -44,6 +46,8 @@ const homeProducts = [
     description:
       "A premium raw grade for branded or health-focused products.",
     image: "/images/product-363-detail.webp",
+    width: 701,
+    height: 584,
     link: "/products/363-series",
   },
   {
@@ -51,6 +55,8 @@ const homeProducts = [
     description:
       "A large-kernel cultivar sourced from Inner Mongolia, offering a rich source of protein, healthy fats, and essential minerals.",
     image: "/images/product-seeds-closeup.webp",
+    width: 540,
+    height: 390,
     link: "/products/tq6-series",
   },
 ]
@@ -113,6 +119,8 @@ export default function HomePageClient({ latestPosts }: { latestPosts: HomeLates
             src="/images/ai-sunflower-field-closeup-hero.webp"
             srcSet="/images/ai-sunflower-field-closeup-hero-mobile.webp 800w, /images/ai-sunflower-field-closeup-hero.webp 2000w"
             sizes="100vw"
+            width={2000}
+            height={1116}
             alt="Close-up of a blooming sunflower field, the crop behind XingYi Trading's sunflower seeds"
             fetchPriority="high"
             className="absolute inset-0 h-full w-full object-cover"
@@ -197,8 +205,9 @@ export default function HomePageClient({ latestPosts }: { latestPosts: HomeLates
                   <Image
                     src="/images/product-hero-circle.webp"
                     alt="Close-up of XingYi Trading's confectionery sunflower seeds"
-                    fill
-                    className="object-contain rounded-full"
+                    width={800}
+                    height={800}
+                    className="h-full w-full object-contain rounded-full"
                   />
                   <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-white dark:bg-gray-900 px-5 py-2 rounded-full shadow-lg text-sm font-semibold text-gray-900 dark:text-white whitespace-nowrap">
                     361 · 363 · Tongqing No.6
@@ -313,8 +322,9 @@ export default function HomePageClient({ latestPosts }: { latestPosts: HomeLates
                       <Image
                         src={product.image}
                         alt={product.title}
-                        fill
-                        className="object-cover transition-transform duration-500 group-hover:scale-110"
+                        width={product.width}
+                        height={product.height}
+                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       />
                     </div>
@@ -529,7 +539,7 @@ export default function HomePageClient({ latestPosts }: { latestPosts: HomeLates
                   className="bg-gray-50 dark:bg-gray-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow"
                 >
                   <div className="relative h-40">
-                    <Image src={step.image} alt={step.title} fill className="object-cover" />
+                    <Image src={step.image} alt={step.title} width={800} height={429} className="h-full w-full object-cover" />
                     <div className="absolute top-2 left-2 bg-amber-500 text-white text-xs font-bold w-7 h-7 rounded-full flex items-center justify-center">
                       {index + 1}
                     </div>
@@ -606,8 +616,9 @@ export default function HomePageClient({ latestPosts }: { latestPosts: HomeLates
                     <Image
                       src={post.image}
                       alt={post.title}
-                      fill
-                      className="object-cover transition-transform duration-500 group-hover:scale-110"
+                      width={800}
+                      height={450}
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
                       sizes="(max-width: 640px) 100vw, 33vw"
                     />
                     <span className="absolute top-3 left-3 bg-amber-500 text-black text-sm font-semibold px-3 py-1 rounded-full">
