@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { SeriesComparisonTable } from "@/components/series-comparison-table"
 import { ConfirmedBuyingTerms } from "@/components/confirmed-buying-terms"
+import { ContactForm } from "@/components/contact-form"
 import { SchemaWebPage, SchemaBreadcrumb, SchemaFAQ, SchemaItemList } from "@/components/schema"
 import { pageSocial } from "@/lib/seo"
 
@@ -160,10 +161,12 @@ export default function ProductsPage() {
               />
             </div>
             <div className="order-1 md:order-2">
-              <div className="inline-block px-4 py-2 bg-amber-100 text-amber-700 rounded-full text-sm font-medium mb-3 md:mb-4">
-                Why Choose Us
+              <div className="inline-block px-4 py-2 bg-amber-100 text-amber-800 rounded-full text-base font-medium mb-3 md:mb-4">
+                Direct Bayannur Processing
               </div>
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-3 md:mb-6">What Makes XingYi Different?</h2>
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-3 md:mb-6">
+                Why Bulk Importers Source Directly From Our Bayannur Lines
+              </h2>
               <p className="text-base md:text-lg text-gray-700 mb-5 md:mb-8">
                 When you source from XingYi Trading, you're sourcing from a supplier that inspects, grades, and
                 packs to your specification. See how{" "}
@@ -330,35 +333,58 @@ export default function ProductsPage() {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-12 md:py-20 bg-gray-900 text-white">
-        <div className="container mx-auto px-4 text-center max-w-4xl">
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 md:mb-6">Ready to Place an Order?</h2>
-          <p className="text-gray-300 text-sm sm:text-base md:text-lg max-w-xl md:max-w-2xl mx-auto mb-6 md:mb-10">
-            Contact us for current pricing and sample requests for any series.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
-            <Button
-              asChild
-              size="lg"
-              className="bg-amber-500 hover:bg-amber-600 text-black font-semibold text-base px-6 md:px-8 w-full sm:w-auto"
-            >
-              <Link href="/contact#quote-form">
-                Request a Quote
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
-            <Button
-              asChild
-              size="lg"
-              variant="outline"
-              className="bg-transparent text-white border-white hover:bg-white/10 font-semibold text-base px-6 md:px-8 w-full sm:w-auto"
-            >
-              <Link href="/spec-sheet">
-                Export Spec Sheet (PDF)
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
+      {/* CTA & Inline Quote Section */}
+      <section id="products-quote" className="py-14 md:py-20 bg-gray-900 text-white scroll-mt-20">
+        <div className="container mx-auto px-4 max-w-6xl">
+          <div className="grid lg:grid-cols-12 gap-10 items-start">
+            <div className="lg:col-span-5">
+              <div className="inline-block px-4 py-1.5 bg-amber-400/20 text-amber-300 border border-amber-400/30 rounded-full text-base font-semibold mb-4">
+                Direct Bayannur Export Desk
+              </div>
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4">
+                Request an FOB Container Quote or 2 kg Sample
+              </h2>
+              <p className="text-gray-200 text-base md:text-lg mb-6 leading-relaxed">
+                Tell us your target series (361, 363, or TQ6), container volume, and destination port. Every quote is written FOB in metric tonnes with exact bag weight and bags per container.
+              </p>
+              <ul className="space-y-3 text-base text-gray-200 mb-8">
+                <li className="flex items-start gap-2.5">
+                  <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
+                  <span>In-shell confectionery only (361 / 363 / TQ6) · MOQ 1×20ft FCL</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
+                  <span>ISO 22000 plant · 9 lines · up to 300 tons/day · 16-stage QC</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
+                  <span>25 kg, 50 lb, or FIBC bags · HS 1206 docs · 2 kg sample (buyer pays freight)</span>
+                </li>
+              </ul>
+              <div className="flex flex-col sm:flex-row lg:flex-col xl:flex-row gap-3">
+                <a
+                  href="https://wa.me/8618653369950?text=Hello%20XingYi%20Trading%2C%20I%27d%20like%20an%20FOB%20container%20quote%20for%20361%2C%20363%2C%20or%20TQ6%20in-shell%20sunflower%20seeds."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-cta-pos="products_bottom_cta"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-base transition-colors"
+                >
+                  Chat on WhatsApp (+86 186 5336 9950)
+                  <ArrowRight className="h-4 w-4" />
+                </a>
+                <Button
+                  asChild
+                  size="lg"
+                  variant="outline"
+                  className="bg-transparent text-white border-white/60 hover:bg-white/10 font-semibold text-base px-6 py-3.5 h-auto"
+                >
+                  <Link href="/spec-sheet">Export Spec Sheet (PDF)</Link>
+                </Button>
+              </div>
+            </div>
+            <div className="lg:col-span-7 text-gray-900 dark:text-white">
+              <ContactForm />
+            </div>
           </div>
         </div>
       </section>
@@ -372,7 +398,7 @@ const products = [
   {
     title: "361 Series — Raw Sunflower Seeds Bulk",
     description:
-      "General-purpose in-shell confectionery grade for high-volume snacking, baking, garnishing, and private-label repackaging.",
+      "General-purpose in-shell confectionery grade for commercial roasters, bakery processors, wholesale distributors, and private-label FCL programs — graded through our 16-stage QC line.",
     image: "/images/361-1-mobile.webp",
     link: "/products/361-series",
     cta: "Explore 361 Bulk Supply",
@@ -380,7 +406,7 @@ const products = [
   {
     title: "363 Series — Striped Sunflower Seeds Bulk",
     description:
-      "Premium raw in-shell confectionery grade selected for branded retail snack bags and health-focused product lines.",
+      "Premium raw elongated in-shell confectionery grade for branded roasting plants and high-spec retail packers — 16-stage optical and X-ray sorted in Bayannur.",
     image: "/images/363.jpg",
     link: "/products/363-series",
     cta: "Explore 363 Striped Bulk",
@@ -388,7 +414,7 @@ const products = [
   {
     title: "Tongqing No.6 (TQ6) Series",
     description:
-      "Named large-kernel in-shell cultivar from Inner Mongolia for specialty and differentiated snack lines.",
+      "Named large-kernel in-shell cultivar from Inner Mongolia for specialty roasters, jumbo-grade importers, and differentiated wholesale container programs.",
     image: "/images/product-seeds-closeup.webp",
     link: "/products/tq6-series",
     cta: "Explore TQ6 Series",
@@ -441,7 +467,7 @@ const productsFaqs = [
   {
     question: "Which series should I choose?",
     answer:
-      "361 is our general-purpose grade for snacking, baking and garnishing. 363 is a premium raw grade suited to branded or health-focused retail lines. Tongqing No.6 (TQ6) is a distinct large-kernel cultivar for specialty or differentiated snack lines. See the comparison table above for a quick side-by-side, or tell us your intended use and we'll recommend a series.",
+      "361 is our general-purpose in-shell confectionery grade for commercial roasting plants, industrial food processors, and high-volume FCL wholesale distribution. 363 is our premium raw elongated grade for branded roasting and high-spec packing lines. Tongqing No.6 (TQ6) is a distinct large-kernel cultivar for specialty roasters and jumbo-grade import programs. All three run through the same 16-stage screening, color-sorting, gravity-separation, and X-ray line — see the comparison table above or share your target market and we'll recommend a grade.",
   },
   {
     question: "Do all three series go through the same quality control?",

@@ -23,6 +23,7 @@ import { StaggerIn } from "@/components/animations/stagger-in"
 import { HoverCard } from "@/components/animations/hover-card"
 import { CountUp } from "@/components/animations/count-up"
 import { ScrollProgress } from "@/components/animations/scroll-progress"
+import { ContactForm } from "@/components/contact-form"
 
 export type HomeLatestPost = {
   slug: string
@@ -33,27 +34,27 @@ export type HomeLatestPost = {
 
 const homeProducts = [
   {
-    title: "361 Series Sunflower Seeds",
+    title: "361 Series In-Shell Sunflower Seeds",
     description:
-      "Packed with nutrients and perfect for snacking, baking, or garnishing — a versatile, high-quality kernel.",
+      "Export-grade striped in-shell cultivar for high-volume roasters and wholesale packers. Graded through 16-stage screening, color sorting, and X-ray inspection; packed in 25 kg, 50 lb, or FIBC bags.",
     image: "/images/product-361-detail.webp",
     width: 700,
     height: 403,
     link: "/products/361-series",
   },
   {
-    title: "363 Series Premium Raw",
+    title: "363 Series Large-Caliber In-Shell",
     description:
-      "A premium raw grade for branded or health-focused products.",
+      "Large-caliber raw in-shell grade for branded confectionery roasters and premium retail pack lines. Lot-specific size count per 50 g and moisture targets confirmed in your FOB quote.",
     image: "/images/product-363-detail.webp",
     width: 701,
     height: 584,
     link: "/products/363-series",
   },
   {
-    title: "Tongqing No.6 (TQ6) Series",
+    title: "Tongqing No.6 (TQ6) In-Shell Series",
     description:
-      "A large-kernel cultivar sourced from Inner Mongolia, offering a rich source of protein, healthy fats, and essential minerals.",
+      "Long-striped Inner Mongolia in-shell cultivar built for specialty roasting markets. Supplied in 20ft FCL containers from our ISO 22000 facility with HS 1206 export documentation.",
     image: "/images/product-seeds-closeup.webp",
     width: 540,
     height: 390,
@@ -109,7 +110,7 @@ export default function HomePageClient({ latestPosts }: { latestPosts: HomeLates
       <ScrollProgress />
 
       {/* Hero Section with Static Background Image */}
-      <section className="relative w-full overflow-hidden h-[600px] md:h-[700px] lg:h-[800px]">
+      <section className="relative w-full overflow-hidden min-h-[540px] md:min-h-[600px] flex items-center py-14 md:py-20">
         {/* Background Image — plain <img> with a manual srcset instead of
             next/image: images.unoptimized is set (see next.config.mjs), so
             next/image can't generate responsive variants and was serving
@@ -130,11 +131,11 @@ export default function HomePageClient({ latestPosts }: { latestPosts: HomeLates
         {/* Overlay for text readability — flat on mobile, a left-to-right gradient on
             larger screens so the sunflower field stays bright and colorful on the
             right where the product circle sits */}
-        <div className="absolute inset-0 bg-black/35 z-10 lg:hidden" />
-        <div className="absolute inset-0 z-10 hidden lg:block bg-gradient-to-r from-black/70 via-black/35 to-black/5" />
+        <div className="absolute inset-0 bg-black/55 z-10 lg:hidden" />
+        <div className="absolute inset-0 z-10 hidden lg:block bg-gradient-to-r from-black/80 via-black/55 to-black/15" />
 
         {/* Hero Content */}
-        <div className="absolute inset-0 z-30 flex items-center">
+        <div className="relative z-30 w-full">
           <div className="container mx-auto px-4">
             <div className="grid lg:grid-cols-[1.3fr_1fr] gap-8 lg:gap-12 items-center">
               <motion.div
@@ -147,50 +148,49 @@ export default function HomePageClient({ latestPosts }: { latestPosts: HomeLates
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.2 }}
-                  className="inline-block px-4 py-2 bg-amber-500/90 text-white rounded-full text-sm font-medium mb-4"
+                  className="inline-block px-4 py-1.5 bg-amber-400 text-gray-950 rounded-full text-base font-semibold mb-4"
                 >
-                  Confectionery Sunflower Seeds, Exported Worldwide
+                  ISO 22000 Certified · MOQ One 20ft Container · Bayannur Factory
                 </motion.div>
 
-                <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4 md:mb-6 drop-shadow-md">
-                  Sunflower Seeds Verified Through <span className="text-amber-400">16 Quality Checkpoints</span>
+                <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4 md:mb-5 drop-shadow-md leading-tight">
+                  Bulk In-Shell Sunflower Seeds (361 / 363 / TQ6) —{" "}
+                  <span className="text-amber-400">Verified Across 16 QC Checkpoints</span>
                 </h1>
 
-                <p className="text-base sm:text-lg md:text-xl text-white/90 mb-6 md:mb-10 max-w-xl mx-auto lg:mx-0 drop-shadow-md">
-                  In-shell 361, 363, and Tongqing No.6 series — inspected, graded, and packed at our own
-                  Bayannur facility, then shipped to buyers across the Middle East, North America, South
-                  America, and Southeast Asia.
+                <p className="text-base sm:text-lg md:text-xl text-white/95 mb-6 md:mb-8 max-w-xl mx-auto lg:mx-0 drop-shadow-md leading-relaxed">
+                  For confectionery roasters, wholesale packers, and bulk importers. Striped in-shell seeds graded on 9 lines (up to 300 tons/day) with color sorting and X-ray inspection — quoted FOB in metric tonnes.
                 </p>
 
                 <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center lg:justify-start">
                   <AnimatedButton
                     asChild
                     size="lg"
-                    className="bg-amber-500 hover:bg-amber-600 text-black font-semibold text-base px-6 sm:px-8 w-full sm:w-auto"
+                    className="bg-amber-400 hover:bg-amber-300 text-gray-950 font-bold text-base px-6 sm:px-8 w-full sm:w-auto shadow-lg"
                     hoverEffect="lift"
                   >
-                    <Link href="/products">
-                      View Our Products
-                      <ChevronRight className="ml-2 h-4 w-4" />
-                    </Link>
+                    <a href="#home-quote">
+                      Get FOB Container Quote
+                      <ChevronRight className="ml-2 h-5 w-5" />
+                    </a>
                   </AnimatedButton>
                   <HoverButton
                     asChild
                     size="lg"
                     variant="outline"
-                    className="bg-transparent text-white border-white hover:bg-white/20 hover:text-white font-semibold text-base px-6 sm:px-8 w-full sm:w-auto backdrop-blur-sm"
+                    className="bg-black/30 text-white border-white hover:bg-white/20 hover:text-white font-semibold text-base px-6 sm:px-8 w-full sm:w-auto backdrop-blur-sm"
                     hoverEffect="glow"
                     rippleColor="rgba(255, 255, 255, 0.3)"
                   >
-                    <Link href="/contact#quote-form">
-                      Request a Quote
-                      <ChevronRight className="ml-2 h-4 w-4" />
+                    <Link href="/compare">
+                      Compare 361 / 363 / TQ6
+                      <ChevronRight className="ml-2 h-5 w-5" />
                     </Link>
                   </HoverButton>
                 </div>
 
                 <p className="mt-5 text-base text-white/90 font-medium drop-shadow">
-                  ISO 22000 Certified · MOQ One 20ft Container · FOB Quotes · Samples Available
+                  25 kg / 50 lb / FIBC Bags · Samples Available · Third-Party Inspection Welcome
                 </p>
               </motion.div>
 
@@ -651,11 +651,11 @@ export default function HomePageClient({ latestPosts }: { latestPosts: HomeLates
         <div className="container mx-auto px-4">
           <FadeIn>
             <div className="text-center mb-10 md:mb-16 max-w-2xl mx-auto">
-              <div className="inline-block px-4 py-2 bg-amber-100 text-amber-700 dark:bg-amber-900 dark:text-amber-400 rounded-full text-sm font-medium mb-3 md:mb-4">
+              <div className="inline-block px-4 py-1.5 bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300 rounded-full text-base font-semibold mb-3 md:mb-4">
                 How It Works
               </div>
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 md:mb-6 text-gray-900 dark:text-white">
-                What Happens From Quote to Shipment?
+                From FOB Container Quote to Port Delivery in 4 Steps
               </h2>
               <p className="text-base md:text-lg text-gray-700 dark:text-gray-300">
                 New to sourcing from China? Here's exactly what to expect, start to finish.
@@ -678,46 +678,49 @@ export default function HomePageClient({ latestPosts }: { latestPosts: HomeLates
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-12 md:py-20 bg-gray-900 dark:bg-black text-white">
-        <div className="container mx-auto px-4 text-center max-w-4xl">
-          <FadeIn>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 md:mb-6">
-              Ready to Source Premium Sunflower Seeds?
-            </h2>
-            <p className="text-gray-300 text-base md:text-lg max-w-xl sm:max-w-2xl mx-auto mb-6 md:mb-10">
-              Contact us for FOB pricing in metric tonnes, sample arrangements, and container schedules.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
-              <HoverButton
-                asChild
-                size="lg"
-                className="bg-amber-500 hover:bg-amber-600 text-black font-semibold text-base px-6 md:px-8 w-full sm:w-auto"
-                hoverEffect="ripple"
+      {/* Inline Quote & Sample Section (Single-Page B2B Conversion Loop) */}
+      <section id="home-quote" className="py-14 md:py-20 bg-gray-900 dark:bg-black text-white scroll-mt-20">
+        <div className="container mx-auto px-4 max-w-6xl">
+          <div className="grid lg:grid-cols-12 gap-10 items-start">
+            <FadeIn className="lg:col-span-5">
+              <div className="inline-block px-4 py-1.5 bg-amber-400/20 text-amber-300 border border-amber-400/30 rounded-full text-base font-semibold mb-4">
+                Direct Bayannur Export Desk
+              </div>
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4">
+                Request Your FOB Container Quote or 2 kg Sample
+              </h2>
+              <p className="text-gray-200 text-base md:text-lg mb-6 leading-relaxed">
+                Share your preferred series (361, 363, or TQ6), target container volume, and destination port. We quote FOB in metric tonnes with exact bag weight and bags per container written out.
+              </p>
+              <ul className="space-y-3 text-base text-gray-200 mb-8">
+                <li className="flex items-start gap-2.5">
+                  <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
+                  <span>MOQ one 20ft FCL container · 25 kg, 50 lb, or FIBC bags</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
+                  <span>ISO 22000 certified · 9 lines · up to 300 tons/day output</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
+                  <span>HS 1206 export docs &amp; third-party inspection welcome</span>
+                </li>
+              </ul>
+              <a
+                href="https://wa.me/8618653369950?text=Hello%20XingYi%20Trading%2C%20I%27d%20like%20an%20FOB%20container%20quote%20or%20sample%20for%20in-shell%20sunflower%20seeds."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-base w-full sm:w-auto transition-colors"
               >
-                <Link href="/contact#quote-form">
-                  Request a Quote
-                  <ChevronRight className="ml-2 h-4 w-4" />
-                </Link>
-              </HoverButton>
-              <AnimatedButton
-                asChild
-                size="lg"
-                variant="outline"
-                className="bg-transparent text-white border-white hover:bg-white/10 hover:text-white font-semibold text-base px-6 md:px-8 w-full sm:w-auto"
-                hoverEffect="pulse"
-              >
-                <a
-                  href="https://wa.me/8618653369950?text=Hello%20XingYi%20Trading%2C%20I%27d%20like%20an%20FOB%20quote%20for%20in-shell%20sunflower%20seeds."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Chat on WhatsApp
-                  <ChevronRight className="ml-2 h-4 w-4" />
-                </a>
-              </AnimatedButton>
+                Chat Directly on WhatsApp (+86 186 5336 9950)
+                <ChevronRight className="h-5 w-5" />
+              </a>
+            </FadeIn>
+
+            <div className="lg:col-span-7 text-gray-900 dark:text-white">
+              <ContactForm />
             </div>
-          </FadeIn>
+          </div>
         </div>
       </section>
     </div>

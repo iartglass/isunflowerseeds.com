@@ -4,6 +4,7 @@ import { ArrowRight, CheckCircle2, Mail, MapPin, Phone } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { PrintSpecButton } from "@/components/print-spec-button"
 import { SeriesComparisonTable } from "@/components/series-comparison-table"
+import { ContactForm } from "@/components/contact-form"
 import { SchemaBreadcrumb, SchemaWebPage } from "@/components/schema"
 import { pageSocial } from "@/lib/seo"
 
@@ -165,6 +166,53 @@ export default function SpecSheetPage() {
                     james@isunflowerseeds.com
                   </a>
                 </div>
+              </div>
+            </div>
+          </section>
+
+          {/* 5. Online FOB Quote & Sample Request (Hidden When Printing PDF) */}
+          <section
+            id="spec-sheet-quote"
+            className="mt-12 bg-gray-900 text-white rounded-2xl p-6 sm:p-8 lg:p-10 print:hidden"
+          >
+            <div className="grid lg:grid-cols-12 gap-8 items-start">
+              <div className="lg:col-span-5">
+                <div className="inline-block px-4 py-1.5 bg-amber-400/20 text-amber-300 border border-amber-400/30 rounded-full text-base font-semibold mb-4">
+                  Direct Bayannur Export Desk
+                </div>
+                <h2 className="text-2xl sm:text-3xl font-bold mb-4">
+                  Request Your Written FOB Quote or 2 kg Sample
+                </h2>
+                <p className="text-gray-200 text-base leading-relaxed mb-6">
+                  Ready to price a 20ft FCL shipment or verify a lot sample? Submit your target series and port here, or message our export team directly on WhatsApp.
+                </p>
+                <ul className="space-y-3 text-base text-gray-200 mb-7">
+                  <li className="flex items-start gap-2.5">
+                    <CheckCircle2 className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
+                    <span>361, 363 &amp; TQ6 in-shell only · MOQ 1×20ft FCL (FOB metric tonnes)</span>
+                  </li>
+                  <li className="flex items-start gap-2.5">
+                    <CheckCircle2 className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
+                    <span>ISO 22000 · 9 lines · up to 300 tons/day · 16-stage QC</span>
+                  </li>
+                  <li className="flex items-start gap-2.5">
+                    <CheckCircle2 className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
+                    <span>25 kg / 50 lb / FIBC · HS 1206 docs · 2 kg sample (buyer pays freight)</span>
+                  </li>
+                </ul>
+                <a
+                  href="https://wa.me/8618653369950?text=Hello%20XingYi%20Trading%2C%20I%20reviewed%20your%20Export%20Spec%20Sheet%20and%20would%20like%20an%20FOB%20container%20quote."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-cta-pos="spec_sheet_bottom_cta"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-base w-full sm:w-auto transition-colors"
+                >
+                  Chat on WhatsApp (+86 186 5336 9950)
+                  <ArrowRight className="h-4 w-4" />
+                </a>
+              </div>
+              <div className="lg:col-span-7 text-gray-900 dark:text-white">
+                <ContactForm />
               </div>
             </div>
           </section>

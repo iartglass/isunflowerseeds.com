@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { SeriesComparisonTable } from "@/components/series-comparison-table"
 import { ConfirmedBuyingTerms } from "@/components/confirmed-buying-terms"
+import { ContactForm } from "@/components/contact-form"
 import { getPublishedBlogPosts } from "@/lib/blog-posts"
 import { SchemaWebPage, SchemaProduct, SchemaFAQ, SchemaBreadcrumb } from "@/components/schema"
 import { pageSocial } from "@/lib/seo"
@@ -27,7 +28,7 @@ const series363Faqs = [
   {
     question: 'What makes 363 a "premium" grade?',
     answer:
-      "363 is our premium raw grade, intended for branded or health-focused products. Seed of all our series passes through the same 16-stage grading line. Tell us your requirements in your quote request.",
+      "363 is our premium raw elongated in-shell confectionery grade, built for commercial snack roasters and branded retail packing lines. Seed of all our series passes through the same 16-stage grading line. Tell us your requirements in your quote request.",
   },
   {
     question: "Is 363 Series certified organic?",
@@ -134,7 +135,7 @@ export default function Series363Page() {
               </div>
               <h2 className="text-4xl font-bold mb-6">363 Series Striped Sunflower Seeds Bulk Overview</h2>
               <p className="text-gray-700 mb-6 text-lg">
-                Our 363 Series supplies <strong className="font-semibold text-gray-900">striped sunflower seeds bulk</strong> as a premium raw in-shell confectionery grade, tailored for branded retail snack bags and health-focused food lines.
+                Our 363 Series supplies <strong className="font-semibold text-gray-900">striped sunflower seeds bulk</strong> as a premium raw in-shell confectionery grade, tailored for commercial snack roasters, branded in-shell packaging lines, and bulk food importers.
               </p>
               <p className="text-gray-700 mb-8">
                 Graded in Bayannur, Inner Mongolia under an ISO 22000 food safety system through our{" "}
@@ -182,12 +183,12 @@ export default function Series363Page() {
       <section className="py-20 bg-gray-50 dark:bg-gray-800">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16 max-w-3xl mx-auto">
-            <div className="inline-block px-4 py-2 bg-amber-100 text-amber-700 rounded-full text-sm font-medium mb-4">
-              Nutritional Highlights
+            <div className="inline-block px-4 py-2 bg-amber-100 text-amber-800 rounded-full text-base font-medium mb-4">
+              363 Processing &amp; Specs
             </div>
-            <h2 className="text-4xl font-bold mb-6">What Is 363 Series' Nutritional Profile?</h2>
+            <h2 className="text-4xl font-bold mb-6">Why Roasters and Branded Packers Specify 363 Series</h2>
             <p className="text-gray-700 text-lg">
-              High in antioxidants, plant-based protein, and unsaturated fats.
+              Graded in Bayannur for uniform appearance, clean striping, and repeatable container-to-container roasting performance.
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-10 max-w-6xl mx-auto">
@@ -195,10 +196,9 @@ export default function Series363Page() {
               <div className="bg-amber-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
                 <HeartPulse className="h-8 w-8 text-amber-600" />
               </div>
-              <h3 className="text-2xl font-bold mb-4">Heart-Healthy Fats</h3>
-              <p className="text-gray-700 mb-6">
-                Rich in unsaturated fats, dietary fiber, magnesium, and zinc — plus vitamin E and selenium
-                antioxidants.
+              <h3 className="text-2xl font-bold mb-4">16-Stage Optical &amp; X-Ray QC</h3>
+              <p className="text-gray-700 dark:text-gray-300 mb-6 text-base">
+                Every 363 container lot passes screening, stone removal, color sorting, gravity separation, and X-ray inspection under ISO 22000.
               </p>
             </div>
             <div className="bg-white dark:bg-gray-900 p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
@@ -214,10 +214,9 @@ export default function Series363Page() {
               <div className="bg-amber-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
                 <Snowflake className="h-8 w-8 text-amber-600" />
               </div>
-              <h3 className="text-2xl font-bold mb-4">Storage Guidance</h3>
-              <p className="text-gray-700 mb-6">
-                Best kept in airtight containers in cool, dry conditions; refrigerate or freeze for extended
-                shelf life.
+              <h3 className="text-2xl font-bold mb-4">Export Packing &amp; Storage</h3>
+              <p className="text-gray-700 dark:text-gray-300 mb-6 text-base">
+                Packed in 25 kg woven bags, 50 lb bags, or FIBC totes; store sealed in cool, dry warehouse conditions after arrival.
               </p>
             </div>
           </div>
@@ -233,20 +232,20 @@ export default function Series363Page() {
             </div>
             <h2 className="text-4xl font-bold mb-6">Why Choose 363 Series for Premium Positioning?</h2>
             <p className="text-gray-700 text-lg">
-              363 Series is our premium raw grade for buyers whose end product is branded or health-focused.
+              363 Series is our premium raw elongated grade for commercial roasters and branded packaging programs.
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
             <div className="p-6">
               <h3 className="font-bold text-lg mb-2">Branded Snack Manufacturers</h3>
-              <p className="text-gray-700 text-sm">
-                Brands building a premium or health-focused product line.
+              <p className="text-gray-700 dark:text-gray-300 text-base">
+                Roasters and packers running branded retail lines that require consistent seed length and clean striping.
               </p>
             </div>
             <div className="p-6">
-              <h3 className="font-bold text-lg mb-2">Health-Focused Retail Lines</h3>
-              <p className="text-gray-700 text-sm">
-                Retailers positioning health-focused snacks.
+              <h3 className="font-bold text-lg mb-2">Regional Importers &amp; Packers</h3>
+              <p className="text-gray-700 dark:text-gray-300 text-base">
+                Bulk importers supplying supermarket private labels and specialty nut channels across North America, the Middle East, and Europe.
               </p>
             </div>
             <div className="p-6">
@@ -401,42 +400,68 @@ export default function Series363Page() {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-20 bg-gray-900 text-white">
-        <div className="container mx-auto px-4 text-center max-w-4xl">
-          <h2 className="text-4xl font-bold mb-6">Ready to Order 363 Series Sunflower Seeds?</h2>
-          <p className="text-gray-300 text-lg max-w-2xl mx-auto mb-10">
-            Contact us today for pricing, samples, and shipping details.
-          </p>
-          <div className="flex flex-wrap gap-4 justify-center">
-            <Button asChild size="lg" className="bg-amber-500 hover:bg-amber-600 text-black font-medium px-8">
-              <Link href="/contact#quote-form">
-                Request a Quote
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
-            <Button
-              asChild
-              size="lg"
-              variant="outline"
-              className="bg-transparent text-white border-white hover:bg-white/10 font-medium px-8"
-            >
-              <Link href="/spec-sheet">
-                Export Spec Sheet (PDF)
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
-            <Button
-              asChild
-              size="lg"
-              variant="outline"
-              className="bg-transparent text-white border-white hover:bg-white/10 font-medium px-8"
-            >
-              <Link href="/products">
-                All Wholesale Grades
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
+      {/* CTA & Inline Quote Section */}
+      <section id="series-363-quote" className="py-16 md:py-20 bg-gray-900 text-white scroll-mt-20">
+        <div className="container mx-auto px-4 max-w-6xl">
+          <div className="grid lg:grid-cols-12 gap-10 items-start">
+            <div className="lg:col-span-5">
+              <div className="inline-block px-4 py-1.5 bg-amber-400/20 text-amber-300 border border-amber-400/30 rounded-full text-base font-semibold mb-4">
+                363 Series Direct Factory Quote
+              </div>
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4">
+                Request 363 Series FOB Pricing or 2 kg Sample
+              </h2>
+              <p className="text-gray-200 text-base md:text-lg mb-6 leading-relaxed">
+                Send your container quantity, bag format, and destination port for a written FOB quote in metric tonnes from our Bayannur processing lines.
+              </p>
+              <ul className="space-y-3 text-base text-gray-200 mb-8">
+                <li className="flex items-start gap-2.5">
+                  <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
+                  <span>Premium raw 363 in-shell confectionery only · MOQ 1×20ft FCL</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
+                  <span>ISO 22000 certified · 9 lines · up to 300 tons/day · 16-stage QC</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
+                  <span>25 kg, 50 lb, or FIBC bags · HS 1206 · 2 kg sample (buyer pays freight)</span>
+                </li>
+              </ul>
+              <div className="flex flex-col gap-3">
+                <a
+                  href="https://wa.me/8618653369950?text=Hello%20XingYi%20Trading%2C%20I%27d%20like%20an%20FOB%20container%20quote%20and%202kg%20sample%20details%20for%20363%20Series%20in-shell%20sunflower%20seeds."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-cta-pos="series_363_bottom_cta"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-base transition-colors"
+                >
+                  Chat on WhatsApp (363 Series)
+                  <ArrowRight className="h-4 w-4" />
+                </a>
+                <div className="flex flex-wrap gap-3">
+                  <Button
+                    asChild
+                    size="lg"
+                    variant="outline"
+                    className="bg-transparent text-white border-white/60 hover:bg-white/10 font-semibold text-base px-5 py-3 h-auto"
+                  >
+                    <Link href="/spec-sheet">Export Spec Sheet (PDF)</Link>
+                  </Button>
+                  <Button
+                    asChild
+                    size="lg"
+                    variant="outline"
+                    className="bg-transparent text-white border-white/60 hover:bg-white/10 font-semibold text-base px-5 py-3 h-auto"
+                  >
+                    <Link href="/products">All Wholesale Grades</Link>
+                  </Button>
+                </div>
+              </div>
+            </div>
+            <div className="lg:col-span-7 text-gray-900 dark:text-white">
+              <ContactForm />
+            </div>
           </div>
         </div>
       </section>

@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { SeriesComparisonTable } from "@/components/series-comparison-table"
 import { ConfirmedBuyingTerms } from "@/components/confirmed-buying-terms"
+import { ContactForm } from "@/components/contact-form"
 import { getPublishedBlogPosts } from "@/lib/blog-posts"
 import { SchemaWebPage, SchemaProduct, SchemaFAQ, SchemaBreadcrumb } from "@/components/schema"
 import { pageSocial } from "@/lib/seo"
@@ -213,9 +214,9 @@ export default function Series361Page() {
               <div className="bg-amber-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
                 <Leaf className="h-8 w-8 text-amber-600" />
               </div>
-              <h3 className="text-2xl font-bold mb-4">Naturally Nutritious</h3>
-              <p className="text-gray-700 mb-6">
-                A good source of plant-based protein and healthy fats, suited to health-conscious retail lines.
+              <h3 className="text-2xl font-bold mb-4">16-Stage Optical &amp; X-Ray QC</h3>
+              <p className="text-gray-700 dark:text-gray-300 mb-6 text-base">
+                Every 361 container lot passes screening, stone removal, color sorting, gravity separation, and X-ray inspection under ISO 22000.
               </p>
             </div>
             <div className="bg-white dark:bg-gray-900 p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
@@ -410,42 +411,68 @@ export default function Series361Page() {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-20 bg-gray-900 text-white">
-        <div className="container mx-auto px-4 text-center max-w-4xl">
-          <h2 className="text-4xl font-bold mb-6">Ready to Order 361 Series Sunflower Seeds?</h2>
-          <p className="text-gray-300 text-lg max-w-2xl mx-auto mb-10">
-            Contact us today for pricing, samples, and shipping details.
-          </p>
-          <div className="flex flex-wrap gap-4 justify-center">
-            <Button asChild size="lg" className="bg-amber-500 hover:bg-amber-600 text-black font-medium px-8">
-              <Link href="/contact#quote-form">
-                Request a Quote
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
-            <Button
-              asChild
-              size="lg"
-              variant="outline"
-              className="bg-transparent text-white border-white hover:bg-white/10 font-medium px-8"
-            >
-              <Link href="/spec-sheet">
-                Export Spec Sheet (PDF)
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
-            <Button
-              asChild
-              size="lg"
-              variant="outline"
-              className="bg-transparent text-white border-white hover:bg-white/10 font-medium px-8"
-            >
-              <Link href="/products">
-                All Wholesale Grades
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
+      {/* CTA & Inline Quote Section */}
+      <section id="series-361-quote" className="py-16 md:py-20 bg-gray-900 text-white scroll-mt-20">
+        <div className="container mx-auto px-4 max-w-6xl">
+          <div className="grid lg:grid-cols-12 gap-10 items-start">
+            <div className="lg:col-span-5">
+              <div className="inline-block px-4 py-1.5 bg-amber-400/20 text-amber-300 border border-amber-400/30 rounded-full text-base font-semibold mb-4">
+                361 Series Direct Factory Quote
+              </div>
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4">
+                Request 361 Series FOB Pricing or 2 kg Sample
+              </h2>
+              <p className="text-gray-200 text-base md:text-lg mb-6 leading-relaxed">
+                Share your target container count, bag format, and destination port for a written FOB quote in metric tonnes from our Bayannur plant.
+              </p>
+              <ul className="space-y-3 text-base text-gray-200 mb-8">
+                <li className="flex items-start gap-2.5">
+                  <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
+                  <span>361 in-shell confectionery grade only · MOQ 1×20ft FCL</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
+                  <span>ISO 22000 certified · 9 lines · up to 300 tons/day · 16-stage QC</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
+                  <span>25 kg, 50 lb, or FIBC bags · HS 1206 · 2 kg sample (buyer pays freight)</span>
+                </li>
+              </ul>
+              <div className="flex flex-col gap-3">
+                <a
+                  href="https://wa.me/8618653369950?text=Hello%20XingYi%20Trading%2C%20I%27d%20like%20an%20FOB%20container%20quote%20and%202kg%20sample%20details%20for%20361%20Series%20in-shell%20sunflower%20seeds."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-cta-pos="series_361_bottom_cta"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-base transition-colors"
+                >
+                  Chat on WhatsApp (361 Series)
+                  <ArrowRight className="h-4 w-4" />
+                </a>
+                <div className="flex flex-wrap gap-3">
+                  <Button
+                    asChild
+                    size="lg"
+                    variant="outline"
+                    className="bg-transparent text-white border-white/60 hover:bg-white/10 font-semibold text-base px-5 py-3 h-auto"
+                  >
+                    <Link href="/spec-sheet">Export Spec Sheet (PDF)</Link>
+                  </Button>
+                  <Button
+                    asChild
+                    size="lg"
+                    variant="outline"
+                    className="bg-transparent text-white border-white/60 hover:bg-white/10 font-semibold text-base px-5 py-3 h-auto"
+                  >
+                    <Link href="/products">All Wholesale Grades</Link>
+                  </Button>
+                </div>
+              </div>
+            </div>
+            <div className="lg:col-span-7 text-gray-900 dark:text-white">
+              <ContactForm />
+            </div>
           </div>
         </div>
       </section>

@@ -1,10 +1,10 @@
 import Image from "next/image"
 import Link from "next/link"
-import { ArrowRight, Check, Minus } from "lucide-react"
+import { ArrowRight, Check, CheckCircle, Minus } from "lucide-react"
 
-import { Button } from "@/components/ui/button"
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
+import { ContactForm } from "@/components/contact-form"
 import { SchemaWebPage, SchemaBreadcrumb, SchemaFAQ } from "@/components/schema"
 import { pageSocial } from "@/lib/seo"
 
@@ -140,20 +140,49 @@ export default function ComparePage() {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-16 bg-gray-900 text-white">
-        <div className="container mx-auto px-4 text-center max-w-3xl">
-          <h2 className="text-3xl font-bold mb-4">Want to Compare Us Directly?</h2>
-          <p className="text-gray-300 text-lg mb-8">
-            Send us your specification and ask us the same questions you'd ask any other supplier — we're
-            glad to answer them before you commit to anything.
-          </p>
-          <Button asChild size="lg" className="bg-amber-500 hover:bg-amber-600 text-black font-semibold px-8">
-            <Link href="/contact#quote-form">
-              Request a Quote
-              <ArrowRight className="ml-2 h-4 w-4" />
-            </Link>
-          </Button>
+      {/* CTA & Inline Quote Section */}
+      <section id="compare-quote" className="py-16 md:py-20 bg-gray-900 text-white scroll-mt-20">
+        <div className="container mx-auto px-4 max-w-6xl">
+          <div className="grid lg:grid-cols-12 gap-10 items-start">
+            <div className="lg:col-span-5">
+              <div className="inline-block px-4 py-1.5 bg-amber-400/20 text-amber-300 border border-amber-400/30 rounded-full text-base font-semibold mb-4">
+                Compare Factory-Direct Terms
+              </div>
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4">
+                Request a Direct Bayannur FOB Quote or 2 kg Sample
+              </h2>
+              <p className="text-gray-200 text-base md:text-lg mb-6 leading-relaxed">
+                Send us your target series (361, 363, or TQ6), container count, and destination port — compare our written FOB metric-tonne quote side by side against any trader.
+              </p>
+              <ul className="space-y-3 text-base text-gray-200 mb-8">
+                <li className="flex items-start gap-2.5">
+                  <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
+                  <span>Direct Bayannur facility · 9 lines · up to 300 tons/day output</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
+                  <span>ISO 22000 certified · 16-stage grading &amp; X-ray QC · MOQ 1×20ft FCL</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
+                  <span>25 kg, 50 lb, or FIBC bags · HS 1206 · 2 kg sample (buyer pays freight)</span>
+                </li>
+              </ul>
+              <a
+                href="https://wa.me/8618653369950?text=Hello%20XingYi%20Trading%2C%20I%27d%20like%20to%20compare%20factory-direct%20FOB%20pricing%20for%20in-shell%20sunflower%20seeds."
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cta-pos="compare_bottom_cta"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-base w-full sm:w-auto transition-colors"
+              >
+                Chat Directly on WhatsApp (+86 186 5336 9950)
+                <ArrowRight className="h-4 w-4" />
+              </a>
+            </div>
+            <div className="lg:col-span-7 text-gray-900 dark:text-white">
+              <ContactForm />
+            </div>
+          </div>
         </div>
       </section>
     </div>
@@ -203,7 +232,7 @@ const compareFaqs = [
   {
     question: "Is there a minimum order quantity to buy direct?",
     answer:
-      "Minimum order quantities depend on the series and packaging format. Send us your target volume and destination and we'll confirm what we can supply.",
+      "Yes — our minimum order quantity is one 20ft container (FCL) across 361, 363, and Tongqing No.6 (TQ6) in-shell confectionery series. Private-label packaging minimums and lead times are confirmed in your written FOB quote.",
   },
   {
     question: "What if I've never bought directly from a factory before?",
