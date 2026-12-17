@@ -23,9 +23,13 @@ export function AnalyticsEvents() {
       const href = link?.getAttribute("href") || ""
       const ctaPos = link?.getAttribute("data-cta-pos") || "other"
       if (href.startsWith("mailto:")) {
-        trackEvent("email_click", { page_path: window.location.pathname, cta_position: ctaPos })
+        trackEvent("email_click", { page_path: window.location.pathname, cta_position: ctaPos, transport_type: "beacon" })
       } else if (href.includes("wa.me/")) {
-        trackEvent("whatsapp_click", { page_path: window.location.pathname, cta_position: ctaPos })
+        trackEvent("whatsapp_click", { page_path: window.location.pathname, cta_position: ctaPos, transport_type: "beacon" })
+      } else if (href.startsWith("tel:")) {
+        trackEvent("phone_click", { page_path: window.location.pathname, cta_position: ctaPos, transport_type: "beacon" })
+      } else if (/\.pdf($|\?)/i.test(href)) {
+        trackEvent("file_download", { page_path: window.location.pathname, link_url: href, transport_type: "beacon" })
       }
     }
     document.addEventListener("click", onClick)
