@@ -11,7 +11,7 @@ import { getPublishedBlogPosts } from "@/lib/blog-posts"
 import { SchemaWebPage, SchemaProduct, SchemaFAQ, SchemaBreadcrumb } from "@/components/schema"
 import { pageSocial } from "@/lib/seo"
 
-const pageTitle = "363 Striped Sunflower Seeds Bulk — Direct FOB Factory"
+const pageTitle = "363 Striped Sunflower Seeds Bulk | FOB"
 const pageDescription =
   "Striped sunflower seeds bulk (363 premium raw): in-shell Bayannur grade, ISO 22000, 16-stage QC. MOQ 1x20ft container, FOB quotes for branded lines."
 

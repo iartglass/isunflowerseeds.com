@@ -4,6 +4,7 @@ import { notFound } from "next/navigation"
 import { ArrowRight, ArrowLeft, Calendar, Clock, BookOpen, Mail, Phone, Tag, ChevronRight, FileText, MessageCircle } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
+import { ContactForm } from "@/components/contact-form"
 import { TableOfContents } from "@/components/blog/table-of-contents"
 import { RichText } from "@/components/blog/rich-text"
 import { getBlogPost, getPublishedBlogPosts, estimateReadTime, seriesInfo } from "@/lib/blog-posts"
@@ -221,7 +222,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
           <div className="max-w-6xl mx-auto">
             <div className="grid lg:grid-cols-[1fr_320px] gap-10 lg:gap-12 items-start">
               {/* Main column */}
-              <div>
+              <div className="min-w-0">
                 {/* Quick Summary callout */}
                 <div className="bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 rounded-r-2xl p-6 mb-10">
                   <div className="flex items-center gap-2 mb-3">
@@ -388,7 +389,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
 
                 {post.relatedSeries && post.relatedSeries.length > 0 && (
                   <div className="mt-16">
-                    <h3 className="text-lg font-bold mb-4 text-gray-900">Featured in This Article</h3>
+                    <h3 className="text-lg font-bold mb-4 text-gray-900 dark:text-white">Featured in This Article</h3>
                     <div className="flex flex-wrap gap-3">
                       {post.relatedSeries.map((seriesSlug) => {
                         const series = seriesInfo[seriesSlug]
@@ -409,32 +410,35 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                 )}
 
                 <div
-                  className="mt-10 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-2xl p-8 text-center"
+                  id="blog-quote-form"
+                  className="mt-12 scroll-mt-24 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-2xl p-6 sm:p-8"
                 >
-                  <h3 className="text-xl font-bold mb-3 text-gray-900 dark:text-white">Sourcing In-Shell Sunflower Seeds for Your Business?</h3>
-                  <p className="text-gray-700 dark:text-gray-300 text-base mb-6">
-                    Contact XingYi Trading for FOB container pricing and samples (buyer pays courier shipping) on our 361, 363, and TQ6 in-shell series. MOQ: 1×20ft container · ISO 22000.
-                  </p>
-                  <div className="flex flex-wrap items-center justify-center gap-3">
-                    <Button asChild className="bg-amber-500 hover:bg-amber-600 text-black font-semibold text-base px-5 py-2.5 h-auto">
-                      <Link href="/contact#quote-form">
-                        Request a Quote
-                        <ArrowRight className="ml-2 h-4 w-4" />
-                      </Link>
-                    </Button>
-                    <Button asChild variant="outline" className="border-green-600 text-green-700 dark:text-green-400 dark:border-green-500 hover:bg-green-50 dark:hover:bg-green-950/40 font-semibold text-base px-5 py-2.5 h-auto">
-                      <a href="https://wa.me/8618653369950" target="_blank" rel="noopener noreferrer">
-                        <MessageCircle className="mr-2 h-4 w-4" />
-                        Chat on WhatsApp
-                      </a>
-                    </Button>
-                    <Button asChild variant="outline" className="font-semibold text-base px-5 py-2.5 h-auto">
-                      <Link href="/spec-sheet">
-                        <FileText className="mr-2 h-4 w-4" />
+                  <div className="mb-6">
+                    <h3 className="text-xl sm:text-2xl font-bold mb-2 text-gray-900 dark:text-white">
+                      Request FOB Container Pricing or a 2 kg Golden Sample
+                    </h3>
+                    <p className="text-gray-700 dark:text-gray-300 text-base">
+                      Direct from Bayannur, Inner Mongolia (ISO 22000 &middot; 361 / 363 / TQ6 in-shell series &middot; MOQ 1&times;20ft container). Or message us directly on{" "}
+                      <a
+                        href="https://wa.me/8618653369950"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-cta-pos="blog_inline_form"
+                        className="font-semibold text-green-700 dark:text-green-400 underline hover:opacity-80"
+                      >
+                        WhatsApp
+                      </a>{" "}
+                      or review our{" "}
+                      <Link
+                        href="/spec-sheet"
+                        className="font-semibold text-amber-700 dark:text-amber-400 underline hover:opacity-80"
+                      >
                         Export Spec Sheet
                       </Link>
-                    </Button>
+                      .
+                    </p>
                   </div>
+                  <ContactForm />
                 </div>
 
                 {/* Author Card */}
@@ -467,10 +471,10 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                     Tell us your series, quantity, and destination — our team responds with pricing.
                   </p>
                   <Button asChild className="w-full bg-white hover:bg-gray-100 text-amber-700 font-semibold">
-                    <Link href="/contact#quote-form">
-                      Get a Quote
+                    <a href="#blog-quote-form">
+                      Get FOB Quote
                       <ArrowRight className="ml-2 h-4 w-4" />
-                    </Link>
+                    </a>
                   </Button>
                   <div className="mt-5 pt-5 border-t border-white/20 space-y-2 text-sm">
                     <a href="mailto:james@isunflowerseeds.com" className="flex items-center gap-2 text-white/90 hover:text-white">

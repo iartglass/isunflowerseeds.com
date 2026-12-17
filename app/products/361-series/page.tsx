@@ -11,7 +11,7 @@ import { getPublishedBlogPosts } from "@/lib/blog-posts"
 import { SchemaWebPage, SchemaProduct, SchemaFAQ, SchemaBreadcrumb } from "@/components/schema"
 import { pageSocial } from "@/lib/seo"
 
-const pageTitle = "361 In-Shell Sunflower Seeds Bulk — Direct FOB Factory"
+const pageTitle = "361 Raw In-Shell Sunflower Seeds Bulk"
 const pageDescription =
   "Raw sunflower seeds bulk (361 in-shell): general-purpose Bayannur grade, ISO 22000, 16-stage QC. MOQ 1x20ft container, FOB quotes, samples available."
 
