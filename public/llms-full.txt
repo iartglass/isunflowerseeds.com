@@ -21,14 +21,14 @@
 | Seed Form | Striped in-shell confectionery (non-oil-type) | Striped in-shell confectionery (non-oil-type) | Striped in-shell confectionery (non-oil-type) |
 | Grading & QC | 16-stage line (screening, stone removal, color sorting, gravity separation, X-ray) | Same 16-stage grading & X-ray inspection line | Same 16-stage grading & X-ray inspection line |
 | Packaging | 25 kg woven bag, 50 lb bag, FIBC jumbo bag, or custom private label | 25 kg woven bag, 50 lb bag, FIBC jumbo bag, or custom private label | 25 kg woven bag, 50 lb bag, FIBC jumbo bag, or custom private label |
-| MOQ & Quote | One 20ft container, quoted FOB in metric tonnes | One 20ft container, quoted FOB in metric tonnes | One 20ft container, quoted FOB in metric tonnes |
+| MOQ & Quote | One 40HQ container (~22 MT), quoted FOB in metric tonnes | One 40HQ container (~22 MT), quoted FOB in metric tonnes | One 40HQ container (~22 MT), quoted FOB in metric tonnes |
 | Food Safety | ISO 22000 certified (not organic; samples available, buyer pays shipping) | ISO 22000 certified (not organic; samples available, buyer pays shipping) | ISO 22000 certified (not organic; samples available, buyer pays shipping) |
 
 *Note: Lot-specific size counts per 50 g and moisture targets are confirmed on the written FOB quotation based on the current harvest lot and target market.*
 
 ## 3. Confirmed Export & Buying Terms
 
-- **Minimum Order Quantity (MOQ)**: One 20ft container (FCL)
+- **Minimum Order Quantity (MOQ)**: One 40HQ container (FCL, ~22 MT)
 - **Quote Basis & Incoterm**: FOB, quoted in metric tonnes with bag weight and exact number of bags per container written out
 - **Payment Terms**: T/T for most orders; L/C can be discussed for larger orders
 - **Standard Packaging**: 25 kg woven bag, 50 lb bag, or FIBC (jumbo bag). Private-label and custom packaging are available (minimum quantity and lead time set in quote)

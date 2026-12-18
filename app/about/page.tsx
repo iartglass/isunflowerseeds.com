@@ -466,7 +466,7 @@ const capabilityStats = [
   { icon: Factory, value: "9", label: "Production Lines" },
   { icon: ShieldCheck, value: "300t", label: "Daily Output" },
   { icon: Award, value: "ISO 22000", label: "Food Safety Certified" },
-  { icon: Globe, value: "1×20ft", label: "Minimum Order" },
+  { icon: Globe, value: "1×40HQ", label: "Minimum Order" },
 ]
 
 // 16-stage process, illustrated with real photos from the processing floor

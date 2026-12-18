@@ -12,7 +12,7 @@ import { pageSocial } from "@/lib/seo"
 
 const pageTitle = "Striped Sunflower Seeds Bulk & Wholesale — 361, 363, TQ6"
 const pageDescription =
-  "Sunflower seeds wholesale from Bayannur: ISO 22000, 16-stage QC in-shell 361, 363 & TQ6 grades. MOQ 1x20ft container, FOB quotes in metric tonnes."
+  "Sunflower seeds wholesale from Bayannur: ISO 22000, 16-stage QC in-shell 361, 363 & TQ6 grades. MOQ 1x40HQ container, FOB quotes in metric tonnes."
 
 export const metadata = {
   title: pageTitle,
@@ -54,7 +54,7 @@ export default function ProductsPage() {
             Striped Sunflower Seeds Bulk &amp; Wholesale (In-Shell)
           </h1>
           <p className="text-base sm:text-lg md:text-xl text-white/90 max-w-xl sm:max-w-2xl mb-7">
-            Direct from Bayannur, Inner Mongolia: ISO 22000 graded 361, 363, and TQ6 in-shell confectionery seeds — 16-stage optical &amp; X-ray QC, MOQ 1×20ft FCL.
+            Direct from Bayannur, Inner Mongolia: ISO 22000 graded 361, 363, and TQ6 in-shell confectionery seeds — 16-stage optical &amp; X-ray QC, MOQ 1×40HQ FCL.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
             <Button asChild size="lg" className="bg-amber-500 hover:bg-amber-600 text-black font-semibold text-base px-6 py-3 h-auto">
@@ -82,7 +82,7 @@ export default function ProductsPage() {
           <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-base text-gray-200">
             <span>ISO 22000 Certified Plant</span>
             <span>9 Lines · 300 Tons/Day</span>
-            <span>MOQ: 1×20ft FCL (FOB)</span>
+            <span>MOQ: 1×40HQ FCL (FOB)</span>
             <span>25 kg · 50 lb · FIBC</span>
           </div>
         </div>
@@ -350,7 +350,7 @@ export default function ProductsPage() {
               <ul className="space-y-3 text-base text-gray-200 mb-8">
                 <li className="flex items-start gap-2.5">
                   <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
-                  <span>In-shell confectionery only (361 / 363 / TQ6) · MOQ 1×20ft FCL</span>
+                  <span>In-shell confectionery only (361 / 363 / TQ6) · MOQ 1×40HQ FCL</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />

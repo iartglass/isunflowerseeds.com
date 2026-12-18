@@ -40,9 +40,9 @@ const rows = [
   {
     label: "MOQ & Quote",
     values: [
-      "One 20ft container, quoted FOB in metric tonnes",
-      "One 20ft container, quoted FOB in metric tonnes",
-      "One 20ft container, quoted FOB in metric tonnes",
+      "One 40HQ container (~22 MT), quoted FOB in metric tonnes",
+      "One 40HQ container (~22 MT), quoted FOB in metric tonnes",
+      "One 40HQ container (~22 MT), quoted FOB in metric tonnes",
     ],
   },
   {

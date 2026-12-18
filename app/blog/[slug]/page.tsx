@@ -349,7 +349,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                               Direct Bayannur ISO 22000 Supply (361 · 363 · TQ6 In-Shell)
                             </p>
                             <p className="text-base text-gray-700 dark:text-gray-300 mt-0.5">
-                              MOQ 1×20ft FCL FOB · 25 kg / 50 lb / FIBC · 2 kg golden samples available.
+                              MOQ 1×40HQ FCL FOB · 25 kg / 50 lb / FIBC · 2 kg golden samples available.
                             </p>
                           </div>
                           <div className="flex flex-wrap gap-2.5 shrink-0">
@@ -418,7 +418,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                       Request FOB Container Pricing or a 2 kg Golden Sample
                     </h3>
                     <p className="text-gray-700 dark:text-gray-300 text-base">
-                      Direct from Bayannur, Inner Mongolia (ISO 22000 &middot; 361 / 363 / TQ6 in-shell series &middot; MOQ 1&times;20ft container). Or message us directly on{" "}
+                      Direct from Bayannur, Inner Mongolia (ISO 22000 &middot; 361 / 363 / TQ6 in-shell series &middot; MOQ 1&times;40HQ container). Or message us directly on{" "}
                       <a
                         href="https://wa.me/8618653369950"
                         target="_blank"

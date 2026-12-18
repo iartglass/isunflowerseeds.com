@@ -13,7 +13,7 @@ import { pageSocial } from "@/lib/seo"
 
 const pageTitle = "Tongqing No.6 (TQ6) Sunflower Seeds Bulk"
 const pageDescription =
-  "Tongqing No.6 (TQ6) large-kernel in-shell sunflower seeds from Bayannur, Inner Mongolia. 16-stage grading, ISO 22000, MOQ one 20ft container, FOB quotes."
+  "Tongqing No.6 (TQ6) large-kernel in-shell sunflower seeds from Bayannur, Inner Mongolia. 16-stage grading, ISO 22000, MOQ one 40HQ container (~22 MT), FOB quotes."
 
 export const metadata = {
   title: pageTitle,
@@ -37,7 +37,7 @@ const tq6Faqs = [
   },
   {
     question: "Is TQ6 available in the same bulk volumes as 361/363?",
-    answer: "Our minimum order is one 20ft container for every series. Share your target volume and timeline in your quote request.",
+    answer: "Our minimum order is one 40HQ container (~22 MT) for every series. Share your target volume and timeline in your quote request.",
   },
   {
     question: "Is TQ6 certified organic?",
@@ -95,7 +95,7 @@ export default function SeriesTQ6Page() {
         <div className="relative z-20 container mx-auto px-4 h-full flex flex-col justify-center items-center text-center">
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4">Tongqing No.6 (TQ6) Jumbo Series</h1>
           <p className="text-lg md:text-xl text-white/90 max-w-2xl mb-7">
-            Flagship jumbo in-shell confectionery cultivar from Bayannur — ISO 22000, 16-stage optical &amp; X-ray QC, MOQ 1×20ft FCL.
+            Flagship jumbo in-shell confectionery cultivar from Bayannur — ISO 22000, 16-stage optical &amp; X-ray QC, MOQ 1×40HQ FCL.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
             <Button asChild size="lg" className="bg-amber-500 hover:bg-amber-600 text-black font-semibold text-base px-6 py-3 h-auto">
@@ -123,7 +123,7 @@ export default function SeriesTQ6Page() {
           <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-base text-gray-200">
             <span>ISO 22000 Certified Plant</span>
             <span>16-Stage Optical + X-Ray QA</span>
-            <span>MOQ: 1×20ft FCL (FOB)</span>
+            <span>MOQ: 1×40HQ FCL (FOB)</span>
             <span>25 kg · 50 lb · FIBC</span>
           </div>
         </div>
@@ -390,7 +390,7 @@ export default function SeriesTQ6Page() {
               <ul className="space-y-3 text-base text-gray-200 mb-8">
                 <li className="flex items-start gap-2.5">
                   <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
-                  <span>Named Tongqing No.6 large-kernel in-shell cultivar · MOQ 1×20ft FCL</span>
+                  <span>Named Tongqing No.6 large-kernel in-shell cultivar · MOQ 1×40HQ FCL</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />

@@ -611,7 +611,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "What Is the Minimum Order for Striped In-Shell Sunflower Seeds?",
         body: [
-          "Our minimum order quantity is one 20ft container across all three in-shell series (361, 363, and Tongqing No.6). For private-label or custom-printed packaging, minimum bag quantities and lead times are confirmed directly in your quote.",
+          "Our minimum order quantity is one 40HQ container (~22 MT) across all three in-shell series (361, 363, and Tongqing No.6). For private-label or custom-printed packaging, minimum bag quantities and lead times are confirmed directly in your quote.",
         ],
       },
       {
@@ -2012,7 +2012,7 @@ export const blogPosts: BlogPost[] = [
         ],
         "callout": {
           "label": "Bayannur Export QA Practice",
-          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), all export quotes for our in-shell confectionery sunflower seeds (361, 363, and TQ6 Series) are issued clearly in **USD per metric ton (1,000 kg net weight)** on **FOB** terms (MOQ 1×20ft FCL), with exact bag weight (25 kg, 50 lb, or FIBC) and total bag count per container printed on both the proforma invoice and packing list."
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), all export quotes for our in-shell confectionery sunflower seeds (361, 363, and TQ6 Series) are issued clearly in **USD per metric ton (1,000 kg net weight)** on **FOB** terms (MOQ 1×40HQ (~22 MT) FCL), with exact bag weight (25 kg, 50 lb, or FIBC) and total bag count per container printed on both the proforma invoice and packing list."
         }
       },
       {
@@ -2240,7 +2240,7 @@ export const blogPosts: BlogPost[] = [
         ],
         "callout": {
           "label": "B2B Brand Sourcing Note",
-          "text": "At [XingYi Trading](/about) in Bayannur, Inner Mongolia, we supply in-shell confectionery sunflower seeds only across our [361](/products/361-series), [363](/products/363-series), and [Tongqing No.6 (TQ6)](/products/tq6-series) series under ISO 22000 (MOQ: 1×20ft container, FOB, 25 kg / 50 lb / FIBC). We do not supply hulled kernels or pumpkin seeds."
+          "text": "At [XingYi Trading](/about) in Bayannur, Inner Mongolia, we supply in-shell confectionery sunflower seeds only across our [361](/products/361-series), [363](/products/363-series), and [Tongqing No.6 (TQ6)](/products/tq6-series) series under ISO 22000 (MOQ: 1×40HQ (~22 MT) container, FOB, 25 kg / 50 lb / FIBC). We do not supply hulled kernels or pumpkin seeds."
         }
       },
       {
@@ -4348,7 +4348,7 @@ export const blogPosts: BlogPost[] = [
         },
         "callout": {
           "label": "Bayannur Export QA Practice",
-          "text": "[XingYi Trading](/about) exports raw in-shell confectionery sunflower seeds only—across our [361](/products/361-series), [363](/products/363-series), and [Tongqing No.6 (TQ6)](/products/tq6-series) series—to B2B food businesses and commercial roasters. Every lot runs through our 16-stage grading line (optical color sorting + X-ray) under ISO 22000 so uniform hull sizing roasts evenly. MOQ: 1×20ft container, FOB, 25 kg / 50 lb / FIBC. We do not supply hulled kernels or pumpkin seeds."
+          "text": "[XingYi Trading](/about) exports raw in-shell confectionery sunflower seeds only—across our [361](/products/361-series), [363](/products/363-series), and [Tongqing No.6 (TQ6)](/products/tq6-series) series—to B2B food businesses and commercial roasters. Every lot runs through our 16-stage grading line (optical color sorting + X-ray) under ISO 22000 so uniform hull sizing roasts evenly. MOQ: 1×40HQ (~22 MT) container, FOB, 25 kg / 50 lb / FIBC. We do not supply hulled kernels or pumpkin seeds."
         }
       },
       {
@@ -5094,7 +5094,7 @@ export const blogPosts: BlogPost[] = [
         ],
         "callout": {
           "label": "Bayannur Export QA Practice",
-          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), we supply in-shell confectionery sunflower seeds only—361 Series, 363 Series, and TQ6 Series—across 9 ISO 22000-certified lines (300 tons/day capacity). Every export lot ships on FOB terms (MOQ 1×20ft FCL) in 25 kg bags, 50 lb bags, or FIBC bulk totes with lot-specific COA and phytosanitary documentation aligned to [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)."
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), we supply in-shell confectionery sunflower seeds only—361 Series, 363 Series, and TQ6 Series—across 9 ISO 22000-certified lines (300 tons/day capacity). Every export lot ships on FOB terms (MOQ 1×40HQ (~22 MT) FCL) in 25 kg bags, 50 lb bags, or FIBC bulk totes with lot-specific COA and phytosanitary documentation aligned to [ICC Incoterms 2020](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/)."
         }
       },
       {
@@ -5517,7 +5517,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "How does XingYi Trading confirm seed size for 361, 363, and TQ6 export lots?",
         "body": [
-          "Exact count per 50 g, sieve cut, moisture, and defect readings are agreed in your sales contract and verified per shipment lot on the pre-shipment COA and 2 kg golden sample (MOQ 1×20ft FCL FOB)."
+          "Exact count per 50 g, sieve cut, moisture, and defect readings are agreed in your sales contract and verified per shipment lot on the pre-shipment COA and 2 kg golden sample (MOQ 1×40HQ (~22 MT) FCL FOB)."
         ]
       },
       {
@@ -7836,7 +7836,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Can a Small Brand Start With a Smaller Private-Label Trial Run?",
         "body": [
-          "Packaging setup costs—such as print plates, artwork proofing, and minimum film runs—make very small custom runs uneconomical for both sides. Note that our standard export minimum order is one 20ft container.",
+          "Packaging setup costs—such as print plates, artwork proofing, and minimum film runs—make very small custom runs uneconomical for both sides. Note that our standard export minimum order is one 40HQ container (~22 MT).",
           "Share your realistic first-order volume upfront. A transparent supplier will tell you right away whether custom printing fits that volume or whether importing standard 25 kg or 50 lb bags for local repacking makes more sense first."
         ]
       },
@@ -8784,7 +8784,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "What Commercial Terms Get Finalized After Sample Approval?",
         "list": [
-          "Final volume (our minimum order is one 20ft container)",
+          "Final volume (our minimum order is one 40HQ container (~22 MT))",
           "[FOB pricing](/blog/fob-pricing-sunflower-seeds) (XingYi Trading quotes FOB) and which [Incoterm](https://www.trade.gov/know-your-incoterms) applies",
           "[Payment terms](/blog/tt-vs-letter-of-credit-sunflower-seeds), deposit percentage and balance trigger",
           "Packaging format and any private-label requirements",
@@ -8900,7 +8900,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "How Big Is a First Container?",
         "body": [
-          "By volume, a 20ft container holds roughly 9.7 tonnes of loose in-shell seed, about 388 bags of 25 kg (calculated from the NSA test weight and a 33.2 m³ container; see our [container guide](/blog/tons-per-container-sunflower-seeds-20ft-40ft)). Our minimum order is one 20ft container; our MOQ guide explains the container-fill economics."
+          "By volume, a 20ft container holds roughly 9.7 tonnes of loose in-shell seed, about 388 bags of 25 kg (calculated from the NSA test weight and a 33.2 m³ container; see our [container guide](/blog/tons-per-container-sunflower-seeds-20ft-40ft)). Our minimum order is one 40HQ container (~22 MT); our MOQ guide explains the container-fill economics."
         ]
       },
       {
@@ -10665,7 +10665,7 @@ export const blogPosts: BlogPost[] = [
         ],
         "callout": {
           "label": "Bayannur Post-Harvest & Export QA Practice",
-          "text": "Even well-harvested field lots carry stalk fragments, stones, and split hulls. At [XingYi Trading](/about) in Bayannur, Inner Mongolia (since 2014, **ISO 22000**), **361, 363, and Tongqing No.6** lots run across **9 production lines** (up to **300 tons/day**). Every container passes a **16-stage grading line**—screening, stone removal, color sorting, gravity separation, and X-ray inspection—with **MOQ 1×20ft container** quoted **FOB** in metric tonnes."
+          "text": "Even well-harvested field lots carry stalk fragments, stones, and split hulls. At [XingYi Trading](/about) in Bayannur, Inner Mongolia (since 2014, **ISO 22000**), **361, 363, and Tongqing No.6** lots run across **9 production lines** (up to **300 tons/day**). Every container passes a **16-stage grading line**—screening, stone removal, color sorting, gravity separation, and X-ray inspection—with **MOQ 1×40HQ (~22 MT) container** quoted **FOB** in metric tonnes."
         }
       },
       {
@@ -10895,7 +10895,7 @@ export const blogPosts: BlogPost[] = [
         },
         "callout": {
           "label": "Bayannur Export QA Practice",
-          "text": "At [XingYi Trading](/about) in Bayannur, Inner Mongolia, we run 9 production lines with up to 300 tons/day capacity under **ISO 22000**. We supply **in-shell confectionery sunflower seeds only** across the 361, 363, and TQ6 series via a 16-stage grading line with optical color sorting and X-ray inspection. Export formats include **25 kg woven bags**, **50 lb bags**, and **FIBC jumbo bags** (MOQ: 1×20ft container, quoted FOB in metric tonnes). Every shipment includes a commercial invoice and packing list; confirm any destination certificates or lab panels before ordering."
+          "text": "At [XingYi Trading](/about) in Bayannur, Inner Mongolia, we run 9 production lines with up to 300 tons/day capacity under **ISO 22000**. We supply **in-shell confectionery sunflower seeds only** across the 361, 363, and TQ6 series via a 16-stage grading line with optical color sorting and X-ray inspection. Export formats include **25 kg woven bags**, **50 lb bags**, and **FIBC jumbo bags** (MOQ: 1×40HQ (~22 MT) container, quoted FOB in metric tonnes). Every shipment includes a commercial invoice and packing list; confirm any destination certificates or lab panels before ordering."
         }
       },
       {
@@ -11032,7 +11032,7 @@ export const blogPosts: BlogPost[] = [
         ],
         "list": [
           "**Target series and form:** Specify in-shell confectionery **361**, **363**, or **Tongqing No.6 (TQ6)**.",
-          "**Volume and packaging:** State container count (MOQ 1×20ft) and preferred bag size (**25 kg**, **50 lb**, or **FIBC**).",
+          "**Volume and packaging:** State container count (MOQ 1×40HQ (~22 MT)) and preferred bag size (**25 kg**, **50 lb**, or **FIBC**).",
           "**Destination country and port:** Enables accurate certificate and transit planning.",
           "**End use:** Retail snacking, commercial roasting, bakery inclusion, or wholesale redistribution.",
           "**Target arrival window:** Helps align harvest timing and production scheduling."
@@ -11425,7 +11425,7 @@ export const blogPosts: BlogPost[] = [
         ],
         "callout": {
           "label": "B2B Container Inquiry & Sample Request",
-          "text": "Ready to source from Bayannur under ISO 22000 and 16-stage grading? Compare [361 raw sunflower seeds bulk](/products/361-series), [363 striped sunflower seeds bulk](/products/363-series), or all [sunflower seeds wholesale](/products) grades (25 kg woven, 50 lb, or FIBC bags; MOQ 1×20ft container; FOB quotes in metric tonnes). [Request a container quote & samples](/contact#quote-form) or download the [export spec sheet](/spec-sheet)."
+          "text": "Ready to source from Bayannur under ISO 22000 and 16-stage grading? Compare [361 raw sunflower seeds bulk](/products/361-series), [363 striped sunflower seeds bulk](/products/363-series), or all [sunflower seeds wholesale](/products) grades (25 kg woven, 50 lb, or FIBC bags; MOQ 1×40HQ (~22 MT) container; FOB quotes in metric tonnes). [Request a container quote & samples](/contact#quote-form) or download the [export spec sheet](/spec-sheet)."
         }
       },
       {
@@ -11496,7 +11496,7 @@ export const blogPosts: BlogPost[] = [
               "Commercial Terms",
               "What are MOQ, packaging, and Incoterms?",
               "Written FOB quote in metric tonnes with bag count",
-              "MOQ 1×20ft FCL; FOB USD/MT; 25 kg, 50 lb, or FIBC bags"
+              "MOQ 1×40HQ (~22 MT) FCL; FOB USD/MT; 25 kg, 50 lb, or FIBC bags"
             ],
             [
               "Independent Verification",
@@ -11565,7 +11565,7 @@ export const blogPosts: BlogPost[] = [
         ],
         "callout": {
           "label": "Bayannur Export QA Practice",
-          "text": "XingYi Trading has operated from Linhe First Farm, Bayannur, Inner Mongolia since 2014 under **ISO 22000**. We run **9 production lines** (up to 300 tons/day) with a **16-stage grading line** covering screening, stone removal, color sorting, gravity separation, and X-ray inspection. We supply **in-shell confectionery sunflower seeds only** (361, 363, TQ6; MOQ 1×20ft container; FOB metric-tonne quotes in 25 kg, 50 lb, or FIBC bags). Every shipment includes a commercial invoice and packing list; destination certificates are confirmed pre-order, samples are available (buyer pays shipping), and factory visits and third-party inspectors are welcomed."
+          "text": "XingYi Trading has operated from Linhe First Farm, Bayannur, Inner Mongolia since 2014 under **ISO 22000**. We run **9 production lines** (up to 300 tons/day) with a **16-stage grading line** covering screening, stone removal, color sorting, gravity separation, and X-ray inspection. We supply **in-shell confectionery sunflower seeds only** (361, 363, TQ6; MOQ 1×40HQ (~22 MT) container; FOB metric-tonne quotes in 25 kg, 50 lb, or FIBC bags). Every shipment includes a commercial invoice and packing list; destination certificates are confirmed pre-order, samples are available (buyer pays shipping), and factory visits and third-party inspectors are welcomed."
         }
       },
       {
@@ -11936,7 +11936,7 @@ export const blogPosts: BlogPost[] = [
         ],
         "callout": {
           "label": "Bayannur Export QA Practice",
-          "text": "At [XingYi Trading](/about), we quote FOB in metric tonnes (MT) with an explicit MOQ of one 20ft container across our in-shell [361 Series](/products/361-series), [363 Series](/products/363-series), and [TQ6 Series](/products/tq6-series). Every written quote states exact bag weight and total bags per container so buyers can calculate per-bag landed cost without guesswork."
+          "text": "At [XingYi Trading](/about), we quote FOB in metric tonnes (MT) with an explicit MOQ of one 40HQ container (~22 MT) across our in-shell [361 Series](/products/361-series), [363 Series](/products/363-series), and [TQ6 Series](/products/tq6-series). Every written quote states exact bag weight and total bags per container so buyers can calculate per-bag landed cost without guesswork."
         }
       },
       {
@@ -13389,7 +13389,7 @@ export const blogPosts: BlogPost[] = [
               "20ft Dry FCL",
               "33.2 m³ · ~9–10 MT loose (~10 pallets)",
               "Low — sealed dedicated box from origin to buyer",
-              "Confirmed minimum order (MOQ: 1×20ft)"
+              "Confirmed minimum order (MOQ: 1×40HQ (~22 MT))"
             ],
             [
               "40ft / 40ft HC FCL",
@@ -13619,7 +13619,7 @@ export const blogPosts: BlogPost[] = [
         ],
         callout: {
           label: "B2B Bulk Inquiry — Fresh-Graded Bayannur Containers",
-          text: "Ordering [sunflower seeds wholesale](/products) directly from Bayannur? Compare [raw sunflower seeds bulk (361 Series)](/products/361-series) and [striped sunflower seeds bulk (363 Series)](/products/363-series) under ISO 22000 and 16-stage QC (MOQ 1×20ft container, FOB quotes in metric tonnes, 25 kg / 50 lb / FIBC bags). Review our [export spec sheet](/spec-sheet) or [request a quote & samples](/contact#quote-form)."
+          text: "Ordering [sunflower seeds wholesale](/products) directly from Bayannur? Compare [raw sunflower seeds bulk (361 Series)](/products/361-series) and [striped sunflower seeds bulk (363 Series)](/products/363-series) under ISO 22000 and 16-stage QC (MOQ 1×40HQ (~22 MT) container, FOB quotes in metric tonnes, 25 kg / 50 lb / FIBC bags). Review our [export spec sheet](/spec-sheet) or [request a quote & samples](/contact#quote-form)."
         }
       },
       {
@@ -14364,7 +14364,7 @@ export const blogPosts: BlogPost[] = [
           "headers": ["RFQ Field", "What to Specify", "Example B2B Entry"],
           "rows": [
             ["1. Product & Series", "In-shell confectionery grade (361, 363, or TQ6)", "361 Series in-shell confectionery, commercial snack roasting"],
-            ["2. Quantity & Tiers", "Container volume (MOQ: 1×20ft FCL) + optional tier", "1 × 20ft FCL initial order; quote 2 × 20ft tier separately"],
+            ["2. Quantity & Tiers", "Container volume (MOQ: 1×40HQ (~22 MT) FCL) + optional tier", "1 × 20ft FCL initial order; quote 2 × 20ft tier separately"],
             ["3. Packaging Format", "25 kg woven, 50 lb (22.68 kg), FIBC, or private label", "25 kg woven bags (state exact bags per 20ft container)"],
             ["4. Trade Term & Port", "FOB basis + destination country and port", "FOB China loading port; destination Jebel Ali, UAE"],
             ["5. Payment & Inspection", "T/T or L/C preference; pre-shipment inspection plan", "T/T; buyer-appointed third-party inspection prior to loading"],
@@ -15359,7 +15359,7 @@ export const blogPosts: BlogPost[] = [
         },
         "callout": {
           "label": "Bayannur Export QA Practice",
-          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), our 9 ISO 22000-certified processing lines (300 tons/day capacity) process **raw, unsalted in-shell confectionery sunflower seeds only**—361 Series, 363 Series, and TQ6 Series—with zero added salt, oil, or seasonings. Every export container ships on FOB terms (MOQ 1×20ft FCL) with lot-specific COA and phytosanitary documentation."
+          "text": "At Inner Mongolia XingYi Trading Co., Ltd (Linhe First Farm, Bayannur, operating since 2014), our 9 ISO 22000-certified processing lines (300 tons/day capacity) process **raw, unsalted in-shell confectionery sunflower seeds only**—361 Series, 363 Series, and TQ6 Series—with zero added salt, oil, or seasonings. Every export container ships on FOB terms (MOQ 1×40HQ (~22 MT) FCL) with lot-specific COA and phytosanitary documentation."
         }
       },
       {

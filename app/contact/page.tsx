@@ -43,7 +43,7 @@ export default function ContactPage() {
             Request an FOB Quote or 2 kg Golden Sample
           </h1>
           <p className="text-base md:text-lg text-white/90 max-w-2xl">
-            Direct from our ISO 22000 Bayannur factory — raw in-shell 361, 363 &amp; TQ6 Series (MOQ 1×20ft FCL).
+            Direct from our ISO 22000 Bayannur factory — raw in-shell 361, 363 &amp; TQ6 Series (MOQ 1×40HQ FCL).
           </p>
         </div>
       </section>
@@ -248,7 +248,7 @@ const faqs = [
   {
     question: "What is your minimum order quantity?",
     answer:
-      "Our minimum order is one 20ft container. Quotes are given in metric tonnes, with the bag weight and the number of bags per container written out.",
+      "Our minimum order is one 40HQ container (~22 MT). Quotes are given in metric tonnes, with the bag weight and the number of bags per container written out.",
   },
   {
     question: "Can I request a sample before ordering?",

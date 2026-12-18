@@ -16,7 +16,7 @@ const termsRows = [
   },
   {
     item: "Minimum Order Quantity",
-    detail: "One 20ft container (FCL).",
+    detail: "One 40HQ container (FCL, ~22 MT).",
   },
   {
     item: "Packaging Formats",
@@ -103,7 +103,7 @@ export function ConfirmedBuyingTerms({ seriesName }: { seriesName?: string }) {
                 href="/blog/sunflower-seed-moq-explained"
                 className="underline decoration-dotted text-amber-700 hover:text-amber-600"
               >
-                MOQ &amp; 20ft Container Guide
+                MOQ &amp; 40HQ Container Guide
               </Link>
               <span className="text-gray-400">·</span>
               <Link

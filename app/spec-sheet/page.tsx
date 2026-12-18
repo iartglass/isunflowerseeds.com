@@ -10,7 +10,7 @@ import { pageSocial } from "@/lib/seo"
 
 const pageTitle = "B2B Sunflower Seed Export Spec Sheet (PDF)"
 const pageDescription =
-  "Printable B2B export spec sheet for XingYi Trading: 361, 363 & TQ6 in-shell sunflower seeds, 16-stage QC, ISO 22000, 1x20ft MOQ and FOB terms."
+  "Printable B2B export spec sheet for XingYi Trading: 361, 363 & TQ6 in-shell sunflower seeds, 16-stage QC, ISO 22000, 1x40HQ MOQ and FOB terms."
 
 export const metadata = {
   title: pageTitle,
@@ -27,7 +27,7 @@ const confirmedFacts = [
   ["Product Scope", "In-shell confectionery (striped, non-oil-type) sunflower seeds only: 361, 363, and Tongqing No.6 (TQ6). No hulled kernels or pumpkin seeds."],
   ["Quality & Grading", "16-stage grading line: screening, stone removal, color sorting, gravity separation, and X-ray inspection"],
   ["Food Safety Certification", "ISO 22000 certified (not certified organic; no non-GMO or pesticide-free claims)"],
-  ["Minimum Order Quantity", "One 20ft container (FCL)"],
+  ["Minimum Order Quantity", "One 40HQ container (FCL, ~22 MT)"],
   ["Standard Packaging", "25 kg woven bag, 50 lb bag, or FIBC (jumbo bag). Private-label and custom packaging available (minimum quantity and lead time set in quote)"],
   ["Quote Basis & Incoterm", "FOB, quoted in metric tonnes with bag weight and exact bags per container written out"],
   ["Payment Terms", "T/T for most orders; L/C can be discussed for larger orders"],
@@ -38,7 +38,7 @@ const confirmedFacts = [
 
 const rfqChecklist = [
   "Target series: 361 Series, 363 Series, or Tongqing No.6 (TQ6), plus intended end use",
-  "Order quantity: number of 20ft containers (or sample request first)",
+  "Order quantity: number of 40HQ containers (or sample request first)",
   "Packaging format: 25 kg woven bag, 50 lb bag, FIBC jumbo bag, or custom/private-label specs",
   "Destination country and port (plus any destination-specific customs certificates required)",
   "Preferred payment method (T/T or L/C discussion for larger orders) and pre-shipment inspection plan",
@@ -184,12 +184,12 @@ export default function SpecSheetPage() {
                   Request Your Written FOB Quote or 2 kg Sample
                 </h2>
                 <p className="text-gray-200 text-base leading-relaxed mb-6">
-                  Ready to price a 20ft FCL shipment or verify a lot sample? Submit your target series and port here, or message our export team directly on WhatsApp.
+                  Ready to price a 40HQ FCL shipment or verify a lot sample? Submit your target series and port here, or message our export team directly on WhatsApp.
                 </p>
                 <ul className="space-y-3 text-base text-gray-200 mb-7">
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
-                    <span>361, 363 &amp; TQ6 in-shell only · MOQ 1×20ft FCL (FOB metric tonnes)</span>
+                    <span>361, 363 &amp; TQ6 in-shell only · MOQ 1×40HQ FCL (FOB metric tonnes)</span>
                   </li>
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />

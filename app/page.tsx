@@ -7,7 +7,7 @@ export const revalidate = 3600
 export const metadata = {
   title: "Sunflower Seed Manufacturer in China | XingYi Trading",
   description:
-    "In-shell sunflower seed manufacturer in Bayannur, Inner Mongolia: 361, 363 and Tongqing No.6. 9 production lines, ISO 22000, MOQ one 20ft container.",
+    "In-shell sunflower seed manufacturer in Bayannur, Inner Mongolia: 361, 363 and Tongqing No.6. 9 production lines, ISO 22000, MOQ one 40HQ container (~22 MT).",
   alternates: { canonical: "/" },
 }
 
@@ -25,7 +25,7 @@ export default function Home() {
     <>
       <SchemaWebPage
         name="Sunflower Seed Manufacturer in China | XingYi Trading"
-        description="In-shell sunflower seed manufacturer in Bayannur, Inner Mongolia: 361, 363 and Tongqing No.6. 9 production lines, ISO 22000, MOQ one 20ft container."
+        description="In-shell sunflower seed manufacturer in Bayannur, Inner Mongolia: 361, 363 and Tongqing No.6. 9 production lines, ISO 22000, MOQ one 40HQ container (~22 MT)."
         url="/"
       />
       <HomePageClient latestPosts={latestPosts} />

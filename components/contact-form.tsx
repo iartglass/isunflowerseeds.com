@@ -253,14 +253,14 @@ export function ContactForm() {
           </div>
           <div>
             <label htmlFor="quantity" className={labelClass}>
-              Target Quantity (MOQ: 1×20ft FCL)
+              Target Quantity (MOQ: 1×40HQ FCL)
             </label>
             <input
               type="text"
               id="quantity"
               name="quantity"
               className={inputClass}
-              placeholder="e.g. 1 × 20ft container, or 2 kg golden sample first"
+              placeholder="e.g. 1 × 40HQ container, or 2 kg golden sample first"
             />
           </div>
           <div>

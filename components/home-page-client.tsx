@@ -54,7 +54,7 @@ const homeProducts = [
   {
     title: "Tongqing No.6 (TQ6) In-Shell Series",
     description:
-      "Long-striped Inner Mongolia in-shell cultivar built for specialty roasting markets. Supplied in 20ft FCL containers from our ISO 22000 facility with HS 1206 export documentation.",
+      "Long-striped Inner Mongolia in-shell cultivar built for specialty roasting markets. Supplied in 40HQ FCL containers from our ISO 22000 facility with HS 1206 export documentation.",
     image: "/images/product-seeds-closeup.webp",
     width: 540,
     height: 390,
@@ -150,7 +150,7 @@ export default function HomePageClient({ latestPosts }: { latestPosts: HomeLates
                   transition={{ duration: 0.6, delay: 0.2 }}
                   className="inline-block px-4 py-1.5 bg-amber-400 text-gray-950 rounded-full text-base font-semibold mb-4"
                 >
-                  ISO 22000 Certified · MOQ One 20ft Container · Bayannur Factory
+                  ISO 22000 Certified · MOQ One 40HQ Container · Bayannur Factory
                 </motion.div>
 
                 <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4 md:mb-5 drop-shadow-md leading-tight">
@@ -284,7 +284,7 @@ export default function HomePageClient({ latestPosts }: { latestPosts: HomeLates
                 <div className="bg-gray-50 dark:bg-gray-800 rounded-xl p-4 md:p-5 text-center h-full">
                   <Globe className="h-5 w-5 md:h-6 md:w-6 text-amber-600 dark:text-amber-400 mx-auto mb-2" />
                   <div className="text-xl md:text-2xl font-bold text-gray-900 dark:text-white">
-                    1×20ft
+                    1×40HQ
                   </div>
                   <p className="text-gray-700 dark:text-gray-300 text-base mt-1">Minimum Order</p>
                 </div>
@@ -695,7 +695,7 @@ export default function HomePageClient({ latestPosts }: { latestPosts: HomeLates
               <ul className="space-y-3 text-base text-gray-200 mb-8">
                 <li className="flex items-start gap-2.5">
                   <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
-                  <span>MOQ one 20ft FCL container · 25 kg, 50 lb, or FIBC bags</span>
+                  <span>MOQ one 40HQ FCL container · 25 kg, 50 lb, or FIBC bags</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />

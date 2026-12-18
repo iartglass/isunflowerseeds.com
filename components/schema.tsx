@@ -32,7 +32,7 @@ const wholesaleOfferTerms = {
     priceCurrency: "USD",
     valueAddedTaxIncluded: false,
     description:
-      "Wholesale, quoted FOB in metric tonnes on request — minimum order one 20ft container.",
+      "Wholesale, quoted FOB in metric tonnes on request — minimum order one 40HQ container (~22 MT).",
   },
 }
 
@@ -355,7 +355,7 @@ export function SchemaProduct({
     additionalProperty: [
       { "@type": "PropertyValue", name: "Origin Region", value: "Bayannur, Inner Mongolia, China" },
       { "@type": "PropertyValue", name: "Form", value: "In-shell confectionery sunflower seeds" },
-      { "@type": "PropertyValue", name: "Minimum Order Quantity", value: "One 20ft container" },
+      { "@type": "PropertyValue", name: "Minimum Order Quantity", value: "One 40HQ container (~22 MT)" },
       { "@type": "PropertyValue", name: "Packaging Options", value: "25 kg woven bag, 50 lb bag, FIBC jumbo bag" },
       { "@type": "PropertyValue", name: "Grading Process", value: "16-stage grading line (screening, stone removal, color sorting, gravity separation, X-ray)" },
       { "@type": "PropertyValue", name: "Food Safety Certification", value: "ISO 22000" },
@@ -367,7 +367,7 @@ export function SchemaProduct({
       url: `${BASE_URL}${url}`,
       eligibleQuantity: {
         "@type": "QuantitativeValue",
-        unitText: "20ft container",
+        unitText: "40HQ container",
         minValue: 1,
       },
     },

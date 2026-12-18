@@ -161,7 +161,7 @@ export default function ComparePage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
-                  <span>ISO 22000 certified · 16-stage grading &amp; X-ray QC · MOQ 1×20ft FCL</span>
+                  <span>ISO 22000 certified · 16-stage grading &amp; X-ray QC · MOQ 1×40HQ FCL</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
@@ -232,7 +232,7 @@ const compareFaqs = [
   {
     question: "Is there a minimum order quantity to buy direct?",
     answer:
-      "Yes — our minimum order quantity is one 20ft container (FCL) across 361, 363, and Tongqing No.6 (TQ6) in-shell confectionery series. Private-label packaging minimums and lead times are confirmed in your written FOB quote.",
+      "Yes — our minimum order quantity is one 40HQ container (FCL, ~22 MT) across 361, 363, and Tongqing No.6 (TQ6) in-shell confectionery series. Private-label packaging minimums and lead times are confirmed in your written FOB quote.",
   },
   {
     question: "What if I've never bought directly from a factory before?",
