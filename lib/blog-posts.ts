@@ -28,6 +28,9 @@ export type BlogPost = {
   image: string
   sections: BlogSection[]
   relatedSeries?: string[]
+  // Kept live but out of the index: consumer topics with no B2B search intent
+  // (2026-12-20 SEO audit). Sets robots noindex,follow and drops the post from the sitemap.
+  noindex?: boolean
 }
 
 // Maps a series slug (used in relatedSeries) to its product page info
@@ -4435,7 +4438,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "Where Does This Data Come From, and Can You Verify It?",
         "body": [
-          "These figures come from [USDA FoodData Central](https://fdc.nal.usda.gov/), the same public database referenced in our [general nutrition benefits guide](/blog/sunflower-seed-nutrition-benefits), search food ID 170562 directly to pull the full nutrient breakdown yourself rather than relying solely on a secondary source when you're finalizing a label."
+          "These figures come from [USDA FoodData Central](https://fdc.nal.usda.gov/), the same public database referenced in our [general nutrition benefits guide](/blog/are-sunflower-seeds-good-for-you), search food ID 170562 directly to pull the full nutrient breakdown yourself rather than relying solely on a secondary source when you're finalizing a label."
         ]
       },
       {
@@ -9770,6 +9773,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "sunflower-seeds-recipes",
+    noindex: true,
     title: "Sunflower Seed Recipes: A Complete Cooking Guide",
     seoTitle: "Sunflower Seed Recipes: 8 Creative Cooking Ideas",
     seoDescription: "Eight practical recipes for cooking with sunflower seeds, USDA nutrition facts, roasting temperatures, and how B2B food brands source in-shell confectionery seed.",
@@ -9847,7 +9851,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "Why Do Sunflower Seeds Work So Well in These Recipes?",
         "body": [
           "Sunflower kernels deliver a mild, nutty flavor alongside dense micronutrients. Data from [USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients) lists 35.2 mg of vitamin E (alpha-tocopherol) and 20.8 g of protein per 100 g of dried kernels.",
-          "Because the flavor is gentler than walnuts or sesame, kernels adapt equally well to sweet brittle and savory crusts. For a fuller nutritional breakdown, read our companion guide on [sunflower seed nutrition benefits](/blog/sunflower-seed-nutrition-benefits)."
+          "Because the flavor is gentler than walnuts or sesame, kernels adapt equally well to sweet brittle and savory crusts. For a fuller nutritional breakdown, read our companion guide on [sunflower seed nutrition benefits](/blog/are-sunflower-seeds-good-for-you)."
         ]
       },
       {
@@ -10124,6 +10128,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "sunflower-seeds-cosmetic-industry",
+    noindex: true,
     title: "Sunflower Seeds in Beauty: Cosmetics, Skincare, and Hair Care",
     seoTitle: "Sunflower Seeds in Cosmetics & Skincare",
     seoDescription: "How sunflower seed oil is used in cosmetics, skincare, and hair care, what USDA nutrient data shows, and how oil-type crops differ from confectionery seeds.",
@@ -10269,152 +10274,8 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "sunflower-seed-festivals",
-    title: "Sunflower Seed Festivals: Celebrating Nature's Golden Bounty",
-    seoTitle: "Sunflower Festivals & Culture in Bayannur",
-    seoDescription: "Bayannur sunflower festivals, Wuyuan County's 1.2M mu crop scale, the 21st International Sunflower Conference, and how B2B buyers plan factory visits.",
-    excerpt: "From Wuyuan County's 1.2 million mu sunflower fields to the 21st International Sunflower Conference, explore Bayannur's harvest culture and how B2B buyers plan origin visits.",
-    category: "Culture",
-    date: "2024-08-23",
-    updatedDate: "2026-12-14",
-    author: "XingYi Trading",
-    image: "/images/ai-sunflower-field-thriving.webp",
-    relatedSeries: [
-      "361-series",
-      "363-series",
-      "tq6-series"
-    ],
-    sections: [
-      {
-        "body": [
-          "**Bayannur sunflower festivals** are seasonal agricultural and cultural celebrations held across Inner Mongolia's Hetao Irrigation Area during summer bloom and autumn harvest. **Wuyuan County** is China's largest single sunflower-planting county, accounting for roughly one-seventh of national sunflower acreage ([Inner Mongolia regional reporting](http://www.goinnermongolia.com.cn/2024-03/19/c_972386.htm)).",
-          "[Xinhua](https://english.news.cn/20250203/3c35e22a97aa4bc5a57bb93da9273bdd/c.html) describes Bayannur as China's largest edible sunflower production base, and [People's Daily Online](http://en.people.cn/n3/2024/0208/c90000-20132728.html) reports roughly 4.1 million mu of sunflower plantings with products exported to over 40 countries and regions. For B2B buyers, these seasonal milestones also mark the best windows to inspect crops and visit origin processors."
-        ],
-        "table": {
-          "headers": [
-            "Bayannur Milestone / Landmark",
-            "Verified Scale or Event Detail",
-            "Practical Value for B2B Seed Buyers"
-          ],
-          "rows": [
-            [
-              "Bayannur Edible Sunflower Base",
-              "~4.1 million mu planted; exports to 40+ countries ([People's Daily](http://en.people.cn/n3/2024/0208/c90000-20132728.html))",
-              "Deep regional crop pool and concentrated grading infrastructure"
-            ],
-            [
-              "Wuyuan County Sunflower Fields",
-              "~1.2 million mu (~1/7 of China's total acreage)",
-              "Direct look at confectionery crop density during summer bloom"
-            ],
-            [
-              "21st International Sunflower Conference",
-              "Hosted in Wuyuan County, Aug 20–24, 2024 ([ISA](https://www.isasunflower.org/news-events/news/article/20-24-august-2024-bayannur-china-21st-international-sunflower-conference))",
-              "Confirms global breeder and processor focus on Bayannur cultivars"
-            ],
-            [
-              "Factory Visits at Linhe First Farm",
-              "XingYi Trading operating since 2014 (9 lines, up to 300 tons/day)",
-              "Audit 16-stage grading & X-ray lines in person before container booking"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "What Sunflower Events Take Place in Bayannur?",
-        "image": {
-          "src": "/images/ai-sunflower-field-thriving.webp",
-          "alt": "Sunflower fields in Bayannur, Inner Mongolia during bloom season",
-          "caption": "Illustration: Sunflower fields near Bayannur, Inner Mongolia, the region's defining crop. AI-generated image, not a product photo."
-        },
-        "body": [
-          "Bayannur's festival calendar grows directly out of its agricultural scale. [People's Daily Online](http://en.people.cn/n3/2024/0208/c90000-20132728.html) places the city's sunflower planting area at roughly 4.1 million mu, serving more than 40 export markets.",
-          "When one crop anchors local farm income and processing jobs, bloom-season and harvest-season events act as genuine community celebrations rather than staged tourist shows."
-        ]
-      },
-      {
-        "heading": "What Is the Wuyuan Sunflower Scenic Area?",
-        "image": {
-          "src": "/images/ai-inner-mongolia-farmland-landscape.webp",
-          "alt": "Wuyuan County farmland landscape in Inner Mongolia during sunflower season",
-          "caption": "Illustration: Hetao Irrigation Area farmland around Wuyuan County, the core of Bayannur's sunflower belt. AI-generated image, not a product photo."
-        },
-        "body": [
-          "Wuyuan County is known locally as the \"hometown of sunflowers.\" Regional reporting puts Wuyuan's acreage at roughly 1.2 million mu—about one-seventh of China's entire sunflower planting area ([goinnermongolia.com.cn](http://www.goinnermongolia.com.cn/2024-03/19/c_972386.htm)).",
-          "The scenic area showcases working farmland during peak bloom. Visitors see commercial confectionery fields alongside local harvest displays."
-        ]
-      },
-      {
-        "heading": "What Other Local Traditions Surround the Sunflower Harvest?",
-        "body": [
-          "Beyond headline events, autumn harvest brings smaller village gatherings, local roasting demonstrations, and farm-market trade across the Hetao plain.",
-          "These traditions are decentralized and tied to actual weather and harvest timing rather than a single fixed municipal schedule."
-        ]
-      },
-      {
-        "heading": "What Was the 21st International Sunflower Conference?",
-        "body": [
-          "Bayannur hosted the 21st International Sunflower Conference in Wuyuan County from August 20 to 24, 2024, organized by the [International Sunflower Association (ISA)](https://www.isasunflower.org/news-events/news/article/20-24-august-2024-bayannur-china-21st-international-sunflower-conference).",
-          "Bringing global breeders, agronomists, and processors to Wuyuan underscored Bayannur's international standing in confectionery sunflower cultivation and research."
-        ]
-      },
-      {
-        "heading": "How Long Should You Roast Sunflower Seeds at Home?",
-        "body": [
-          "For a verified kitchen benchmark, the University of Georgia's [National Center for Home Food Preservation](https://nchfp.uga.edu/how/dry/recipes/sunflower-seeds/) recommends roasting in a shallow pan at 300°F (149°C) for 10 to 15 minutes with occasional stirring."
-        ]
-      },
-      {
-        "heading": "Is Bayannur the Only Source Behind Internationally Traded Sunflower Seeds?",
-        "body": [
-          "No. Other Chinese provinces and major producing nations—including Russia, Ukraine, Bulgaria, and Argentina—supply large global volumes under HS 1206 ([UN Comtrade](https://comtradeplus.un.org/)).",
-          "What distinguishes Bayannur is the concentration of confectionery-seed farming and multi-stage grading plants within one irrigated basin. Read our [Bayannur sunflower capital guide](/blog/bayannur-inner-mongolia-sunflower-capital) for the industrial history."
-        ]
-      },
-      {
-        "heading": "How Can B2B Buyers Combine a Regional Visit With a Factory Audit?",
-        "body": [
-          "Importers traveling to Inner Mongolia during bloom or autumn harvest often pair regional crop viewing with an on-site supplier audit. Schedule visits well in advance, because local travel and processing floors are busiest around harvest.",
-          "Before traveling, verify that the supplier's product scope matches your business. For example, XingYi Trading exports **in-shell confectionery sunflower seeds only** (361, 363, and Tongqing No.6) to B2B food businesses and does not sell hulled kernels or retail consumer packs."
-        ],
-        "callout": {
-          "label": "Visit XingYi Trading in Bayannur",
-          "text": "XingYi Trading has operated at Linhe First Farm in Bayannur since 2014, running **9 production lines** (up to 300 tons/day) with **16-stage grading** (screening, stone removal, color sorting, gravity separation, and X-ray inspection) under **ISO 22000**. Factory visits are welcome, and physical samples are available (buyer pays shipping) ahead of a **1×20ft container** FOB order."
-        }
-      },
-      {
-        "heading": "Where Can You Verify Current Festival Dates?",
-        "body": [
-          "The International Sunflower Association conference cited above took place August 20–24, 2024. Local bloom-season festival dates shift each year with weather, so confirm current schedules directly with regional organizers before booking travel."
-        ]
-      },
-      {
-        "heading": "What Are the Limits of This Guide?",
-        "body": [
-          "Festival schedules change annually and must be verified with local organizers. Regional acreage and export-destination figures come from published news and government reports rather than XingYi Trading's own measurements."
-        ]
-      },
-      {
-        "heading": "Where Do These Numbers Come From?",
-        "list": [
-          "[Xinhua (2025)](https://english.news.cn/20250203/3c35e22a97aa4bc5a57bb93da9273bdd/c.html) — Bayannur as China's largest edible sunflower base.",
-          "[People's Daily Online (2024)](http://en.people.cn/n3/2024/0208/c90000-20132728.html) — ~4.1 million mu planting area and exports to 40+ countries and regions.",
-          "[Inner Mongolia Regional Reporting (2024)](http://www.goinnermongolia.com.cn/2024-03/19/c_972386.htm) — Wuyuan County's ~1.2 million mu (~1/7 of national acreage).",
-          "[International Sunflower Association (ISA)](https://www.isasunflower.org/news-events/news/article/20-24-august-2024-bayannur-china-21st-international-sunflower-conference) — 21st International Sunflower Conference dates (Aug 20–24, 2024).",
-          "[National Center for Home Food Preservation (UGA)](https://nchfp.uga.edu/how/dry/recipes/sunflower-seeds/) — home roasting time and temperature reference."
-        ]
-      },
-      {
-        "heading": "From Bayannur Fields to Global Export Containers",
-        "body": [
-          "The confectionery crops celebrated across Bayannur move from regional farms into export-graded containers for international snack brands and distributors. Explore our [361 Series](/products/361-series), [363 Series](/products/363-series), and [Tongqing No.6](/products/tq6-series) pages, or learn more on our [About](/about) page.",
-          "To schedule a factory visit or [request samples (buyer pays shipping)](/contact#quote-form), reach out through our quote form, and review our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide) for container-ordering steps."
-        ]
-      }
-    ],
-  },
-  {
     slug: "harvesting-sunflower-seeds-drying",
+    noindex: true,
     title: "Drying and Storing Sunflower Seeds: A Complete Guide",
     seoTitle: "Drying and Storing Sunflower Seeds Guide",
     seoDescription: "How to dry and store sunflower seeds properly, the target moisture levels that prevent mold and spoilage, and practical methods for small and large harvests.",
@@ -10544,6 +10405,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "harvesting-sunflower-seeds-methods",
+    noindex: true,
     title: "Harvesting Sunflower Seeds: Timing and Methods",
     seoTitle: "Harvesting Sunflower Seeds: Timing & Methods",
     seoDescription: "Visual cues, R9 moisture readings, and hand vs. combine harvesting methods for sunflower seeds, plus how field settings affect commercial export grading.",
@@ -10705,218 +10567,6 @@ export const blogPosts: BlogPost[] = [
         "heading": "From Field to Export Grade",
         "body": [
           "Once harvested, post-harvest drying, cleaning, and grading determine final export quality. Continue to our companion guide on [drying and storing sunflower seeds](/blog/harvesting-sunflower-seeds-drying), or explore our [Capabilities](/about#capabilities) and [361](/products/361-series), [363](/products/363-series), and [Tongqing No.6](/products/tq6-series) series. For container-load sourcing, [contact our team](/contact#quote-form) or read our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
-        ]
-      }
-    ],
-  },
-  {
-    slug: "sunflower-seed-nutrition-benefits",
-    title: "Sunflower Seed Nutrition: Immune Support, Weight Management, and Minerals",
-    seoTitle: "Sunflower Seed Nutrition: Vitamin E & Protein",
-    seoDescription: "USDA FoodData Central nutrition profile for dried sunflower seeds: vitamin E, protein, fiber, and minerals, plus B2B snack-label compliance guidance.",
-    excerpt: "Vitamin E, protein, fiber, and a dense mineral profile — a complete look at the nutrients in sunflower seeds and the role they play in immune function, weight management, and daily nutrition.",
-    category: "Health & Nutrition",
-    date: "2024-08-13",
-    updatedDate: "2026-12-14",
-    author: "XingYi Trading",
-    image: "/images/ai-seeds-bowl-portion.webp",
-    relatedSeries: [
-      "361-series",
-      "363-series",
-      "tq6-series"
-    ],
-    sections: [
-      {
-        "body": [
-          "**Confectionery sunflower seeds** are striped, non-oilseed sunflower varieties grown for human snacking whose dried kernels deliver concentrated vitamin E, plant protein, unsaturated fats, and trace minerals. According to [USDA FoodData Central (FDC ID 170562)](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients), a 28 g serving of dried kernels supplies 164 kcal, 5.8 g of protein, and 9.8 mg of vitamin E.",
-          "These figures represent standardized food-composition benchmarks rather than medical or product-specific health claims. Below is how each nutrient functions in daily diets and how B2B snack brands verify composition data for retail labeling."
-        ]
-      },
-      {
-        "heading": "What Nutrients in Sunflower Seeds Support the Immune System?",
-        "image": {
-          "src": "/images/product-hero-circle.webp",
-          "alt": "Striped in-shell confectionery sunflower seeds arranged in a circle",
-          "caption": "Confectionery sunflower seeds combine antioxidant vitamin E, selenium, zinc, and plant protein in one shelf-stable snack."
-        },
-        "body": [
-          "**Nutrient density** is the ratio of essential vitamins, minerals, and amino acids to total caloric energy in a food. Per [USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients) and [NIH Office of Dietary Supplements](https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/) reference sheets, dried sunflower kernels provide several immune-relevant nutrients per 100 g:"
-        ],
-        "list": [
-          "**Vitamin E (35.17 mg per 100 g, per USDA FDC):** A fat-soluble antioxidant that protects cell membranes from oxidative stress, supplying 234% of the FDA adult Daily Value per 100 g.",
-          "**Zinc (5.0 mg per 100 g, per USDA FDC):** Supports normal immune cell signaling and wound healing.",
-          "**Selenium (53 mcg per 100 g, per USDA FDC):** An essential trace mineral involved in antioxidant defense and thyroid metabolism.",
-          "**Unsaturated fats (51.46 g total fat per 100 g, per USDA FDC):** Predominantly polyunsaturated and monounsaturated lipids that assist absorption of fat-soluble vitamin E.",
-          "**Plant protein (20.78 g per 100 g, per USDA FDC):** Supplies amino acids used in tissue repair and antibody synthesis.",
-          "**Dietary fiber (8.6 g per 100 g, per USDA FDC):** Supports digestive regularity and slower post-meal glycemic response."
-        ]
-      },
-      {
-        "heading": "How Many Seeds Are Needed for Consistent Nutrient Intake?",
-        "body": [
-          "No single serving triggers an immediate immune effect because micronutrient status builds cumulatively across a regular diet. A daily 28 g portion of kernels—roughly one small handful—is a practical serving size used on U.S. Nutrition Facts panels under [FDA labeling standards](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-facts-label)."
-        ]
-      },
-      {
-        "heading": "What Is the Nutritional Profile of Sunflower Seeds (per 100 g and 30 g)?",
-        "image": {
-          "src": "/images/ai-seeds-bowl-portion.webp",
-          "alt": "A small bowl of hulled sunflower seed kernels showing a reference portion",
-          "caption": "Illustration: Standard nutrition tables use 100 g as the analytical base and 28–30 g as a typical single serving. AI-generated image, not a product photo."
-        },
-        "body": [
-          "Sunflower seeds are energy-dense, yet their pairing of protein, dietary fiber, and unsaturated fats supports fullness when portioned sensibly. The reference values below come from [USDA FoodData Central (FDC ID 170562)](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients) for raw dried kernels, with %DV calculated against [FDA adult Daily Values](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/daily-value-nutrition-and-supplement-facts-labels):"
-        ],
-        "table": {
-          "headers": [
-            "Nutrient",
-            "Per 100 g (USDA FDC)",
-            "Per 30 g Serving",
-            "% DV (per 100 g, FDA)"
-          ],
-          "rows": [
-            [
-              "Energy",
-              "584 kcal",
-              "175 kcal",
-              "-"
-            ],
-            [
-              "Protein",
-              "20.78 g",
-              "6.2 g",
-              "42%"
-            ],
-            [
-              "Dietary Fiber",
-              "8.6 g",
-              "2.6 g",
-              "31%"
-            ],
-            [
-              "Total Fat",
-              "51.46 g",
-              "15.4 g",
-              "66%"
-            ],
-            [
-              "Vitamin E (alpha-tocopherol)",
-              "35.17 mg",
-              "10.6 mg",
-              "234%"
-            ],
-            [
-              "Magnesium",
-              "325 mg",
-              "98 mg",
-              "77%"
-            ],
-            [
-              "Selenium",
-              "53 mcg",
-              "16 mcg",
-              "96%"
-            ],
-            [
-              "Copper",
-              "1.8 mg",
-              "0.54 mg",
-              "200%"
-            ],
-            [
-              "Zinc",
-              "5.0 mg",
-              "1.5 mg",
-              "45%"
-            ],
-            [
-              "Phosphorus",
-              "660 mg",
-              "198 mg",
-              "53%"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "How Do These Nutrients Support Weight Management?",
-        "body": [
-          "Protein promotes fullness, supports resting energy expenditure, and helps preserve lean mass during calorie restriction. A [clinical review of high-protein diets (PMC7539343)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7539343/) reports that higher protein intake elevates satiety hormones such as GLP-1 and PYY while reducing hunger signaling.",
-          "Calorie density alone does not disqualify a food from weight management. Total daily energy balance and measured portion control determine outcomes, and in-shell sunflower seeds naturally slow eating pace compared with pre-shelled snacks."
-        ]
-      },
-      {
-        "heading": "What Essential Minerals Do Sunflower Seeds Provide?",
-        "body": [
-          "Beyond vitamin E and protein, dried sunflower kernels deliver a broad mineral base documented in [USDA FoodData Central](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients). Key dietary minerals include:"
-        ],
-        "list": [
-          "**Phosphorus (660 mg per 100 g, USDA FDC):** Works alongside calcium to maintain bone and tooth structure.",
-          "**Magnesium (325 mg per 100 g, USDA FDC):** Participates in muscle relaxation, nerve signaling, and energy metabolism.",
-          "**Zinc (5.0 mg per 100 g, USDA FDC):** Contributes to immune defense and cellular repair.",
-          "**Selenium (53 mcg per 100 g, USDA FDC):** Supports antioxidant enzyme systems and thyroid hormone metabolism."
-        ]
-      },
-      {
-        "heading": "Does Roasting Reduce the Mineral Content of Sunflower Seeds?",
-        "body": [
-          "Dietary minerals such as magnesium, phosphorus, zinc, and selenium are inorganic elements that remain stable under commercial roasting temperatures. Roasting time and airflow primarily influence flavor development, moisture loss, and lipid oxidation rather than mineral levels."
-        ]
-      },
-      {
-        "heading": "How Do B2B Snack Brands Use Nutrition Data on Retail Packaging?",
-        "body": [
-          "For private-label snack brands and food importers, nutrient composition supports compliant front-of-pack positioning under [FAO/WHO Codex Alimentarius nutrition labeling guidelines](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) and destination-country rules. For example, a European or North American snack brand packing roasted **363 Series** seeds in 150 g pouches must commission accredited laboratory testing on its final roasted SKU rather than printing raw USDA reference values verbatim.",
-          "See our [private-label nutrition facts guide](/blog/sunflower-seed-nutrition-facts-private-label) for how importers bridge raw-seed USDA tables and finished-pack laboratory verification."
-        ],
-        "table": {
-          "headers": [
-            "Commercial Buyer Need",
-            "Recommended Series",
-            "Nutrition & Label Action"
-          ],
-          "rows": [
-            [
-              "Everyday value snacking & bakery",
-              "361 Series (in-shell)",
-              "Use USDA FDC for R&D; lab-test final salted or roasted SKU"
-            ],
-            [
-              "Health-focused branded retail pouches",
-              "363 Series (in-shell)",
-              "Verify vitamin E and sodium per destination labeling rules"
-            ],
-            [
-              "Specialty large-kernel snack lines",
-              "Tongqing No.6 (TQ6)",
-              "Confirm serving size (edible kernel weight vs. in-shell weight)"
-            ]
-          ]
-        },
-        "callout": {
-          "label": "Bayannur Export QA Practice",
-          "text": "At [XingYi Trading](/about) in Bayannur, Inner Mongolia, we run 9 production lines with up to 300 tons/day capacity under **ISO 22000**. We supply **in-shell confectionery sunflower seeds only** across the 361, 363, and TQ6 series via a 16-stage grading line with optical color sorting and X-ray inspection. Export formats include **25 kg woven bags**, **50 lb bags**, and **FIBC jumbo bags** (MOQ: 1×40HQ (~22 MT) container, quoted FOB in metric tonnes). Every shipment includes a commercial invoice and packing list; confirm any destination certificates or lab panels before ordering."
-        }
-      },
-      {
-        "heading": "What Does a 28 g Serving Provide According to USDA?",
-        "body": [
-          "Scaling the [USDA FoodData Central (FDC ID 170562)](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients) record to 28 g yields 164 kcal, 5.8 g of protein, 9.8 mg of vitamin E, 91 mg of magnesium, and 15 mcg of selenium. Compared against [FDA adult Daily Values](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/daily-value-nutrition-and-supplement-facts-labels) (15 mg vitamin E, 420 mg magnesium, 55 mcg selenium), one 28 g serving represents 66%, 22%, and 27% DV respectively.",
-          "Remember that these figures apply to the edible dried kernel portion—not the inedible striped hull. Individuals managing medical conditions or therapeutic diets should follow their clinician's guidance."
-        ]
-      },
-      {
-        "heading": "Scope, Methodology, and Primary Sources",
-        "body": [
-          "This nutritional reference was **reviewed by** the XingYi Trading Export Quality Team in Bayannur, Inner Mongolia. All nutrient values cite public USDA and FDA reference tables for dried kernels and are not lot-specific laboratory results for any single harvest.",
-          "Learn more [about us](/about), inspect our [export spec sheet](/spec-sheet), explore our [complete cooking guide](/blog/sunflower-seeds-recipes), or [request raw samples (buyer pays shipping)](/contact#quote-form) alongside our [bulk sunflower seeds buyer's guide](/blog/bulk-sunflower-seeds-buyers-guide)."
-        ],
-        "list": [
-          "[USDA FoodData Central — Dried Sunflower Seed Kernels (FDC ID 170562)](https://fdc.nal.usda.gov/fdc-app.html#/food-details/170562/nutrients) — Official per-100 g nutrient composition data.",
-          "[FDA — Daily Value on Nutrition and Supplement Facts Labels](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/daily-value-nutrition-and-supplement-facts-labels) — Adult Daily Value reference baselines.",
-          "[NIH Office of Dietary Supplements — Vitamin E Fact Sheet](https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/) — Antioxidant role and dietary intake context.",
-          "[PMC7539343 — Clinical Evidence on High-Protein Diets and Satiety](https://pmc.ncbi.nlm.nih.gov/articles/PMC7539343/) — Peer-reviewed review of protein and appetite hormones.",
-          "[FAO/WHO Codex Alimentarius Standards](https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/) — International food nutrition labeling frameworks."
         ]
       }
     ],

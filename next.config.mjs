@@ -87,8 +87,12 @@ const nextConfig = {
       { source: "/sunflower-seed-oil-vs-olive-oil", destination: "/blog/sunflower-seeds-cosmetic-industry", permanent: true },
       { source: "/sunflower-seeds-traditional-medicine", destination: "/blog/sunflower-seeds-cosmetic-industry", permanent: true },
 
-      // 4c. Culture -> /blog/sunflower-seed-festivals
-      { source: "/sunflower-seed-festivals", destination: "/blog/sunflower-seed-festivals", permanent: true },
+      // 2026-12-20 SEO audit: two 2024 consumer posts Google crawled but never indexed
+      // were retired into stronger published articles on the same topic.
+      { source: "/blog/sunflower-seed-festivals", destination: "/blog/bayannur-inner-mongolia-sunflower-capital", permanent: true },
+      { source: "/blog/sunflower-seed-nutrition-benefits", destination: "/blog/are-sunflower-seeds-good-for-you", permanent: true },
+      // 4c. Culture -> /blog/bayannur-inner-mongolia-sunflower-capital
+      { source: "/sunflower-seed-festivals", destination: "/blog/bayannur-inner-mongolia-sunflower-capital", permanent: true },
 
       // 4d. Harvesting & Storage
       { source: "/harvesting-sunflower-seeds-drying", destination: "/blog/harvesting-sunflower-seeds-drying", permanent: true },
@@ -103,23 +107,23 @@ const nextConfig = {
       { source: "/sunflower-seed-harvesting-equipment", destination: "/blog/harvesting-sunflower-seeds-methods", permanent: true },
       { source: "/sunflower-seed-processing", destination: "/about", permanent: true },
 
-      // 4e. Nutrition & Health -> /blog/sunflower-seed-nutrition-benefits
-      { source: "/health-benefits-of-sunflower-seeds", destination: "/blog/sunflower-seed-nutrition-benefits", permanent: true },
-      { source: "/nutrition-of-sunflower-seeds", destination: "/blog/sunflower-seed-nutrition-benefits", permanent: true },
-      { source: "/health-benefits-of-sunflower-seeds-immune-system", destination: "/blog/sunflower-seed-nutrition-benefits", permanent: true },
-      { source: "/health-benefits-of-sunflower-seeds-weight-loss", destination: "/blog/sunflower-seed-nutrition-benefits", permanent: true },
-      { source: "/sunflower-seeds-and-weight-loss", destination: "/blog/sunflower-seed-nutrition-benefits", permanent: true },
-      { source: "/nutrition-of-sunflower-seeds-minerals", destination: "/blog/sunflower-seed-nutrition-benefits", permanent: true },
-      { source: "/nutrition-of-sunflower-seeds-vitamins", destination: "/blog/sunflower-seed-nutrition-benefits", permanent: true },
-      { source: "/nutrition-of-sunflower-seeds-healthy-fats", destination: "/blog/sunflower-seed-nutrition-benefits", permanent: true },
-      { source: "/nutrition-of-sunflower-seeds-protein", destination: "/blog/sunflower-seed-nutrition-benefits", permanent: true },
-      { source: "/nutrition-of-sunflower-seeds-caloric-content", destination: "/blog/sunflower-seed-nutrition-benefits", permanent: true },
-      { source: "/health-benefits-of-sunflower-seeds-anti-inflammatory", destination: "/blog/sunflower-seed-nutrition-benefits", permanent: true },
-      { source: "/health-benefits-of-sunflower-seeds-heart-health", destination: "/blog/sunflower-seed-nutrition-benefits", permanent: true },
-      { source: "/health-benefits-of-sunflower-seeds-diabetes", destination: "/blog/sunflower-seed-nutrition-benefits", permanent: true },
-      { source: "/health-benefits-china-sunflower-seeds", destination: "/blog/sunflower-seed-nutrition-benefits", permanent: true },
-      { source: "/sunflower-seeds-mental-health", destination: "/blog/sunflower-seed-nutrition-benefits", permanent: true },
-      { source: "/sunflower-seeds-allergies", destination: "/blog/sunflower-seed-nutrition-benefits", permanent: true },
+      // 4e. Nutrition & Health -> /blog/are-sunflower-seeds-good-for-you
+      { source: "/health-benefits-of-sunflower-seeds", destination: "/blog/are-sunflower-seeds-good-for-you", permanent: true },
+      { source: "/nutrition-of-sunflower-seeds", destination: "/blog/are-sunflower-seeds-good-for-you", permanent: true },
+      { source: "/health-benefits-of-sunflower-seeds-immune-system", destination: "/blog/are-sunflower-seeds-good-for-you", permanent: true },
+      { source: "/health-benefits-of-sunflower-seeds-weight-loss", destination: "/blog/are-sunflower-seeds-good-for-you", permanent: true },
+      { source: "/sunflower-seeds-and-weight-loss", destination: "/blog/are-sunflower-seeds-good-for-you", permanent: true },
+      { source: "/nutrition-of-sunflower-seeds-minerals", destination: "/blog/are-sunflower-seeds-good-for-you", permanent: true },
+      { source: "/nutrition-of-sunflower-seeds-vitamins", destination: "/blog/are-sunflower-seeds-good-for-you", permanent: true },
+      { source: "/nutrition-of-sunflower-seeds-healthy-fats", destination: "/blog/are-sunflower-seeds-good-for-you", permanent: true },
+      { source: "/nutrition-of-sunflower-seeds-protein", destination: "/blog/are-sunflower-seeds-good-for-you", permanent: true },
+      { source: "/nutrition-of-sunflower-seeds-caloric-content", destination: "/blog/are-sunflower-seeds-good-for-you", permanent: true },
+      { source: "/health-benefits-of-sunflower-seeds-anti-inflammatory", destination: "/blog/are-sunflower-seeds-good-for-you", permanent: true },
+      { source: "/health-benefits-of-sunflower-seeds-heart-health", destination: "/blog/are-sunflower-seeds-good-for-you", permanent: true },
+      { source: "/health-benefits-of-sunflower-seeds-diabetes", destination: "/blog/are-sunflower-seeds-good-for-you", permanent: true },
+      { source: "/health-benefits-china-sunflower-seeds", destination: "/blog/are-sunflower-seeds-good-for-you", permanent: true },
+      { source: "/sunflower-seeds-mental-health", destination: "/blog/are-sunflower-seeds-good-for-you", permanent: true },
+      { source: "/sunflower-seeds-allergies", destination: "/blog/are-sunflower-seeds-good-for-you", permanent: true },
 
       // 4f. Product Series / Characteristics -> /products/[series]
       { source: "/characteristics-sunflower-seeds-361", destination: "/products/361-series", permanent: true },
@@ -166,7 +170,7 @@ const nextConfig = {
       { source: "/how-to-roast-pumpkin-seeds", destination: "/", permanent: true },
       { source: "/pumpkin-seed-nutrition", destination: "/", permanent: true },
       { source: "/best-pumpkin-seed-brands", destination: "/", permanent: true },
-      { source: "/sunflower-seeds-vs-pumpkin-seeds", destination: "/blog/sunflower-seed-nutrition-benefits", permanent: true },
+      { source: "/sunflower-seeds-vs-pumpkin-seeds", destination: "/blog/are-sunflower-seeds-good-for-you", permanent: true },
 
       // 4j. Supplier / Trade / Import-Export
       { source: "/comparing-sunflower-seed-suppliers", destination: "/compare", permanent: true },

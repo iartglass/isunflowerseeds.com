@@ -29,6 +29,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     title: { absolute: post.seoTitle ?? post.title },
     description: post.seoDescription ?? post.excerpt,
     alternates: { canonical: `/blog/${post.slug}` },
+    ...(post.noindex ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
       type: "article" as const,
       siteName: "XingYi Trading",

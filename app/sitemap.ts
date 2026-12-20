@@ -42,7 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/blog`, lastModified: d(latestPostDate), changeFrequency: "weekly", priority: 0.65 },
   ]
 
-  const blogEntries: MetadataRoute.Sitemap = blogPosts.map((post) => {
+  const blogEntries: MetadataRoute.Sitemap = blogPosts.filter((post) => !post.noindex).map((post) => {
     const effective = [post.date, post.updatedDate ?? "", ARTICLES_REVISED].sort().pop()!
     return {
       url: `${siteUrl}/blog/${post.slug}`,
