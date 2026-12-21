@@ -4,7 +4,7 @@
   <rect width="960" height="420" rx="16" fill="#f8fafc" />
   <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
   <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Five-Stage Store-Brand Sunflower Seed Program Roadmap</text>
-  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Documenting Every Gate From Spec Sheet to Scheduled Bayannur 1x20ft / 40ft FOB Orders</text>
+  <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Documenting Every Gate From Spec Sheet to Scheduled Bayannur 1x40HQ FOB Orders</text>
 
   <!-- 5 cards -->
   <rect x="24" y="122" width="172" height="270" rx="10" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" />
@@ -30,7 +30,7 @@
 
   <rect x="579" y="122" width="172" height="270" rx="10" fill="#ffffff" stroke="#8b5cf6" stroke-width="1.5" />
   <text x="595" y="156" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#5b21b6">4. Pilot FCL</text>
-  <text x="595" y="190" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Ship 1x20ft</text>
+  <text x="595" y="190" font-family="system-ui, sans-serif" font-size="16" fill="#334155">Ship 1x40HQ</text>
   <text x="595" y="216" font-family="system-ui, sans-serif" font-size="16" fill="#334155">FOB trial with</text>
   <text x="595" y="248" font-family="system-ui, sans-serif" font-size="16" fill="#334155">lot COA and</text>
   <text x="595" y="274" font-family="system-ui, sans-serif" font-size="16" fill="#334155">retailer signoff.</text>

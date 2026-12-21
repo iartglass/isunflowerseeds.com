@@ -17,7 +17,7 @@
   <rect width="920" height="390" rx="16" class="bg" />
   <rect x="16" y="16" width="888" height="358" rx="14" class="panel" />
   <text x="44" y="58" class="title">4-Layer Authenticity Verification Funnel (No Guesswork)</text>
-  <text x="44" y="86" class="subtitle">Practical checks buyers run before paying deposits and upon opening a 20ft container</text>
+  <text x="44" y="86" class="subtitle">Practical checks buyers run before paying deposits and upon opening a container</text>
 
   <rect x="44" y="116" width="190" height="206" rx="12" class="box" />
   <rect x="60" y="132" width="90" height="28" rx="14" fill="#f59e0b" />

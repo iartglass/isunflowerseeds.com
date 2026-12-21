@@ -3,7 +3,7 @@
   <desc id="desc">Comparison of 25 kg bags, 50 lb bags, and FIBC bulk totes for feeding manual vs automated commercial roasting hoppers.</desc>
   <rect width="960" height="420" rx="16" fill="#f8fafc" />
   <rect x="24" y="24" width="912" height="72" rx="12" fill="#0f172a" />
-  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Export Packaging Fit for Commercial Roasteries (1x20ft / 40ft FCL)</text>
+  <text x="48" y="56" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Export Packaging Fit for Commercial Roasteries (1x40HQ FCL)</text>
   <text x="48" y="82" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1">Matching Bag Format to Hopper Automation, Labor Safety, and Destination Region</text>
 
   <!-- 25 kg -->

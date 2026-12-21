@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" role="img" aria-labelledby="pkgMatTitle pkgMatDesc">
   <title id="pkgMatTitle">25 kg vs. 50 lb vs. FIBC Bulk Sunflower Seed Packaging Comparison</title>
-  <desc id="pkgMatDesc">Comparison of unit weight, estimated 20ft container bag count, moisture barrier options, and warehouse handling fit across 25 kg woven bags, 50 lb bags, and FIBC jumbo bags.</desc>
+  <desc id="pkgMatDesc">Comparison of unit weight, estimated 40HQ container bag count, moisture barrier options, and warehouse handling fit across 25 kg woven bags, 50 lb bags, and FIBC jumbo bags.</desc>
   <defs>
     <style>
       .bg { fill: #ffffff; }
@@ -21,7 +21,7 @@
 
   <rect x="44" y="114" width="264" height="236" rx="12" class="card-hi" />
   <text x="62" y="148" class="h3">25 kg PP Woven Bag</text>
-  <text x="62" y="186" class="big">~388 bags / 20ft</text>
+  <text x="62" y="186" class="big">~880 bags / 40HQ</text>
   <text x="62" y="218" class="body">Unit weight: 25.0 kg</text>
   <text x="62" y="244" class="body">Manual or palletized</text>
   <text x="62" y="270" class="body">Optional inner PE liner</text>
@@ -29,7 +29,7 @@
 
   <rect x="328" y="114" width="264" height="236" rx="12" class="card" />
   <text x="346" y="148" class="h3">50 lb Export Bag</text>
-  <text x="346" y="186" class="big">~428 bags / 20ft</text>
+  <text x="346" y="186" class="big">~970 bags / 40HQ</text>
   <text x="346" y="218" class="body">Unit weight: 22.68 kg</text>
   <text x="346" y="244" class="body">Built for US / Canada</text>
   <text x="346" y="270" class="body">Matches imperial billing</text>
@@ -43,5 +43,5 @@
   <text x="630" y="270" class="body">Fastest plant unloading</text>
   <text x="630" y="302" class="subtitle">Industrial roasters</text>
 
-  <text x="44" y="382" class="subtitle">Volume estimates based on ~9.7 MT loose in-shell seed per 20ft container; confirm exact bag count in your FOB quote.</text>
+  <text x="44" y="382" class="subtitle">Volume estimates based on ~22 MT loose in-shell seed per 40HQ container; confirm exact bag count in your FOB quote.</text>
 </svg>

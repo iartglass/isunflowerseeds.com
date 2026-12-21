@@ -47,7 +47,7 @@
 
   <rect x="508" y="358" width="408" height="54" rx="8" fill="#f1f5f9" />
   <text x="524" y="382" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Step 4: Align Export Pack &amp; FCL MOQ</text>
-  <text x="524" y="403" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#334155">25 kg / 50 lb / FIBC; 1x20ft FOB terms</text>
+  <text x="524" y="403" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#334155">25 kg / 50 lb / FIBC; 1x40HQ FOB terms</text>
 
   <rect x="508" y="422" width="408" height="54" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.2" />
   <text x="524" y="446" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#1e3a8a">Step 5: Run Golden-Sample Roast Test</text>

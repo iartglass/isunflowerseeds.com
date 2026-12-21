@@ -33,7 +33,7 @@
 
   <rect x="740" y="164" width="176" height="94" rx="10" fill="#065f46" />
   <text x="756" y="192" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#ffffff">4. Direct FOB</text>
-  <text x="756" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#d1fae5">1x20ft FCL MOQ</text>
+  <text x="756" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#d1fae5">1x40HQ FCL MOQ</text>
   <text x="756" y="238" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#d1fae5">Single QA owner</text>
 
   <!-- Track B: Multi-Layer Broker -->

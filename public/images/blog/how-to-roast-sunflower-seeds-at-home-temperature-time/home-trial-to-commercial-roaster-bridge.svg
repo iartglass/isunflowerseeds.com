@@ -19,7 +19,7 @@
   <rect x="16" y="16" width="888" height="358" rx="14" class="panel" />
 
   <text x="44" y="58" class="title">From Benchtop Sample Test to Commercial Roasting Line</text>
-  <text x="44" y="86" class="subtitle">How snack roasters qualify raw in-shell 361, 363, and TQ6 lots before booking a 20ft container</text>
+  <text x="44" y="86" class="subtitle">How snack roasters qualify raw in-shell 361, 363, and TQ6 lots before booking a 40HQ container</text>
 
   <rect x="44" y="116" width="190" height="206" rx="12" class="box" />
   <rect x="60" y="132" width="90" height="28" rx="14" fill="#f59e0b" />
@@ -66,5 +66,5 @@
   <text x="726" y="264" class="body">to hold crunch</text>
   <text x="726" y="288" class="body">up to 12 mo.</text>
 
-  <text x="44" y="356" class="subtitle">XingYi Trading supplies raw in-shell 361 / 363 / TQ6 in bulk (MOQ 1×20ft · FOB · ISO 22000) to commercial roasters.</text>
+  <text x="44" y="356" class="subtitle">XingYi Trading supplies raw in-shell 361 / 363 / TQ6 in bulk (MOQ 1×40HQ · FOB · ISO 22000) to commercial roasters.</text>
 </svg>

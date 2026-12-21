@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 410" role="img" aria-labelledby="packContTitle packContDesc">
-  <title id="packContTitle">Bulk Export Packaging Formats and 20ft Container Planning Matrix</title>
-  <desc id="packContDesc">Comparison of 25 kg woven bags, 50 lb bags, and FIBC jumbo bags for bulk in-shell confectionery sunflower seed exports under 1x20ft FOB container terms.</desc>
+  <title id="packContTitle">Bulk Export Packaging Formats and 40HQ Container Planning Matrix</title>
+  <desc id="packContDesc">Comparison of 25 kg woven bags, 50 lb bags, and FIBC jumbo bags for bulk in-shell confectionery sunflower seed exports under 1x40HQ FOB container terms.</desc>
   <defs>
     <style>
       .bg { fill: #ffffff; }
@@ -18,7 +18,7 @@
   <rect width="920" height="410" rx="16" class="bg" />
   <rect x="16" y="16" width="888" height="378" rx="14" class="panel" />
 
-  <text x="44" y="58" class="title">Export Packaging Options for 1×20ft Container Orders</text>
+  <text x="44" y="58" class="title">Export Packaging Options for 1×40HQ Container Orders</text>
   <text x="44" y="86" class="subtitle">Choose bag format before quoting — packaging directly changes container payload &amp; warehouse handling</text>
 
   <rect x="44" y="114" width="264" height="226" rx="12" class="card-hi" />
@@ -26,8 +26,8 @@
   <text x="62" y="182" class="lbl">Best For:</text>
   <text x="62" y="208" class="body">Global wholesalers &amp;</text>
   <text x="62" y="232" class="body">mid-size snack roasters</text>
-  <text x="62" y="268" class="lbl">20ft Volume Est.:</text>
-  <text x="62" y="294" class="body">~388 bags (~9.7 MT est.)</text>
+  <text x="62" y="268" class="lbl">40HQ Volume Est.:</text>
+  <text x="62" y="294" class="body">~880 bags (~22 MT est.)</text>
   <text x="62" y="320" class="subtitle">Manual or pallet handling</text>
 
   <rect x="328" y="114" width="264" height="226" rx="12" class="card" />

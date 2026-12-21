@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 410" role="img" aria-labelledby="contVolTitle contVolDesc">
   <title id="contVolTitle">20ft FCL vs. 40ft FCL vs. LCL Volume and Payload Comparison</title>
-  <desc id="contVolDesc">Comparison of 20ft container (33.2 m3, ~9 to 10 MT loose in-shell), 40ft container (67.7 m3, ~18 to 21 MT), and shared LCL consolidation for bulk sunflower seed imports.</desc>
+  <desc id="contVolDesc">Comparison of 20ft container (33.2 m3, ~9 to 10 MT loose in-shell), 40ft container (67.7 m3, ~18 to 21 MT; 40HQ 76.3 m3, ~22 MT and XingYi minimum order), and shared LCL consolidation for bulk sunflower seed imports.</desc>
   <defs>
     <style>
       .bg { fill: #ffffff; }
@@ -19,21 +19,21 @@
   <text x="44" y="58" class="title">Container Volume &amp; Payload: 20ft FCL vs. 40ft FCL vs. LCL</text>
   <text x="44" y="86" class="subtitle">In-shell sunflower seeds cube out before weight limits — container volume sets practical tonnage</text>
 
-  <rect x="44" y="114" width="264" height="226" rx="12" class="card-hi" />
-  <text x="62" y="148" class="h3">20ft Dry FCL (MOQ)</text>
+  <rect x="44" y="114" width="264" height="226" rx="12" class="card" />
+  <text x="62" y="148" class="h3">20ft Dry FCL</text>
   <text x="62" y="186" class="big">33.2 m³ · ~9–10 MT</text>
   <text x="62" y="218" class="body">~10 standard pallets</text>
   <text x="62" y="244" class="body">Sealed dedicated box</text>
-  <text x="62" y="270" class="body">XingYi confirmed MOQ</text>
-  <text x="62" y="302" class="subtitle">Best for first FCL order</text>
+  <text x="62" y="270" class="body">Below XingYi MOQ</text>
+  <text x="62" y="302" class="subtitle">Not offered by XingYi</text>
 
-  <rect x="328" y="114" width="264" height="226" rx="12" class="card" />
-  <text x="346" y="148" class="h3">40ft / 40ft HC FCL</text>
-  <text x="346" y="186" class="big">67.7 m³ · ~18–21 MT</text>
-  <text x="346" y="218" class="body">~20–21 standard pallets</text>
+  <rect x="328" y="114" width="264" height="226" rx="12" class="card-hi" />
+  <text x="346" y="148" class="h3">40HQ FCL (MOQ)</text>
+  <text x="346" y="186" class="big">76.3 m³ · ~22 MT</text>
+  <text x="346" y="218" class="body">~21 standard pallets</text>
   <text x="346" y="244" class="body">Lowest ocean cost/kg</text>
-  <text x="346" y="270" class="body">Available on FOB quote</text>
-  <text x="346" y="302" class="subtitle">Best for volume roasters</text>
+  <text x="346" y="270" class="body">40ft dry: 67.7 m³ · ~18–21 MT</text>
+  <text x="346" y="302" class="subtitle">XingYi minimum order</text>
 
   <rect x="612" y="114" width="264" height="226" rx="12" class="card" />
   <text x="630" y="148" class="h3">Shared LCL Cargo</text>

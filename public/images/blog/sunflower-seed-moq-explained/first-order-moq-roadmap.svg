@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" role="img" aria-labelledby="moqRoadmapTitle moqRoadmapDesc">
-  <title id="moqRoadmapTitle">Four-Step Path From Sample Trial to Your First 1x20ft Sunflower Seed Container</title>
-  <desc id="moqRoadmapDesc">Step-by-step procurement workflow showing how new B2B importers de-risk a 1x20ft container MOQ through pre-order samples, packaging lock, written FOB quote, and ISO 22000 shipment.</desc>
+  <title id="moqRoadmapTitle">Four-Step Path From Sample Trial to Your First 1x40HQ Sunflower Seed Container</title>
+  <desc id="moqRoadmapDesc">Step-by-step procurement workflow showing how new B2B importers de-risk a 1x40HQ container MOQ through pre-order samples, packaging lock, written FOB quote, and ISO 22000 shipment.</desc>
   <defs>
     <style>
       .bg { fill: #ffffff; }
@@ -18,7 +18,7 @@
   <rect width="920" height="390" rx="16" class="bg" />
   <rect x="16" y="16" width="888" height="358" rx="14" class="panel" />
 
-  <text x="44" y="58" class="title">How First-Time Importers De-Risk a 1×20ft Container MOQ</text>
+  <text x="44" y="58" class="title">How First-Time Importers De-Risk a 1×40HQ Container MOQ</text>
   <text x="44" y="86" class="subtitle">Validate grade quality and bag counts before committing container capital</text>
 
   <rect x="44" y="116" width="190" height="206" rx="12" class="box" />
@@ -50,7 +50,7 @@
   <text x="518" y="152" class="step">Step 3</text>
   <text x="504" y="188" class="h3">FOB Quote</text>
   <text x="504" y="216" class="body">Confirm USD/MT,</text>
-  <text x="504" y="240" class="body">total bags/20ft,</text>
+  <text x="504" y="240" class="body">total bags/40HQ,</text>
   <text x="504" y="264" class="body">export docs &amp;</text>
   <text x="504" y="288" class="body">T/T or L/C terms.</text>
 
@@ -66,5 +66,5 @@
   <text x="726" y="264" class="body">optional SGS &amp;</text>
   <text x="726" y="288" class="body">FOB loading.</text>
 
-  <text x="44" y="356" class="subtitle">Standard commercial terms: In-shell 361 / 363 / TQ6 only · 1×20ft container MOQ · FOB China port.</text>
+  <text x="44" y="356" class="subtitle">Standard commercial terms: In-shell 361 / 363 / TQ6 only · 1×40HQ container MOQ · FOB China port.</text>
 </svg>

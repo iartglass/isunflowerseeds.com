@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" role="img" aria-labelledby="moqEconTitle moqEconDesc">
-  <title id="moqEconTitle">Why Bulk Sunflower Seed MOQ Starts at One 20ft Container (FCL vs. LCL)</title>
-  <desc id="moqEconDesc">Comparison diagram showing why agricultural exports standardize around a 1x20ft Full Container Load instead of LCL consolidation for cost, hygiene, and moisture control.</desc>
+  <title id="moqEconTitle">Why Bulk Sunflower Seed MOQ Starts at One 40HQ Container (FCL vs. LCL)</title>
+  <desc id="moqEconDesc">Comparison diagram showing why agricultural exports standardize around a 1x40HQ Full Container Load instead of LCL consolidation for cost, hygiene, and moisture control.</desc>
   <defs>
     <style>
       .bg { fill: #ffffff; }
@@ -18,11 +18,11 @@
   <rect width="920" height="430" rx="16" class="bg" />
   <rect x="16" y="16" width="888" height="398" rx="14" class="panel" />
 
-  <text x="44" y="58" class="title">Why Export MOQ Is Fixed at 1×20ft Container (FCL)</text>
-  <text x="44" y="86" class="subtitle">Comparing dedicated 20ft Full Container Load against shared LCL consolidation for food cargo</text>
+  <text x="44" y="58" class="title">Why Export MOQ Is Fixed at 1×40HQ Container (FCL)</text>
+  <text x="44" y="86" class="subtitle">Comparing dedicated 40HQ Full Container Load against shared LCL consolidation for food cargo</text>
 
   <rect x="44" y="114" width="406" height="256" rx="12" class="box-fcl" />
-  <text x="64" y="148" class="h3">1×20ft FCL (XingYi Standard MOQ)</text>
+  <text x="64" y="148" class="h3">1×40HQ FCL (XingYi Standard MOQ)</text>
   <rect x="64" y="166" width="366" height="38" rx="8" class="pill" />
   <text x="78" y="191" class="item">Dedicated sealed container — zero co-loaded odors</text>
   <rect x="64" y="212" width="366" height="38" rx="8" class="pill" />
@@ -30,7 +30,7 @@
   <rect x="64" y="258" width="366" height="38" rx="8" class="pill" />
   <text x="78" y="283" class="item">Lower landed freight per kg &amp; faster port release</text>
   <rect x="64" y="304" width="366" height="38" rx="8" class="pill" />
-  <text x="78" y="329" class="item">Volume estimate: ~9.7 MT (~388 × 25 kg bags)</text>
+  <text x="78" y="329" class="item">Volume estimate: ~22 MT (~880 × 25 kg bags)</text>
 
   <rect x="470" y="114" width="406" height="256" rx="12" class="box-lcl" />
   <text x="490" y="148" class="h3">Small LCL Consolidation (Hidden Pitfalls)</text>
@@ -43,5 +43,5 @@
   <rect x="490" y="304" width="366" height="38" rx="8" class="pill" />
   <text x="504" y="329" class="item">Slower deconsolidation delays at destination</text>
 
-  <text x="44" y="398" class="subtitle">Note: ~9.7 MT is a volume calculation only; actual bag count per 20ft container is confirmed in your FOB quote.</text>
+  <text x="44" y="398" class="subtitle">Note: ~22 MT is a volume calculation only; actual bag count per 40HQ container is confirmed in your FOB quote.</text>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 450" role="img" aria-labelledby="eightDecTitle eightDecDesc">
   <title id="eightDecTitle">Eight-Decision Roadmap for Importing Bulk In-Shell Sunflower Seeds From China</title>
-  <desc id="eightDecDesc">Structured 8-step B2B procurement roadmap covering series selection, written specs, packaging format, 1x20ft MOQ, FOB quote comparison, HS 1206 documents, factory QC verification, and holiday lead-time planning.</desc>
+  <desc id="eightDecDesc">Structured 8-step B2B procurement roadmap covering series selection, written specs, packaging format, 1x40HQ MOQ, FOB quote comparison, HS 1206 documents, factory QC verification, and holiday lead-time planning.</desc>
   <defs>
     <style>
       .bg { fill: #ffffff; }
@@ -50,8 +50,8 @@
   <rect x="688" y="128" width="44" height="26" rx="13" class="badge" />
   <text x="700" y="147" class="num">04</text>
   <text x="742" y="147" class="h3">Container</text>
-  <text x="688" y="180" class="body">1×20ft MOQ</text>
-  <text x="688" y="204" class="body">(~9.7 MT est.) &amp;</text>
+  <text x="688" y="180" class="body">1×40HQ MOQ</text>
+  <text x="688" y="204" class="body">(~22 MT est.) &amp;</text>
   <text x="688" y="228" class="body">bags/container.</text>
 
   <!-- Row 2: Steps 5-8 -->
