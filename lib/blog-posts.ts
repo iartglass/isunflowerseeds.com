@@ -11391,8 +11391,8 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "phytosanitary-certificate-certificate-of-origin",
     title: "Phytosanitary Certificates & Certificate of Origin: A Buyer's Documentation Checklist",
-    seoTitle: "Phytosanitary Certificate & C/O for Sunflower Seed Imports",
-    seoDescription: "Verify China Phytosanitary Certificates (IPPC ISPM 12) and Certificates of Origin for HS 1206 bulk sunflower seeds, plus pre-departure error checks.",
+    seoTitle: "Phytosanitary Certification: How It Works for Seed Exports",
+    seoDescription: "What phytosanitary certification is, who issues it (NPPO, IPPC ISPM 12) and how to check China certificates and C/O for bulk sunflower seed imports.",
     excerpt: "What these two documents actually certify, who issues them, and why importing countries require them specifically for seed shipments.",
     category: "Importing & Trade",
     date: "2026-07-23",
