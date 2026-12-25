@@ -309,6 +309,11 @@ export function ContactForm() {
       </Button>
 
       <p className="mt-4 text-center text-base text-gray-600 dark:text-gray-300">
+        By sending this form you agree to our{" "}
+        <a href="/privacy-policy" className="font-medium text-amber-800 underline dark:text-amber-400">Privacy Policy</a>.
+      </p>
+
+      <p className="mt-4 text-center text-base text-gray-600 dark:text-gray-300">
         Need instant pricing?{" "}
         <a
           href="https://wa.me/8618653369950?text=Hello%20XingYi%20Trading%2C%20I%27d%20like%20to%20request%20a%20bulk%20sunflower%20seed%20quote."

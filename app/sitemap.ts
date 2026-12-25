@@ -39,6 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/compare`, lastModified: d(PAGE_MODIFIED.compare), changeFrequency: "monthly", priority: 0.7 },
     { url: `${siteUrl}/spec-sheet`, lastModified: d(PAGE_MODIFIED.products), changeFrequency: "monthly", priority: 0.8 },
     { url: `${siteUrl}/contact`, lastModified: d(PAGE_MODIFIED.contact), changeFrequency: "monthly", priority: 0.9 },
+    { url: `${siteUrl}/privacy-policy`, lastModified: d("2026-12-25"), changeFrequency: "yearly", priority: 0.2 },
     { url: `${siteUrl}/blog`, lastModified: d(latestPostDate), changeFrequency: "weekly", priority: 0.65 },
   ]
 

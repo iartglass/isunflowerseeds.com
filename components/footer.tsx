@@ -3,6 +3,7 @@ import Link from "next/link"
 import { Mail, MapPin, Phone } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
+import { CookieSettingsButton } from "@/components/cookie-consent"
 
 export function Footer() {
   return (
@@ -187,6 +188,10 @@ export function Footer() {
         {/* Copyright */}
         <div className="border-t border-gray-800 mt-8 sm:mt-10 pt-6 text-center text-gray-300 text-base max-w-6xl mx-auto">
           <p>&copy; {new Date().getFullYear()} XingYi Trading (Inner Mongolia XingYi Trading Co., Ltd). All rights reserved.</p>
+          <p className="mt-3 flex flex-wrap justify-center gap-x-6 gap-y-2">
+            <Link href="/privacy-policy" className="hover:text-amber-400 transition-colors">Privacy Policy</Link>
+            <CookieSettingsButton className="hover:text-amber-400 transition-colors" />
+          </p>
         </div>
       </div>
     </footer>

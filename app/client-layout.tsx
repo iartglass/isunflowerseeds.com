@@ -10,6 +10,7 @@ import { usePathname } from "next/navigation"
 import { ScrollToTop } from "@/components/scroll-to-top"
 import { WhatsAppButton } from "@/components/whatsapp-button"
 import { AnalyticsEvents } from "@/components/analytics-events"
+import { CookieConsent } from "@/components/cookie-consent"
 import { SchemaOrganization, SchemaWebSite } from "@/components/schema"
 
 import "@/app/globals.css"
@@ -70,6 +71,7 @@ export default function ClientLayout({
             <ScrollToTop />
             <WhatsAppButton />
             <AnalyticsEvents />
+            <CookieConsent />
           </div>
         </ThemeProvider>
       </body>
